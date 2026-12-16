@@ -1,0 +1,12 @@
+{
+  "marketplace": "US",
+  "promoType": "coupon",
+  "peakEvent": false,
+  "currentPrice": 125,
+  "couponDiscount": 10,
+  "couponUnit": "amount",
+  "wasPrice": 105.27,
+  "rating": 3.8,
+  "reviewCount": 12,
+  "sellerFeedback": 4.6
+}

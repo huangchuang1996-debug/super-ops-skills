@@ -1,0 +1,14 @@
+{
+  "marketplace": "US",
+  "promoType": "ped",
+  "peakEvent": true,
+  "currentPrice": 29.99,
+  "promoPrice": 25.49,
+  "referencePrice": 29.99,
+  "lowest30": 27.99,
+  "lowest60": 26.99,
+  "rating": 4.4,
+  "reviewCount": 38,
+  "sellerFeedback": 4.8,
+  "daysBelowMedian90": 20
+}

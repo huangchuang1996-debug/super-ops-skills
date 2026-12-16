@@ -1,0 +1,9 @@
+# NOTICE — alterlab-vcd-exhibition
+
+- 来源：AlterLab-IEU/AlterLab-FC-Skills（MIT License，Copyright (c) 2026 Cem İpek / AlterLab Creative Technologies Laboratory），取 `skills/vcd/alterlab-vcd-exhibition/SKILL.md` 纯 Markdown 单件（257 行）+ 仓根 LICENSE。
+- 内容：展陈/导向标识系统——动线决策点、标识家族、放置字高、无障碍。与 pictogram-design / print-layout 部分重叠，门店导向标识清单为窄口。
+- 约束：
+  - 外部数字禁用：境外字号、距离数字不得直接平移五店；机场、博物馆等总体不平移五店；只用用户导出数据。
+  - 不含 API / MCP / 自动发布 / 代运营面；不含脚本。
+  - 真实改价、改页面、发布、签约、付款，须经用户批准后方可执行。
+- 许可：MIT，见同目录 LICENSE。

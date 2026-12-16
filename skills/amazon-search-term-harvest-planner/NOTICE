@@ -1,0 +1,10 @@
+NOTICE — amazon-search-term-harvest-planner
+来源仓：nospicyplease/amazon-ppc-advanced-skills（amazon-search-term-harvest-planner），许可：MIT License（Copyright (c) 2026 nospicyplease and contributors，见 LICENSE）
+安装：2026-12-11 被拦仓全部放行批次 B11（队列 L170）
+
+使用约束（与五店运营营销本体一致）：
+- 已剔除面：Live Ads MCP 模式整段、Live Review Modes、live-search-term-harvest-mode.md 引用、agents/openai.yaml 与示例数据均未随装；本安装仅 standalone 导出模式。
+- 外部数字禁用：文档及 evidence-thresholds.md 内收获阈值、样本量、ACoS/CPA 等外部数字一律不得作为五店自身指标；只用用户导出的门店数据（抖音来客/美团/点评/小红书导出）。
+- 禁 API/MCP/抓取/自动发布：不调用任何 API、MCP 或厂商连接器；只用用户手动导出与粘贴；不自动建词、加否词、改出价/预算、启停投放，真实改动须经用户按精确行批准。
+- 境外电商总体不平移：Amazon 境外电商总体不平移国内平台（抖音电商/淘宝天猫/拼多多/京东/快手/小红书电商/视频号小店）；搜索词收获分级方法为窄口。
+- 门店数据只做参考，决策前须交叉核验。

@@ -1,0 +1,8 @@
+# NOTICE — amazon-review-checker
+
+- 来源：nexscope-ai/eCommerce-Skills（review-checker/amazon-review-checker），许可 MIT（LICENSE 随附，Copyright (c) 2026 Nexscope AI）。
+- 安装内容：仅纯 Markdown 技能文档（SKILL.md）；未随装 scripts/analyzer.py、parser.py、report_html.py，原文“npx skills add”自动安装面与厂商 CTA 已剔除；分析方式只保留粘贴评价文本人工判读。
+- 内容：虚假评价真实性判读——时间聚类、内容相似度、评分分布、已验证购买核查、可疑条目标记与真实性评分。
+- 平台提示：境外亚马逊总体不平移美团 / 点评 / 抖音 / 小红书评价面；方法论可迁移，平台字段与规则须按国内平台实际核对。
+- 纪律：外部评分阈值禁用（文档内 25% 权重、70–100 分段等仅为方法示例，须按自有数据校准）；只用用户导出评价；真实举报 / 申诉 / 下架须经用户批准。
+- 与已装 review-mining、social-proof-audit、review-proof-sorter 部分重叠，逐条真实性信号判定为窄增量。
