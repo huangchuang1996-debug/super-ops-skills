@@ -1,0 +1,9 @@
+NOTICE — diary-study-plan
+来源仓：Owl-Listener/designer-skills（design-research/skills/diary-study-plan），许可：MIT License（Copyright (c) 2026 MC Dean，见 LICENSE）
+安装：2026-12-11 被拦仓全部放行批次 B11（队列 L309）
+
+使用约束（与五店运营营销本体一致）：
+- 外部数字禁用：文档内样本时长等外部数字一律不得作为五店自身指标；只用用户导出的门店数据。
+- 禁 API/MCP/抓取/自动发布：不调用任何 API、MCP 或厂商连接器；不自动联系顾客；真实招募/补偿/联系客人须经用户批准。
+- 不虚构：不虚构参与者；无真实顾客证据不写成事实；不推断顾客敏感属性。
+- 门店数据只做参考，决策前须交叉核验。

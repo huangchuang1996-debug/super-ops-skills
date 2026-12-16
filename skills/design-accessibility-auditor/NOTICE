@@ -1,0 +1,9 @@
+# NOTICE — design-accessibility-auditor
+
+- 来源：curiositech/some_claude_skills（MIT License，Copyright (c) 2025 Erich Owens），取 `.claude/skills/design-accessibility-auditor/SKILL.md` 纯 Markdown 单件 + 仓根 LICENSE；同目录 `.claude-plugin/plugin.json` 非 Markdown，未随装。
+- 内容：WCAG 2.1 设计无障碍审计——对比度现算、触控目标、焦点指示、屏幕阅读支持，给出具体修复建议。库内此前无 accessibility 件；与 design-review / color-palette-builder 部分重叠，本件以设计稿审计为窄口。
+- 约束：
+  - 外部数字禁用：WCAG 对比度比值等标准数值为规范本身，可作核查依据；境外案例数字不得直接平移五店物料。
+  - 不含 API / MCP / 自动发布 / 代运营面；不含脚本。
+  - 真实改价、改页面、发布、签约、付款，须经用户批准后方可执行。
+- 许可：MIT，见同目录 LICENSE。

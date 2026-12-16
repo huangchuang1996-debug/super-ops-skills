@@ -1,0 +1,10 @@
+NOTICE — customer-simulation
+来源仓：Satvik-jain/customer-intelligence-toolkit（skills/customer-simulation），许可：MIT License（Copyright (c) 2026 Satvik Jain，见 LICENSE）
+安装：2026-12-11 被拦仓全部放行批次 B11（队列 L202；与 synthetic-user-research 同窄口二选一，取本件）
+
+使用约束（与五店运营营销本体一致）：
+- 合成护栏：合成人群/面板须明确标注，只作探索性模型输出，不作顾客证据；模拟不作需求/支付意愿证据；须做稳健性与刻板检查。
+- 外部数字禁用：文档内外部数字一律不得作为五店自身指标；只用用户导出的门店数据。
+- 禁 API/MCP/抓取/自动发布：不调用任何 API、MCP 或厂商连接器；不自动联系顾客，真实招募/访谈须经用户批准。
+- 不虚构顾客证据：无真实顾客数据不建面板、不写成事实；不推断顾客敏感属性。
+- 门店数据只做参考，决策前须交叉核验。
