@@ -1,0 +1,3 @@
+Installed 2026-12-10 with explicit user confirmation knowing processing may run code.
+Upstream: https://github.com/alchaincyf/huashu-design (MIT, LICENSE retained).
+Limitations: Node dependencies (pdf-lib, playwright, pptxgenjs) NOT installed; scripts not run during install. Some scripts use network/API services (e.g. image generation, image fetching, cloud TTS) — do not run those without reviewing and without any API key/account/payment unless separately approved. Core HTML design workflow in SKILL.md is usable without those.

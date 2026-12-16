@@ -1,0 +1,8 @@
+# NOTICE — google-business-profile（GBP 与 map-pack 逐字段对标审计）
+
+- 来源：boringmarketer/boring-marketing-skills（GitHub），许可 MIT（LICENSE 文件随附，Copyright (c) 2026 Boring Marketing, LLC）。
+- 安装范围：仅 SKILL.md + references/（audit-fields.md、gbp-facts.md、post-craft.md）纯 Markdown 文档。
+- API/MCP/抓取/付费面已剔除：安装时删去 frontmatter 的 optional-keys（FIRECRAWL_API_KEY、ZERNIO_API_KEY）、web-scrape 增强面、“Optional paid path”付费地图网格/API 段落，以及 Zernio API+MCP 发布句。竞对数据只用用户提供的真实截图/导出与人工核对，不得抓取、不得调用任何 API/MCP。
+- 帖子只出草稿，由店主在 GBP 后台发布或排期；真实改 listing、改类目/名称、申诉须用户批准。
+- 境外 GBP 总体不平移美团/点评/抖音 POI；方法作对照参考，国内平台以用户导出与后台为准；外部数字禁用。
+- 本技能不作 API 调用、不做自动发布、不做代运营。

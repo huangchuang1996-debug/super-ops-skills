@@ -1,0 +1,9 @@
+# NOTICE — google-business-profile-optimizer（GBP 档案优化审计）
+
+- 来源：buildwithreef/claude-skills（GitHub），许可 MIT（LICENSE 文件随附，Copyright (c) 2026 Build With Reef LLC）。
+- 安装范围：仅 SKILL.md + references/checklist.md 纯 Markdown 文档。
+- 厂商 CTA 已剔除：安装时删去 SKILL.md 末尾的 "Built by Reef" 署名与官网链接。
+- 境外 GBP 总体不平移美团/点评/抖音 POI：方法（类目、服务、照片、帖子、Q&A、评价审计与周节奏）作对照参考，国内平台以美团点评抖音后台与用户导出为准。
+- 外部数字禁用：评分权重、发帖频次、照片数量等阈值仅为方法建议；一切现状数据只用用户提供的真实 listing 截图或导出。
+- 真实改 listing、改类目/名称/地址、申诉与发布须用户批准；改名、改址、改类目集中操作有触发重新验证与停牌风险，须分步确认。
+- 本技能不作 API 调用、不做自动发布、不做代运营。

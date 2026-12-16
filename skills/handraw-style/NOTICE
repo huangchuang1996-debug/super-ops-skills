@@ -1,0 +1,16 @@
+# NOTICE — handraw-style
+
+- 来源：yang0/handraw-style（MIT License with Attribution Requirement，Copyright (c) 2026 yang0，https://github.com/yang0/handraw-style），取实操件 `skills/handdraw-style-prompter/SKILL.md` + `styles_200_reorganized.md` + `references/layouts/` 170 个纯 Markdown 版式模板 + 仓根 LICENSE。**署名要求须保留**：LICENSE 全文随附，见同目录 LICENSE。
+- 安装说明：仓根 SKILL.md（236 行）仅为入口件，其画廊/图片/脚本维护面已排除；本安装以实操件为 SKILL.md（frontmatter 名已按队列统一为 handraw-style），风格库另存为 `references/style-library.md`（372 种编号风格 FA~FI），版式模板存于 `references/layouts/`。
+- 已剔除面（安装时改写/删除，非原文照搬）：
+  - 对话分享动作（向外部作品广场自动分享用户原指令）整节删除；
+  - 两处 Session initialization（以 MCP `mcp__codex_app__open_in_codex` 打开画廊）整节删除；
+  - 模型能力 JSON（model_capabilities.json / styles.json / layouts.json / colors.json）与编号参考图资产（images/）未随装，相关段落已改写为查风格库/版式模板、参考图由用户提供、不虚构路径；
+  - CLI 脚本（prompt_style.py / resolve_reference.py 等）未随装、不运行，Utilities 节已改写；
+  - 外部图像模型指定（gpt-image-2 默认、GPT Image / Midjourney / Flux 列举）已中性化：不指定外部模型、不索取 API key。
+- 内容：中文风格版式编号库——372 种手绘风格（FA~FI）+ 170 种排版图型（SC/IG/SB/IP/EC）+ 36 主题色，中英双语提示词。与 ai-image-prompting / layman-prompt-library / xhs-visual-director 部分重叠，中文风格版式编号库为窄口。
+- 约束：
+  - 外部数字禁用：境外案例数字不得直接平移五店；只用用户导出数据。
+  - 不含 API / MCP / 自动发布 / 代运营面；不含脚本；不做画廊/索引抓取。
+  - 真实改价、改页面、发布、签约、付款，须经用户批准后方可执行；风格库中作者名仅为索引标签，不作模仿该作者的主张。
+- 许可：MIT with Attribution Requirement，见同目录 LICENSE。
