@@ -1,0 +1,23 @@
+name: formal_real_material_website
+title: Formal Real-Material Website
+description: Build a formal image-led website from supplied real material only, verify every control and media file in the target client, and deliver it for user verdict before treating it as done.
+category: Work and knowledge
+include_in_prompt: false
+skill_improvement:
+  managed: true
+  status: active
+  measurement:
+    proxy_metric_id: objective_success_rate
+    success_criterion: Over the next 14 days, the next formal website build is delivered image led from supplied real material only, with no placeholder dashes, empty filters or inert controls, passes filter, form, mobile and video checks in the target client before delivery, and receives no repeat user rejection for explanatory copy or missing images.
+    window_days: 14
+  needs_review: false
+  rationale: On 2026-12-08 the first dual site build was rejected for explanatory copy without enough images, with placeholder dashes, an inert channel filter, a form error that did not clear, an untested not found and mobile view, and a broken image. The rebuild from a user supplied real material ZIP succeeded after hiding the empty filter, labelling a historical draft correctly, limiting public credential lookup to status and number, and fixing Mac video playback with Blob loading and Range responses, then passed user verification on Mac. Skill search found a landing page skill that allows placeholder text and is unmanaged, and no managed skill covers formal real material sites, so a new managed skill is proposed instead of updating an unmanaged file. The Feishu daily sync skill was checked at its review date and its Dec 7 and Dec 8 runs grew the record count, rebuilt the retrieval library and resumed after interruptions, with the Dec 7 source lag being a source absence the skill already requires naming, so no sync skill change is proposed. Cron runs in the window all succeeded, the 56 terminal failures are bare tool names with no transcript detail, and the Moda and Devin login flows correctly left verification fields to the user, so none of those supports a proposal.
+  evidence_handles:
+  - chunk_handoff from load_evidence (evidence window 2026-12-07T04:02:32Z to 2026-12-08T04:02:32Z, dual site rejection and rebuild summary)
+  - ~/MEMORY.md
+  - ~/dreams/alignment/derived/ALIGNMENT_SYNTHESIS.md
+  - ~/workspace/custom-skills/landing-page/SKILL.md
+  - ~/workspace/custom-skills/reference_faithful_still_image/SKILL.md
+  review_after: 2026-12-22T04:10:20.900469+00:00
+  reviewed_at: 2026-12-08T04:10:20.900469+00:00
+  run_id: sirun_06b5e194cf37433b9a53cf4b74cc81ab

@@ -1,0 +1,9 @@
+# NOTICE — food-beverage-content-production
+
+- 来源：calesthio/generative-media-skills（MIT License，Copyright (c) 2026 generative-media-skills contributors），取 `skills/production/content-formats/food-beverage-content-production/SKILL.md` + `EVAL.md` 纯 Markdown 两件 + 仓根 LICENSE。
+- 内容：食品饮料视觉真实性/造型/提示词翻译/平台变体/QA、标签与宣称纪律、酒类与权利提示。与已装 food-hero-visual / restaurant-photos 部分重叠，本件以真实性与宣称合规为窄口。
+- 约束：
+  - 外部数字禁用：境外案例、平台参数等数字不得直接平移五店；只用用户导出数据。
+  - 不含 API / MCP / 自动发布 / 代运营面；不含脚本；本件明确不作法律、营养、医疗或监管建议，标签/健康/过敏原/酒类宣称须另行报批。
+  - 真实改价、改页面、发布、签约、付款，须经用户批准后方可执行；成图须以实拍/真实菜品为准，不得虚构产品、份量、配料或标签。
+- 许可：MIT，见同目录 LICENSE。

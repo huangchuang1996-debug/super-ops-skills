@@ -1,0 +1,8 @@
+# NOTICE — focus-explainer-video（极简聚焦式讲解与产品演示视频）
+
+- 来源：taobinxian/short-video-skills 之 skills/focus-explainer-video（GitHub），许可 MIT（LICENSE 文件随附，Copyright (c) 2026 taobinxian）。
+- 安装范围：SKILL.md + references/visual-grammar.md 纯 Markdown 文档；脚本不随装、不运行。
+- 配音面：SKILL.md 提及的豆包 2.0 语义叙事引擎、声音克隆为作者选型建议，不作 API 调用、不代配音；用用户自有录音或自有授权配音。
+- eval-prompt-loop 技能未随装、库内亦无此件：SKILL.md 中要求的前置 Rubric 打分，改用本件六段式脚本自检与抽帧看图验收执行。
+- 外部数字禁用：推镜倍率、留白像素、封面 175px 检验、码率与体积上限等为作者方法参数，须自家实测校准；不承诺点击率与转化效果。
+- 本技能不作 API 调用、不做自动发布、不做代运营。

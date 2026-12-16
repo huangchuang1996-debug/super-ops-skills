@@ -1,0 +1,1 @@
+Source: LaplaceAI-Lab/akashic-growth-kit, MIT (LICENSE in dir). Pure Markdown, no scripts/API/account/payment. External benchmark numbers banned; store data reference only. Analytics tool connection only after user confirmation.
