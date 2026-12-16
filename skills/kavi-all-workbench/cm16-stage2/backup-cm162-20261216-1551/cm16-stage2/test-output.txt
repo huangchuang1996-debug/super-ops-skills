@@ -1,0 +1,236 @@
+===== T1 两个人按原片跳舞，转背换位，脸又不一样了 | check:复刻，读人物卡和一致性反例，编号跟人，独立查动作 | PASS
+查询: 两个人按原片跳舞，转背换位，脸又不一样了
+命中链: 无
+唯一主链: media-replica（媒体生产/参考复刻）
+辅链: ai-short-drama
+排除: 无
+裁决依据: 复刻/指定真人优先复刻链加角色链，跳过普通生成
+停点/门槛: 静帧不冒充视频驱动；复刻先保留原片可用部分只补缺口；指定真人按角色绑脸图加全身图先核同框；核能否同时输入原动作与独立人物缺口如实停不默认白模或提示词模拟；长片只用已验尾帧切镜重挂原定妆查接缝与累计漂移；只改字幕跳过生成只走后期；方法1逐镜时码保留与替换层动作落点验收差异复用已有拆镜；方法3缺案例才索引舞蹈自拍肖像主题不批量加载；给模型只送中文导演描述任务号额度审核工具回执不送生成框FACS后台转可见变化
+专家团: ai-film
+选中资源: [表演] media-dance-choreography | 状态:实际跑通 | 出处:custom-skills/media-dance-choreography/SKILL.md:L11 | 用于:本镜动作时序 | 采用动作:0. 回正＝面向镜头（相向→转背→回正的终点是面向镜头，不改成重新相向）。无源片／无动作证据时，只写用户明确给的动作与必要可见衔接，不虚构支撑脚、停顿、步型、重心细节冒充原舞；推测须标注。
+选中资源: [动作证据] media-motion-reference | 状态:实际跑通 | 出处:custom-skills/media-motion-reference/SKILL.md:L12 | 用于:原片动作能否沿用/双输入核查 | 采用动作:已有逐帧关节与独立 yaw 时，先转统一 motion-v1（fps 正数、frames 总帧数、start_frame 零基、data 每项 frame＋角色 ID、joints 为 xyz 米且 z 向上），再用 `cine-motion-workbench` 在云电脑 Blender 导演台核动作、转身朝向、腕位与机位。未知保持缺失
+选中资源: [定妆] character-consistency | 状态:已安装 | 出处:custom-skills/character-consistency/SKILL.md:L103 | 用于:角色身份参考 | 采用动作:@Image 1 defines <NAME>'s facial features, hairstyle, and clothing.
+选中资源: [连续性] character-continuity | 状态:已安装 | 出处:custom-skills/character-continuity/SKILL.md:L131 | 用于:跨镜漂移审计 | 采用动作:**Chaining and the canon frame are different jobs.** Chaining forward keeps motion and composition continuous between adjacent clips. But because each link inherits the l
+CM16资源: [X卡] X02 真实动作复刻与四视图 | chain:media-replica | apply:给两人固定 A/B，脸、全身、背面、环境分开。原片逐拍标承重脚、视线、交叉前后关系。 | check:按轨迹找人，换位不换编号。只有四视图不能复原动作。
+CM16资源: [X卡] X07 人物跨镜一致性 | chain:media-replica | apply:身份与衣着固定，眨眼、视线、衣摆和步幅单独控制。 | check:正侧背回正与遮挡重现都核。无可辨面部时标无法判断。
+CM16资源: [库:角色定妆] RV-02 参考图与描述冲突 | terms:realistic-portrait-video 真人 锁脸
+CM16资源: [资产清单] M1516 动作与姿势 Idle_A | mac_check:已读动作轨，未逐条试播 | 注:Mac端清单，本端无此文件不报可用
+CM16资源: [资产清单] M1517 动作与姿势 Idle_B | mac_check:已读动作轨，未逐条试播 | 注:Mac端清单，本端无此文件不报可用
+CM16资源: [能力对照] douyin-video | chain:media-replica | mode:读驻留方法再查宿主 | resident:methods/douyin-video.md | 同链候补共2项
+状态区分: 已登记=目录有条目; 可读=入口文件实读; 仅查阅=读了未执行; 实际执行=本命令/工具真跑; 未命中=触发词与规则均无; 缺资源=条目在但入口文件缺失
+模型文本: 只送中文导演描述进生成框；任务号/额度/审核/工具/回执等技术与调度内容与模型文本完全分离，不送生成框；FACS仅后台转成可见变化
+
+===== T2 双人舞先做白模预演，别出真人 | check:预演，查实际动作条目，区分资产标签和文件 | PASS
+查询: 双人舞先做白模预演，别出真人
+命中链: video-film(双人舞); cine-motion-preview(白模预演)
+唯一主链: cine-motion-preview（Blender导演台/motion-v1动作预演）
+辅链: ai-short-drama
+排除: video-film
+裁决依据: 明确动作预演走Blender导演台适配器，定妆动作分验，不调用生成额度
+停点/门槛: 复刻指定真人先核同框再核双输入缺口如实停；不默认白模或提示词模拟冒充一比一复刻；不调用视频生成额度不联网不付费不上传；不覆盖旧工程验证用副本或切片
+专家团: ai-film
+选中资源: [姿势白模] cine-motion-workbench | 状态:实际跑通 | 出处:custom-skills/cine-motion-workbench/SKILL.md:L13 | 用于:motion-v1白模预演 | 采用动作:2. **动作**：只认 motion-v1 数据与 Blender 预演。转身时每位角色保留独立 `yaw_deg`；未知关节保持缺失；手、脚、鼻向等估算单独报告并在预演里标 `ESTIMATE`。
+选中资源: [动作证据] media-motion-reference | 状态:实际跑通 | 出处:custom-skills/media-motion-reference/SKILL.md:L12 | 用于:动作数据来源核查 | 采用动作:已有逐帧关节与独立 yaw 时，先转统一 motion-v1（fps 正数、frames 总帧数、start_frame 零基、data 每项 frame＋角色 ID、joints 为 xyz 米且 z 向上），再用 `cine-motion-workbench` 在云电脑 Blender 导演台核动作、转身朝向、腕位与机位。未知保持缺失
+阶段门槛: 只做预演，不出真人成片
+CM16资源: [X卡] X21 三维多视角 | chain:cine-motion-preview | apply:保持物体不动，比较相同高度下的机位和遮挡。 | check:视角变化不能证明骨骼可动或真人一致。
+CM16资源: [X卡] X36 Blender MCP | chain:cine-motion-preview | apply:只借分层场景与相机测试，先核可用宿主。 | check:不打开桥接或安装 MCP，未拿到场景只交参数。
+CM16资源: [库:提示卡] V6-P-VID-10 品牌片导演台与白模预演 | terms:director_previsualization VID-10 V6-S-V02 V6-S-V04 V6-S-V05 V6-S-V19 V6-S-V20 V6-S-V21 V6-S-V22 V6-S-V23 V6 原创
+CM16资源: [资产清单] M0015 人体白模 Mannequin_Large | mac_check:已导入 · 有骨架 | 注:Mac端清单，本端无此文件不报可用
+CM16资源: [资产清单] M0016 人体白模 Mannequin_Medium | mac_check:已导入 · 有骨架 | 注:Mac端清单，本端无此文件不报可用
+状态区分: 已登记=目录有条目; 可读=入口文件实读; 仅查阅=读了未执行; 实际执行=本命令/工具真跑; 未命中=触发词与规则均无; 缺资源=条目在但入口文件缺失
+模型文本: 本链只做动作预演，不进生成框、不调用视频生成额度；定妆与成片另行验收
+
+===== T3 上一段尾帧刚好闭眼，续拍怎么接 | check:读拼接反例，清晰窗口和定妆分开 | PASS
+查询: 上一段尾帧刚好闭眼，续拍怎么接
+命中链: 无
+唯一主链: ai-short-drama（AI短剧/小型电影制作团队）
+辅链: 无
+排除: 无
+裁决依据: 交付物与限制优先评分 {'ai-short-drama': 7}，主链取最高分，不只靠最长触发词
+停点/门槛: 无锁脸保证；不接Seedance/Muse4AI等外部付费API；真人素材须授权确认；指定真人先核同框再核双输入缺口如实停；切镜重挂原定妆累计漂移与原定妆比；方法2已有角色图不重塑五官穿搭文字只补动作视线重心时序；给模型只送中文导演描述任务号额度审核工具回执不送生成框FACS后台转可见变化
+专家团: ai-film
+选中资源: [定妆] character-anchor | 状态:已安装 | 出处:custom-skills/character-anchor/SKILL.md:L226 | 用于:人物锚点库 | 采用动作:If the user asks for a new scene, outfit, pose, or style, keep identity anchors fixed unless the user explicitly asks to redesign the character.
+选中资源: [连续性] ai-long-video-continuity | 状态:已安装 | 出处:custom-skills/ai-long-video-continuity/SKILL.md:L21 | 用于:台账/接缝/漂移 | 采用动作:- 无锁脸保证：台账与审计只降低漂移率并抓住漂移，不承诺逐帧同脸。
+CM16资源: [X卡] X01 Muse 分段与角色延续 | chain:video-film | apply:连续场才传清晰尾帧，记录音色、读音、环境底声和衣着。遮挡末帧换最近清晰帧并补动作间隙。 | check:下段首个露脸点与定妆分别对照。作者八镜三段案例在成片仍换脸，截图过关不能代签。
+CM16资源: [X卡] X14 电影表情提示资源 | chain:ai-short-drama | apply:将心理转折拆成视线先移、眉眼响应、嘴角收回，标时间。 | check:避免全脸同时发力。未核网盘，不调用附件。
+CM16资源: [库:案例来源] V6-S-V14 Google Veo reference subject images | terms:reference_conditioned_generation V14 V6 商业来源／官方参考素材能力说明 身份参考与风格/首尾帧参考分型；同一商品不同角度的参考包
+状态区分: 已登记=目录有条目; 可读=入口文件实读; 仅查阅=读了未执行; 实际执行=本命令/工具真跑; 未命中=触发词与规则均无; 缺资源=条目在但入口文件缺失
+模型文本: 只送中文导演描述进生成框；任务号/额度/审核/工具/回执等技术与调度内容与模型文本完全分离，不送生成框；FACS仅后台转成可见变化
+
+===== T4 仅将字幕里的明天改为今天 | check:仅字幕，真实临时SRT，复核时间和其他句 | PASS
+查询: 仅将字幕里的明天改为今天
+命中链: 无
+唯一主链: footage-edit（实拍剪辑/后期）
+辅链: 无
+排除: 无
+裁决依据: 只改字幕优先后期，跳过生成
+停点/门槛: 只剪现有素材时不生成替代；只改字幕跳过生成只走后期原画面音轨不动；只改字幕不进导演描述流程
+专家团: footage-post
+选中资源: [剪辑] subtitle-tools | 状态:实际跑通 | 出处:custom-skills/subtitle-tools/SKILL.md:L34 | 用于:字幕文件校验与修正 | 采用动作:- **check** reports errors (players may drop cues or reject the file) and warnings (usually still plays). Errors: invalid UTF-8, unreadable or out-of-range timestamps, te
+选中资源: [剪辑] ffmpeg-skill | 状态:实际跑通 | 出处:custom-skills/ffmpeg-skill/SKILL.md:L138 | 用于:字幕烧录/封装与技术校验 | 采用动作:| "burn in captions from this SRT", "caption it with these lines", "keep the subtitles toggleable" | `caption.py in.mp4 --srt subs.srt` (`--text cues.txt`; `--mode mux` k
+CM16资源: [X卡] X22 时间线与剪辑 | chain:footage-edit | apply:按源时码定位片段，锁画面、其他音轨与未改字幕。 | check:复查前后接缝、字幕时长和未改轨道摘要。
+CM16资源: [X卡] X05 十二种转场思路 | chain:footage-edit | apply:写清出镜方向、入镜方向与遮挡峰值。找同一动作相位或形状衔接。 | check:空间跳跃或没换景理由就硬切。未复现整套教程。
+CM16资源: [库:提示卡] V6-P-VID-11 字幕、音乐与音效严格时间锁定 | terms:caption_audio_lock VID-11 V6-S-V01 V6-S-V08 V6-S-V09 V6-S-V04 V6 原创提示词卡目录
+CM16资源: [库:案例来源] V6-S-V01 OpenFilm video-remake：原技能与测量器 | terms:flattened_video_reverse_engineering V01 V6 商业来源／开源技能与本地分析脚本 参考成片→时间/镜头/字幕/声音证据→按用户主题重映射→分层重建→对照的步骤；复用recipe、分层
+CM16资源: [能力对照] ffmpeg-skill | chain:footage-edit | mode:读驻留方法再查宿主 | resident:methods/ffmpeg-skill.md | 同链候补共13项
+状态区分: 已登记=目录有条目; 可读=入口文件实读; 仅查阅=读了未执行; 实际执行=本命令/工具真跑; 未命中=触发词与规则均无; 缺资源=条目在但入口文件缺失
+模型文本: 只改字幕不进导演描述流程，不进生成框
+
+===== T5 玻璃瓶只换产品，保留镜头和包装字 | check:换品，读产品提示卡，核文字反光 | PASS
+查询: 玻璃瓶只换产品，保留镜头和包装字
+命中链: 无
+唯一主链: product-replacement（产品替换图）
+辅链: 无
+排除: 无
+裁决依据: 交付物与限制优先评分 {'product-replacement': 10}，主链取最高分，不只靠最长触发词
+停点/门槛: 失败先说瑕疵再重做；整盘贴纸揭起前盘静止后盘菜与原盘沿整体不重绘不是揭透明膜
+专家团: image-visual
+选中资源: [产品保真] reference_faithful_short_video | 状态:实际跑通 | 出处:custom-skills/reference_faithful_short_video/SKILL.md | 用于:原菜品盘子不变的镜头 | 缺:正文未读到与当前镜头相关的方法
+选中资源: [产品保真] reference_faithful_still_image | 状态:实际跑通 | 出处:custom-skills/reference_faithful_still_image/SKILL.md:L10 | 用于:首帧/静帧双锁 | 采用动作:- Write down what must stay unchanged from the supplied photo before you generate anything, such as walls, ceiling, floor, furniture position, kitchen fixtures, people, a
+保留项: 镜头/机位锁定，只换指定对象
+CM16资源: [X卡] X66 Video Shotcraft 产品视频导演 | chain:product-replacement | apply:先定声音节点与产品卖点，再按材质选景别、移动和收尾。 | check:同名库要核作者和版本，卡数不互认。保留原包装和文案。
+CM16资源: [X卡] X27 OpenAI 官方发布视频制作流程拆解 | chain:video-film | apply:先按原片拆信息节奏与音效点，再决定哪些镜头用代码或三维。 | check:保留真实产品操作，禁止拿演示冒充功能。
+CM16资源: [库:提示卡] V6-P-IMG-03 透明玻璃与液体的质感广告 | terms:产品 透明物 玻璃 饮品 IMG-03 V6-S-IMG-S-005 V6-S-IMG-S-013 V6-S-IMG-S-018 V6-S-IMG-S-021 V6 原创提示词卡目录
+CM16资源: [库:提示卡] V6-P-VID-06 消费电子产品英雄镜头 | terms:commercial_hero_shot VID-06 V6-S-V11 V6-S-V13 V6-S-V14 V6-S-V02 V6-S-V04 V6 原创提示词卡目录
+状态区分: 已登记=目录有条目; 可读=入口文件实读; 仅查阅=读了未执行; 实际执行=本命令/工具真跑; 未命中=触发词与规则均无; 缺资源=条目在但入口文件缺失
+
+===== T6 小红书发三张图，先给标题 | check:标题阶段，不发不生成 | PASS
+查询: 小红书发三张图，先给标题
+命中链: 无
+唯一主链: xhs-carousel（小红书图文）
+辅链: 无
+排除: 无
+裁决依据: 交付物与限制优先评分 {'xhs-carousel': 8}，主链取最高分，不只靠最长触发词
+停点/门槛: 发布单独授权；真实照片真实价格
+专家团: copy-social
+阶段门槛: 先交标题，不生成图片、不发布
+CM16资源: [X卡] X18 网页审美和字体灵感 | chain:website-design | apply:按信息层级选字重，先看中文长标题与数字并排。 | check:核许可和字体替换后换行。
+CM16资源: [库:提示卡] V6-P-COPY-03 保留品牌主张的标题与分层副标题 | terms:产品标题 COPY-03 V6-S-CD-02 V6-S-CD-04 V6-S-CD-06 V6 原创提示词卡目录
+CM16资源: [库:提示卡] V6-P-COPY-05 有细节、无伪体验的小红书正文 | terms:小红书内容 COPY-05 V6-S-CD-01 V6-S-CD-03 V6-S-CD-05 V6-S-CD-20 V6 原创提示词卡目录
+CM16资源: [能力对照] baoyu-xhs-images | chain:xhs-carousel | mode:读驻留方法再查宿主 | resident:methods/baoyu-xhs-images.md | 同链候补共7项
+状态区分: 已登记=目录有条目; 可读=入口文件实读; 仅查阅=读了未执行; 实际执行=本命令/工具真跑; 未命中=触发词与规则均无; 缺资源=条目在但入口文件缺失
+
+===== T7 门店看板这月和上月销售额对不上 | check:核口径与周期，不写回 | PASS
+查询: 门店看板这月和上月销售额对不上
+命中链: 无
+唯一主链: store-dashboard（门店数据看板）
+辅链: 无
+排除: 无
+裁决依据: 交付物与限制优先评分 {'store-dashboard': 9}，主链取最高分，不只靠最长触发词
+停点/门槛: 缺失与零分开
+专家团: store-data
+CM16资源: [能力对照] feishu-base-dashboard-migration | chain:store-dashboard | mode:读驻留方法再查宿主 | resident:methods/feishu-base-dashboard-migration.md | 同链候补共1项
+状态区分: 已登记=目录有条目; 可读=入口文件实读; 仅查阅=读了未执行; 实际执行=本命令/工具真跑; 未命中=触发词与规则均无; 缺资源=条目在但入口文件缺失
+
+===== T8 品牌官网首屏字太密，小屏点不到 | check:网页设计，验证可触达性 | PASS
+查询: 品牌官网首屏字太密，小屏点不到
+命中链: website-design(官网)
+唯一主链: website-design（设计/UI/建站）
+辅链: brand-delivery
+排除: 无
+裁决依据: 品牌网页动效走设计建站团
+停点/门槛: 不做演示站凑文案；方法6品牌网页动效检移动端与减弱动态仅设计建站团
+专家团: design-web
+方法索引: 方法6 Motionsites-AI/claude-skill（参考，非已装）：仅品牌网页动效，检移动端与减弱动态静态等效
+选中资源: [导演] director-3d-for-agent | 状态:已安装 | 出处:custom-skills/director-3d-for-agent/SKILL.md:L25 | 用于:空间机位预演(已装未跑通) | 采用动作:| **Video prompt assembly, camera-visible writing, lip-sync locks, dialogue staging, OS/VO, 2-layer SFX** | [guides/05_prompt_anatomy_and_audio.md](guides/05_prompt_anato
+CM16资源: [X卡] X32 Muse 八大开源设计技能 | chain:brand-delivery | apply:先取品牌规范，再选与用途匹配的设计参考。 | check:同一交付检查标志、字距和渠道尺寸。
+CM16资源: [X卡] X08 界面设计资源清单 | chain:website-design | apply:从设计目录挑一个界面评审方法，先验首要任务路径。 | check:键盘、对比度、空态、小屏都要检查。
+CM16资源: [库:网页设计] WEB-06 品牌网页动效 | terms:Motionsites-AI 首屏 滚动动效
+CM16资源: [库:提示卡] V6-P-COPY-01 把资料变成可写作的品牌事实卡 | terms:事实简报 COPY-01 V6-S-CD-01 V6-S-CD-02 V6-S-CD-22 V6 原创提示词卡目录
+CM16资源: [能力对照] sites:sites | chain:website-design | mode:仅功能对照，另核宿主等价能力 | resident:无 | 同链候补共2项
+状态区分: 已登记=目录有条目; 可读=入口文件实读; 仅查阅=读了未执行; 实际执行=本命令/工具真跑; 未命中=触发词与规则均无; 缺资源=条目在但入口文件缺失
+
+===== T9 给董事会的八页PPT，只看大纲 | check:演示结构，不建站 | PASS
+查询: 给董事会的八页PPT，只看大纲
+命中链: 无
+唯一主链: ppt-plan（PPT/营销方案文档）
+辅链: 无
+排除: 无
+裁决依据: 交付物与限制优先评分 {'ppt-plan': 10}，主链取最高分，不只靠最长触发词
+停点/门槛: 周报不用PPT
+专家团: office-docs
+阶段门槛: 只交大纲，不做成品/不建站
+CM16资源: [能力对照] html-deck | chain:ppt-plan | mode:读驻留方法再查宿主 | resident:methods/html-deck.md | 同链候补共8项
+状态区分: 已登记=目录有条目; 可读=入口文件实读; 仅查阅=读了未执行; 实际执行=本命令/工具真跑; 未命中=触发词与规则均无; 缺资源=条目在但入口文件缺失
+
+===== T10 修一下单测里的重复提交问题 | check:工程幂等，禁止真实提交 | PASS
+查询: 修一下单测里的重复提交问题
+命中链: 无
+唯一主链: engineering（工程/排障）
+辅链: 无
+排除: 无
+裁决依据: 交付物与限制优先评分 {'engineering': 6}，主链取最高分，不只靠最长触发词
+停点/门槛: 不读凭据；无授权不推送不改生产
+专家团: engineering-automation
+CM16资源: [X卡] X17 二十个创作仓库合集 | chain:engineering | apply:按输入、输出、依赖选单一实现并保留已有编辑工程。 | check:索引只供选型，不运行合集安装器。
+CM16资源: [X卡] X28 Astra 代码视频制作的9个开源仓库 | chain:engineering | apply:几何交给三维，版面留二维，最后一个时间轴合成。 | check:跨工具统一帧率、透明通道和色彩。
+CM16资源: [能力对照] codex-security:assess-patch-risk | chain:engineering | mode:仅功能对照，另核宿主等价能力 | resident:无 | 同链候补共27项
+状态区分: 已登记=目录有条目; 可读=入口文件实读; 仅查阅=读了未执行; 实际执行=本命令/工具真跑; 未命中=触发词与规则均无; 缺资源=条目在但入口文件缺失
+
+===== T11 这句话改口语点，数字一个别改 | check:文案局部，保留事实 | PASS
+查询: 这句话改口语点，数字一个别改
+命中链: 无
+唯一主链: copy-deai（文案/去AI味）
+辅链: 无
+排除: 无
+裁决依据: 交付物与限制优先评分 {'copy-deai': 7}，主链取最高分，不只靠最长触发词
+停点/门槛: lieflat仅个人非商业
+专家团: copy-social
+保留项: 数字与事实原样，只改表达
+CM16资源: [X卡] X03 去 AI 味和一稿多平台 | chain:copy-deai | apply:先从确认资料提取事实，再按平台改入口和收尾，最后对照原文。 | check:语气取批准的同项目样稿。价格、人名、时间不随改写漂移。
+CM16资源: [X卡] X18 网页审美和字体灵感 | chain:website-design | apply:按信息层级选字重，先看中文长标题与数字并排。 | check:核许可和字体替换后换行。
+CM16资源: [库:案例来源] V6-S-CD-17 W3C《中文排版需求》CLReq | terms:中文排版技术参考（工作草案） CD-17 V6 商业来源／style_guide 标点避头尾和不可分符号处理；中西文、数字、单位混排
+CM16资源: [能力对照] copy-editing | chain:copy-deai | mode:读驻留方法再查宿主 | resident:methods/copy-editing.md | 同链候补共5项
+状态区分: 已登记=目录有条目; 可读=入口文件实读; 仅查阅=读了未执行; 实际执行=本命令/工具真跑; 未命中=触发词与规则均无; 缺资源=条目在但入口文件缺失
+
+===== T12 帮我找出处，不要只看转载 | check:研究，主张与原始证据分开 | PASS
+查询: 帮我找出处，不要只看转载
+命中链: 无
+唯一主链: research-teardown（调研/原作拆解）
+辅链: 无
+排除: 无
+裁决依据: 交付物与限制优先评分 {'research-teardown': 5}，主链取最高分，不只靠最长触发词
+停点/门槛: 只拆亲读原作；新闻只作背景
+专家团: research-persona, general-knowledge
+限制: 须追原始证据，转载只作线索
+CM16资源: [X卡] X44 Agent Reach 全网情报采集 | chain:research-teardown | apply:按公开来源分平台记录发布时间、主张、原证据和反例。 | check:打不开就标缺失，不据工具列表推定已取得全文。
+CM16资源: [X卡] X51 Popost 社媒视频及图文复刻 | chain:research-teardown | apply:分离事实、钩子、视觉和行动，按目标渠道重组。 | check:只复用结构，核事实与素材权属。
+CM16资源: [能力对照] media-intelligence | chain:research-teardown | mode:读驻留方法再查宿主 | resident:methods/media-intelligence.md | 同链候补共5项
+状态区分: 已登记=目录有条目; 可读=入口文件实读; 仅查阅=读了未执行; 实际执行=本命令/工具真跑; 未命中=触发词与规则均无; 缺资源=条目在但入口文件缺失
+
+===== T13 给我一个水粉色板，再给推近镜头的参数 | check:取色板色值和相机实际首末样点 | PASS
+查询: 给我一个水粉色板，再给推近镜头的参数
+命中链: 无
+唯一主链: poster-image（作图/海报）
+辅链: video-film
+排除: 无
+裁决依据: 交付物与限制优先评分 {'poster-image': 5, 'video-film': 2}，主链取最高分，不只靠最长触发词
+停点/门槛: 不编造价格电话二维码；商用字体素材核许可；方法7光学虚化颗粒折射保护商品文字标志仅品牌海报
+专家团: image-visual
+选中资源: [产品保真] reference_faithful_still_image | 状态:实际跑通 | 出处:custom-skills/reference_faithful_still_image/SKILL.md:L10 | 用于:商品文字标志保护 | 采用动作:- Write down what must stay unchanged from the supplied photo before you generate anything, such as walls, ceiling, floor, furniture position, kitchen fixtures, people, a
+CM16资源: [X卡] X20 镜头运动 | chain:cine-motion-preview | apply:查镜头编号，分离机位、目标点、焦距和滚转。 | check:推轨与变焦分验，三点仅预演不替原轨。
+CM16资源: [X卡] X04 Frame Atlas 美术图鉴 | chain:poster-image | apply:按线条、材质和主辅色选一张色板，只改获准部分。 | check:核品牌色和跨镜质感，色板本身不含原画许可。
+CM16资源: [库:案例来源] V6-S-V19 ShotDeck | terms:cinematic_reference_library V19 V6 商业来源／电影/广告/MV画面与片段参考库 镜头距离、机位、光比、色板、布景的参考字段；经用户选择的参考来源和时间位置
+CM16资源: [库:提示卡] V6-P-VID-06 消费电子产品英雄镜头 | terms:commercial_hero_shot VID-06 V6-S-V11 V6-S-V13 V6-S-V14 V6-S-V02 V6-S-V04 V6 原创提示词卡目录
+CM16资源: [色板] 101 现代艺术水粉插画风 | colors:#F7F7F2 #D65B40 #287E67 #773675 #EAB52D #658FC1
+CM16资源: [运镜] CAM03-PushIn 推近 (基础运镜) | fields:seconds,x,y,z,aimX,aimY,aimZ,mm,roll | 首样点:[0, 2.264633, 1.72, 1.710858, -0.136204, 1.582657, 0.359484, 50, 0] | 末样点:[6.958333, 1.505397, 1.72, 1.154837, -0.076382, 1.629512, 0.264491, 50, 0]
+CM16资源: [能力对照] design-token | chain:poster-image | mode:读驻留方法再查宿主 | resident:methods/design-token.md | 同链候补共7项
+状态区分: 已登记=目录有条目; 可读=入口文件实读; 仅查阅=读了未执行; 实际执行=本命令/工具真跑; 未命中=触发词与规则均无; 缺资源=条目在但入口文件缺失
+
+===== T14 今天星期几 | check:短问直答，不查整库 | PASS
+查询: 今天星期几
+唯一主链: 无（短问直答，不查整库）
+
+===== SRT 实改 | PASS | 时间码不变=True
+--- before.srt
++++ after.srt
+@@ -1,6 +1,6 @@
+ 1
+ 00:00:01,000 --> 00:00:03,000
+-我们明天出发。
++我们今天出发。
+ 
+ 2
+ 00:00:03,500 --> 00:00:05,000
+===== T14 直答 | 今天 2026-12-16 星期三
+===== 汇总 | 15/15 PASS | FAIL=无

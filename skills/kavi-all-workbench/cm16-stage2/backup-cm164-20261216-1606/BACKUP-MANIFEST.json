@@ -1,0 +1,18 @@
+[
+  {
+    "path": "scripts/search_catalog.py",
+    "sha256": "b4c5bed10cbc969d37a26ffe197a67aea671cc2c88754457d12ed77781825ebd"
+  },
+  {
+    "path": "scripts/cm16_build_index.py",
+    "sha256": "a338ed500ee349446340744a9ba8b6aa537591872bcc93ce0139f929e308a1de"
+  },
+  {
+    "path": "scripts/cm16_stage2_tests.py",
+    "sha256": "156b775da291f87d425261275b30e808821e851e3976dabfbe74054642cac371"
+  },
+  {
+    "path": "cm16/index.jsonl",
+    "sha256": "25215e55a8e7e42609b073abf85bbf45046c0afcc9a458984fdbc41a0c0237d0"
+  }
+]

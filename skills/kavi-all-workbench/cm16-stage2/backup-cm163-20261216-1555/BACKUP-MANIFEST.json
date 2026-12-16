@@ -1,0 +1,18 @@
+[
+  {
+    "path": "scripts/search_catalog.py",
+    "sha256": "45f1333f1cfe9b933fcc7fcb95219288db13cd1e37a9842dcde6f06e9d331139"
+  },
+  {
+    "path": "scripts/cm16_stage2_tests.py",
+    "sha256": "e9ddf96bba2d92902f6c596ea0076a95d8173e167e778fc5c8e6f3bf32003f6a"
+  },
+  {
+    "path": "SKILL.md",
+    "sha256": "004da03fbdac9a83f71ad2aa740c1c195ead4cb6f27bb1e66a5102dd4f1ed62c"
+  },
+  {
+    "path": "cm16/chain-associations.tsv",
+    "sha256": "ce0ea3857f7bfea228a2466f1aaad22a5e316a0724cd668a16b180dc8416ba47"
+  }
+]

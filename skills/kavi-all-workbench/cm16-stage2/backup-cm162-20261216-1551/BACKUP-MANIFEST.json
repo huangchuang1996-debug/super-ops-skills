@@ -1,0 +1,47 @@
+[
+  {
+    "path": "scripts/search_catalog.py",
+    "sha256": "e6ac7ea91ea05a34958f28efe979d83b2f1ea215f4d0f0ad97de1d24f84e0681",
+    "bytes": 26762
+  },
+  {
+    "path": "scripts/cm16_stage2_tests.py",
+    "sha256": "08e5166ca9fd127895d4ad141e7c8e682f4cbae54780c161df0fbb790e3f9eb1",
+    "bytes": 3430
+  },
+  {
+    "path": "SKILL.md",
+    "sha256": "446181e30a39e33deaa2bc39e0f4c318edb6b9f6c216059aec7da0affe9d8168",
+    "bytes": 10699
+  },
+  {
+    "path": "manifest.json",
+    "sha256": "9378811ce9c32e705d30e36a22ea470e0750068464ceec530cca3490ef0ea781",
+    "bytes": 4650
+  },
+  {
+    "path": "catalog/stats.json",
+    "sha256": "cfb064a423adf3349ab3c5cfdaf226461be4d5a357214df3a9999a7e3fc7ef16",
+    "bytes": 263
+  },
+  {
+    "path": "cm16/chain-associations.tsv",
+    "sha256": "764698ac25370f7bd002227056d608c3cac786b1919b90f84488fc5cf00ba4ce",
+    "bytes": 8755
+  },
+  {
+    "path": "cm16/overlay-mapping.tsv",
+    "sha256": "f29fcb87d4413296cd60d81e3583ddb96b28f6ca7f223fb903d51ae9a44c6c1c",
+    "bytes": 1652
+  },
+  {
+    "path": "cm16-stage2/test-output.txt",
+    "sha256": "ef21c10fe06219d14ff6eb5db7d839a9a845d6aa54a4fad33f9a1b8241982b85",
+    "bytes": 26494
+  },
+  {
+    "path": "AGENTS.md",
+    "sha256": "bf15d8f270cd959df2e8457a3c691a2eef0d07e98346934b4ce2c05a0c66cdb1",
+    "bytes": 6609
+  }
+]

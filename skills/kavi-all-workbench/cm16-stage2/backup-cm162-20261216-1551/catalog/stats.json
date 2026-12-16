@@ -1,0 +1,11 @@
+{
+  "installed_total": 1668,
+  "custom": 1611,
+  "system": 57,
+  "verified_skills": 19,
+  "excluded": [
+    "codex-workbench",
+    "kavi-all-workbench"
+  ],
+  "note": "CM16.1 2026-12-16 按 installed.tsv 实数更新；登记面 verified 21 含非技能条目"
+}

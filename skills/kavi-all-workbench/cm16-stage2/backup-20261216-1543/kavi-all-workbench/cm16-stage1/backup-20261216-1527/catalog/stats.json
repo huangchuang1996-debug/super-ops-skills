@@ -1,0 +1,10 @@
+{
+  "installed_total": 1667,
+  "custom": 1610,
+  "system": 57,
+  "verified_skills": 18,
+  "excluded": [
+    "codex-workbench",
+    "kavi-all-workbench"
+  ]
+}

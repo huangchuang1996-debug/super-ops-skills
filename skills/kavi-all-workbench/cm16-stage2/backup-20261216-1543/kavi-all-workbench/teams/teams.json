@@ -1,0 +1,290 @@
+[
+  {
+    "id": "ops-marketing",
+    "name": "运营营销专家团",
+    "owner": "运营负责人，唯一方案与指标口径负责人",
+    "domains": [
+      "本地生活",
+      "团购达人",
+      "直播投流",
+      "私域口碑"
+    ],
+    "skills": [
+      "store-ops-miaoshou",
+      "marketing-plan",
+      "content-strategy",
+      "ad-campaign-analyzer",
+      "review-reputation-card",
+      "local-store-short-video"
+    ],
+    "chains": [
+      "store-ops-plan",
+      "livestream",
+      "short-video-marketing"
+    ]
+  },
+  {
+    "id": "store-data",
+    "name": "门店数据与飞书专家团",
+    "owner": "数据负责人，唯一口径与截止日负责人",
+    "domains": [
+      "五店数据",
+      "周报看板",
+      "对账核销"
+    ],
+    "skills": [
+      "feishu_bitable_daily_sync",
+      "five_store_weekly_comparison",
+      "data-quality-auditor",
+      "douyin-laike-data-audit",
+      "data-visualization"
+    ],
+    "chains": [
+      "store-data-qa",
+      "store-dashboard"
+    ]
+  },
+  {
+    "id": "image-visual",
+    "name": "图片与视觉设计专家团",
+    "owner": "美术总监，唯一视觉方向与最终文件负责人",
+    "domains": [
+      "海报商品图",
+      "产品替换",
+      "品牌视觉"
+    ],
+    "skills": [
+      "layman-prompt-library",
+      "ai-image-prompting",
+      "canvas-design",
+      "gpt-taste",
+      "reference_faithful_still_image",
+      "material-license-check"
+    ],
+    "chains": [
+      "poster-image",
+      "product-replacement"
+    ],
+    "method_notes": [
+      "方法7品牌海报光学法:选择性虚化/颗粒/折射,保护商品文字标志,仅本团"
+    ]
+  },
+  {
+    "id": "ai-film",
+    "name": "AI影片与短视频专家团",
+    "owner": "导演，唯一镜头与成片负责人",
+    "domains": [
+      "短视频",
+      "宣传片",
+      "菜品GIF",
+      "舞蹈"
+    ],
+    "skills": [
+      "media-production-router",
+      "muse-video-prompt-skill",
+      "muse-video-skill",
+      "video-shotcraft",
+      "ffmpeg-skill",
+      "moodreel",
+      "character-anchor",
+      "character-consistency",
+      "character-continuity",
+      "video-prompt-director",
+      "ai-long-video-continuity",
+      "universal-ai-filmmaker",
+      "seedance-characters",
+      "seedance-motion",
+      "seedance-continuation",
+      "director-3d-for-agent",
+      "lut-match",
+      "cine-motion-workbench"
+    ],
+    "chains": [
+      "video-film",
+      "dish-gif",
+      "media-replica",
+      "ai-short-drama",
+      "cine-motion-preview"
+    ],
+    "method_notes": [
+      "方法1逐镜时码/保留与替换层/动作落点/验收差异,复用已有拆镜",
+      "方法2已有角色图不重塑五官穿搭,文字只补可见动作视线重心时序,明确改动除外",
+      "方法3缺案例才索引舞蹈/自拍/肖像主题,不批量加载",
+      "方法5表情精调才用FACS动作描述,非硬控制,不杜撰成套清单",
+      "CINE-M8 motion-v1 Blender导演台:任意角色/帧率/机位,定妆动作成片分验,未知缺失估算标注,不调用生成额度"
+    ]
+  },
+  {
+    "id": "footage-post",
+    "name": "实拍剪辑与后期专家团",
+    "owner": "剪辑负责人，唯一时间线负责人",
+    "domains": [
+      "剪辑",
+      "字幕",
+      "切片",
+      "审片"
+    ],
+    "skills": [
+      "transcript-rough-cut",
+      "long-video-clipper",
+      "subtitle-tools",
+      "media-video-qc",
+      "storyboard-animatic"
+    ],
+    "chains": [
+      "footage-edit"
+    ]
+  },
+  {
+    "id": "copy-social",
+    "name": "文案与社媒专家团",
+    "owner": "平台内容主编，唯一文案与待发包负责人",
+    "domains": [
+      "小红书",
+      "抖音图文",
+      "种草转化",
+      "去AI味"
+    ],
+    "skills": [
+      "xhs-visual-director",
+      "baoyu-xhs-images",
+      "hook-writer",
+      "caption-writer",
+      "humanizer-zh",
+      "de-ai-copy-gate"
+    ],
+    "chains": [
+      "xhs-carousel",
+      "copy-deai"
+    ]
+  },
+  {
+    "id": "design-web",
+    "name": "设计与建站专家团",
+    "owner": "产品设计负责人，唯一设计系统与页面负责人",
+    "domains": [
+      "UI",
+      "官网",
+      "品牌站"
+    ],
+    "skills": [
+      "ui-ux-pro-max",
+      "frontend-design",
+      "apple-hig-review",
+      "formal_real_material_website",
+      "store-voice-profile"
+    ],
+    "chains": [
+      "website-design",
+      "brand-delivery"
+    ],
+    "method_notes": [
+      "方法6品牌网页动效:检移动端与减弱动态静态等效,仅本团"
+    ]
+  },
+  {
+    "id": "office-docs",
+    "name": "办公文档专家团",
+    "owner": "文档负责人，唯一结构与数字负责人",
+    "domains": [
+      "PPT",
+      "Word",
+      "表格",
+      "合同"
+    ],
+    "skills": [
+      "ppt-master",
+      "theme-factory",
+      "documents"
+    ],
+    "chains": [
+      "ppt-plan",
+      "office-doc"
+    ]
+  },
+  {
+    "id": "research-persona",
+    "name": "调研与人格学科专家团",
+    "owner": "研究负责人，唯一证据与结论负责人",
+    "domains": [
+      "竞品调研",
+      "原作拆解",
+      "人格方法",
+      "学科卡"
+    ],
+    "skills": [
+      "wide-research",
+      "agent-reach",
+      "x-post-reader",
+      "viral-post-teardown",
+      "original_first_creative_training",
+      "awesome-muse-skills"
+    ],
+    "chains": [
+      "research-teardown",
+      "creative-training"
+    ]
+  },
+  {
+    "id": "engineering-automation",
+    "name": "工程与自动化专家团",
+    "owner": "工程负责人，唯一变更与验收负责人",
+    "domains": [
+      "开发",
+      "排障",
+      "自动化",
+      "团队编排"
+    ],
+    "skills": [
+      "skill-router",
+      "muse-active-learning",
+      "runbook-writer",
+      "reliability-validity-testing",
+      "license-auditor"
+    ],
+    "chains": [
+      "engineering",
+      "automation-team"
+    ]
+  },
+  {
+    "id": "life-services",
+    "name": "生活服务专家团",
+    "owner": "生活助理，唯一行程与订单负责人",
+    "domains": [
+      "购物",
+      "旅行",
+      "订餐",
+      "日程邮件"
+    ],
+    "skills": [
+      "shopping",
+      "trip-planning",
+      "flight-booking",
+      "hotel-booking",
+      "restaurant-reservations",
+      "scheduling",
+      "email-management"
+    ],
+    "chains": [
+      "life-services"
+    ]
+  },
+  {
+    "id": "general-knowledge",
+    "name": "通用知识与学科团",
+    "owner": "研究负责人，唯一证据与结论负责人",
+    "domains": [
+      "通用知识",
+      "学科",
+      "未分类登记"
+    ],
+    "skills": [
+      "wide-research",
+      "awesome-muse-skills"
+    ],
+    "chains": [
+      "research-teardown"
+    ]
+  }
+]
