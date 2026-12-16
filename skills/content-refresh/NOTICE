@@ -1,0 +1,7 @@
+NOTICE — content-refresh
+来源：Kitful/seo-skills（https://github.com/Kitful/seo-skills），创建 2026-12-04，MIT License，LICENSE 随装。
+安装：2026-12-11，交叉并行线 1ny（GitHub 新仓猎取 created:>2026-12-01，二十轮）。
+内容：SKILL.md（90 行，原 90 行经 Credit 段剔除后约 84 行），纯 Markdown，无脚本。
+剔除：文末 ## Credit 厂商导流段（Kitful 联网 Search Console 服务推广）已整段删除；不接任何 Search Console API，查询数据只取用户自供导出。
+方法：按 GSC 查询词逐条判定已发布文章是否需改写/扩写/拆分（每查询一改，每节一改），缺事实时只写 Needs from you、不编造；与新装 self-driving-seo（站级循环）与 rank-tracker（排名追踪）分工，本件专做单篇级刷新决策。
+本地化：英文示例（铸铁锅）只作方法演示；中文内容按中文分词习惯套用测试规则。

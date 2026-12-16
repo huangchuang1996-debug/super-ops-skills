@@ -1,0 +1,8 @@
+# NOTICE — commission-statement
+
+- 来源：Fully-Powered-AI/influencer-marketing（skills/commission-statement），许可 MIT（LICENSE 随附，Copyright (c) 2026 FullyPowered AI）。
+- 安装内容：仅纯 Markdown 技能文档（SKILL.md + references/statement-rules.md + references/orders-export-columns.md）；未随装 scripts/commission_statement.py、fixtures 与 run_fixtures.sh，原文“运行脚本”步骤不可执行。
+- 本安装定位：对账单成文方法论参考（逐达人佣金 / 固定费 / 结转、holdback 窗内金额、无主码与排除项明示、只出 draft 不付款），不得据此直接出数；原文“不得手工算数”针对脚本流程，无脚本时出数须另定人工复核流程。
+- 依赖未随装：同仓 program-setup / creator-roster / publication-tracking / affiliate-onboarding 均未安装；Shopify 订单导出面与 Shopify Collabs 面须改用用户自有平台导出（抖音 / 美团 / 点评）与自有达人台账，不得照搬 Shopify 列名与规则。
+- 纪律：外部数字禁用，只用用户自有导出；只出 draft，真实付款、签约须经用户批准；不代运营、不自动发布。
+- 与 affiliate-payout-audit、creator-procurement-ledger 部分重叠，对账单成文为窄口。

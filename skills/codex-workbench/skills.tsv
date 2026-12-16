@@ -1,0 +1,233 @@
+本机	baoyu-markdown-to-html	用本地Bun将Markdown转为公众号友好的内联HTML；处理主题与阅读排版，不创建公众号草稿或发布账号内容。
+本机	baoyu-xhs-images	将已确认的知识内容、教程或信息型文稿拆为图文卡片，调用Codex原生生图并逐张交付。实拍照片笔记、普通局部改图不默认采用卡片模板。
+本机	brand-mark-library	需要按行业、图形手法或色系检索本地标志样本和检查品牌一致性时使用。
+本机	china-enterprise-finance-controller	Use when Chinese non-financial enterprises need accounting, tax filing drafts, annual reports, management finance, financing materials, internal controls, audit support, fraud screening, consolidation, or industry-specific financial analysis.
+本机	copy-editing	"审校已有营销、品牌或销售文案的清晰度、语气、价值、证明与风险。普通润色、原创种草与短视频脚本审稿另走专项。"
+本机	creative-delivery-proof	核对要交付或审看的真实商业图、封面与 PPT。适用于局部改字或改图要保护已有区域、批量图要逐款验收，或明确要求核查 PPT 图表原生可编辑。纯方向探索、单标题和已通过的同一文件不重复核查。
+本机	customer-seeding-copy	"写顾客视角的种草分享、好物推荐或消费体验草稿，按已知事实表达第一人称偏好，不编造亲历。只要正文不另起标题。品牌公告、营销稿审校不触发。"
+本机	cy-carousel	制作 AI 科技类小红书图文轮播（封面＋10张内页，1440×1920，暗底或浅色纸底，电子青强调色）：讲一个 AI 概念、一篇论文或一个产品，体裁是「AI 学习笔记」。查证一手出处、找开放授权素材（论文原文、真实截图、人物照），用 scripts/手排.py 照 ELIZA 的做法逐页手排（毛笔双色标题、原文纸条放大加红圈、电子青大数字、问句贴条），再用 render.py 渲染、check_all.py 检查、package.py 打包。用户要做 AI/科技/论文/产品类图文，或复用、精修这类轮播时使
+本机	de-ai	"明确要求中文 PPT、讲稿去 AI 味或逐项展示润色前后对照时使用。普通润色、长译稿重构另走对应入口。"
+本机	design-token	按文档类型（genre）选择主题并输出标准化设计令牌（Design Tokens），驱动 doc-typeset skill 的所有样式决策。 支持公文、学术论文、商务报告、创意营销、通用五大场景，输出含 typography/color/spacing/layout 的 W3C DTCG 格式 JSON 和 CSS 变量映射。 当 doc-formatter 流水线需要确定排版风格、需要字体/颜色/间距/页边距决策时，必须调用此 skill； 不要跳过它直接写裸值——所有样式决策的唯一入口就是这里。
+本机	diagram-design	为需要独立交付或放进客户简报的活动流程、客户旅程、时序、跨团队泳道和系统关系制作可编辑的本地图表。按现有品牌选合适图式，交自包含 HTML 或任务指定的 SVG。普通照片、统计图和小型聊天内示意图另按其实际任务处理。
+本机	doc-coauthoring	"用户希望共同起草、讨论或逐轮打磨 PRD、RFC、技术规格、决策记录，或要求读者验证时使用。已有资料直接成稿、简短判断和格式转换无需自动进入问答。"
+本机	doc-typeset	"已有文档需要专业排版、段落层级、页眉页脚或版式规范时使用。纯撰写、普通文件生成和 HTML 转 Word 不触发。"
+本机	doc-writing-guide	"手册、操作说明、技术方案、交接文档的撰写与质量检查。普通判断、简短答复和单纯格式转换无需加载。共创另用 doc-coauthoring。"
+本机	douyin-video	"明确要求解析抖音下载地址、获准保存视频或指定本工具批处理时使用。普通链接、内容概述、原片理解和本地逐字稿不触发。"
+本机	ecommerce-visual-copywriting	将商品资料、包装与资质、目标平台、目标人群和视觉参考转成可执行的电商视觉方案，包括转化策略、Campaign Style Lock、主图/详情页/Listing/A+ Storyboard、图内文案、设计说明、生图 Prompt、证据与合规审查。适用于淘宝、天猫、京东、拼多多、抖音小店、小红书、视频号/微信小店，以及 Amazon、Shopify、TikTok Shop、Temu、Shopee、Lazada；用户需要商品图、详情页、图内文案、设计师执行稿或跨境商品本地化时使用。不适用于纯短视频/直播话术、
+本机	feishu-base-dashboard-migration	飞书多维表格（Base）仪表盘（dashboard）跨底座/跨表迁移与组件格式对齐。当用户要求"把仪表盘迁移/复制到另一个 Base""迁移飞书仪表盘""把某仪表盘组件补齐到迁移版""对齐仪表盘组件位置/格式"时使用。封装 lark-cli 命令、14 种 API 支持组件类型 vs 3 种不支持类型、option ID 移植、filter 约束、以及最重要的「position 触发服务端 auto-arrange」坑与两阶段对齐法。适用于任意主题仪表盘迁移，不限于客诉/客服场景。
+本机	feishu-photo-note-batch	"向指定飞书多维表格批量匹配已有笔记和图片附件，按本次逐条要求去重、补图、替换和回读。适用多行业，单纯撰写不触发。"
+本机	ffmpeg-skill	'Edit video and audio with local FFmpeg from natural-language requests: cut, trim, join, resize/reframe (9:16, 1:1), speed change, captions and subtitles (SRT/ASS, animated, karaoke), logos and text overlays, lower-thirds and titles, silence removal, mult
+本机	generate-fillable-contract-html	生成适于 HTML 转 DOCX 的中文待填合同、报价单和授权委托书 HTML。用户要求创建待填业务文档模板、合同填空或可按书签填写的 HTML 时使用。
+本机	gpt-image-2-style-library	Retrieve GPT-Image2 style templates and examples when the user requests a library template, or when a reference style needs specific matching evidence.
+本机	guoshen	对已提供的视频按指定平台提取语音、字幕、画面文字并做风险预检；保留识别失败、抽样覆盖和规则来源缺口，不保证过审。
+本机	html-deck	Create stunning, animation-rich HTML slide decks from scratch. Outputs a self-contained HTML file that opens in any browser, agent-friendly, visually impressive and pixel-perfect across all platforms. Use when the user says "演示文稿", "presentation", "slides
+本机	html-to-doc	"仅在需要把已有 HTML 页面或片段转换为 Word / DOCX 时使用，检查图片、表格和样式还原。普通 Word 写作、网页制作不触发。"
+本机	huashu-douyin-script	"有真实对标视频、截图、字幕或其他可核对参考时，辅助拆解抖音钩子、镜头、节奏与证据并原创改编。普通脚本由 short-video-storytelling 负责。"
+本机	humanizer-zh	"明确要求通用中文稿去 AI 味、润色自然时使用。保留事实与口吻，不鉴定作者。PPT、讲稿、逐条对照、长译稿重构及营销审校另走专项。"
+本机	humanizer-zh-longform	"用于中文长稿去翻译腔、调整段落结构和叙事连贯性。普通短文润色、PPT 逐项对照和营销审校走其他入口。"
+本机	hyperframes	用HTML/CSS和可寻址时间线制作动效、解释片或产品演示并本地渲染；不接管实拍叙事剪辑，不默认连接云服务。
+本机	hyperframes-cli	在已选定HyperFrames工程中执行本地检查、快照、时间线操作和渲染；默认不连接账号、云渲染、反馈或工程上传。
+本机	hyperframes-registry	在已选定的HyperFrames动效工程内按需查找并使用官方组件；不负责平台发布、客户内容策划或账号操作。
+本机	jianying-editor-skill	剪映 (JianYing) AI自动化剪辑的高级封装 API (JyWrapper)，提供开箱即用的 Python 接口，支持录屏、素材导入、字幕生成、Web 动效合成及项目导出。全面适配 MacOS (Apple Silicon/Intel) 与 Windows，支持 v5.9+ (draft_info.json) 架构、工程自修复、智能配音字幕及录屏变焦。
+本机	lark-approval	飞书审批：查询和处理审批待办/已办/实例，搜索可发起审批定义、查看定义详情并发起原生审批实例。当用户要处理审批任务、查看审批实例、搜索或发起审批时使用。审批待办不是飞书任务；非审批类待办走 lark-task。不负责创建审批定义；三方审批定义不走原生提单。
+本机	lark-apps	妙搭（Spark/Miaoda）应用开发与托管：应用创建、本地全栈开发、云端生成迭代、创意设计（UI mockup / 可交互原型 / 线框图 / 落地页 / 仪表盘 / 幻灯片 deck / 视觉探索）、AI相关能力和飞书平台能力或者其他外部能力集成、日志/Trace/监控指标/PV/UV 查询、环境变量管理、应用协作者与协作权限设置、应用角色与成员管理、自动化触发器（定时/记录变更/Webhook/飞书审批）。当用户要开发/新建一个系统·工具·平台·应用，或要本地开发 / 云端开发 / 修改 / 部署
+本机	lark-attendance	飞书考勤打卡：查询自己的考勤打卡记录
+本机	lark-base	飞书多维表格（Base）操作：建表、字段、记录、视图、统计、公式/lookup、表单、仪表盘、应用模式（BaseApp/AppMode 页面与组件）、Workspace 目录、workflow、角色权限、模板中心（多维表格模板分类/列表/搜索）；遇到 Base/多维表格/bitable、BaseApp/AppMode、/base/ 或 /app/ 链接时使用。BaseApp 不走 lark-apps；文件导入/导出转 lark-drive，认证/授权转 lark-shared。
+本机	lark-calendar	飞书日历：管理日历日程和会议室。查看/搜索日程、创建/更新日程、管理参会人、查询忙闲和推荐时段、预定会议室。当用户需要查看日程安排、创建/修改会议、查询/预定会议室时使用。不负责：查询过去的视频会议记录（走 lark-meeting）、待办任务（走 lark-task）。
+本机	lark-contact	飞书 / Lark 通讯录:按姓名 / 邮箱解析成 open_id,或按 open_id 反查姓名 / 部门 / 邮箱 / 联系方式 / 个人状态 / 签名,以及按关键词搜索当前用户可见的机器人 / 智能体(agent)。当用户提到一个名字要下一步发消息 / 排日程,或拿到 open_id 想查具体信息时使用。不负责部门树遍历、按部门列员工、组织架构图,这类需求走原生 OpenAPI。
+本机	lark-doc	飞书云文档（Docx / Wiki）内容操作：读取、创建、编辑文档，插入或下载图片附件，以及操作思维笔记。用户提供文档 URL/token（包括 doubao.com 的 /docx/、/wiki/）时使用；按 URL 路径/token 而非域名路由；`/page/〔token〕` 是妙搭应用，非飞书云文档。文档内嵌资源按读取参考中的统一规则分流。独立评论操作走 lark-drive；随正文读取评论使用 docs +fetch。表格或 Base 内部数据操作不在本 skill。
+本机	lark-drive	飞书云空间（云盘/云存储）：管理 Drive 文件和文件夹，包含上传/下载、创建文件夹、复制/移动/删除、查看元数据、查询权限设置、评论/权限/订阅、标题、版本、飞书文档密级标签（secure labels）和本地文件导入。用户需要整理云盘目录、处理云空间资源 URL/token、判断链接类型/真实 token/标题，或导入 Word/Markdown/Excel/CSV/PPTX/.base 为 docx/sheet/bitable/slides 时使用；doubao.com 云空间 URL/token
+本机	lark-event	'Lark/Feishu real-time event listening / subscribing / consuming: stream events as NDJSON via `lark-cli event consume 〔EventKey〕` (covers IM messages/reactions/chat changes, Approval status changes, Task updates, VC meeting started/joined/ended, Minutes g
+本机	lark-im	飞书即时通讯：收发消息和管理群聊。发送和回复消息、搜索聊天记录、管理群聊成员、上传下载图片和文件、管理表情回复、发送应用内/短信/电话加急、发送和处理交互卡片（Interactive Card）、监听卡片按钮回调（card.action.trigger）。当用户需要发消息、查看或搜索聊天记录、下载聊天中的文件、查看群成员、搜索群、创建群聊或话题群、管理标记数据、管理 Feed 置顶（添加/移除/查询置顶会话）、管理标签数据、处理卡片回调时使用。
+本机	lark-mail	飞书邮箱：Use when user mentions 起草邮件、写邮件、草稿、发送/回复/转发邮件、查阅邮件、看邮件、搜索邮件、邮件文件夹、邮件标签、邮件联系人、监听新邮件、邮件收信规则等；use for mail/email intent only. Do not use for docs/sheets/calendar/auth setup/pure contact lookup/IM chat tasks.
+本机	lark-markdown	飞书 Markdown：查看、创建、上传、编辑和比较飞书中的原生 Markdown 文件。当用户要操作飞书 Markdown 文件，或比较其远端版本及本地草稿时使用。纯本地 Markdown 文件操作不触发本 skill。不负责将 Markdown 导入为飞书在线文档，也不负责文件搜索、权限、评论、移动、删除等云空间管理操作。
+本机	lark-meeting	飞书视频会议：查询会议记录与会议产物(纪要/逐字稿/妙记)、妙记搜索/上传/下载/编辑、机器人参与会议；查询进行中的会议、实时会议内容(发言/聊天/共享文档)问答(会上/会里)、发送会中聊天/表情；基于 meeting_id、meeting_no、event_id、note_id、minute_token、vc-node-id 或妙记 URL 查询相关信息。预约会议、忙闲和会议室管理走 lark-calendar。
+本机	lark-minutes	用户指定飞书妙记、会议转写或纪要读取时使用；相关数据操作复用 lark-meeting。
+本机	lark-note	用户指定飞书会议笔记时使用；数据操作复用 lark-meeting。
+本机	lark-okr	飞书 OKR：管理目标与关键结果。查看和编辑 OKR 周期、目标、关键结果、对齐关系、量化指标和进展记录。当用户需要查看或创建 OKR、管理目标和关键结果、查看对齐关系时使用。不负责：待办任务管理（lark-task）、日程/会议安排（lark-calendar）、绩效评估
+本机	lark-openapi-explorer	飞书/Lark 原生 OpenAPI 探索：从官方文档库中挖掘未经 CLI 封装的原生 OpenAPI 接口。当用户的需求无法被现有 lark-* skill 或 lark-cli 已注册命令满足，需要查找并调用原生飞书 OpenAPI 时使用。
+本机	lark-shared	'Use for lark-cli setup/auth tasks: auth login/status/logout, user vs bot identity, business-domain permissions (--domain, including all/docs/drive), missing scopes, revoking authorization, or handling _notice JSON.'
+本机	lark-sheets	飞书电子表格：创建和操作电子表格。支持工作表与行列结构（增删/合并/尺寸/隐藏/冻结/分组）、单元格读写（值/公式/样式/批注/单元格图片）、区域复制移动排序填充、查找替换、批量更新，图表、透视表、条件格式、筛选器与筛选视图、下拉列表、迷你图、浮动图片等对象的创建与维护，以及公式校验、历史版本回滚、本地 Excel/CSV 与飞书表格的导入导出。当用户需要创建或编辑表格、统计汇总与可视化、表格美化、公式计算（含 Excel 公式迁移）、金融/财务建模（DCF、三张表、预算、Sensitivity 等）时使
+本机	lark-slides	飞书幻灯片：创建和编辑幻灯片。创建演示文稿、读取幻灯片内容、管理幻灯片页面（创建、删除、读取、局部替换）。当用户需要创建或编辑幻灯片、读取或修改单个页面时使用。当用户给出 doubao.com 的 /slides/ URL/token 时，也应直接使用本 skill，不要因为域名不是飞书而回退到 WebFetch；路由依据是 URL 路径模式和 token，而不是域名。不负责：云文档内容编辑（走 lark-doc）、云文档里的独立画板对象（走 lark-whiteboard）、上传或下载普通文件（走 la
+本机	lark-task	飞书任务：管理任务、清单和任务智能体。创建待办任务、查看和更新任务状态、拆分子任务、组织任务清单、分配协作成员、上传任务附件、注册或注销任务智能体、更新任务智能体的主页数据、写入智能体任务记录。当用户需要创建待办事项、查看任务列表、跟踪任务进度、管理项目清单或给他人分配任务、为任务上传附件文件、注册注销任务智能体、更新智能体主页数据、写入任务记录时使用。
+本机	lark-unified	"协调飞书跨对象任务，例如文档、电子表与多维表联动。单个对象直达对应 lark 专项，只有鉴权问题才补 lark-shared。"
+本机	lark-vc	用户指定飞书视频会议数据或管理时使用；数据操作复用 lark-meeting。
+本机	lark-vc-agent	用户指定飞书会议智能纪要时使用；数据操作复用 lark-meeting。
+本机	lark-whiteboard	飞书画板：查询和编辑飞书云文档中的画板。支持导出画板为预览图片、导出原始节点结构、使用多种格式更新画板内容。 当用户需要查看画板内容、导出画板图片、编辑画板时使用此 skill。不负责：飞书云文档内容编辑（lark-doc）、文档内嵌电子表格/Base（lark-sheets / lark-base）。
+本机	lark-wiki	飞书知识库：管理知识空间、空间成员和文档节点。创建和查询知识空间、查看和管理空间成员、管理节点层级结构、在知识库中组织文档和快捷方式。当用户需要在知识库中查找或创建文档、浏览知识空间结构、查看或管理空间成员、移动或复制节点时使用。当用户给出 doubao.com 的 /wiki/ URL/token 时，也应直接使用本 skill，不要因为域名不是飞书而回退到 WebFetch；路由依据是 URL 路径模式和 token，而不是域名。不负责：上传文件到知识库节点下（走 lark-drive）、编辑文档/表
+本机	lark-workflow-meeting-summary	会议纪要整理工作流：汇总指定时间范围内的会议纪要并生成结构化报告。当用户需要整理会议纪要、生成会议周报、回顾一段时间内的会议内容时使用。
+本机	lark-workflow-standup-report	日程待办摘要：编排 calendar +agenda 和 task +get-my-tasks，生成指定日期的日程与未完成任务摘要。适用于了解今天/明天/本周的安排。
+本机	local-capability-router	在需要专用工具、用户指定流程或实物验收时，为本机 Codex 选择最少的有效入口。
+本机	make-sky-palace-video	中式巨构、云上宫阙等专项画面的构件选型、尺度与多镜头项目校验。
+本机	media-analytics	处理平台真实指标导出/原生读取与CSV/JSON归一化、观察窗比较和内容复盘；缺失保留未知，不把公开互动当私有曝光或经营转化。
+本机	media-demo-video	使用Codex原生操作捕获的真实截图或真实录屏制作产品演示、光标提示、跟随缩放与说明片，保留实际操作和截图合成的区别。
+本机	media-intelligence	处理热点、RSS/Atom、竞对与评论研究；支持配置来源增量采集及CSV/JSON评论去重，平台搜索和分页使用当前Codex原生工具或获准官方接口。
+本机	media-localization	处理本地转写、句段/实验性token时间戳、多语字幕、系统本地TTS与已提供音轨的时长对齐和合成；云端处理须依据当前授权。
+本机	media-ops-router	调度创作专家团、视频复刻、AI 影片、角色动作、分镜白模、实拍剪辑和审片，按阶段处理新媒体研究、发布回读、数据复盘、转写配音与演示。普通单图和简单问答不触发全流程。
+本机	media-platform-ops	处理指定账号的草稿、发布、定时、评论互动和回读；使用当前Codex原生操控/获准官方接口，配套本地任务去重与未知状态恢复。
+本机	media-video-studio	根据真实原片、实际语音和镜头证据编排剪辑，用已安装FFmpeg处理，并可生成独立剪映草稿；不擅自改写讲话或把草稿文件当原生导出成功。
+本机	metric-reconciliation	对比平台、门店、POS、飞书或报表中疑似冲突的同一指标，核对原件、统计粒度、时区、去重、核销、退款与到账，并定位第一处分歧。适用于查差额和解释数据断点。
+本机	moodreel	对两条本地视频做定量逐镜或逐帧核验。用于同一视频两版的节奏、切点早晚或漏镜、动效复刻前后差异、对照小样和有偏移的画面审片。普通单片剪辑、转码、写脚本或只找原片时间码无需加载。
+本机	motion-design	需要动效时值表、分层编排或成片规格实测时使用。常规剪辑沿用现有流程。
+本机	musical-mv-storyboard	音乐卡点、MV 分镜需要校验素材时长、歌词口型映射或切点节奏时使用。
+本机	photoshop-control	Use when the user explicitly requests opening or using Photoshop / PS for design or editing. General image, illustration and design requests first use native image generation for a design reference; a PSD/PSB deliverable alone does not authorize opening P
+本机	pixelmator-control	Use when the user asks to operate Pixelmator Pro for editable graphics, typography, posters, product images, Banners or PXD/PSD delivery. Uses the pinned local Pixelmator MCP and shared cross-industry art direction. General design/image requests use nativ
+本机	platform-draft-reconcile	逐条对照批量导入、草稿回读或中断续做的预期内容与实际记录。适合投放关键词标题、飞书批处理或多平台素材的漏项、重复、版本冲突。只确认文件时交本地底稿核对；无目标读取证据时标记未验证。
+本机	product-image-engine	将参考作品拆成可迁移的视觉系统，用于品牌产品图、广告主视觉及系列物料；覆盖产品约束、brief、原生生图预览和系列验收。适合要求借鉴参考风格并形成可复用产品图工作流的任务，简单改字裁切无需此流程。
+本机	rea-video	本地影片逐镜拆解、切点和关键帧测量。只在获准原片且需要时间轴或复刻对照时使用。
+本机	self-media-platform-copywriting	"把已定母稿、事实和简报改成平台原生发布文案，含多平台适配、标题描述和本地待发包。单独短视频脚本、普通小红书单项改稿、平台发布动作走对应专项。"
+本机	short-video-storytelling	用五步叙事框架撰写、改写或审查短视频脚本、口播稿、剧情对白、开场钩子和叙事分镜，适用于本地生活、产品演示、个人 IP、知识讲解等题材。
+本机	source-verification	对业务调研、公开平台、合作尽调、宣传数字、图片或视频中的关键事实做来源核验。用于实际验真、原件与二手说法冲突、或要交付能回查的证据，不接管普通写作。
+本机	tdoc-orchestrator	"复杂应用文需要多环节编排时规划写作、编排、校对与交接。普通文档、单次排版和格式转换直接走对应入口，不自动派发。"
+本机	tencent-docs	用户明确要求操作腾讯文档个人版，或给出 docs.qq.com 文档链接时使用。
+本机	tencent-saas-docs	用户明确要求操作腾讯文档企业版，或给出 saas.docs.qq.com 文档链接时使用。
+本机	video-delivery-qc	对本地导出的成片做全帧交付核验。用于要求逐帧完整验收、验证帧数与帧率、掉帧或断帧、验证导出压缩完整性或归档校验。逐镜差异和切点定位交给已有的 Moodreel。
+本机	video-editing-director	Use when editing local footage or a script into an editable Jianying project and a reviewed video, especially when shots need within-file selection, native BGM, subtitles, pacing or audiovisual polish.
+本机	video-shotcraft	为商业商品、菜品、产品广告和品牌短动效设计镜头动作、灯光、节拍与收尾。适用于要实际做商业动效或专业分镜、且需突出真实主体的任务。普通转码、剪口播和仅核两版交付由现有技能接管。
+本机	wb-xhs-low-follower-pattern	"从近期同题小红书原帖识别低粉高互动样本，拆解首图、标题、开头、正文和评论。用于新号起号、选题热度核实或对标拆解。"
+本机	wechat-ops	用户需要 wechat-ops 对应的网页、桌面或微信界面操作时使用；通过 Codex 原生电脑操控完成并核实结果。
+本机	wecom-unified	用户明确要求操作企业微信，或提供企微文档、微盘、日程链接时使用。需要可用的企业微信连接与授权。
+本机	xiaohongshu-content	"Libra 本机适配。用于小红书获客选题、同屏点击分析、真实用户需求验证，以及已发笔记的内容诊断。"
+本机	xiaohongshu-conversion-path	>
+本机	xiaohongshu-note-router	"小红书图文笔记智能路由。按用户当前交付自动选择站内取证、对标拆解、商业选题、正文、标题、视觉、评论、转化、复盘或发布能力。"
+本机	xiaohongshu-title	"专用于小红书图文、封面短句或视频标题的生成、诊断和优化。严格遵守条数，默认快速模式。只改正文、标题已锁定或其他平台不自动触发。"
+本机	yichen-jianying-edit	在装有匹配版本剪映的 Apple Silicon Mac 上，无界面生成可编辑草稿、修改已有多轨草稿的独立副本，或按明确要求导出原生 MP4。需要另行检出 Jianying Headless 核心项目；纯转写不使用本 Skill。
+本机	yuwen-publish-precheck	国内文本发布风险与保意修复，仅检查实际提供的文稿或发布包；按目标平台及商业场景判断，不负责视频全画面识别或账号发布。
+本机	zhijing-feishu-wiki-collect	飞书知识库跨库采编：抓取源 Wiki 文档、清洗去水印、目标板块新建并内联迁移图片、自动设封面。触发词：飞书搬运、知识库采编、wiki迁移、飞书文档复制、跨库搬运、zhiying-feishu-wiki-collect。
+系统	create-statusline	Build and enable a custom MCP statusline for the Codex CLI. Use when someone wants a provider that displays information in the terminal footer.
+系统	imagegen	"Generate or edit raster images when the task benefits from AI-created bitmap visuals such as photos, illustrations, textures, sprites, mockups, or transparent-background cutouts. Use when Codex should create a brand-new image, transform an existing image
+系统	match-settings-to-the-task	Adjust your own Codex settings to match the task. Use when the user asks for a settings change or their goals for depth, speed, cost, or parallel work may call for one.
+系统	openai-docs	API first-timers, Codex/Work Q&A. If the user already has an OpenAI API integration, skip this skill for API questions and use the developer docs. Read this skill before answering how Codex or ChatGPT Work behaves, where to find a feature, or how to confi
+系统	review-agent	Perform a read-only, defect-first review of a specified code change and return every actionable finding. Use when another agent delegates review of uncommitted changes, a base-branch diff, a commit, or custom review instructions.
+系统	skill-creator	Create or update a Codex skill with appropriately scoped instructions and any needed supporting resources.
+系统	skill-installer	Install Codex skills into $CODEX_HOME/skills from a curated list or a GitHub repo path. Use when a user asks to list installable skills, install a curated skill, or install a skill from another repo (including private repos).
+context7	context7-mcp	This skill should be used when the user asks about libraries, frameworks, API references, or needs code examples. Activates for setup questions, code generation involving libraries, or mentions of specific frameworks like React, Vue, Next.js, Prisma, Supa
+computer-history	computer-history	Use Computer History to answer questions about the user's recent activity from a rolling local event stream and memory summaries.
+visualize	visualize	"Create visualizations and interactive tools directly in conversation. Proactively use to show how something works; explore 'what happens when', 'what changes', or 'help me understand'; compare or inspect; create simulations, maps, charts, graphs, and moc
+capcut	capcut-stdraft-builder-v2	>-
+capcut	capcut-upload	Upload attached or local videos, audio, and images to CapCut when the user requests media upload, editing, or generation.
+capcut	generate-media	Generate CapCut images and video-model clips with a built-in browser. Use motion-video for animated explainers and authored motion graphics; this skill supplies their generated assets.
+capcut	mcp-auth	Authenticate CapCut MCP and recover missing tools or account authorization failures. Excludes local uploader and downstream failures.
+capcut	motion-video	Create animated explainers, motion graphics, text, data and UI animation with HTML/HyperFrames, with guidance to Codex Desktop on unsupported clients.
+capcut	presentation-slides	Create and edit CapCut slide decks, with guidance to Codex Desktop when presentation creation is unavailable in the current client.
+capcut	search-templates	>-
+capcut	video-editing-new	>-
+capcut	web-collaborative-editing	>-
+codex-security	assess-patch-risk	"Assess an immutable patch artifact's program impact, regression risk, and auto-merge eligibility. Use for generated patch files, provider pull-request diffs, or commit ranges when reviewers need evidence about affected runtime paths, contracts, tests, an
+codex-security	attack-path-analysis	Use when Codex is already in the attack-path-analysis phase of a security scan or the user explicitly asks to trace a security finding from source to sink and calibrate severity. Do not use as the primary trigger for full PR, commit, branch, patch, or rep
+codex-security	check-skills	Review agent skills before installation or use. Use when a user or security team wants to check a skill file, bundle, or collection for unsafe instructions, scripts, permissions, or external dependencies.
+codex-security	cloud-findings	Read existing Codex Security Cloud findings, reports, recorded assignment and verification, and scan status from the connected account. Use for Cloud read requests and finding links, not local scans or requests to change Cloud data.
+codex-security	deep-security-scan	Run repeated Standard security scans of a repository or scoped path when the user requests a deep, exhaustive, or multi-pass audit. For changes to a PR, commit, branch or working tree, use security-diff-scan.
+codex-security	define-security-policy	Define, review, or update SECURITY.md guidance for a repository or component. Use when the user wants to clarify what Codex Security should review, what is out of scope, which security properties must hold, or whether existing guidance still matches the c
+codex-security	finding-discovery	Use when Codex is already in the finding-discovery phase of a security scan or the user explicitly asks to discover candidate security findings in a repository or code change. Do not use as the primary trigger for full PR, commit, branch, patch, or reposi
+codex-security	fix-finding	Use only when the user explicitly asks to fix and verify a validated or plausible security vulnerability. Do not use for ordinary bug fixes, correctness or design review findings, general validation, or full PR, commit, branch, patch, or repository scans.
+codex-security	propose-security-hardening	Develop evidence-backed structural security hardening proposals from disclosures, findings, source code, or Codex Security scans. Use for systemic improvements, alternatives beyond individual patches, architectural tradeoffs, or implementation planning. A
+codex-security	publish-findings	Import scanner findings into the local workbench, publish stored vendor findings to Codex Security Cloud, or submit saved Codex findings to AWS Continuum for validation.
+codex-security	resolve-dependency-alert	Investigate a vulnerable dependency from a scanner alert, advisory, or SBOM match. Trace what pulls it in and determine whether it can be upgraded.
+codex-security	security-diff-scan	security-diff-scan
+codex-security	security-scan	security-scan
+codex-security	threat-model	Use when Codex is already in the threat-modeling phase of a security scan, the user explicitly invokes $threat-model, or the user explicitly asks to create, update, or persist a repository threat model. Do not use as the primary trigger for full PR, commi
+codex-security	threat-model-visualize	Turn an existing threat model into an interactive architecture and threat-path explorer. Resolve simple requests for a target's last scan; do not perform a new assessment.
+codex-security	track-findings	Track validated Codex Security findings in Linear, Jira, GitHub issues, or draft GitHub security advisories. Supports issue batches, duplicate checks, and reviewed writes. Do not use for scans or fixes.
+codex-security	triage-finding	Triage supplied or imported security findings against a repository using its security policy and static code evidence. Accepts scanner reports, advisories, GitHub findings, and Jira or Linear tickets. Do not use for discovery, duplicate triage, runtime va
+codex-security	validation	Use when Codex is already in the validation phase of a security scan or the user explicitly asks to determine whether one or more candidate security findings are valid. Do not use as the primary trigger for full PR, commit, branch, patch, or repository sc
+codex-security	verify-fix	Use only when the user explicitly requests verification that a security fix remediates a reported vulnerability. Do not invoke automatically while implementing fixes, reviewing ordinary code changes, or running tests. Do not use for non-security fixes, ca
+codex-security	vulnerability-writeup	Turn vulnerability notes, disclosure reports, PoCs, source code, or Codex Security findings into self-contained vulnerability reports with clearly supported claims. Use for one vulnerability or a disclosure campaign; a Codex Security scan is optional.
+data-analytics	analyze-data-quality	"Investigate whether structured datasets and query results are trustworthy enough to use. Use for underlying data-quality risks such as freshness, grain, missingness, duplicates, broken joins, schema drift, and conflicting source results."
+data-analytics	answers-follow-up	"Use when one to three optional next tasks would help the user get started or continue from an answer, and the current host supports follow-up prompt buttons."
+data-analytics	build-dashboard	Build or update a source-backed interactive dashboard for monitoring, exploration, and operational decisions from connected data, uploaded spreadsheets, CSVs, or other structured sources.
+data-analytics	build-report	"Build polished analytical reports for executive, product, business, or technical audiences. Use when the task needs a durable narrative answer supported by inspectable evidence."
+data-analytics	convert-to-doc	"Create a polished DOCX or Google Doc from an existing Data app."
+data-analytics	convert-to-slides	"Create a polished PowerPoint or Google Slides deck from an existing Data app."
+data-analytics	customize-data-plugin	Create, update, package, or share reusable Data working conventions and context skills for personal or team use. Use when the user explicitly requests an editable skill for preferred tools, report and dashboard style, or analysis practices.
+data-analytics	design-kpis	"Design KPI frameworks, metric definitions, targets, guardrails, and measurement plans for product or business decisions. Use when success metrics, drivers, guardrails, targets, or the measurement approach need to be defined or improved."
+data-analytics	index	"Answer product and business questions with data and route data-related work to the right focused workflow. Use for requests involving data, metrics, trends, comparisons, drivers, KPIs, analysis, dashboards, reports, charts, tables, SQL, notebooks, spread
+data-analytics	jupyter-notebooks	"Create, edit, validate or export a SQL or Python notebook when the user requests notebook work. Ordinary analysis keeps inspectable queries and calculations without creating a companion notebook."
+data-analytics	kpi-reporting	"Prepare KPI readouts, scorecards, WBR/MBR/QBR updates, and executive summaries from quantitative business or product metrics; use when the task is to report status, compare against targets, explain validated drivers, and state operating implications."
+data-analytics	market-sizing	"Estimate market, segment, or opportunity size with transparent assumptions and uncertainty. Use for TAM/SAM/SOM, sizing scenarios, or comparing the scale of possible opportunities."
+data-analytics	metric-diagnostics	"Diagnose why a metric changed or differs from expectation. Use when the task is to identify likely drivers of a metric movement, anomaly, gap, or discrepancy."
+data-analytics	onboarding	Set up Data after installation or when the user asks to be onboarded, get started, or choose a first data task. Follow the main welcome, connection, and first-workflow path. For an introduction or tour of a named homepage demo, route to the Northstar Offi
+data-analytics	product-business-analysis	"Analyze product or business data to support a decision or recommendation. Use when a decision depends on metric-backed evidence, such as choosing a direction, prioritizing an opportunity, evaluating a change, segmenting users, sizing tradeoffs, or decidi
+data-analytics	publish-artifact-to-sites	"Publish an existing Data HTML report or dashboard to Sites when its selected app delivery policy calls for publication or the user explicitly requests it."
+data-analytics	report-to-pdf	"Create a polished PDF from an existing Data dashboard or report."
+data-analytics	schedule-refresh-jobs	Create or update recurring cloud refresh jobs for an existing Data dashboard or report, including requests to keep it up to date.
+data-analytics	share-artifact-summary	Share or provide a concise Data dashboard, report, chart, or component summary.
+data-analytics	validate-data	"Validate analysis methodology, sources, calculations, visuals, and conclusions, including report and dashboard completeness, usability, and supported repairs."
+data-analytics	visualize-data	"Design or revise quantitative figures as part of a Data analytical report, dashboard, or notebook. Use this workflow for an existing Data artifact or when an analytical deliverable needs Data chart bindings or evidence inspection. For a new single chart 
+health	health	Connect and explore your health data.
+notion	notion-build-my-engineering-wiki	Build a personalized Notion engineering home from technical docs, project context, and chat or connected sources. Use to get started with an engineering wiki and a clear view of current work.
+notion	notion-create-my-team-handbook	Create a team handbook in Notion from scattered processes, team documents, requests, and chat context. Make procedures easy to find, show who maintains them, and track related requests.
+notion	notion-database-designer	Turns scattered notes and recurring work into useful Notion trackers for requests, content plans, or team work. Use to set up or improve a tracker, choosing its fields and views from the user's needs; ordinary record updates belong to the task's workflow.
+notion	notion-knowledge-capture	Captures conversations and supplied notes as Notion wiki pages, how-to guides, FAQs, decision records, or retrospectives. Use when saving or updating durable knowledge from existing context; use research-documentation when new source discovery and synthes
+notion	notion-meeting-prep	Prepares meeting agendas, internal pre-reads, and decision briefs using Notion context and relevant research. Use for preparing the next or upcoming meeting, meeting preparation, recurring meeting context, or updating meeting outcomes; use knowledge-captu
+notion	notion-organize-my-semester	Organize a semester in Notion from course notes, syllabi, assignments, and chat context. Use when getting organized for a course or semester to keep notes clear and upcoming work easy to find.
+notion	notion-plan-marketing-campaigns	Organize campaign briefs, content ideas, and production work in Notion. Use when planning a marketing campaign, building a content calendar, or tracking content production.
+notion	notion-research-documentation	Researches questions across Notion sources and synthesizes cited briefs, comparisons, or reports. Use when answering requires discovering and reconciling workspace information, optionally with external research, and returning or saving the findings.
+notion	notion-set-up-my-project	Create a useful initial Notion project home with tasks, docs, and meeting notes, then work with the user to confirm the team and choose a Projects database. Use when starting or organizing a project in Notion; routine task edits, status reports, and imple
+notion	notion-setup	Set up Notion so your agents can remember your preferences, find your work, and pick up where you left off.
+notion	notion-spec-to-implementation	Converts Notion product or technical specs into implementation plans, linked tasks, and evidence-based progress updates. Use for planning or implementing a spec, creating tasks from requirements, or reconciling implementation with spec changes.
+notion	notion-weekly-project-digest	Produces evidence-based weekly project or team updates by comparing reporting periods, tasks, decisions, and blockers in Notion. Use for recurring status digests; use spec-to-implementation for requirement-level implementation tracking.
+openai-developers	agents	Build agent apps with the Agents API or Agents SDK. Use when adding tools, sessions, sandboxes, handoffs, guardrails, evals, or deployment.
+openai-developers	devday-guide	Help with OpenAI DevDay attendance, onsite logistics, session schedules, personal plans, livestreams, recordings, and DevDay Exchanges. Use for DevDay-specific questions, not general OpenAI API or app development.
+openai-developers	openai-api-migration	Audit and migrate existing AI integrations to current OpenAI APIs and models, preserving behavior and upgrading where efficiency gains are possible. Use for legacy APIs, provider migrations, or Responses API improvements.
+openai-developers	openai-api-troubleshooting	Use when an OpenAI API request fails and Codex needs to classify the likely cause, explain the next step, and route to the right follow-up. Covers common runtime failures such as blocked outbound network access, invalid credentials, exhausted API quota or
+openai-developers	openai-computer-use	Build or debug an application that uses OpenAI SDK computer or browser tools to operate a user-provided environment.
+openai-developers	openai-platform-api-key	'Use when Codex is asked to build, run, test, debug, or configure an OpenAI-backed or provider-unspecified AI app, UI, script, CLI, generator, or tool, especially requests phrased only as "using AI" or generators driven by forms/user input; also use for O
+openai-developers	setup	Use during OpenAI Developers post-install onboarding to set up API access, check for optional API credits, and verify a first Responses API request.
+openai-templates	artifact-template-analytics-dashboard	"Create a spreadsheet using the Analytics Dashboard template and its retained reference file. Use when the user selects or names Analytics Dashboard. Monitor acquisition, engagement, retention, revenue, and conversion funnel KPIs with charts."
+openai-templates	artifact-template-business-review	"Create a presentation using the Business Review template and its retained reference file. Use when the user selects or names Business Review. Review business performance, KPIs, segment results, strategic priorities, decisions, and outlook."
+openai-templates	artifact-template-design-report	artifact-template-design-report
+openai-templates	artifact-template-experiment-analysis	"Create a document using the Experiment Analysis template and its retained reference file. Use when the user selects or names Experiment Analysis. Analyze experiments with hypotheses, methodology, results, interpretation, limitations, and next steps."
+openai-templates	artifact-template-financial-budget	"Create a spreadsheet using the Financial Budget template and its retained reference file. Use when the user selects or names Financial Budget. Model actuals, budget and scenario forecasts, variances, cash runway, and departmental plans."
+openai-templates	artifact-template-investment-committee-memo	"Create a document using the Investment Committee Memo template and its retained reference file. Use when the user selects or names Investment Committee Memo. Prepare investment committee memos with the thesis, transaction details, financial analysis, ris
+openai-templates	artifact-template-legal-memorandum	"Create a document using the Legal Memorandum template and its retained reference file. Use when the user selects or names Legal Memorandum. Draft legal memoranda with the issue, brief answer, relevant facts, analysis, and conclusion."
+openai-templates	artifact-template-market-trends-report	"Create a presentation using the Market Trends Report template and its retained reference file. Use when the user selects or names Market Trends Report. Communicate market or industry trends, supporting evidence, implications, and recommended responses."
+openai-templates	artifact-template-minimal-letterhead	"Create a document using the Minimal Letterhead template and its retained reference file. Use when the user selects or names Minimal Letterhead. Write professional business letters with sender, recipient, message, and signature fields in a minimal letterh
+openai-templates	artifact-template-operating-calendar	"Create a spreadsheet using the Operating Calendar template and its retained reference file. Use when the user selects or names Operating Calendar. Plan annual and monthly operating milestones, campaigns, launches, deadlines, and recurring events."
+openai-templates	artifact-template-operating-review	"Create a presentation using the Operating Review template and its retained reference file. Use when the user selects or names Operating Review. Run weekly operating reviews with scorecards, functional updates, risks, decisions, and action items."
+openai-templates	artifact-template-project-kickoff	"Create a presentation using the Project Kickoff template and its retained reference file. Use when the user selects or names Project Kickoff. Align teams on project goals, scope, roles, milestones, risks, and the working model."
+openai-templates	artifact-template-project-tracker	"Create a spreadsheet using the Project Tracker template and its retained reference file. Use when the user selects or names Project Tracker. Manage workstreams, tasks, owners, status, priority, dates, launch pulse, and a Gantt schedule."
+openai-templates	artifact-template-sales-pipeline	"Create a spreadsheet using the Sales Pipeline template and its retained reference file. Use when the user selects or names Sales Pipeline. Track opportunities, stages, owners, deal sizes, probabilities, forecasts, next steps, and risks."
+openai-templates	artifact-template-simple-dark-mode	"Create a presentation using the Simple Dark Mode template and its retained reference file. Use when the user selects or names Simple Dark Mode. Create clean dark-mode presentations with bold typography, simple sections, charts, and imagery."
+openai-templates	artifact-template-simple-light-mode	"Create a presentation using the Simple Light Mode template and its retained reference file. Use when the user selects or names Simple Light Mode. Create clean light-mode presentations with spacious typography, simple sections, charts, and imagery."
+openai-templates	artifact-template-strategy-memorandum	"Create a document using the Strategy Memorandum template and its retained reference file. Use when the user selects or names Strategy Memorandum. Present strategic context, choices, rationale, risks, milestones, and a clear recommendation."
+openai-templates	artifact-template-system-design	"Create a document using the System Design template and its retained reference file. Use when the user selects or names System Design. Document system architecture, requirements, components, data flows, APIs, tradeoffs, and operational considerations."
+openai-templates	artifact-template-team-alignment	"Create a presentation using the Team Alignment template and its retained reference file. Use when the user selects or names Team Alignment. Facilitate team offsites and planning with context, goals, priorities, decisions, and action items."
+openai-templates	artifact-template-three-statement-forecast	"Create a spreadsheet using the Three-Statement Forecast template and its retained reference file. Use when the user selects or names Three-Statement Forecast. Build an integrated income statement, balance sheet, and cash flow forecast with assumptions, c
+pages	maintain-space	Keep existing ChatGPT Pages or a Space current from new evidence, including scheduled Page upkeep and hosted Auto update runs. For a direct text correction, use write-page. A selected Page alone does not request upkeep. Schedule future upkeep only when re
+pages	manage-schedules	Review a ChatGPT Space page and its schedules, recommend useful recurring work, and create, update, or remove scheduled automations.
+pages	organize-space	Organize existing ChatGPT Pages and Space structure when the user requests changes to that structure. Do not use for ordinary chat drafts or advice; a selected Page alone does not authorize reorganization. A narrow text edit does not need this workflow.
+pages	page-comments	Use for tasks sent from a Page comment or requests to reply to an existing discussion on a text Page, slide or workbook. Answer in the original thread. On retry, check for an existing reply first. A private chat follow-up alone does not authorize a public
+pages	write-page	Create or edit Pages. Save separate notes users ask to keep here, including when they accept an offer and want only a short chat reply. Use for requested Space content or for prose you have already decided to save as a standalone Markdown file, only if th
+plugin-management	plugin-management	Discover and suggest relevant plugins, inspect app permissions and dependencies, and manage plugin connections or removal. Use when the user asks about plugins or when a task would materially benefit from an external app, account, service, or data source 
+remotion	remotion-best-practices	Router for all Remotion skills
+remotion	remotion-captions	Transcribing, displaying and animating captions
+remotion	remotion-create	Create a new Remotion video
+remotion	remotion-docs	Search Remotion documentation
+remotion	remotion-interactivity	Structures Remotion markup so layers, timing and styles are editable in Remotion Studio. Use when writing a new composition or restructuring existing markup.
+remotion	remotion-license	Find Remotion license information, FAQs, terms, and where to buy a license.
+remotion	remotion-maps	Remotion Map animation knowledge
+remotion	remotion-markup	Content, animation and effects best practices
+remotion	remotion-multimedia	Interacting with Mediabunny
+remotion	remotion-render	Export a Remotion video, still image, or editable OpenTimelineIO timeline
+remotion	remotion-saas	Build an app with Remotion
+remotion	remotion-studio	Preview a Remotion video
+remotion	remotion-upgrade	Upgrade Remotion, and related packages
+sistema-experto-ppt	audit-presentation	audit-presentation
+sistema-experto-ppt	create-presentation-component	Create or revise an isolated presentation component such as one slide, a small slide set, chart, table, diagram, timeline, roadmap, executive summary slide, appendix, speaker notes, or storyboard fragment. Use when the requested deliverable is a bounded c
+sistema-experto-ppt	create-professional-presentation	Create a complete professional presentation or transform documents, notes, research, or data into a new deck. Use when the user asks to create, build, draft, generate, structure, or convert source material into a full presentation, PPT, PPTX, slide deck, 
+sistema-experto-ppt	edit-repair-presentation	Edit, revise, redesign, adapt, translate, extend, shorten, rebrand, convert, fix, or repair an existing presentation or PPTX. Use when the user provides or identifies a deck and wants changes, template adaptation, layout correction, overflow repair, font/
+sistema-experto-ppt	plan-presentation	Plan, outline, architect, or storyboard a complete presentation without producing the final PPTX by default. Use when the user asks for a presentation strategy, slide architecture, narrative structure, storyboard, slide-by-slide plan, message map, content
+sites	sites	Use Sites when the user wants a website built for them (including a landing page, portfolio, dashboard, portal, tracker, hub, game, event registration, or tool), requests changes to a website already built with Sites, wants to publish a website with Sites
+sites	sites-remix	Remix a Site built with the Sites plugin into a new Site. Use when the user has identified the source Site and asks to remix it.
+video-tool	video-understanding	Use Video Understanding when the user links to a video file, attaches a video, shares its path, or refers back to a clip. Give a brief overview if they share only the video. Follow the action, break down how people and objects move, and match sounds to ev
+work-pets	create-pet	"Create, repair, validate, preview, upload, or activate an animated v2 pet in ChatGPT Work mode from a character idea, brand cue, or reference image. Use for new ChatGPT Pets, custom mascots, non-pixel styles, and unattached sprite sheets requiring nine a
+work-pets	pets	"List, inspect, select, download, or delete animated pets in ChatGPT Work mode. Use for an explicit pet in ChatGPT or established ChatGPT Pets context. Exclude real-world and other-app pets; clarify before invoking."
+work-pets	update-pet	"Inspect, validate, preview, repair, or update a custom pet in ChatGPT Work mode, including its name, description, or sprite sheet. Use for a pet in ChatGPT or established ChatGPT Pets context. Exclude real-world and other-app pets; clarify before invokin
+documents	documents	Read, create, edit, redline, and comment on Word (.docx) documents. Render and inspect each page before delivering a created or edited document.
+pdf	pdf	"Read, create, inspect, render, and verify PDF files where visual layout matters, including fillable AcroForms. Use Poppler rendering plus Python tools such as reportlab, pdfplumber, and pypdf for generation and extraction."
+presentations	presentations	Read, create or edit presentations. Default to Spaces; follow the routing rules for PowerPoint/PPT/PPTX, Google Slides, templates and existing decks.
+spreadsheets	excel-live-control	"Control an open or active Microsoft Excel workbook through the ChatGPT add-in or connected session. Use when the user tags the Microsoft Excel app in Codex or follows up on an established live Excel task. Do not use for standalone spreadsheet files or Go
+spreadsheets	spreadsheets	"Use skill when user requests to create, modify, analyze, visualize, or work with spreadsheet files (`.xlsx`, `.xls`, `.csv`, `.tsv`) or Google Sheets with formulas, formatting, charts, tables, and recalculation. Do not use for live controlling Microsoft 
+template-creator	template-creator	Create or update a reusable personal Codex artifact-template skill. Use when the user invokes $template-creator or asks in natural language to create a reusable template from a reference document, presentation, spreadsheet, Google Docs, Slides, or Sheets 
+feishu	feishu	当用户提到飞书、飞书文档、云文档、知识库、多维表、附件、个人飞书、企业飞书、创创、[项目]、[项目]或[项目]，并希望搜索、逐行读取、导出、整理或分析飞书内部信息时使用。自动调用个人号与企业号飞书 MCP；未指定账号时同时搜索并合并结果。
