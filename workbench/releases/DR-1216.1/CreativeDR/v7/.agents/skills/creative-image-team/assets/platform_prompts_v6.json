@@ -1,0 +1,619 @@
+{
+  "version": 6,
+  "count": 32,
+  "cards": [
+    {
+      "id": "XHS-V6-01",
+      "category": "小红书深研",
+      "team": "social-intelligence",
+      "title": "把目标变成可检索的读者问题",
+      "required_inputs": [
+        "当前brief与明确目标",
+        "适用记忆与已锁定文案",
+        "实际可用素材/来源/数据，缺失注明"
+      ],
+      "prompt": "读取当前brief、范围正确的偏好和已有素材；按品类×场景×人群×问题×对照生成检索矩阵，保留品牌命题。选强样本、普通样本、近作与反例，不只按高赞倒推。实际读图、正文和已加载评论，记录覆盖与失败。",
+      "deliverables": [
+        "topic_evidence.json",
+        "audience_needs.md"
+      ],
+      "acceptance": "每个结论有来源与观测时间；没有他人后台指标臆测。",
+      "status": "original_instruction_card_not_media_tested",
+      "no_key_execution": "native_or_local_or_existing_authorized_login_only"
+    },
+    {
+      "id": "XHS-V6-02",
+      "category": "小红书评论",
+      "team": "social-intelligence",
+      "title": "从评论提取有证据的内容机会",
+      "required_inputs": [
+        "当前brief与明确目标",
+        "适用记忆与已锁定文案",
+        "实际可用素材/来源/数据，缺失注明"
+      ],
+      "prompt": "逐条区分提问、障碍、使用场景、反对意见、购买线索与闲聊，引用短证据并保留笔记语境；合并同义需求但不把重复账号当多个独立用户。给出可被下一篇内容验证的需求假设。",
+      "deliverables": [
+        "comment_codes.json",
+        "opportunity_briefs.md"
+      ],
+      "acceptance": "注明样本来源、加载上限和不能代表的人群；评论频次不冒充平台总体需求。",
+      "status": "original_instruction_card_not_media_tested",
+      "no_key_execution": "native_or_local_or_existing_authorized_login_only"
+    },
+    {
+      "id": "XHS-V6-03",
+      "category": "小红书文案",
+      "team": "copy-strategy",
+      "title": "保留品牌表达的分页叙事",
+      "required_inputs": [
+        "当前brief与明确目标",
+        "适用记忆与已锁定文案",
+        "实际可用素材/来源/数据，缺失注明"
+      ],
+      "prompt": "用用户允许的品牌语气写核心命题；已锁定文字逐字保留。分别写品牌标题、可核查副标题、内页证据和自然行动句，每页完成单一信息任务。不得强制生活化、拟人、感叹词或编造亲测。",
+      "deliverables": [
+        "locked_copy.json",
+        "pages.json",
+        "claims.json"
+      ],
+      "acceptance": "品牌表达与事实说明分工清楚，承诺在正文兑现。",
+      "status": "original_instruction_card_not_media_tested",
+      "no_key_execution": "native_or_local_or_existing_authorized_login_only"
+    },
+    {
+      "id": "XHS-V6-04",
+      "category": "小红书美术",
+      "team": "xiaohongshu-content",
+      "title": "从参考中建立可复用视觉系统",
+      "required_inputs": [
+        "当前brief与明确目标",
+        "适用记忆与已锁定文案",
+        "实际可用素材/来源/数据，缺失注明"
+      ],
+      "prompt": "先从本页读者所得定义图像作用与必须可见内容，实际查看匹配参考；与文案共同写pages.json，素材可行后冻结新稿。按内容选择摄影、概念、图示或文字，不默认大色块卡片。先做封面与表达风险最高内页，实际看图再扩展。",
+      "deliverables": [
+        "card_system.json",
+        "pilot_review.md"
+      ],
+      "acceptance": "逐页图文关系有具体依据，参考和事实素材分工明确，用户锁定原句保留。",
+      "status": "original_instruction_card_not_media_tested",
+      "no_key_execution": "native_or_local_or_existing_authorized_login_only"
+    },
+    {
+      "id": "XHS-V6-05",
+      "category": "小红书替换",
+      "team": "image-visual",
+      "title": "换图片素材并保留页内规则",
+      "required_inputs": [
+        "当前brief与明确目标",
+        "适用记忆与已锁定文案",
+        "实际可用素材/来源/数据，缺失注明"
+      ],
+      "prompt": "读取原稿与用户资产；标明只换的主体/照片槽、保持的标题、字排、色板、页序、边距。逐项匹配用户素材视角/语义/分辨率，缺失条件注明。用真实图像编辑或可编辑排版执行，最后作逐项差异表。",
+      "deliverables": [
+        "replacement_map.json",
+        "final_pages",
+        "diff_report.md"
+      ],
+      "acceptance": "只在实测支持的范围内宣称保持，禁止顺便改已锁标题。",
+      "status": "original_instruction_card_not_media_tested",
+      "no_key_execution": "native_or_local_or_existing_authorized_login_only"
+    },
+    {
+      "id": "XHS-V6-06",
+      "category": "小红书成品审核",
+      "team": "xiaohongshu-content",
+      "title": "以真实页面审商业质量",
+      "required_inputs": [
+        "当前brief与明确目标",
+        "适用记忆与已锁定文案",
+        "实际可用素材/来源/数据，缺失注明"
+      ],
+      "prompt": "打开最终图组。先描述实际可见画面，再逐页对照文案检查image_text_relation/readability/brand_fit/factual_alignment/visual_quality。记录具体依据和阻断项，绑定pages.json与最终图片哈希；运行editorial_gate.py。语义偏题回素材与美术，改后复查。",
+      "deliverables": [
+        "deck_qc.json",
+        "targeted_fixes.md"
+      ],
+      "acceptance": "待审、返修或过期记录都不得判为完成；程序仅检证据完整性，不自动认证审美。",
+      "status": "original_instruction_card_not_media_tested",
+      "no_key_execution": "native_or_local_or_existing_authorized_login_only"
+    },
+    {
+      "id": "XHS-V6-07",
+      "category": "小红书复盘",
+      "team": "social-intelligence",
+      "title": "定位曝光到互动各环节问题",
+      "required_inputs": [
+        "当前brief与明确目标",
+        "适用记忆与已锁定文案",
+        "实际可用素材/来源/数据，缺失注明"
+      ],
+      "prompt": "读取本人后台同窗数据、内容版本和制作假设。分清曝光、打开、阅读/观看、互动、关注与咨询，每项注明口径与缺失。对比相近内容基线，给出一项下轮最小改动及替代解释。",
+      "deliverables": [
+        "performance_review.md",
+        "experiment.json"
+      ],
+      "acceptance": "公开点赞不推导CTR；没有数据写证据不足。",
+      "status": "original_instruction_card_not_media_tested",
+      "no_key_execution": "native_or_local_or_existing_authorized_login_only"
+    },
+    {
+      "id": "XHS-V6-08",
+      "category": "小红书待发包",
+      "team": "xiaohongshu-content",
+      "title": "形成一次可审查的完整待发包",
+      "required_inputs": [
+        "当前brief与明确目标",
+        "适用记忆与已锁定文案",
+        "实际可用素材/来源/数据，缺失注明"
+      ],
+      "prompt": "汇总最终封面/页序、锁定标题、正文、标签理由、素材出处、事实表、可编辑文件。检查接入脚本是否默认发布；未有具体发布授权只准备本地包/安全草稿，记录真实状态。",
+      "deliverables": [
+        "publishing_pack/",
+        "delivery_manifest.json"
+      ],
+      "acceptance": "链接/版本对应实际产物；不捏造发布回执。",
+      "status": "original_instruction_card_not_media_tested",
+      "no_key_execution": "native_or_local_or_existing_authorized_login_only"
+    },
+    {
+      "id": "DY-V6-01",
+      "category": "抖音选题",
+      "team": "social-intelligence",
+      "title": "从商业参考中提炼可拍机制",
+      "required_inputs": [
+        "当前brief与明确目标",
+        "适用记忆与已锁定文案",
+        "实际可用素材/来源/数据，缺失注明"
+      ],
+      "prompt": "按用户目标选同类型参考，分别读开场信息、动作展示、产品证据、转折、情绪、声音与结尾。区别广告创意库与自然内容样本；对每个可借鉴机制说明迁移条件，保留反例。",
+      "deliverables": [
+        "reference_ledger.json",
+        "creative_brief.md"
+      ],
+      "acceptance": "不把TikTok广告曲线当抖音自然留存或算法权重。",
+      "status": "original_instruction_card_not_media_tested",
+      "no_key_execution": "native_or_local_or_existing_authorized_login_only"
+    },
+    {
+      "id": "DY-V6-02",
+      "category": "短视频拆解",
+      "team": "footage-post",
+      "title": "逐镜头拆解真实参考片",
+      "required_inputs": [
+        "当前brief与明确目标",
+        "适用记忆与已锁定文案",
+        "实际可用素材/来源/数据，缺失注明"
+      ],
+      "prompt": "检查本地源片ffprobe信息，用候选剪点、ASR和OCR辅助后逐镜复核。记录真实入出PTS/帧、景别、运动、主体、光线、字幕、声音、转场和叙事任务；对不确定项标注置信依据。",
+      "deliverables": [
+        "shot_ledger.csv",
+        "contact_sheet",
+        "transcript.srt"
+      ],
+      "acceptance": "四舍五入总秒数不能用于精确时间线；分镜发现不等于场景语义理解。",
+      "status": "original_instruction_card_not_media_tested",
+      "no_key_execution": "native_or_local_or_existing_authorized_login_only"
+    },
+    {
+      "id": "DY-V6-03",
+      "category": "导演",
+      "team": "ai-film",
+      "title": "把卖点写成镜头能证明的动作",
+      "required_inputs": [
+        "当前brief与明确目标",
+        "适用记忆与已锁定文案",
+        "实际可用素材/来源/数据，缺失注明"
+      ],
+      "prompt": "基于事实与品牌命题写beat sheet，再写镜头画面、人物/产品动作、镜头运动、声音、时长、转场与资产需求。删去没有画面任务的口号堆叠；保留用户已认可广告表达。",
+      "deliverables": [
+        "beats.md",
+        "storyboard.json"
+      ],
+      "acceptance": "每项关键主张有画面或资料证明；不强制三秒大字钩子。",
+      "status": "original_instruction_card_not_media_tested",
+      "no_key_execution": "native_or_local_or_existing_authorized_login_only"
+    },
+    {
+      "id": "DY-V6-04",
+      "category": "白模",
+      "team": "ai-film",
+      "title": "用预演验证空间与节奏",
+      "required_inputs": [
+        "当前brief与明确目标",
+        "适用记忆与已锁定文案",
+        "实际可用素材/来源/数据，缺失注明"
+      ],
+      "prompt": "读取分镜与连续性bible；选择必要的3D白模或2D animatic验证相机、景别、动作时间与切点，输出预演和镜头参数。列明最终生成器实际支持的控制输入，不能支持的保持人工合成路线。",
+      "deliverables": [
+        "animatic",
+        "camera_manifest.json",
+        "control_compatibility.json"
+      ],
+      "acceptance": "白模是预演，不称成片；单图输入不宣称继承完整三维轨迹。",
+      "status": "original_instruction_card_not_media_tested",
+      "no_key_execution": "native_or_local_or_existing_authorized_login_only"
+    },
+    {
+      "id": "DY-V6-05",
+      "category": "关键帧",
+      "team": "image-visual",
+      "title": "确定身份与材质再扩展镜头",
+      "required_inputs": [
+        "当前brief与明确目标",
+        "适用记忆与已锁定文案",
+        "实际可用素材/来源/数据，缺失注明"
+      ],
+      "prompt": "读取用户真实资产、角色/产品bible和看过的参考；先制作身份关键镜头与高难镜头，固定合格版本。提示词写产品比例、材料、光源、构图与禁止变化；其余镜头复用同一资产。",
+      "deliverables": [
+        "keyframes/",
+        "identity_qc.json",
+        "asset_manifest.json"
+      ],
+      "acceptance": "实际看图比较品牌/主体一致性，不能靠一串形容词自评。",
+      "status": "original_instruction_card_not_media_tested",
+      "no_key_execution": "native_or_local_or_existing_authorized_login_only"
+    },
+    {
+      "id": "DY-V6-06",
+      "category": "视频提示词",
+      "team": "ai-film",
+      "title": "按实际模型能力编译单镜头请求",
+      "required_inputs": [
+        "当前brief与明确目标",
+        "适用记忆与已锁定文案",
+        "实际可用素材/来源/数据，缺失注明"
+      ],
+      "prompt": "每次只编译一个镜头：叙事目的、输入资产、主体身份、动作起止、环境、相机/运动、光线材质、时长、锁定项、验收。删除互相矛盾风格与不支持的控制字段，沿用已成功配方。",
+      "deliverables": [
+        "shot_prompt.json",
+        "generation_receipt"
+      ],
+      "acceptance": "能力不支持时改变执行方法，不伪造参数已生效。",
+      "status": "original_instruction_card_not_media_tested",
+      "no_key_execution": "native_or_local_or_existing_authorized_login_only"
+    },
+    {
+      "id": "DY-V6-07",
+      "category": "素材替换",
+      "team": "footage-post",
+      "title": "理解用户素材并映射原片角色",
+      "required_inputs": [
+        "当前brief与明确目标",
+        "适用记忆与已锁定文案",
+        "实际可用素材/来源/数据，缺失注明"
+      ],
+      "prompt": "对用户资产识别是什么、能展示什么、视角/比例/状态与原片作用是否匹配。建立源对象/时间段/遮挡→新资产→透视/运动/阴影/调色→验收的映射。优先原工程媒体槽，缺视角单独补足。",
+      "deliverables": [
+        "replacement_map.json",
+        "missing_assets.md"
+      ],
+      "acceptance": "不只按文件名替换；不能从单张图声称准确360度。",
+      "status": "original_instruction_card_not_media_tested",
+      "no_key_execution": "native_or_local_or_existing_authorized_login_only"
+    },
+    {
+      "id": "DY-V6-08",
+      "category": "保持合同",
+      "team": "footage-post",
+      "title": "把其他不变转成可检查清单",
+      "required_inputs": [
+        "当前brief与明确目标",
+        "适用记忆与已锁定文案",
+        "实际可用素材/来源/数据，缺失注明"
+      ],
+      "prompt": "列出镜头边界、节奏、转场、背景、字幕位置/文字、音乐音效、画幅、色彩。逐项标工程可控、精确可检验、视觉接近或不能保证。设计只改必要图层的执行路径和差异方法。",
+      "deliverables": [
+        "preserve_contract.json",
+        "timeline_map.json"
+      ],
+      "acceptance": "区分原工程、成片重构与生成式重绘；不承诺不存在的轨道。",
+      "status": "original_instruction_card_not_media_tested",
+      "no_key_execution": "native_or_local_or_existing_authorized_login_only"
+    },
+    {
+      "id": "DY-V6-09",
+      "category": "后期",
+      "team": "footage-post",
+      "title": "完成声画节奏与精确字幕",
+      "required_inputs": [
+        "当前brief与明确目标",
+        "适用记忆与已锁定文案",
+        "实际可用素材/来源/数据，缺失注明"
+      ],
+      "prompt": "在实际时间线上复用合格镜头，检查信息出现时间、动作衔接、节拍、声画转场。字幕独立排版并核对锁定文案；做手机尺寸和声音审核，输出可编辑工程与成片。",
+      "deliverables": [
+        "final_video",
+        "project",
+        "subtitles",
+        "qc.md"
+      ],
+      "acceptance": "不把粗剪、占位镜头或分镜文本当成成片。",
+      "status": "original_instruction_card_not_media_tested",
+      "no_key_execution": "native_or_local_or_existing_authorized_login_only"
+    },
+    {
+      "id": "DY-V6-10",
+      "category": "差异审核",
+      "team": "footage-post",
+      "title": "对实际成片逐项验证保持",
+      "required_inputs": [
+        "当前brief与明确目标",
+        "适用记忆与已锁定文案",
+        "实际可用素材/来源/数据，缺失注明"
+      ],
+      "prompt": "读取源片、成片、保持合同和替换表。按PTS对齐检查未改区域、字幕/轨道、切点和时长，指出差异时间码及来源；区分重编码字节差异与可见内容变化。",
+      "deliverables": [
+        "difference_report.md",
+        "fix_list.json"
+      ],
+      "acceptance": "没有实片就只输出待检查项，不出通过结论。",
+      "status": "original_instruction_card_not_media_tested",
+      "no_key_execution": "native_or_local_or_existing_authorized_login_only"
+    },
+    {
+      "id": "DY-V6-11",
+      "category": "抖音复盘",
+      "team": "social-intelligence",
+      "title": "解释真实表现并形成下一轮试验",
+      "required_inputs": [
+        "当前brief与明确目标",
+        "适用记忆与已锁定文案",
+        "实际可用素材/来源/数据，缺失注明"
+      ],
+      "prompt": "核验本人作品ID和后台时间窗，读取播放定义、停留/完播、互动、关注、来源等实际可得指标。结合镜头时间轴定位信息断点；列替代解释、混杂因素和一项可执行下轮改动。",
+      "deliverables": [
+        "review.md",
+        "next_experiment.json"
+      ],
+      "acceptance": "没有留存曲线就不编掉点；相关性不当导演决策因果。",
+      "status": "original_instruction_card_not_media_tested",
+      "no_key_execution": "native_or_local_or_existing_authorized_login_only"
+    },
+    {
+      "id": "DY-V6-12",
+      "category": "多平台改编",
+      "team": "copy-strategy",
+      "title": "共享事实资产、分别组织平台表达",
+      "required_inputs": [
+        "当前brief与明确目标",
+        "适用记忆与已锁定文案",
+        "实际可用素材/来源/数据，缺失注明"
+      ],
+      "prompt": "以已验事实、主张、素材为共同底稿；为抖音短视频、小红书组图、YouTube Shorts/X线程分别定义信息节奏、观看语境、封面/标题与交付规格，保留品牌语气并标需重新制作部分。",
+      "deliverables": [
+        "adaptation_matrix.json",
+        "platform_packs/"
+      ],
+      "acceptance": "不直接一稿复制所有平台，不混用平台指标。",
+      "status": "original_instruction_card_not_media_tested",
+      "no_key_execution": "native_or_local_or_existing_authorized_login_only"
+    },
+    {
+      "id": "SG-V6-01",
+      "category": "社媒采样",
+      "team": "social-intelligence",
+      "title": "设计可解释的研究覆盖",
+      "required_inputs": [
+        "当前brief与明确目标",
+        "适用记忆与已锁定文案",
+        "实际可用素材/来源/数据，缺失注明"
+      ],
+      "prompt": "先确定业务问题，再列平台、关键词、时间窗、地区、排序、账号上下文、采样上限和反例类型。已有数据先去重复用；注明未能取得的字段及原因。",
+      "deliverables": [
+        "source_plan.json",
+        "collection_runs.json"
+      ],
+      "acceptance": "方案不冒充全网穷尽，实时数据有明确观测时间。",
+      "status": "original_instruction_card_not_media_tested",
+      "no_key_execution": "native_or_local_or_existing_authorized_login_only"
+    },
+    {
+      "id": "SG-V6-02",
+      "category": "数据清洗",
+      "team": "social-intelligence",
+      "title": "把原始计数变成可信观测",
+      "required_inputs": [
+        "当前brief与明确目标",
+        "适用记忆与已锁定文案",
+        "实际可用素材/来源/数据，缺失注明"
+      ],
+      "prompt": "保留raw并读取social-evidence-v6规则，分别处理-1、占位0、格式化计数、热度指数、单位、窗口和平台口径。运行social_intelligence.py，再人工核对含义映射，所有派生值可回查。",
+      "deliverables": [
+        "normalized.json",
+        "quality_report.md"
+      ],
+      "acceptance": "缺失不补0；热度不叫播放量；作品ID保持字符串。",
+      "status": "original_instruction_card_not_media_tested",
+      "no_key_execution": "native_or_local_or_existing_authorized_login_only"
+    },
+    {
+      "id": "SG-V6-03",
+      "category": "热点判断",
+      "team": "social-intelligence",
+      "title": "区分新事件、旧闻与持续增长",
+      "required_inputs": [
+        "当前brief与明确目标",
+        "适用记忆与已锁定文案",
+        "实际可用素材/来源/数据，缺失注明"
+      ],
+      "prompt": "对候选热点查原始来源和发生时间，再读同口径多次观测，分别标榜单上升、实际计数变化、旧闻再传播和商业推广。评估与品牌可提供价值的关联，写有效窗口。",
+      "deliverables": [
+        "trend_cards.json",
+        "opportunity_briefs.md"
+      ],
+      "acceptance": "单快照不称增长；没有独立证据不复述传言。",
+      "status": "original_instruction_card_not_media_tested",
+      "no_key_execution": "native_or_local_or_existing_authorized_login_only"
+    },
+    {
+      "id": "SG-V6-04",
+      "category": "对照案例",
+      "team": "social-intelligence",
+      "title": "从强普通反例中找到适用条件",
+      "required_inputs": [
+        "当前brief与明确目标",
+        "适用记忆与已锁定文案",
+        "实际可用素材/来源/数据，缺失注明"
+      ],
+      "prompt": "在平台、主题、内容类型、发布时间年龄和流量口径相近时比较案例，分离账号基础、投放、视觉、承诺与兑现。提炼可迁移机制并给反例，注明样本局限。",
+      "deliverables": [
+        "case_matrix.csv",
+        "patterns.md"
+      ],
+      "acceptance": "不把结果倒推成通用爆款配方。",
+      "status": "original_instruction_card_not_media_tested",
+      "no_key_execution": "native_or_local_or_existing_authorized_login_only"
+    },
+    {
+      "id": "SG-V6-05",
+      "category": "趋势监测",
+      "team": "social-intelligence",
+      "title": "形成真实可运行的监测配置",
+      "required_inputs": [
+        "当前brief与明确目标",
+        "适用记忆与已锁定文案",
+        "实际可用素材/来源/数据，缺失注明"
+      ],
+      "prompt": "读取已有授权与调度能力，确定主题、Asia/Shanghai频率、来源、变化阈值、去重、失败处理和交付位置。若用户已明确要求具体长期监测则创建真实任务并保存回执；否则只交配置。",
+      "deliverables": [
+        "monitor_plan.json",
+        "scheduler_receipt(仅实际创建时)"
+      ],
+      "acceptance": "不把配置或工具可见性称为正在后台运行。",
+      "status": "original_instruction_card_not_media_tested",
+      "no_key_execution": "native_or_local_or_existing_authorized_login_only"
+    },
+    {
+      "id": "SG-V6-06",
+      "category": "创意素材库",
+      "team": "image-visual",
+      "title": "把优秀参考转成可检索的资产",
+      "required_inputs": [
+        "当前brief与明确目标",
+        "适用记忆与已锁定文案",
+        "实际可用素材/来源/数据，缺失注明"
+      ],
+      "prompt": "登记图像/视频/声音/字体/版式的出处、角色、商业使用条件、画幅、真实规格与可复用维度，关联表现良好/被拒案例及原因。不能将在线可看等同可商用下载。",
+      "deliverables": [
+        "asset_registry.json",
+        "reference_board.md"
+      ],
+      "acceptance": "不批量复制未获准全文/素材；只保存必要来源与摘要。",
+      "status": "original_instruction_card_not_media_tested",
+      "no_key_execution": "native_or_local_or_existing_authorized_login_only"
+    },
+    {
+      "id": "SG-V6-07",
+      "category": "商业文案库",
+      "team": "copy-strategy",
+      "title": "按表达功能整理有风格的文案",
+      "required_inputs": [
+        "当前brief与明确目标",
+        "适用记忆与已锁定文案",
+        "实际可用素材/来源/数据，缺失注明"
+      ],
+      "prompt": "按品牌主张、利益解释、证据说明、场景叙事、行动提示组织案例；写作者语境和借鉴机制，不套同一句口号。为本品牌起草时保留已接受抽象表达，再用真实细节支撑。",
+      "deliverables": [
+        "copy_vault.json",
+        "brand_voice.md"
+      ],
+      "acceptance": "去AI味不等于删除重新定义等词，不抄长段广告原文。",
+      "status": "original_instruction_card_not_media_tested",
+      "no_key_execution": "native_or_local_or_existing_authorized_login_only"
+    },
+    {
+      "id": "SG-V6-08",
+      "category": "连接器验收",
+      "team": "social-intelligence",
+      "title": "验证一项具体能力再进入主线",
+      "required_inputs": [
+        "当前brief与明确目标",
+        "适用记忆与已锁定文案",
+        "实际可用素材/来源/数据，缺失注明"
+      ],
+      "prompt": "按当前源码/官方文档选择免自管Key路线，检查实际连接、工具权限与一个已知对象的只读结果。分别记录搜索、详情、本人指标、草稿、发布能力的状态，保留失败和退路。",
+      "deliverables": [
+        "capability_receipt.json"
+      ],
+      "acceptance": "没有运行写docs/source verified；不要为研究误触发布工具。",
+      "status": "original_instruction_card_not_media_tested",
+      "no_key_execution": "native_or_local_or_existing_authorized_login_only"
+    },
+    {
+      "id": "MEM-V6-01",
+      "category": "记忆召回",
+      "team": "all",
+      "title": "只取本任务范围适用的偏好",
+      "required_inputs": [
+        "当前brief与明确目标",
+        "适用记忆与已锁定文案",
+        "实际可用素材/来源/数据，缺失注明"
+      ],
+      "prompt": "从workspace配置找共享库，按主团及支持团、品牌、项目、task调用recall。将explicit、inferred、alternatives分开放入brief；同一项目锁不跨项目迁移，当前用户指令优先。",
+      "deliverables": [
+        "brief.memory_context"
+      ],
+      "acceptance": "不能把模型猜测写为用户偏好；不扫描无关对话。",
+      "status": "original_instruction_card_not_media_tested",
+      "no_key_execution": "native_or_local_or_existing_authorized_login_only"
+    },
+    {
+      "id": "MEM-V6-02",
+      "category": "偏好修正",
+      "team": "all",
+      "title": "把用户纠正变成可撤销记忆",
+      "required_inputs": [
+        "当前brief与明确目标",
+        "适用记忆与已锁定文案",
+        "实际可用素材/来源/数据，缺失注明"
+      ],
+      "prompt": "保留用户原话、具体slot和作用范围，使用remember或同scope supersedes。已明确表达无需再次问确认；撤回用retract，保留历史。不把具体标题锁变成全局口号。",
+      "deliverables": [
+        "memory_event_receipt"
+      ],
+      "acceptance": "修改范围不能悄悄扩大；新指令不被旧偏好压制。",
+      "status": "original_instruction_card_not_media_tested",
+      "no_key_execution": "native_or_local_or_existing_authorized_login_only"
+    },
+    {
+      "id": "MEM-V6-03",
+      "category": "方法进化",
+      "team": "all",
+      "title": "从实际结果更新制作方法",
+      "required_inputs": [
+        "当前brief与明确目标",
+        "适用记忆与已锁定文案",
+        "实际可用素材/来源/数据，缺失注明"
+      ],
+      "prompt": "读取真实产物QA、用户反馈和同口径表现；写outcome含限制与证据。可逆配方调整记workflow recipe，用户审美推断记inferred。保留原方案与回滚依据，下一轮只改变最必要条件。",
+      "deliverables": [
+        "outcome.json",
+        "recipe_candidate.json"
+      ],
+      "acceptance": "没有实测不称优化有效；单次高赞不成永久规则。",
+      "status": "original_instruction_card_not_media_tested",
+      "no_key_execution": "native_or_local_or_existing_authorized_login_only"
+    },
+    {
+      "id": "MEM-V6-04",
+      "category": "长期维护",
+      "team": "all",
+      "title": "保持可迁移可修正的知识底座",
+      "required_inputs": [
+        "当前brief与明确目标",
+        "适用记忆与已锁定文案",
+        "实际可用素材/来源/数据，缺失注明"
+      ],
+      "prompt": "为工具/热点设复核日期，为偏好按明确原话保留适当范围；过期趋势退出active。完整export，验证import幂等与历史；迁移旧V5时保留源目录与quarantine，避免无范围记录污染新任务。",
+      "deliverables": [
+        "memory_export.json",
+        "migration_report.json"
+      ],
+      "acceptance": "备份含项目锁/撤销/实验；不声称跨设备自动同步。",
+      "status": "original_instruction_card_not_media_tested",
+      "no_key_execution": "native_or_local_or_existing_authorized_login_only"
+    }
+  ],
+  "revision": "6.1"
+}

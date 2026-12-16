@@ -1,0 +1,35 @@
+{
+  "revision": "V4-copy-voice-correction-1",
+  "date": "2026-12-07",
+  "timezone": "Asia/Shanghai",
+  "source": "Explicit user correction in this conversation",
+  "scope": "Brand/advertising copy for this user; later explicit task instructions override. Not a requirement to reuse one slogan across all projects.",
+  "approved_exact_phrases": [
+    "重新定义自在办公"
+  ],
+  "rejected_rewrites": [
+    {
+      "text": "下班了，桌子也能收工。",
+      "reason": "User rejected this replacement as a change away from the intended brand statement."
+    }
+  ],
+  "preferred_direction": "保留品牌主张、广告表达、概念高度与品牌调性；用户没有要求时不改成生活化、拟人、俏皮或说明书式表达。",
+  "editing_order": [
+    "用户明确选择和锁定文案",
+    "本次传播目标与品牌调性",
+    "文案层级：品牌主张、传播概念、利益说明、事实证据",
+    "语义、节奏与事实准确性"
+  ],
+  "rules": [
+    "品牌主张允许抽象、愿景和修辞；不能仅因出现重新定义、赋能、重塑等词判作AI味或删除。",
+    "标题可以承担品牌态度，副标题/正文承担产品解释和证据，不强迫每句都塞进规格。",
+    "减少无意重复、逻辑矛盾、语病和与品牌无关的堆词；不以更短、更口语、更俏皮作为默认质量标准。",
+    "主张、数据、性能和体验继续按事实核对；风格偏好不恢复原例中没有依据的全体认可、耐用或健康效果。",
+    "用户明确选定的标题原样保留，其他未获选择的句子不自动标为用户批准。"
+  ],
+  "not_inferred": [
+    "用户并未要求所有文字都变成抽象口号",
+    "未把整句以先锋美学赋能每一种生活标为已锁定",
+    "不将内部事实审查变成前台文案的固定写法"
+  ]
+}

@@ -1,0 +1,734 @@
+{
+  "version": "7.0",
+  "checked_on": "2026-12-08",
+  "scope": "精选公开来源与方法索引；不是已安装能力清单",
+  "items": [
+    {
+      "id": "editable-design",
+      "name": "Editable Design",
+      "type": "skill_with_local_runtime",
+      "url": "https://github.com/yejy53/Editable-Design",
+      "source_files": [
+        "https://github.com/yejy53/Editable-Design/blob/main/README.md",
+        "https://github.com/yejy53/Editable-Design/blob/main/skills/editable-design/SKILL.md",
+        "https://github.com/yejy53/Editable-Design/blob/main/skills/editable-design/references/imagery.md",
+        "https://github.com/yejy53/Editable-Design/blob/main/skills/editable-design/scripts/package.json"
+      ],
+      "tags": [
+        "中文",
+        "排版",
+        "海报",
+        "餐饮",
+        "茶饮",
+        "产品",
+        "电商",
+        "图层",
+        "editable",
+        "poster"
+      ],
+      "adopt": [
+        "真正live文字、独立语义图层、编辑HTML/PNG/分层演示/回放",
+        "五类素材拓扑：连续场景/切片矩阵/透明主体/拼贴/文字几何",
+        "init与render脚本确为本地实现，校验PNG真实尺寸"
+      ],
+      "do_not_import": [
+        "分层是HTML已有语义层，不是任意平面图自动分割",
+        "全流程未执行；字体、浏览器、编辑验证需宿主预检",
+        "imagery中跨模型绝对结论和小样本数字不能当通用事实"
+      ],
+      "key_policy": {
+        "default": "原生图像能力；不要求用户另填第三方Key",
+        "excluded": "任何必须额外Key/Token/付费数据API的provider分支"
+      },
+      "runtime_dependencies": [
+        "Node >=22.12.0",
+        "puppeteer-core 25.9.0用于验证",
+        "本地Chromium/Chrome/Edge",
+        "Bash脚本",
+        "中文覆盖字体",
+        "图像素材由原生生成或用户提供"
+      ],
+      "license": {
+        "github_spdx": "Apache-2.0",
+        "scope_note": "Apache-2.0代码；样例产品图、字体及引用资产不能仅据代码许可视为全部商业授权。"
+      },
+      "runtime_status": "not_run",
+      "stars_snapshot": 1294,
+      "stars_as_of": "2026-12-08"
+    },
+    {
+      "id": "prompt-search",
+      "name": "YouMind AI Image Prompts Skill",
+      "type": "skill_with_prompt_dataset",
+      "url": "https://github.com/YouMind-OpenLab/ai-image-prompts-skill",
+      "source_files": [
+        "https://github.com/YouMind-OpenLab/ai-image-prompts-skill/blob/main/SKILL.md",
+        "https://github.com/YouMind-OpenLab/ai-image-prompts-skill/blob/main/references/manifest.json",
+        "https://github.com/YouMind-OpenLab/ai-image-prompts-skill/blob/main/references/poster-flyer.json",
+        "https://github.com/YouMind-OpenLab/ai-image-prompts-skill/blob/main/references/ecommerce-main-image.json"
+      ],
+      "tags": [
+        "提示词",
+        "prompt",
+        "检索",
+        "材质",
+        "构图",
+        "图文",
+        "封面",
+        "产品"
+      ],
+      "adopt": [
+        "manifest和按用途分类文件支持按需检索而非全库进上下文",
+        "15865是当前manifest总数；有sourceMedia和needReferenceImages",
+        "setup实现可读，本地缓存与更新日期明确"
+      ],
+      "do_not_import": [
+        "全量15865未逐条核验，类别数量不可相加",
+        "只读两分类1636条元数据与少量正文，样图未逐条查看",
+        "记录缺原作者URL/权利细节时应回原始帖子"
+      ],
+      "key_policy": {
+        "default": "GitHub JSON检索无需Key；生成交给原生能力",
+        "excluded": "不自动进入外部生成平台/API",
+        "caveat": "搜索结果并非商业授权素材包"
+      },
+      "runtime_dependencies": [
+        "Node仅用于下载更新脚本，可由现有文件读取替代",
+        "联网读取公开JSON；原生图像能力独立"
+      ],
+      "license": {
+        "github_spdx": "MIT",
+        "scope_note": "skill LICENSE全文MIT。外链CDN样图/社区prompt与人物商标权利不能由该MIT自动覆盖；保留链接，生产另查来源。"
+      },
+      "runtime_status": "not_run",
+      "stars_snapshot": 1426,
+      "stars_as_of": "2026-12-08"
+    },
+    {
+      "id": "youmind-awesome",
+      "name": "Awesome Nano Banana Pro Prompts",
+      "type": "prompt_gallery_index",
+      "url": "https://github.com/YouMind-OpenLab/awesome-nano-banana-pro-prompts",
+      "source_files": [
+        "https://github.com/YouMind-OpenLab/awesome-nano-banana-pro-prompts/blob/main/README.md",
+        "https://github.com/YouMind-OpenLab/awesome-nano-banana-pro-prompts/blob/main/LICENSE"
+      ],
+      "tags": [
+        "提示词",
+        "摄影",
+        "产品",
+        "prompt",
+        "image"
+      ],
+      "adopt": [
+        "大量案例带原始社区线索与画面输出",
+        "可找商业产品图/排版提示写法"
+      ],
+      "do_not_import": [
+        "collection不是可安装生成插件",
+        "未逐条核验热度或商业复用权利",
+        "不同模型复用同提示词结果不能保证"
+      ],
+      "key_policy": {
+        "default": "本地指令/规则，可吸收方法",
+        "excluded": "不随技能名自动配置第三方模型API"
+      },
+      "runtime_dependencies": [
+        "公开README/画廊",
+        "生成能力另行选择"
+      ],
+      "license": {
+        "github_spdx": "NOASSERTION",
+        "scope_note": "LICENSE全文CC BY4.0，要求署名与说明修改且无担保；社区第三方素材权利需单独核对。"
+      },
+      "runtime_status": "not_run",
+      "stars_snapshot": 13958,
+      "stars_as_of": "2026-12-08"
+    },
+    {
+      "id": "picotrex",
+      "name": "Awesome Nano Banana Images",
+      "type": "prompt_gallery_index",
+      "url": "https://github.com/PicoTrex/Awesome-Nano-Banana-images",
+      "source_files": [
+        "https://github.com/PicoTrex/Awesome-Nano-Banana-images/blob/main/README.md"
+      ],
+      "tags": [
+        "替换",
+        "编辑",
+        "参考",
+        "产品",
+        "edit",
+        "preserve"
+      ],
+      "adopt": [
+        "原输入/输出/作者线索利于学习编辑边界",
+        "发现Editable-Design实际项目"
+      ],
+      "do_not_import": [
+        "不是独立可执行技能",
+        "README CC BY4.0 badge与API Apache-2.0存在许可表述差异",
+        "未逐案看像素/验证复现"
+      ],
+      "key_policy": {
+        "default": "本地指令/规则，可吸收方法",
+        "excluded": "不随技能名自动配置第三方模型API"
+      },
+      "runtime_dependencies": [
+        "公开案例库",
+        "模型能力另需宿主或账户"
+      ],
+      "license": {
+        "github_spdx": "Apache-2.0",
+        "scope_note": "仓库LICENSE文件为Apache-2.0（已下载未全文读），README badge CC BY4.0；代码和案例素材范围需上游确认，不作为商用图库。"
+      },
+      "runtime_status": "not_run",
+      "stars_snapshot": 24191,
+      "stars_as_of": "2026-12-08"
+    },
+    {
+      "id": "emily-prompt",
+      "name": "Nano Banana Image Skill",
+      "type": "prompt_authoring_skill",
+      "url": "https://github.com/Emily2040/nano-banana-image-skill",
+      "source_files": [
+        "https://github.com/Emily2040/nano-banana-image-skill/blob/master/SKILL.md",
+        "https://github.com/Emily2040/nano-banana-image-skill/blob/master/references/00-orchestrator.md",
+        "https://github.com/Emily2040/nano-banana-image-skill/blob/master/skills/core/preservation.md",
+        "https://github.com/Emily2040/nano-banana-image-skill/blob/master/skills/core/edit-delta.md"
+      ],
+      "tags": [
+        "锁定",
+        "替换",
+        "局部",
+        "身份",
+        "材质",
+        "prompt",
+        "preserve",
+        "geometry"
+      ],
+      "adopt": [
+        "reference binding分identity/material/style/layout角色",
+        "preserve先于edit delta",
+        "物理相容的光线/材质/视角先于风格堆词"
+      ],
+      "do_not_import": [
+        "37星但有具体方法，星数非唯一标准",
+        "模型专用建议未做跨模型复现",
+        "源规则包含过度广泛的许可确认流程，仅吸收实质权利边界不照搬所有阻断"
+      ],
+      "key_policy": {
+        "default": "提示词/结构化计划生成无需Key，可转译给原生生成",
+        "excluded": "Gemini运行时/API调用默认不接"
+      },
+      "runtime_dependencies": [
+        "宿主语言模型",
+        "目标图像模型另定"
+      ],
+      "license": {
+        "github_spdx": "Apache-2.0",
+        "scope_note": "仓库元数据许可证；未逐一审计依赖、模型、字体、第三方素材权利。"
+      },
+      "runtime_status": "not_run",
+      "stars_snapshot": 37,
+      "stars_as_of": "2026-12-08"
+    },
+    {
+      "id": "baoyu",
+      "name": "Baoyu 图片与小红书技能组",
+      "type": "skill_bundle",
+      "url": "https://github.com/JimLiu/baoyu-skills",
+      "source_files": [
+        "https://github.com/JimLiu/baoyu-skills/blob/main/skills/baoyu-xhs-images/SKILL.md",
+        "https://github.com/JimLiu/baoyu-skills/blob/main/skills/baoyu-cover-image/SKILL.md",
+        "https://github.com/JimLiu/baoyu-skills/blob/main/skills/baoyu-cover-image/references/workflow/reference-images.md",
+        "https://github.com/JimLiu/baoyu-skills/blob/main/skills/baoyu-cover-image/references/auto-selection.md"
+      ],
+      "tags": [
+        "小红书",
+        "封面",
+        "图文",
+        "信息图",
+        "codex",
+        "图片"
+      ],
+      "adopt": [
+        "内容策略A/B/C独立于版式和色彩；先大纲后逐页提示词",
+        "参考图按直接/风格/色彩角色读取",
+        "保存prompt与失败单项重试；codex-cli.ts确有实现"
+      ],
+      "do_not_import": [
+        "cute默认与关键词选色容易模板化",
+        "raster-only与全图排字不宜覆盖精确中文编辑需求",
+        "强制重复确认、40–60%留白、排除真人等不可全盘复制"
+      ],
+      "key_policy": {
+        "default": "native imagegen优先；explicit codex-cli为普通Codex登录路线",
+        "excluded": "Google/OpenAI/Replicate等需Key provider默认排除",
+        "caveat": "Codex CLI身份/套餐/宿主能力未实测；不能把全部Baoyu称为无Key"
+      },
+      "runtime_dependencies": [
+        "指令型模块",
+        "可选Bun+Codex CLI且已登录",
+        "按需图片生成能力"
+      ],
+      "license": {
+        "github_spdx": "MIT",
+        "scope_note": "仓库元数据许可证；未逐一审计依赖、模型、字体、第三方素材权利。"
+      },
+      "runtime_status": "not_run",
+      "stars_snapshot": 28284,
+      "stars_as_of": "2026-12-08"
+    },
+    {
+      "id": "impeccable",
+      "name": "Impeccable",
+      "type": "skill_plugin_with_tooling",
+      "url": "https://github.com/pbakaus/impeccable",
+      "source_files": [
+        "https://github.com/pbakaus/impeccable/blob/main/plugin/skills/impeccable/SKILL.md",
+        "https://github.com/pbakaus/impeccable/blob/main/plugin/skills/impeccable/reference/foundations.md",
+        "https://github.com/pbakaus/impeccable/blob/main/plugin/skills/impeccable/reference/critique.md"
+      ],
+      "tags": [
+        "UI",
+        "品牌",
+        "视觉审查",
+        "设计",
+        "网页"
+      ],
+      "adopt": [
+        "按说服/操作/阅读/体验选择设计评审标准",
+        "brief和现有产品系统优先，支持有边界的改版",
+        "先独立审美判断再规则检测，避免检查器锚定"
+      ],
+      "do_not_import": [
+        "流程、独立评审与强制门槛较重",
+        "源码扫描不能证明排版或审美",
+        "作者前后对比仅单例，不能证明商业指标提升"
+      ],
+      "key_policy": {
+        "default": "本地指令/规则，可吸收方法",
+        "excluded": "不随技能名自动配置第三方模型API"
+      },
+      "runtime_dependencies": [
+        "宿主设计/浏览器能力",
+        "可选首次下载的二进制工具需要单独审查"
+      ],
+      "license": {
+        "github_spdx": "Apache-2.0",
+        "scope_note": "仓库元数据许可证；未逐一审计依赖、模型、字体、第三方素材权利。"
+      },
+      "runtime_status": "not_run",
+      "stars_snapshot": 123658,
+      "stars_as_of": "2026-12-08"
+    },
+    {
+      "id": "uiuxpro",
+      "name": "UI UX Pro Max",
+      "type": "skill_with_local_search_library",
+      "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+      "source_files": [
+        "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/blob/main/.claude/skills/ui-ux-pro-max/SKILL.md",
+        "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/blob/main/.claude/skills/ui-ux-pro-max/scripts/core.py",
+        "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/blob/main/.claude/skills/ui-ux-pro-max/scripts/design_system.py"
+      ],
+      "tags": [
+        "UI",
+        "配色",
+        "字体",
+        "设计系统",
+        "local",
+        "检索"
+      ],
+      "adopt": [
+        "本地风格/配色/字体/UX数据检索",
+        "BM25+查询覆盖/分差，弱匹配可拒答",
+        "设计系统master/page override并防覆盖"
+      ],
+      "do_not_import": [
+        "数据库关键词命中不等于适合当前品牌",
+        "网页UX标准不能直接成为小红书封面审美评分",
+        "看过的Juniper截图下半部大段空白，未确认是否滚动显示捕获问题"
+      ],
+      "key_policy": {
+        "default": "仅本地无Key运行分支，依赖需预检",
+        "excluded": "云托管、partner/API节点与第三方付费生成分支"
+      },
+      "runtime_dependencies": [
+        "Python标准库CSV检索",
+        "宿主前端/浏览器渲染能力"
+      ],
+      "license": {
+        "github_spdx": "MIT",
+        "scope_note": "仓库元数据许可证；未逐一审计依赖、模型、字体、第三方素材权利。"
+      },
+      "runtime_status": "not_run",
+      "stars_snapshot": 160679,
+      "stars_as_of": "2026-12-08"
+    },
+    {
+      "id": "anthropic-design",
+      "name": "Anthropic 官方设计技能",
+      "type": "skill_bundle",
+      "url": "https://github.com/anthropics/skills",
+      "source_files": [
+        "https://github.com/anthropics/skills/blob/main/skills/frontend-design/SKILL.md",
+        "https://github.com/anthropics/skills/blob/main/skills/canvas-design/SKILL.md",
+        "https://github.com/anthropics/skills/blob/main/skills/brand-guidelines/SKILL.md",
+        "https://github.com/anthropics/skills/blob/main/skills/frontend-design/LICENSE.txt"
+      ],
+      "tags": [
+        "UI",
+        "艺术海报",
+        "品牌",
+        "排版"
+      ],
+      "adopt": [
+        "frontend-design强调主体、品牌方向与明显视觉选择",
+        "用户指定风格优先于反模板默认",
+        "canvas可用于艺术海报"
+      ],
+      "do_not_import": [
+        "canvas的极少文字/艺术对象导向不适合所有实用笔记",
+        "brand-guidelines是Anthropic自身品牌，不是通用品牌策略",
+        "热门仓库总星数不能当某个设计模块有效性"
+      ],
+      "key_policy": {
+        "default": "本地指令/规则，可吸收方法",
+        "excluded": "不随技能名自动配置第三方模型API"
+      },
+      "runtime_dependencies": [
+        "frontend-design需要前端与浏览器",
+        "canvas-design对应绘图/PDF能力依环境"
+      ],
+      "license": {
+        "github_spdx": null,
+        "scope_note": "仓库SPDX为空；已读frontend-design与canvas-design独立LICENSE头部Apache-2.0。其他模块许可逐项确认，不能统称整个仓库同一许可。"
+      },
+      "runtime_status": "not_run",
+      "stars_snapshot": 205601,
+      "stars_as_of": "2026-12-08"
+    },
+    {
+      "id": "marketing-copy",
+      "name": "Marketing Skills：Copy/Image/Ad Creative",
+      "type": "skill_bundle",
+      "url": "https://github.com/coreyhaines31/marketingskills",
+      "source_files": [
+        "https://github.com/coreyhaines31/marketingskills/blob/main/skills/copywriting/SKILL.md",
+        "https://github.com/coreyhaines31/marketingskills/blob/main/skills/image/SKILL.md",
+        "https://github.com/coreyhaines31/marketingskills/blob/main/skills/copy-editing/SKILL.md",
+        "https://github.com/coreyhaines31/marketingskills/blob/main/skills/ad-creative/SKILL.md"
+      ],
+      "tags": [
+        "文案",
+        "品牌表达",
+        "标题",
+        "广告",
+        "声音",
+        "copy",
+        "voice"
+      ],
+      "adopt": [
+        "区分从零写/保留既有声音/局部修改",
+        "把文案拆为可锁定单元，不为不同而修改",
+        "先读品牌与历史Learnings再生成"
+      ],
+      "do_not_import": [
+        "去AI句式黑名单可能误杀用户喜欢的品牌表达",
+        "image的模型版本/价格建议未验证，不固定采纳",
+        "英文SaaS和广告习惯需中文场景转译"
+      ],
+      "key_policy": {
+        "default": "copywriting/copy-editing等指令与已有品牌上下文；image模块只吸收规划",
+        "excluded": "image实际第三方API执行默认排除",
+        "caveat": "用户已确定句子优先于通用anti-slop规则"
+      },
+      "runtime_dependencies": [
+        "宿主语言模型",
+        "本地产品/品牌文档",
+        "图像生成另由原生能力负责"
+      ],
+      "license": {
+        "github_spdx": "MIT",
+        "scope_note": "仓库元数据许可证；未逐一审计依赖、模型、字体、第三方素材权利。"
+      },
+      "runtime_status": "not_run",
+      "stars_snapshot": 65042,
+      "stars_as_of": "2026-12-08"
+    },
+    {
+      "id": "humanizer",
+      "name": "Humanizer",
+      "type": "editing_skill",
+      "url": "https://github.com/blader/humanizer",
+      "source_files": [
+        "https://github.com/blader/humanizer/blob/main/SKILL.md"
+      ],
+      "tags": [
+        "文案",
+        "正文审校",
+        "voice"
+      ],
+      "adopt": [
+        "样文优先、保留作者声音和事实",
+        "可发现结构性重复和空泛解释"
+      ],
+      "do_not_import": [
+        "英文维基百科风格来源不能泛化为中文广告禁令",
+        "禁止改动锁定标题“重新定义自在办公”",
+        "未全文读全部模式，不宣称去AI有效率"
+      ],
+      "key_policy": {
+        "default": "本地指令/规则，可吸收方法",
+        "excluded": "不随技能名自动配置第三方模型API"
+      },
+      "runtime_dependencies": [
+        "宿主语言模型",
+        "用户已认可范例"
+      ],
+      "license": {
+        "github_spdx": "MIT",
+        "scope_note": "仓库元数据许可证；未逐一审计依赖、模型、字体、第三方素材权利。"
+      },
+      "runtime_status": "not_run",
+      "stars_snapshot": 78101,
+      "stars_as_of": "2026-12-08"
+    },
+    {
+      "id": "rednote-voice",
+      "name": "Rednote Writing Skill",
+      "type": "personal_voice_writing_skill",
+      "url": "https://github.com/aislinn-yang/rednote-writing-skill",
+      "source_files": [
+        "https://github.com/aislinn-yang/rednote-writing-skill/blob/main/README.md",
+        "https://github.com/aislinn-yang/rednote-writing-skill/blob/main/SKILL.md"
+      ],
+      "tags": [
+        "小红书",
+        "文风",
+        "用户样文",
+        "正文",
+        "声音"
+      ],
+      "adopt": [
+        "代表样文驱动声音与判断，明确保留用户要求不动的句子",
+        "创作与冷读审稿分开",
+        "只从真实材料抽取事实，思考可深化"
+      ],
+      "do_not_import": [
+        "为特定AI增长账号编写，不能复制其身份/亲历/口语习惯",
+        "重复与用户确认流程不适合当前自主执行偏好",
+        "文中CES权重和限流词说法未提供平台一手证据，不能采纳为算法事实"
+      ],
+      "key_policy": {
+        "default": "本地指令/规则，可吸收方法",
+        "excluded": "不随技能名自动配置第三方模型API"
+      },
+      "runtime_dependencies": [
+        "用户自己的代表文章",
+        "Notion存稿可选，非必需"
+      ],
+      "license": {
+        "github_spdx": "MIT",
+        "scope_note": "仓库元数据许可证；未逐一审计依赖、模型、字体、第三方素材权利。"
+      },
+      "runtime_status": "not_run",
+      "stars_snapshot": 3,
+      "stars_as_of": "2026-12-08"
+    },
+    {
+      "id": "design-system-skills",
+      "name": "Design Skills：Creative Direction",
+      "type": "skill_bundle",
+      "url": "https://github.com/zstvns/design-skills",
+      "source_files": [
+        "https://github.com/zstvns/design-skills/blob/main/skills/creative-direction/SKILL.md"
+      ],
+      "tags": [
+        "品牌",
+        "视觉系统",
+        "摄影",
+        "风格",
+        "材质"
+      ],
+      "adopt": [
+        "把品牌情绪/参考抽象成配色、排字、构图、材质和摄影系统",
+        "区分革命/演进/优化，保留fixed core",
+        "强调把产品本身的作用表达在视觉中而非仅装饰"
+      ],
+      "do_not_import": [
+        "强制情绪目标和muses缺失即停不适用已授权快速任务",
+        "字体黑名单与固定五级色阶不能全盘采用",
+        "当前只深读creative-direction前段"
+      ],
+      "key_policy": {
+        "default": "本地指令/规则，可吸收方法",
+        "excluded": "不随技能名自动配置第三方模型API"
+      },
+      "runtime_dependencies": [
+        "品牌上下文文件",
+        "宿主视觉工具"
+      ],
+      "license": {
+        "github_spdx": "MIT",
+        "scope_note": "仓库元数据许可证；未逐一审计依赖、模型、字体、第三方素材权利。"
+      },
+      "runtime_status": "not_run",
+      "stars_snapshot": 78,
+      "stars_as_of": "2026-12-08"
+    },
+    {
+      "id": "design-taste-mcp",
+      "name": "DesignTaste MCP + Skill",
+      "type": "public_mcp_and_skill",
+      "url": "https://github.com/ethanplusai/designtaste",
+      "source_files": [
+        "https://github.com/ethanplusai/designtaste/blob/main/README.md",
+        "https://github.com/ethanplusai/designtaste/blob/main/skills/design-taste/SKILL.md"
+      ],
+      "tags": [
+        "UI",
+        "参考网站",
+        "MCP",
+        "截图",
+        "样式"
+      ],
+      "adopt": [
+        "search_sites/get_site带截图和lesson/caution",
+        "system anchor与named piece分工",
+        "以真实样式与截图替代模型记忆猜配色"
+      ],
+      "do_not_import": [
+        "每个设计决定必须来自参考过度收紧原创",
+        "跟随同类多数派可能复制行业平均",
+        "克隆阶段不能照搬未授权资产；当前未运行MCP或extractor"
+      ],
+      "key_policy": {
+        "default": "README/SKILL声称公共无Auth MCP；本轮未连接验证",
+        "excluded": "不变更用户MCP配置、不假定第三方服务长期免费"
+      },
+      "runtime_dependencies": [
+        "公开MCP服务",
+        "可选Node22+/Playwright抽取本地浏览器样式"
+      ],
+      "license": {
+        "github_spdx": "MIT",
+        "scope_note": "仓库元数据许可证；未逐一审计依赖、模型、字体、第三方素材权利。"
+      },
+      "runtime_status": "not_run",
+      "stars_snapshot": 212,
+      "stars_as_of": "2026-12-08"
+    },
+    {
+      "id": "krita",
+      "name": "Krita AI Diffusion",
+      "type": "desktop_plugin",
+      "url": "https://github.com/Acly/krita-ai-diffusion",
+      "source_files": [
+        "https://github.com/Acly/krita-ai-diffusion/blob/main/README.md"
+      ],
+      "tags": [
+        "本地",
+        "局部编辑",
+        "遮罩",
+        "替换",
+        "image"
+      ],
+      "adopt": [
+        "图层、遮罩、区域提示与参考适配",
+        "ControlNet草图/线条/深度/pose和IPAdapter",
+        "本地重绘/扩图比整张重抽更适合保留主体"
+      ],
+      "do_not_import": [
+        "插件代码未审，workflow.py旧路径404",
+        "云路线默认不选",
+        "实际保留精度与模型许可证需具体项目核验"
+      ],
+      "key_policy": {
+        "default": "仅本地无Key运行分支，依赖需预检",
+        "excluded": "云托管、partner/API节点与第三方付费生成分支"
+      },
+      "runtime_dependencies": [
+        "Krita5.2+",
+        "ComfyUI后端",
+        "推荐GPU；README提示6GB NVIDIA起适用视任务而定",
+        "模型权重"
+      ],
+      "license": {
+        "github_spdx": "GPL-3.0",
+        "scope_note": "仓库元数据许可证；未逐一审计依赖、模型、字体、第三方素材权利。"
+      },
+      "runtime_status": "not_run",
+      "stars_snapshot": 11001,
+      "stars_as_of": "2026-12-08"
+    },
+    {
+      "id": "comfy",
+      "name": "ComfyUI",
+      "type": "local_generation_workflow_engine",
+      "url": "https://github.com/Comfy-Org/ComfyUI",
+      "source_files": [
+        "https://github.com/Comfy-Org/ComfyUI/blob/master/README.md"
+      ],
+      "tags": [
+        "本地",
+        "工作流",
+        "参考控制",
+        "image",
+        "离线"
+      ],
+      "adopt": [
+        "可保存图工作流、种子、参考/遮罩/合成",
+        "可离线，README明确--offline或--disable-partner-nodes",
+        "局部图执行与可复用子图有利于减少全流程重跑"
+      ],
+      "do_not_import": [
+        "不等于下载即具全部模型与商业许可",
+        "硬件/权重依赖大",
+        "不为用户自动安装custom nodes；未运行验证"
+      ],
+      "key_policy": {
+        "default": "仅本地无Key运行分支，依赖需预检",
+        "excluded": "云托管、partner/API节点与第三方付费生成分支"
+      },
+      "runtime_dependencies": [
+        "本地Python/硬件与模型权重",
+        "模型显存与许可逐项核对",
+        "可选custom nodes需要另审"
+      ],
+      "license": {
+        "github_spdx": "GPL-3.0",
+        "scope_note": "仓库元数据许可证；未逐一审计依赖、模型、字体、第三方素材权利。"
+      },
+      "runtime_status": "not_run",
+      "stars_snapshot": 150407,
+      "stars_as_of": "2026-12-08"
+    }
+  ],
+  "prompt_library": {
+    "id": "YouMind",
+    "manifest_url": "https://github.com/YouMind-OpenLab/ai-image-prompts-skill/blob/main/references/manifest.json",
+    "manifest_total": 15865,
+    "manifest_updated_at": "2026-11-28T05:24:08.483Z",
+    "count_scope": "上游manifest的唯一prompt总数口径；本轮未重建完整ID集合；多分类重叠，不相加",
+    "read_categories": [
+      "poster-flyer",
+      "ecommerce-main-image"
+    ],
+    "review_limit": "只抽看少量正文，不宣称全库审美/版权核验",
+    "selection_axes": [
+      "主题",
+      "用途",
+      "构图",
+      "材质",
+      "光线",
+      "调性",
+      "是否需要身份参考",
+      "目标工具控制能力"
+    ],
+    "load_policy": "先manifest，再1–2类别，最多3条含对应样图的候选；只保存所用链接与原创改写",
+    "rights": "MIT技能实现与CC BY集合不自动覆盖外链样图、人物/商标/字体权利"
+  }
+}

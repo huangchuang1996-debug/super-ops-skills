@@ -1,0 +1,3469 @@
+{
+  "schema_version": "4.0",
+  "as_of": "2026-12-07",
+  "entries": [
+    {
+      "verified_at": "2026-12-07",
+      "requires_user_key_for_reading": false,
+      "stars_observed": null,
+      "last_updated_observed": "2026-11-28T16:01:30Z",
+      "execution_policy": "reference_only",
+      "generation_tested_in_this_research": false,
+      "id": "IMG-S-001",
+      "name": "YouMind · Awesome Nano Banana Pro Prompts",
+      "url": "https://github.com/YouMind-OpenLab/awesome-nano-banana-pro-prompts",
+      "kind": "prompt_image_library",
+      "category": [
+        "商业摄影",
+        "商品营销",
+        "人物参考",
+        "场景构图"
+      ],
+      "teams": [
+        "image-visual",
+        "social-intelligence",
+        "xiaohongshu-content"
+      ],
+      "access": "GitHub README 与 YouMind 图库可公开阅读；无需 API Key。图库内的 Generate 按钮是外部服务入口。",
+      "execution_access": "本条只读。YouMind 站内生图需要其账号和当前额度/计划；未验证免费生成配额。任何要求用户 API Key 的 Gemini/API 执行路径均排除。",
+      "evidence_note": "已打开原仓库、raw README 和公开图库；可见分类、完整提示词、Generated Images 图片链接、作者及原帖线索。不是只有提示词的空目录。",
+      "what_to_extract": [
+        "优先检索 product-marketing、ecommerce-main-image、photography、food-drink、architecture-interior",
+        "逐条拆出主体、视点、材质、光线和参考图的角色",
+        "保留原帖与成图的配对证据，再写成适合当前品牌的原创 brief"
+      ],
+      "limits": [
+        "数量、跨模型通用性和质量描述来自维护者；未复现其出图，不作为成功率或性能证明",
+        "热门流里人物美颜、名人、风格化图像较多；必须按商业任务筛选",
+        "不要整库下载进技能，不把网红效果当成商业验收标准"
+      ],
+      "license_note": "README 标示 CC BY 4.0，并声明内容来自社区、用于教育；仍须核对具体条目原作者和图片权利，不把仓库许可证视为全部第三方素材可直接商用的证明。",
+      "evidence_refs": [
+        "turn103284024view0",
+        "turn422381668view0",
+        "turn135389143view2"
+      ],
+      "supporting_urls": [
+        "https://youmind.com/nano-banana-pro-prompts",
+        "https://raw.githubusercontent.com/YouMind-OpenLab/awesome-nano-banana-pro-prompts/main/README.md"
+      ],
+      "paired_prompt_image_evidence": true,
+      "team_ids": [
+        "image-visual",
+        "social-intelligence",
+        "xiaohongshu-content"
+      ],
+      "verification_status": "official_source_reviewed",
+      "source_refs": [
+        "turn103284024view0",
+        "turn422381668view0",
+        "turn135389143view2"
+      ],
+      "generation_tested": false,
+      "selection_policy": "Reference or conditional adapter only; not automatically installed/connected."
+    },
+    {
+      "verified_at": "2026-12-07",
+      "requires_user_key_for_reading": false,
+      "stars_observed": null,
+      "last_updated_observed": null,
+      "execution_policy": "reference_only",
+      "generation_tested_in_this_research": false,
+      "id": "IMG-S-002",
+      "name": "YouMind · Awesome Seedream 4.5",
+      "url": "https://github.com/YouMind-OpenLab/awesome-seedream-4.5",
+      "kind": "prompt_image_library",
+      "category": [
+        "海报",
+        "商业版式",
+        "餐饮与场景",
+        "多语言图像"
+      ],
+      "teams": [
+        "copy-strategy",
+        "image-visual",
+        "social-intelligence",
+        "xiaohongshu-content"
+      ],
+      "access": "原仓库与公开图库无需账号即可读到样例；逐条 prompt 页可打开。",
+      "execution_access": "本条只读。站内生成取决于 YouMind 账号/额度；Seedream 的外部 API 需要凭据，其执行路径不纳入免 Key 方案。",
+      "evidence_note": "原仓库与公开图库已打开；抽查了带作者、成图与可复制全文的科学展海报条目。仓库许可正文未成功展开。",
+      "what_to_extract": [
+        "海报如何交代主视觉、文本区域和信息层级",
+        "图文、风格与用途的对应关系",
+        "把短文案示意与最终可编辑文字层分开"
+      ],
+      "limits": [
+        "只作为 Seedream 4.5 历史样例集，不称其为当前最新模型",
+        "仓库的价格与替代品宣传未采纳",
+        "示例图不等于可编辑 PSD、SVG 或真实包装生产文件"
+      ],
+      "license_note": "存在 LICENSE 链接，但本次未读到许可正文；按具体作者/原帖核对，不随包复制图片和全文提示词。",
+      "evidence_refs": [
+        "turn103284024view1",
+        "turn917882568view2",
+        "turn214905405view0"
+      ],
+      "supporting_urls": [
+        "https://youmind.com/seedream-4-dot-5-prompts",
+        "https://youmind.com/prompts/fun-educational-childrens-science-fair-poster-1062"
+      ],
+      "paired_prompt_image_evidence": true,
+      "team_ids": [
+        "copy-strategy",
+        "image-visual",
+        "social-intelligence",
+        "xiaohongshu-content"
+      ],
+      "verification_status": "official_source_reviewed",
+      "source_refs": [
+        "turn103284024view1",
+        "turn917882568view2",
+        "turn214905405view0"
+      ],
+      "generation_tested": false,
+      "selection_policy": "Reference or conditional adapter only; not automatically installed/connected."
+    },
+    {
+      "verified_at": "2026-12-07",
+      "requires_user_key_for_reading": false,
+      "stars_observed": null,
+      "last_updated_observed": "2026-11-28T05:23:55.452Z",
+      "execution_policy": "reference_only",
+      "generation_tested_in_this_research": false,
+      "id": "IMG-S-003",
+      "name": "YouMind · Awesome GPT Image 2",
+      "url": "https://github.com/YouMind-OpenLab/awesome-gpt-image-2",
+      "kind": "prompt_image_library",
+      "category": [
+        "图像编辑",
+        "人物与服装",
+        "商业插画",
+        "排版示意"
+      ],
+      "teams": [
+        "image-visual",
+        "social-intelligence",
+        "xiaohongshu-content"
+      ],
+      "access": "公开 GitHub README/raw 内容可读，无需用户 Key。",
+      "execution_access": "只提取示例方法；不把仓库附带的站内生成入口接入默认执行。原生图像工具可用时可接收原创 brief；OpenAI API 凭据路径不在本条中启用。",
+      "evidence_note": "已打开原仓库和 raw README；可见 Prompt、Generated Images、作者/来源配对。README 标有生成更新时间。",
+      "what_to_extract": [
+        "带身份参考、服装参考和场景约束的描述方式",
+        "局部编辑与新图创作的任务边界",
+        "有视觉证据的构图候选，不盲用网站首页推荐"
+      ],
+      "limits": [
+        "库名称是样例模型标签，不代表当前工具实际使用该模型",
+        "维护者的最大、像素完美和商业级等宣传不作为实测",
+        "不同 YouMind 库可能收录相似来源，不能简单相加总量"
+      ],
+      "license_note": "README 标示 CC BY 4.0，并有社区版权说明；按条目保留来源，图片和品牌另行核对。",
+      "evidence_refs": [
+        "turn917882568view0",
+        "turn917882568view1",
+        "turn135365242view1",
+        "turn725613140view3"
+      ],
+      "supporting_urls": [
+        "https://raw.githubusercontent.com/YouMind-OpenLab/awesome-gpt-image-2/main/README.md",
+        "https://youmind.com/gpt-image-2-prompts"
+      ],
+      "paired_prompt_image_evidence": true,
+      "team_ids": [
+        "image-visual",
+        "social-intelligence",
+        "xiaohongshu-content"
+      ],
+      "verification_status": "official_source_reviewed",
+      "source_refs": [
+        "turn917882568view0",
+        "turn917882568view1",
+        "turn135365242view1",
+        "turn725613140view3"
+      ],
+      "generation_tested": false,
+      "selection_policy": "Reference or conditional adapter only; not automatically installed/connected."
+    },
+    {
+      "verified_at": "2026-12-07",
+      "requires_user_key_for_reading": false,
+      "stars_observed": null,
+      "last_updated_observed": null,
+      "execution_policy": "reference_only",
+      "generation_tested_in_this_research": false,
+      "id": "IMG-S-004",
+      "name": "jamez-bondos · Awesome GPT-4o Images",
+      "url": "https://github.com/jamez-bondos/awesome-gpt4o-images",
+      "kind": "prompt_image_library",
+      "category": [
+        "变体设计",
+        "参考图改造",
+        "微缩与物件",
+        "中文案例"
+      ],
+      "teams": [
+        "image-visual",
+        "social-intelligence",
+        "xiaohongshu-content"
+      ],
+      "access": "原仓库可公开阅读，无需账号或 Key。",
+      "execution_access": "资料库本身不生成媒体。仅用于参考；实际生成由会话中已可用的原生图像能力执行，不调用仓库外部 API。",
+      "evidence_note": "README 可见成图案例、完整提示词、所需参考图片、原作者和来源链接；部分图片明确标有作者及 CC BY 4.0。",
+      "what_to_extract": [
+        "需要上传参考图时如何说明输入条件",
+        "同一构图如何迁移到不同对象",
+        "把概念效果拆成材料、物理结构和摄影表现"
+      ],
+      "limits": [
+        "包含 IP/名人/品牌和娱乐性风格案例，不能原样当成自有商业资产",
+        "GPT-4o/gpt-image-1 属样例历史标签，不能外推当前模型能力",
+        "不能因某一图片标 CC BY 4.0 就推定所有作者内容同许可"
+      ],
+      "license_note": "逐条查看图片署名、原帖和仓库许可证；本次只存链接与原创提炼，不复制案例正文。",
+      "evidence_refs": [
+        "turn103284024view2",
+        "turn214905405view1",
+        "turn214905405view2"
+      ],
+      "supporting_urls": [
+        "https://github.com/jamez-bondos/awesome-gpt4o-images/blob/main/README_en.md"
+      ],
+      "paired_prompt_image_evidence": true,
+      "team_ids": [
+        "image-visual",
+        "social-intelligence",
+        "xiaohongshu-content"
+      ],
+      "verification_status": "official_source_reviewed",
+      "source_refs": [
+        "turn103284024view2",
+        "turn214905405view1",
+        "turn214905405view2"
+      ],
+      "generation_tested": false,
+      "selection_policy": "Reference or conditional adapter only; not automatically installed/connected."
+    },
+    {
+      "verified_at": "2026-12-07",
+      "requires_user_key_for_reading": false,
+      "stars_observed": null,
+      "last_updated_observed": null,
+      "execution_policy": "reference_only",
+      "generation_tested_in_this_research": false,
+      "id": "IMG-S-005",
+      "name": "ImgEdify · Awesome GPT4o Image Prompts",
+      "url": "https://github.com/ImgEdify/Awesome-GPT4o-Image-Prompts",
+      "kind": "prompt_image_library",
+      "category": [
+        "物件材质",
+        "产品概念",
+        "透明容器",
+        "卡片与小型场景"
+      ],
+      "teams": [
+        "image-visual",
+        "social-intelligence"
+      ],
+      "access": "公开 README 与 Prompts.html 可读，无需用户 Key。",
+      "execution_access": "仅作图库参考；ImgEdify 的外部生成服务未接通，账号、价格和免费额度未验证。",
+      "evidence_note": "raw README 明确列出每条的标题、生成示例、完整 prompt 和作者；目录含木门、糖果雕塑、玻璃雪景球、胶囊和商业海报等对象。",
+      "what_to_extract": [
+        "同类物体的硬度、透光性、表面处理如何产生不同视觉效果",
+        "主体尺度与镜头视点的对应",
+        "从示例中取一个有效细节而非照搬整条风格"
+      ],
+      "limits": [
+        "有明显娱乐性和品牌衍生案例，需筛除与商业 brief 无关的内容",
+        "作品版权和输入素材的权利不因 README 的代码许可自动解决",
+        "未验证第三方生成服务"
+      ],
+      "license_note": "README 宣布集合采用 MIT；第三方图片、作者原帖和品牌素材仍逐项确认。",
+      "evidence_refs": [
+        "turn281961734view2",
+        "turn899599877search6"
+      ],
+      "supporting_urls": [
+        "https://raw.githubusercontent.com/ImgEdify/Awesome-GPT4o-Image-Prompts/main/README.md"
+      ],
+      "paired_prompt_image_evidence": true,
+      "team_ids": [
+        "image-visual",
+        "social-intelligence"
+      ],
+      "verification_status": "official_source_reviewed",
+      "source_refs": [
+        "turn281961734view2",
+        "turn899599877search6"
+      ],
+      "generation_tested": false,
+      "selection_policy": "Reference or conditional adapter only; not automatically installed/connected."
+    },
+    {
+      "verified_at": "2026-12-07",
+      "requires_user_key_for_reading": false,
+      "stars_observed": null,
+      "last_updated_observed": null,
+      "execution_policy": "reference_only",
+      "generation_tested_in_this_research": false,
+      "id": "IMG-S-006",
+      "name": "Black Forest Labs · Official Skills（只读图像方法）",
+      "url": "https://github.com/black-forest-labs/skills",
+      "kind": "official_prompt_reference",
+      "category": [
+        "提示词结构",
+        "照明",
+        "文字",
+        "模型差异"
+      ],
+      "teams": [
+        "ai-film",
+        "image-visual",
+        "motion-design"
+      ],
+      "access": "官方 GitHub 文档可公开阅读，无需 Key。",
+      "execution_access": "只读取图像方法和示例；不安装，不执行 npx、插件安装、bfl-api 或生成脚本。仓库 API 示例需要用户凭据，明确排除。",
+      "evidence_note": "官方仓库列出 flux-image-best-practices，并展示图像方法和 FLUX.2 示例说明；同时包含 API 集成及安装说明，已区分两部分。",
+      "what_to_extract": [
+        "光线和主体优先于空泛质量词",
+        "将准确文字用明确内容和位置来描述",
+        "每种模型分别维护能力适配，不把通用规则当所有模型保证"
+      ],
+      "limits": [
+        "官方描述和单次样例不是独立测试",
+        "仓库面向执行的安装/认证步骤不得继承到免 Key 技能",
+        "FLUX.2 的模型规则不可推广到未来所有 FLUX 版本"
+      ],
+      "license_note": "仓库显示 MIT；生成模型与产物的条款另行适用。本包不复制源码或整份 skill。",
+      "evidence_refs": [
+        "turn602394942view0",
+        "turn106936030view0"
+      ],
+      "paired_prompt_image_evidence": true,
+      "team_ids": [
+        "ai-film",
+        "image-visual",
+        "motion-design"
+      ],
+      "verification_status": "official_source_reviewed",
+      "source_refs": [
+        "turn602394942view0",
+        "turn106936030view0"
+      ],
+      "generation_tested": false,
+      "selection_policy": "Reference or conditional adapter only; not automatically installed/connected."
+    },
+    {
+      "verified_at": "2026-12-07",
+      "requires_user_key_for_reading": false,
+      "stars_observed": null,
+      "last_updated_observed": null,
+      "execution_policy": "reference_only",
+      "generation_tested_in_this_research": false,
+      "id": "IMG-S-007",
+      "name": "Google · Gemini/Nano Banana 图像生成与编辑官方指南",
+      "url": "https://ai.google.dev/gemini-api/docs/image-generation",
+      "kind": "official_control_guide",
+      "category": [
+        "参考图角色",
+        "多轮编辑",
+        "局部修改",
+        "人物一致性"
+      ],
+      "teams": [
+        "footage-post",
+        "image-visual",
+        "social-intelligence"
+      ],
+      "access": "官方文档公开可读；本次重定向到 aistudio.google.com/docs/image-generation，无需登录读取。",
+      "execution_access": "文档参考。Gemini/AI Studio 外部生图需要其账号及当时额度；API 示例需要 Google 凭据。此包不启用这些执行路径。",
+      "evidence_note": "已读取官方文本，包含模型区分、图像输入、生成样例和增删改编辑样例；文档中的代码明确使用 API 认证。",
+      "what_to_extract": [
+        "每张输入图只分配清晰角色：身份、结构、构图、材料或光线",
+        "局部变化必须与原图透视和照明融合",
+        "多轮编辑保存原始参考并核对未修改区域"
+      ],
+      "limits": [
+        "上下文长度、参考图数量和分辨率随具体模型/表面变化，不写死",
+        "自然语言要求保持不变不等于像素锁定",
+        "官方效果描述不代替实际验收"
+      ],
+      "license_note": "官方文档/示例按其站点条款使用；本包仅存链接和原创方法。",
+      "evidence_refs": [
+        "turn448471262view0",
+        "turn999678595view2"
+      ],
+      "supporting_urls": [
+        "https://aistudio.google.com/docs/image-generation"
+      ],
+      "paired_prompt_image_evidence": true,
+      "team_ids": [
+        "footage-post",
+        "image-visual",
+        "social-intelligence"
+      ],
+      "verification_status": "official_source_reviewed",
+      "source_refs": [
+        "turn448471262view0",
+        "turn999678595view2"
+      ],
+      "generation_tested": false,
+      "selection_policy": "Reference or conditional adapter only; not automatically installed/connected."
+    },
+    {
+      "verified_at": "2026-12-07",
+      "requires_user_key_for_reading": false,
+      "stars_observed": null,
+      "last_updated_observed": null,
+      "execution_policy": "reference_only",
+      "generation_tested_in_this_research": false,
+      "id": "IMG-S-008",
+      "name": "Google · Nano Banana Pro 七条提示技巧",
+      "url": "https://blog.google/products-and-platforms/products/gemini/prompting-tips-nano-banana-pro/",
+      "kind": "official_prompt_showcase",
+      "category": [
+        "艺术指导",
+        "品牌应用",
+        "图像组合",
+        "画幅适配"
+      ],
+      "teams": [
+        "image-visual",
+        "social-intelligence",
+        "xiaohongshu-content"
+      ],
+      "access": "官方文章与示例公开可读，无需 Key。",
+      "execution_access": "只作方法参考；Gemini App 的生成依其账号/计划/额度，不承诺无需订阅或无限免费。",
+      "evidence_note": "官方文章展示品牌应用、照明调整、焦点变化、多图组合和画幅适配示例；也明确列出文字细节和复杂编辑的局限。",
+      "what_to_extract": [
+        "把主体、动作、地点、构图、媒介和编辑要求写清",
+        "一张参考管姿态，一张参考管视觉语言等角色拆分",
+        "品牌图案贴合表面时核对透视、光照与纹理"
+      ],
+      "limits": [
+        "文章发布于 2025-11-20，为 Nano Banana Pro 特定时期技巧",
+        "示例不保证所有现有产品界面具有相同控件",
+        "小字、拼写、复杂融合仍需复核"
+      ],
+      "license_note": "Google 官方文章；不在包内复制长提示词或示例图片。",
+      "evidence_refs": [
+        "turn254556110search0"
+      ],
+      "paired_prompt_image_evidence": true,
+      "team_ids": [
+        "image-visual",
+        "social-intelligence",
+        "xiaohongshu-content"
+      ],
+      "verification_status": "official_source_reviewed",
+      "source_refs": [
+        "turn254556110search0"
+      ],
+      "generation_tested": false,
+      "selection_policy": "Reference or conditional adapter only; not automatically installed/connected."
+    },
+    {
+      "verified_at": "2026-12-07",
+      "requires_user_key_for_reading": false,
+      "stars_observed": null,
+      "last_updated_observed": null,
+      "execution_policy": "reference_only",
+      "generation_tested_in_this_research": false,
+      "id": "IMG-S-009",
+      "name": "Black Forest Labs · FLUX.2 Pro/Max 提示指南",
+      "url": "https://docs.bfl.ai/guides/prompting_guide_flux2",
+      "kind": "official_control_guide",
+      "category": [
+        "摄影与镜头",
+        "多图参考",
+        "色彩归属",
+        "版面"
+      ],
+      "teams": [
+        "image-visual",
+        "social-intelligence",
+        "ui-design"
+      ],
+      "access": "公开官方文档，无需 Key 阅读。",
+      "execution_access": "只读。BFL API 需要凭据和额度，排除执行；其中摄影、参考职责和文字布局方法可迁移至已可用原生工具。",
+      "evidence_note": "官方页展示摄影、字体、颜色、JSON 场景描述和多参考编辑；明确说明 FLUX.2 不支持 negative prompts。",
+      "what_to_extract": [
+        "重要主体和动作写在前面",
+        "将色值关联到具体物体而非整张图",
+        "复杂参考输入逐项分配职责；负面问题留在 QC 或改成正向约束"
+      ],
+      "limits": [
+        "文档是 FLUX.2 特定版本资料，不写成所有模型通则",
+        "色值提示不是校色证明；渲染后仍须核对",
+        "不能把官方示例参数当成当前原生工具可调用的参数"
+      ],
+      "license_note": "官方文档，引用来源并原创改写；模型许可不由文档链接替代。",
+      "evidence_refs": [
+        "turn887122565view1",
+        "turn214905405view3"
+      ],
+      "paired_prompt_image_evidence": true,
+      "team_ids": [
+        "image-visual",
+        "social-intelligence",
+        "ui-design"
+      ],
+      "verification_status": "official_source_reviewed",
+      "source_refs": [
+        "turn887122565view1",
+        "turn214905405view3"
+      ],
+      "generation_tested": false,
+      "selection_policy": "Reference or conditional adapter only; not automatically installed/connected."
+    },
+    {
+      "verified_at": "2026-12-07",
+      "requires_user_key_for_reading": false,
+      "stars_observed": null,
+      "last_updated_observed": null,
+      "execution_policy": "reference_only",
+      "generation_tested_in_this_research": false,
+      "id": "IMG-S-010",
+      "name": "Black Forest Labs · Kontext 图像编辑示例",
+      "url": "https://docs.bfl.ml/kontext/kontext_image_editing.md",
+      "kind": "official_control_guide",
+      "category": [
+        "最小改动",
+        "文本替换",
+        "标注定位",
+        "连续编辑"
+      ],
+      "teams": [
+        "footage-post",
+        "image-visual"
+      ],
+      "access": "官方 Markdown 文档公开，无需 Key。",
+      "execution_access": "只作编辑任务拆分参考。官方 playground 和 API 不接入；要求用户凭据的路径排除。",
+      "evidence_note": "官方文档提供改色、连续人物编辑、文字替换和标注定位的前后图；同时明确 Kontext 为上一代模型。",
+      "what_to_extract": [
+        "用目标对象及旧值/新值定位局部修改",
+        "把本轮可变部分与保留部分写成两张清单",
+        "替换对象后同步核对其投影、反射和遮挡"
+      ],
+      "limits": [
+        "仅保存旧版本的可迁移编辑范式，不推荐其为当前首选",
+        "自然语言保护区域不保证完全冻结",
+        "多轮编辑可能积累身份和结构漂移，须对照原图"
+      ],
+      "license_note": "官方文档，仅存链接与原创提炼。",
+      "evidence_refs": [
+        "turn281961734view0"
+      ],
+      "paired_prompt_image_evidence": true,
+      "team_ids": [
+        "footage-post",
+        "image-visual"
+      ],
+      "verification_status": "official_source_reviewed",
+      "source_refs": [
+        "turn281961734view0"
+      ],
+      "generation_tested": false,
+      "selection_policy": "Reference or conditional adapter only; not automatically installed/connected."
+    },
+    {
+      "verified_at": "2026-12-07",
+      "requires_user_key_for_reading": false,
+      "stars_observed": null,
+      "last_updated_observed": null,
+      "execution_policy": "reference_only",
+      "generation_tested_in_this_research": false,
+      "id": "IMG-S-011",
+      "name": "OpenAI · Image prompting 官方指南",
+      "url": "https://developers.openai.com/api/docs/guides/image-prompting",
+      "kind": "official_prompt_showcase",
+      "category": [
+        "商业真实感",
+        "参考图编辑",
+        "产品抠图",
+        "草图转成图"
+      ],
+      "teams": [
+        "footage-post",
+        "image-visual",
+        "social-intelligence"
+      ],
+      "access": "公开官方文档，无需 Key 阅读；旧 cookbook 地址会重定向到当前指南。",
+      "execution_access": "仅学方法；当前会话有原生图像能力时可使用其已有授权。API 示例需要认证，不能据此添加 Key 依赖或接通额外服务。",
+      "evidence_note": "已核实旧 image-gen-1.5 cookbook 重定向；当前页面展示生成与编辑的提示词、输入图、输出图和透明产品图示例。",
+      "what_to_extract": [
+        "明确用途、实物细节、镜头和光线关系",
+        "保留几何、标签和身份的局部编辑约束",
+        "用实际 alpha 验证透明背景，不能把棋盘格当透明"
+      ],
+      "limits": [
+        "页面随版本更新，不能硬编码旧模型参数",
+        "生成图像仍是栅格产物，不自动形成可编辑文字层",
+        "示例效果未由本次研究复现"
+      ],
+      "license_note": "OpenAI 官方文档；本包不复制长样例，只保存链接和原创模板。",
+      "evidence_refs": [
+        "turn935238838view0",
+        "turn521940439view1",
+        "turn521940439view2"
+      ],
+      "supporting_urls": [
+        "https://cookbook.openai.com/examples/multimodal/image-gen-1.5-prompting_guide"
+      ],
+      "paired_prompt_image_evidence": true,
+      "team_ids": [
+        "footage-post",
+        "image-visual",
+        "social-intelligence"
+      ],
+      "verification_status": "official_source_reviewed",
+      "source_refs": [
+        "turn935238838view0",
+        "turn521940439view1",
+        "turn521940439view2"
+      ],
+      "generation_tested": false,
+      "selection_policy": "Reference or conditional adapter only; not automatically installed/connected."
+    },
+    {
+      "verified_at": "2026-12-07",
+      "requires_user_key_for_reading": false,
+      "stars_observed": null,
+      "last_updated_observed": null,
+      "execution_policy": "reference_only",
+      "generation_tested_in_this_research": false,
+      "id": "IMG-S-012",
+      "name": "OpenAI · Image generation 能力与输出格式",
+      "url": "https://developers.openai.com/api/docs/guides/image-generation",
+      "kind": "official_capability_reference",
+      "category": [
+        "透明背景",
+        "掩码与标注",
+        "输出规格",
+        "版本适配"
+      ],
+      "teams": [
+        "footage-post",
+        "image-visual",
+        "ui-design"
+      ],
+      "access": "公开官方 API 文档可读，无需账号/Key。",
+      "execution_access": "API 认证路径排除。仅用于核对能力边界；运行时只能用实际工具 schema 暴露的字段，不能把 API 参数凭空塞进原生工具。",
+      "evidence_note": "官方页包含带掩码编辑和输出背景/格式说明；本次检查了透明输出必须使用支持 alpha 的格式的相关段落。",
+      "what_to_extract": [
+        "尺寸、格式、背景和真实 alpha 的验收",
+        "掩码/标注与原图尺寸、方位关系",
+        "能力是否可用由当前工具接口决定"
+      ],
+      "limits": [
+        "不同模型版本参数不同，input_fidelity 等不能普遍强制",
+        "准确色彩与印前规格要另行校验",
+        "图像生成不是工程制图或可编辑布局格式"
+      ],
+      "license_note": "官方文档；不复制 SDK 执行代码到免 Key 路径。",
+      "evidence_refs": [
+        "turn935238838view1",
+        "turn725613140view0",
+        "turn725613140view1"
+      ],
+      "paired_prompt_image_evidence": true,
+      "team_ids": [
+        "footage-post",
+        "image-visual",
+        "ui-design"
+      ],
+      "verification_status": "official_source_reviewed",
+      "source_refs": [
+        "turn935238838view1",
+        "turn725613140view0",
+        "turn725613140view1"
+      ],
+      "generation_tested": false,
+      "selection_policy": "Reference or conditional adapter only; not automatically installed/connected."
+    },
+    {
+      "verified_at": "2026-12-07",
+      "requires_user_key_for_reading": false,
+      "stars_observed": null,
+      "last_updated_observed": null,
+      "execution_policy": "reference_only",
+      "generation_tested_in_this_research": false,
+      "id": "IMG-S-013",
+      "name": "ByteDance Seed · Seedream 4.5 官方展示",
+      "url": "https://seed.bytedance.com/en/seedream4_5",
+      "kind": "official_prompt_showcase",
+      "category": [
+        "材料替换",
+        "阴影联动",
+        "图像保真",
+        "海报排版"
+      ],
+      "teams": [
+        "footage-post",
+        "image-visual",
+        "social-intelligence"
+      ],
+      "access": "官方展示页公开可读，无需 Key。",
+      "execution_access": "仅参考展示；Dreamina/其他界面需其账号及额度，API 需凭据。此次均不接通。",
+      "evidence_note": "官方页有提示词与前后图，涵盖材质替换、文字修改、多图编辑以及改变枝条后同步改变墙上投影等案例。",
+      "what_to_extract": [
+        "材质变化应同步改变反射/折射",
+        "被替换物体与投影的因果联系",
+        "保留姿态和轮廓，再改变有限的视觉属性"
+      ],
+      "limits": [
+        "官方内部 benchmark 与宣传性比较不作为独立结果",
+        "保留 4.5 历史示例价值，不称为最新版本",
+        "展示页海报有精细文字，不等于文字全部准确或可编辑"
+      ],
+      "license_note": "官方示例展示；仅作分析参考，不复制成图或商业文案。",
+      "evidence_refs": [
+        "turn824429215search0",
+        "turn824429215search1"
+      ],
+      "paired_prompt_image_evidence": true,
+      "team_ids": [
+        "footage-post",
+        "image-visual",
+        "social-intelligence"
+      ],
+      "verification_status": "official_source_reviewed",
+      "source_refs": [
+        "turn824429215search0",
+        "turn824429215search1"
+      ],
+      "generation_tested": false,
+      "selection_policy": "Reference or conditional adapter only; not automatically installed/connected."
+    },
+    {
+      "verified_at": "2026-12-07",
+      "requires_user_key_for_reading": false,
+      "stars_observed": null,
+      "last_updated_observed": null,
+      "execution_policy": "reference_only",
+      "generation_tested_in_this_research": false,
+      "id": "IMG-S-014",
+      "name": "Google Cloud · Imagen 提示与图像属性指南",
+      "url": "https://docs.cloud.google.com/vertex-ai/generative-ai/docs/image/img-gen-prompt-guide",
+      "kind": "official_control_guide",
+      "category": [
+        "摄影语言",
+        "镜头距离",
+        "材质描述",
+        "对照实验"
+      ],
+      "teams": [
+        "ai-film",
+        "image-visual"
+      ],
+      "access": "官方指南公开，阅读无需 Google Cloud 项目或 Key。",
+      "execution_access": "指南只读。Vertex AI 执行需要项目、身份认证和可能的计费；不纳入免 Key 默认路径。",
+      "evidence_note": "页面给出相机距离、位置、灯光、镜头和材料的图文对照，并标明部分示例来自 Imagen 2/3。",
+      "what_to_extract": [
+        "用同一主体只改一个视觉变量来选方向",
+        "机位与景别负责叙事，不靠相机品牌堆砌",
+        "材料词必须和可见表面效果一起描述"
+      ],
+      "limits": [
+        "历史 Imagen 示例不能当成当前模型能力排行",
+        "负面提示等功能具有模型版本差异，不直接迁移",
+        "镜头参数是视觉意图，不是生成器运行的真实相机"
+      ],
+      "license_note": "官方文档示例，按站点条款；本包只保留链接和原创解释。",
+      "evidence_refs": [
+        "turn448471262view1",
+        "turn999678595view0"
+      ],
+      "paired_prompt_image_evidence": true,
+      "team_ids": [
+        "ai-film",
+        "image-visual"
+      ],
+      "verification_status": "official_source_reviewed",
+      "source_refs": [
+        "turn448471262view1",
+        "turn999678595view0"
+      ],
+      "generation_tested": false,
+      "selection_policy": "Reference or conditional adapter only; not automatically installed/connected."
+    },
+    {
+      "verified_at": "2026-12-07",
+      "requires_user_key_for_reading": false,
+      "stars_observed": null,
+      "last_updated_observed": null,
+      "execution_policy": "reference_only",
+      "generation_tested_in_this_research": false,
+      "id": "IMG-S-015",
+      "name": "Adobe Firefly · 构图参考与风格参考",
+      "url": "https://helpx.adobe.com/firefly/web/work-with-images/generate-images/match-image-composition-to-reference-image.html",
+      "kind": "official_control_guide",
+      "category": [
+        "构图参考",
+        "参考强度",
+        "风格参考分离"
+      ],
+      "teams": [
+        "footage-post",
+        "image-visual",
+        "ui-design"
+      ],
+      "access": "帮助文档公开可读，无需 Key；Firefly 应用本身需 Adobe 账号。",
+      "execution_access": "本包不操作 Firefly。官网生成依 Adobe 账号、模型和生成积分/计划；API 凭据路线排除。",
+      "evidence_note": "官方帮助分别定义构图与风格；构图说明提到轮廓、深度和参考强度滑块。另已核实官方访问指南要求创建/登录 Adobe 账号。",
+      "what_to_extract": [
+        "构图参考只控制结构，风格参考只控制视觉语言",
+        "把主体身份与构图/风格解耦",
+        "先判断输入参考想约束什么，再决定是否需要较强参考"
+      ],
+      "limits": [
+        "滑块是 Firefly 界面控件，不能假装所有原生工具都有",
+        "只看帮助无需付费不意味着生成免费",
+        "精确控件和模型支持随界面更新"
+      ],
+      "license_note": "Adobe 官方帮助与界面示例；不随包复制参考图片。",
+      "evidence_refs": [
+        "turn448471262view2",
+        "turn999678595view1",
+        "turn725613140view2",
+        "turn670378640search1"
+      ],
+      "supporting_urls": [
+        "https://helpx.adobe.com/firefly/web/work-with-images/generate-images/set-styles-for-image-generation.html",
+        "https://helpx.adobe.com/firefly/web/get-started/access-the-app/access-adobe-firefly.html"
+      ],
+      "paired_prompt_image_evidence": false,
+      "team_ids": [
+        "footage-post",
+        "image-visual",
+        "ui-design"
+      ],
+      "verification_status": "official_source_reviewed",
+      "source_refs": [
+        "turn448471262view2",
+        "turn999678595view1",
+        "turn725613140view2",
+        "turn670378640search1"
+      ],
+      "generation_tested": false,
+      "selection_policy": "Reference or conditional adapter only; not automatically installed/connected."
+    },
+    {
+      "verified_at": "2026-12-07",
+      "requires_user_key_for_reading": false,
+      "stars_observed": null,
+      "last_updated_observed": null,
+      "execution_policy": "reference_only",
+      "generation_tested_in_this_research": false,
+      "id": "IMG-S-016",
+      "name": "Pentagram · 项目与品牌艺术指导档案",
+      "url": "https://www.pentagram.com/work",
+      "kind": "commercial_art_reference",
+      "category": [
+        "品牌体系",
+        "海报层级",
+        "摄影艺术指导",
+        "跨触点一致性"
+      ],
+      "teams": [
+        "ai-film",
+        "copy-strategy",
+        "image-visual",
+        "motion-design",
+        "social-intelligence",
+        "ui-design"
+      ],
+      "access": "公开作品案例可读，无需账号、订阅或 Key。",
+      "execution_access": "没有生成执行入口；仅作为视觉分析与原创设计参考。",
+      "evidence_note": "官方作品页按行业/设计门类组织，列有品牌、包装、出版、活动及照片艺术指导项目。",
+      "what_to_extract": [
+        "品牌识别如何贯穿主视觉、字体与应用场景",
+        "一张图的主次关系和具体传播目的",
+        "图像、文字与版式分别承担什么信息"
+      ],
+      "limits": [
+        "不是 AI prompt 库",
+        "商业作品的辨识性构图、商标和原图不应原样搬到新品牌",
+        "只能据所读项目分析，不能宣称获奖或效果数据"
+      ],
+      "license_note": "作品与摄影受其权利人保护；分析设计原则，保留项目署名，使用自有/获授权素材完成新作。",
+      "evidence_refs": [
+        "turn853599883view0",
+        "turn196787586search12"
+      ],
+      "paired_prompt_image_evidence": false,
+      "team_ids": [
+        "ai-film",
+        "copy-strategy",
+        "image-visual",
+        "motion-design",
+        "social-intelligence",
+        "ui-design"
+      ],
+      "verification_status": "official_source_reviewed",
+      "source_refs": [
+        "turn853599883view0",
+        "turn196787586search12",
+        "turn871351741view3",
+        "turn647844298search2",
+        "turn647844298search5"
+      ],
+      "generation_tested": false,
+      "selection_policy": "Reference or conditional adapter only; not automatically installed/connected.",
+      "aliases": [
+        "CD-10"
+      ],
+      "merged_source_notes": [
+        {
+          "id": "CD-10",
+          "access": "官方项目目录公开可读；按行业、设计门类、地点、年份查阅。",
+          "execution_access": "只读参考；不提供已连接的生成、发布或账户执行能力。",
+          "evidence_note": "已打开 Work；门类覆盖 Brand Identity、Publications、Packaging、Verbal Identity、Motion Graphics & Film 等。",
+          "limits": [
+            "看整套系统，不截取一个封面就套用",
+            "设计师作品不是可直接下载使用的品牌资产"
+          ],
+          "license_note": "公开展示不等于素材复用授权；仅索引与分析方法，成稿、图片、商标和视频的复用需按具体权利人授权。",
+          "verification_status": "verified_public_page"
+        }
+      ]
+    },
+    {
+      "verified_at": "2026-12-07",
+      "requires_user_key_for_reading": false,
+      "stars_observed": null,
+      "last_updated_observed": null,
+      "execution_policy": "reference_only",
+      "generation_tested_in_this_research": false,
+      "id": "IMG-S-017",
+      "name": "Pentawards · 官方包装获奖档案",
+      "url": "https://pentawards.com/directory/en/page/the-winners",
+      "kind": "commercial_art_reference",
+      "category": [
+        "包装材料",
+        "品类识别",
+        "工艺展示",
+        "套系设计"
+      ],
+      "teams": [
+        "copy-strategy",
+        "image-visual",
+        "social-intelligence"
+      ],
+      "access": "官方门户说明与档案入口公开可读，无需 Key；本次抓取可读筛选框，但动态结果列表未展开。",
+      "execution_access": "只作参考；参赛、目录刊登等付费业务不在任务范围，不购买、不注册。",
+      "evidence_note": "官网确认这是按类别、品牌、年份和奖项筛选的包装档案；已打开入口。动态作品结果需在具体页面可访问时逐项核实。",
+      "what_to_extract": [
+        "同品类不同材料、开合方式和视觉识别策略",
+        "包装正面信息层级及系列变体规则",
+        "工艺细节应该如何在主视觉中被看见"
+      ],
+      "limits": [
+        "当前动态列表的所有作品未逐条验证",
+        "获奖并不说明其适合每个品牌或营销目标",
+        "不从概念图反推真实可生产结构"
+      ],
+      "license_note": "参考档案及各设计公司/品牌作品版权；不复制图片到技能包。",
+      "evidence_refs": [
+        "turn853599883view1",
+        "turn937528187view2"
+      ],
+      "supporting_urls": [
+        "https://pentawards.com/directory/en/page/home"
+      ],
+      "paired_prompt_image_evidence": false,
+      "team_ids": [
+        "copy-strategy",
+        "image-visual",
+        "social-intelligence"
+      ],
+      "verification_status": "official_source_reviewed",
+      "source_refs": [
+        "turn853599883view1",
+        "turn937528187view2"
+      ],
+      "generation_tested": false,
+      "selection_policy": "Reference or conditional adapter only; not automatically installed/connected."
+    },
+    {
+      "verified_at": "2026-12-07",
+      "requires_user_key_for_reading": false,
+      "stars_observed": null,
+      "last_updated_observed": null,
+      "execution_policy": "reference_only",
+      "generation_tested_in_this_research": false,
+      "id": "IMG-S-018",
+      "name": "Wonnacott · 饮品与静物商业摄影",
+      "url": "https://www.wonnacott.com/stills/",
+      "kind": "commercial_art_reference",
+      "category": [
+        "玻璃",
+        "液体",
+        "瓶罐",
+        "高光与凝露"
+      ],
+      "teams": [
+        "ai-film",
+        "image-visual",
+        "motion-design"
+      ],
+      "access": "摄影师官网和 Stills 入口公开可读，无需 Key；大图为网站媒体内容。",
+      "execution_access": "仅作作品观察与布光参考；不联系摄影师、不购买许可、不调用服务。",
+      "evidence_note": "官网可读 Stills/BTS/Studio；作者简介明确其饮品摄影与现场工艺方向，网页页脚标示版权所有。",
+      "what_to_extract": [
+        "瓶身轮廓如何用亮暗边界显示",
+        "液体、玻璃、金属标签呈现不同高光",
+        "水滴、泡沫、气泡与主体尺度及光源的关系"
+      ],
+      "limits": [
+        "作品集不提供通用生成提示词或可复制布光参数",
+        "本次未测量灯位，不把推断说成作者真实布光配置",
+        "不照搬具体品牌画面"
+      ],
+      "license_note": "官网标示 All rights reserved；仅分析视觉关系，实际复用需权利人授权。",
+      "evidence_refs": [
+        "turn410654088search0",
+        "turn410654088search1",
+        "turn563939231view0",
+        "turn150175739view1"
+      ],
+      "paired_prompt_image_evidence": false,
+      "team_ids": [
+        "ai-film",
+        "image-visual",
+        "motion-design"
+      ],
+      "verification_status": "official_source_reviewed",
+      "source_refs": [
+        "turn410654088search0",
+        "turn410654088search1",
+        "turn563939231view0",
+        "turn150175739view1"
+      ],
+      "generation_tested": false,
+      "selection_policy": "Reference or conditional adapter only; not automatically installed/connected."
+    },
+    {
+      "verified_at": "2026-12-07",
+      "requires_user_key_for_reading": false,
+      "stars_observed": null,
+      "last_updated_observed": null,
+      "execution_policy": "reference_only",
+      "generation_tested_in_this_research": false,
+      "id": "IMG-S-019",
+      "name": "Type Directors Club · 字体与传达设计获奖案例",
+      "url": "https://tdc.org/competitions/",
+      "kind": "commercial_art_reference",
+      "category": [
+        "字体层级",
+        "海报",
+        "编辑设计",
+        "文字与空间"
+      ],
+      "teams": [
+        "copy-strategy",
+        "image-visual",
+        "motion-design",
+        "ui-design"
+      ],
+      "access": "竞赛介绍和具体获奖项目公开可读，无需 Key；部分档案索引本次未展开。",
+      "execution_access": "没有媒体生成执行；只读作品说明与案例，不购买会员或字体。",
+      "evidence_note": "竞赛页提供获奖入口；已打开 Spatial Festival 2025 具体项目，包含设计师、项目说明及媒体链接。",
+      "what_to_extract": [
+        "文字层级和信息出现顺序",
+        "字体与场景透视/构图的关系",
+        "艺术表达和可阅读性的取舍"
+      ],
+      "limits": [
+        "不能把作品字体视为免费字体",
+        "具体案例含动态海报，静态图不可替代运动结构",
+        "使用可编辑文本层才能保证后续改文案"
+      ],
+      "license_note": "项目与字体分别属于其权利人；只提炼原则，不打包字体或案例媒体。",
+      "evidence_refs": [
+        "turn352593578view2",
+        "turn937528187view3"
+      ],
+      "supporting_urls": [
+        "https://tdc.org/winner/spatial-festival-2025/"
+      ],
+      "paired_prompt_image_evidence": false,
+      "team_ids": [
+        "copy-strategy",
+        "image-visual",
+        "motion-design",
+        "ui-design"
+      ],
+      "verification_status": "official_source_reviewed",
+      "source_refs": [
+        "turn352593578view2",
+        "turn937528187view3"
+      ],
+      "generation_tested": false,
+      "selection_policy": "Reference or conditional adapter only; not automatically installed/connected."
+    },
+    {
+      "verified_at": "2026-12-07",
+      "requires_user_key_for_reading": false,
+      "stars_observed": null,
+      "last_updated_observed": null,
+      "execution_policy": "reference_only",
+      "generation_tested_in_this_research": false,
+      "id": "IMG-S-020",
+      "name": "Beth Galton · 食物、植物与静物作品",
+      "url": "https://bethgalton.com/",
+      "kind": "commercial_art_reference",
+      "category": [
+        "餐饮",
+        "切面",
+        "真实纹理",
+        "概念静物"
+      ],
+      "teams": [
+        "image-visual",
+        "social-intelligence",
+        "xiaohongshu-content"
+      ],
+      "access": "摄影师公开作品集可读，无需 Key；有 Food、Still Life、Products、Cosmetics 等入口。",
+      "execution_access": "只作参考，不联系、购买或授权转载其作品。",
+      "evidence_note": "主页与 Food 项目入口已打开；页面含作品分类和可访问图像链接，作者说明其食物、植物及静物方向。",
+      "what_to_extract": [
+        "食物切面、干湿表面、熟度如何形成可信质感",
+        "道具与食物之间的色彩/尺度关系",
+        "用概念和物理安排表达主题，而非堆装饰"
+      ],
+      "limits": [
+        "作品集不提供其原始布光配方",
+        "不能把所有食物都套同一油亮和蒸汽效果",
+        "不复制具有辨识性的具体作品组合"
+      ],
+      "license_note": "原创摄影作品按作者授权使用；仅保存参考链接和原创分析。",
+      "evidence_refs": [
+        "turn410654088search4",
+        "turn563939231view1",
+        "turn150175739view2",
+        "turn937528187view1"
+      ],
+      "paired_prompt_image_evidence": false,
+      "team_ids": [
+        "image-visual",
+        "social-intelligence",
+        "xiaohongshu-content"
+      ],
+      "verification_status": "official_source_reviewed",
+      "source_refs": [
+        "turn410654088search4",
+        "turn563939231view1",
+        "turn150175739view2",
+        "turn937528187view1"
+      ],
+      "generation_tested": false,
+      "selection_policy": "Reference or conditional adapter only; not automatically installed/connected."
+    },
+    {
+      "verified_at": "2026-12-07",
+      "requires_user_key_for_reading": false,
+      "stars_observed": null,
+      "last_updated_observed": null,
+      "execution_policy": "reference_only",
+      "generation_tested_in_this_research": false,
+      "id": "IMG-S-021",
+      "name": "Poly Haven · CC0 材质与 HDRI 参考",
+      "url": "https://polyhaven.com/",
+      "kind": "material_lighting_reference",
+      "category": [
+        "表面粗糙度",
+        "真实纹理",
+        "HDRI",
+        "物理材质"
+      ],
+      "teams": [
+        "ai-film",
+        "image-visual",
+        "motion-design",
+        "ui-design"
+      ],
+      "access": "官方说明资产可直接下载，不要求账号/邮件；无需用户 Key 阅读。此研究未批量下载。",
+      "execution_access": "素材参考与下载本身不需要用户 API Key；本任务仅存链接。若未来使用资产，可通过已允许的文件路径下载，不接入生图 API。",
+      "evidence_note": "官方 About 与 License 说明 HDRI、纹理、模型资产为 CC0，且不设必需账号；可作为材料样本和照明环境参考。",
+      "what_to_extract": [
+        "将材质观察分为颜色、粗糙度、法线/微表面和尺度",
+        "比较同一材料受不同环境光照时的高光范围",
+        "用真实材料样本校正模型的塑料感和重复纹理"
+      ],
+      "limits": [
+        "CC0 资产许可与网站标识/页面内容的授权范围不同",
+        "真实纹理贴图不是自动让生成结果物理准确的保证",
+        "纹理密度必须与物体实际尺度相符"
+      ],
+      "license_note": "官方资产许可为 CC0；保留资产链接与作者信息有利于追踪，站点内容和标识不据此推定同许可。",
+      "evidence_refs": [
+        "turn526601513search1",
+        "turn526601513search2",
+        "turn526601513search5"
+      ],
+      "supporting_urls": [
+        "https://polyhaven.com/textures",
+        "https://polyhaven.com/hdris",
+        "https://polyhaven.com/license",
+        "https://polyhaven.com/about-contact"
+      ],
+      "paired_prompt_image_evidence": false,
+      "team_ids": [
+        "ai-film",
+        "image-visual",
+        "motion-design",
+        "ui-design"
+      ],
+      "verification_status": "official_source_reviewed",
+      "source_refs": [
+        "turn526601513search1",
+        "turn526601513search2",
+        "turn526601513search5"
+      ],
+      "generation_tested": false,
+      "selection_policy": "Reference or conditional adapter only; not automatically installed/connected."
+    },
+    {
+      "verified_at": "2026-12-07",
+      "requires_user_key_for_reading": false,
+      "stars_observed": null,
+      "last_updated_observed": null,
+      "execution_policy": "reference_only",
+      "generation_tested_in_this_research": false,
+      "id": "IMG-S-022",
+      "name": "Norm Architects · 空间、材料与自然光",
+      "url": "https://normcph.com/project_category/architecture/",
+      "kind": "commercial_art_reference",
+      "category": [
+        "室内空间",
+        "木石织物",
+        "自然光",
+        "细部构造"
+      ],
+      "teams": [
+        "ai-film",
+        "image-visual",
+        "ui-design"
+      ],
+      "access": "工作室公开项目档案可读，无需账号、订阅或 Key。",
+      "execution_access": "只作空间、材料和摄影分析参考，无生成服务调用。",
+      "evidence_note": "已打开 Strandgården 项目；有材料/空间说明、摄影署名和多张项目图像链接，可用于研究木材、石材、灰泥和日光关系。",
+      "what_to_extract": [
+        "大面积墙面仍如何通过侧光、接缝和材质变化建立深度",
+        "空间转折、开口和人的使用尺度",
+        "同色调中粗糙度和反光差异如何形成层次"
+      ],
+      "limits": [
+        "项目摄影不是可直接复制的方案或施工图",
+        "从照片观察的机位/灯位属于分析推断",
+        "极简不是所有表面磨平或消除真实构造"
+      ],
+      "license_note": "建筑设计及摄影分别有署名/权利人；本包不复制项目图片，仅保留链接与原创原则。",
+      "evidence_refs": [
+        "turn418807405search0",
+        "turn150175739view0",
+        "turn937528187view0"
+      ],
+      "supporting_urls": [
+        "https://normcph.com/project/strandgarden/"
+      ],
+      "paired_prompt_image_evidence": false,
+      "team_ids": [
+        "ai-film",
+        "image-visual",
+        "ui-design"
+      ],
+      "verification_status": "official_source_reviewed",
+      "source_refs": [
+        "turn418807405search0",
+        "turn150175739view0",
+        "turn937528187view0"
+      ],
+      "generation_tested": false,
+      "selection_policy": "Reference or conditional adapter only; not automatically installed/connected."
+    },
+    {
+      "id": "V01",
+      "name": "OpenFilm video-remake：原技能与测量器",
+      "url": "https://github.com/openfilm/video-remake",
+      "kind": "开源技能与本地分析脚本",
+      "category": "flattened_video_reverse_engineering",
+      "teams": [
+        "ai-film",
+        "copy-strategy",
+        "footage-post",
+        "image-visual",
+        "motion-design"
+      ],
+      "access": "原仓库与README公开可读；本次另用已有GitHub连接只读完整SKILL与measure.mjs。",
+      "requires_user_key_for_reading": false,
+      "execution_access": {
+        "status": "local_no_manual_key_for_measurement",
+        "preconditions": "Node.js、ffmpeg、ffprobe；完整重建另需OpenFilm与可用素材。生成式镜头/ASR等服务按实际连接与费用另核验。",
+        "this_run": "只读审查；未安装、登录、生成或运行第三方脚本。"
+      },
+      "verified_at": "2026-12-07",
+      "evidence_note": "README v1.1.1；SKILL SHA 9902ecab3588d7ffcec24e3d37f8a3085dab4a0e；measure.mjs SHA 3d3629c0c9b7cd61f50e313acddc8699553e89f6。命令含study/sheet/motion/captions/compare，输出拆解与对照文件。",
+      "what_to_extract": [
+        "参考成片→时间/镜头/字幕/声音证据→按用户主题重映射→分层重建→对照的步骤",
+        "复用recipe、分层字幕/文字、实际素材优先和缺失素材的说明",
+        "测量脚本的输入输出协议；自行实现更严格PTS记录"
+      ],
+      "limits": [
+        "硬切、制作方式、声音类别等是启发式推断；字幕定位不是OCR",
+        "测量帧大幅缩小、fps取小数并重采样；VFR严格锁帧需另存原PTS",
+        "2D相机运动拟合不等于真实3D相机恢复；生成镜头不能保证其他像素不变",
+        "README的示范对齐成绩不是本次测试结果"
+      ],
+      "license_note": "仓库MIT；第三方影视、音乐、人像、字体和素材的使用权不随代码许可证获得。",
+      "stars_observed": {
+        "value": 5,
+        "observed_at": "2026-12-07",
+        "scope": "openfilm/video-remake；不得套用openfilm/openfilm主仓库星数"
+      },
+      "supporting_urls": [
+        "https://github.com/openfilm/video-remake/blob/main/skills/video-remake/SKILL.md",
+        "https://github.com/openfilm/video-remake/blob/main/skills/video-remake/scripts/measure.mjs"
+      ],
+      "source_refs": [
+        "turn981385437view0"
+      ],
+      "decision": "核心拆解方法；不用作像素级复刻保证",
+      "team_ids": [
+        "ai-film",
+        "copy-strategy",
+        "footage-post",
+        "image-visual",
+        "motion-design"
+      ],
+      "verification_status": "official_source_reviewed",
+      "generation_tested": false,
+      "selection_policy": "Reference or conditional adapter only; not automatically installed/connected."
+    },
+    {
+      "id": "V02",
+      "name": "HyperFrames 开源工程与确定性渲染",
+      "url": "https://github.com/heygen-com/hyperframes",
+      "kind": "HTML视频工程/渲染框架",
+      "category": "editable_template_engineering",
+      "teams": [
+        "ai-film",
+        "footage-post",
+        "motion-design",
+        "ui-design"
+      ],
+      "access": "原仓库与官方文档公开。",
+      "requires_user_key_for_reading": false,
+      "execution_access": {
+        "status": "local_no_manual_key",
+        "preconditions": "文档列Node.js 22.19+与FFmpeg；依赖及浏览器已具备时可本地渲染。云端产品独立计费。",
+        "this_run": "未安装或执行框架。"
+      },
+      "verified_at": "2026-12-07",
+      "evidence_note": "官方README把HTML/CSS/JS与可寻址动画转换为确定性MP4，输出可编辑工程；官方介绍明确按目标帧取画面。",
+      "what_to_extract": [
+        "素材槽位、时间轴、可寻址动画、局部工程改动",
+        "固定字体/依赖/随机种子/分辨率的渲染清单",
+        "可复用商业动效组件结构"
+      ],
+      "limits": [
+        "确定性要求环境和输入固定；不等于能从任意MP4恢复原图层",
+        "镜头内物理物体替换需要追踪/合成或生成模型，框架自身不解决",
+        "不要与hyper-frames.com的同名近似产品混淆"
+      ],
+      "license_note": "框架Apache-2.0；外部字体、模板资产与第三方服务分别核验。",
+      "stars_observed": {
+        "value": "96.9k（页面显示近似值）",
+        "observed_at": "2026-12-07",
+        "scope": "heygen-com/hyperframes"
+      },
+      "supporting_urls": [
+        "https://github.com/heygen-com/hyperframes/blob/main/docs/introduction.mdx"
+      ],
+      "source_refs": [
+        "turn981385437view3",
+        "turn842312665search6"
+      ],
+      "decision": "优先本地工程换槽",
+      "team_ids": [
+        "ai-film",
+        "footage-post",
+        "motion-design",
+        "ui-design"
+      ],
+      "verification_status": "official_source_reviewed",
+      "generation_tested": false,
+      "selection_policy": "Reference or conditional adapter only; not automatically installed/connected."
+    },
+    {
+      "id": "V04",
+      "name": "Remotion 参数化视频",
+      "url": "https://www.remotion.dev/docs/parameterized-rendering",
+      "kind": "React视频工程官方文档",
+      "category": "editable_template_engineering",
+      "teams": [
+        "ai-film",
+        "footage-post",
+        "motion-design",
+        "ui-design"
+      ],
+      "access": "文档公开。",
+      "requires_user_key_for_reading": false,
+      "execution_access": {
+        "status": "local_no_manual_key_license_conditional",
+        "preconditions": "已有Node与项目依赖可本地渲染；免费许可证适用于个人和至多3人公司，其他实体核验公司许可证。",
+        "this_run": "只读文档；未安装渲染。"
+      },
+      "verified_at": "2026-12-07",
+      "evidence_note": "官方支持通过props传入、校验和可视化编辑内容及元数据；输入props覆盖默认值；许可页面单列免费资格。",
+      "what_to_extract": [
+        "每个素材槽位的schema与允许修改字段",
+        "文字/图片/视频/音频输入和尺寸适配",
+        "锁定fps、帧数、composition及动画函数后批量换品牌素材"
+      ],
+      "limits": [
+        "参数化工程需先存在或重建；MP4不是可自动导入的完整原工程",
+        "若允许输入改变duration/fps则会破坏严格时间锁定，应限制schema"
+      ],
+      "license_note": "使用Remotion许可证；不应泛称所有企业免费或MIT。",
+      "supporting_urls": [
+        "https://www.remotion.dev/pricing",
+        "https://www.remotion.dev/docs/videos"
+      ],
+      "source_refs": [
+        "turn981385437view4",
+        "turn994060715view3",
+        "turn842312665search7"
+      ],
+      "decision": "UI/文字/动效模板优先",
+      "team_ids": [
+        "ai-film",
+        "footage-post",
+        "motion-design",
+        "ui-design"
+      ],
+      "verification_status": "official_source_reviewed",
+      "stars_observed": null,
+      "generation_tested": false,
+      "selection_policy": "Reference or conditional adapter only; not automatically installed/connected."
+    },
+    {
+      "id": "V05",
+      "name": "Remotion Prompt Showcase",
+      "url": "https://www.remotion.dev/prompts",
+      "kind": "官方托管的社区提示词/成片展示",
+      "category": "code_video_prompt_examples",
+      "teams": [
+        "ai-film",
+        "motion-design",
+        "social-intelligence",
+        "ui-design"
+      ],
+      "access": "公开展示与条目可读；个别社区项目按其链接条件。",
+      "requires_user_key_for_reading": false,
+      "execution_access": {
+        "status": "reference_then_local_reimplementation",
+        "preconditions": "按项目实际依赖和素材授权决定；不自动安装社区项目。",
+        "this_run": "只读目录。"
+      },
+      "verified_at": "2026-12-07",
+      "evidence_note": "页面将提示词与Remotion Skills/编码agent案例关联，包含产品演示、科技开场、发布短片、透明CTA等。",
+      "what_to_extract": [
+        "商业动效需求的完整表达方式",
+        "产品演示、地图、图表、CTA的任务粒度",
+        "从自然语言要求转成可编辑工程的组件拆分"
+      ],
+      "limits": [
+        "是社区展示，不是批量验证过的质量保证库",
+        "不能把代码动效示例当作真人实拍视频替换能力"
+      ],
+      "license_note": "每个示例工程/素材单独核验；本次只收录链接与原创改写。",
+      "source_refs": [
+        "turn653504131view3"
+      ],
+      "decision": "提示词参考层",
+      "team_ids": [
+        "ai-film",
+        "motion-design",
+        "social-intelligence",
+        "ui-design"
+      ],
+      "verification_status": "official_source_reviewed",
+      "stars_observed": null,
+      "generation_tested": false,
+      "selection_policy": "Reference or conditional adapter only; not automatically installed/connected."
+    },
+    {
+      "id": "V06",
+      "name": "PySceneDetect",
+      "url": "https://www.scenedetect.com/docs/latest/",
+      "kind": "本地镜头边界检测/导出工具",
+      "category": "shot_detection",
+      "teams": [
+        "ai-film",
+        "footage-post"
+      ],
+      "access": "官方文档公开。",
+      "requires_user_key_for_reading": false,
+      "execution_access": {
+        "status": "local_no_manual_key_dependency_missing_here",
+        "preconditions": "Python包已安装才执行；拆片需FFmpeg等。本环境未发现scenedetect命令，本次不安装。",
+        "this_run": "未运行检测。"
+      },
+      "verified_at": "2026-12-07",
+      "evidence_note": "当前文档标v0.7.4，默认detect-adaptive，支持scene list、帧图与OTIO/EDL等导出。",
+      "what_to_extract": [
+        "硬切/渐变候选边界",
+        "每镜起止、代表帧、CSV/OTIO接口",
+        "候选切点与人工复核工作流"
+      ],
+      "limits": [
+        "不能理解卖点、动作因果或原工程图层",
+        "闪光、甩镜、快速动作可造成误报；细微切换可能漏报",
+        "边界候选不是无需复核的逐帧真值"
+      ],
+      "license_note": "按项目官方LICENSE；检测器使用权不等于来源视频的使用权。",
+      "source_refs": [
+        "turn795042087view2"
+      ],
+      "decision": "核心可选分析器",
+      "team_ids": [
+        "ai-film",
+        "footage-post"
+      ],
+      "verification_status": "official_source_reviewed",
+      "stars_observed": null,
+      "generation_tested": false,
+      "selection_policy": "Reference or conditional adapter only; not automatically installed/connected."
+    },
+    {
+      "id": "V07",
+      "name": "OpenTimelineIO",
+      "url": "https://opentimelineio.readthedocs.io/en/latest/",
+      "kind": "剪辑时间线数据模型与交换格式",
+      "category": "editorial_interchange",
+      "teams": [
+        "ai-film",
+        "footage-post",
+        "motion-design"
+      ],
+      "access": "公开官方文档。",
+      "requires_user_key_for_reading": false,
+      "execution_access": {
+        "status": "local_no_manual_key",
+        "preconditions": "本地OTIO库与需要的适配器已具备；适配器兼容性需用目标剪辑软件检查。",
+        "this_run": "未安装/转换工程。"
+      },
+      "verified_at": "2026-12-07",
+      "evidence_note": "官方定义其为剪辑信息API/交换格式，含clips、timing、tracks、transitions、markers、metadata；媒体外部引用。",
+      "what_to_extract": [
+        "镜头时间清单和媒体引用",
+        "有理数时间/入出点/track结构",
+        "可审计的替换映射与剪辑工程交接"
+      ],
+      "limits": [
+        "不是渲染器，不内嵌媒体",
+        "适配器未必保留所有特效、字幕样式、速度曲线和厂商私有信息"
+      ],
+      "license_note": "开源项目按官方LICENSE；引用的音视频仍需独立权利。",
+      "source_refs": [
+        "turn795042087view3"
+      ],
+      "decision": "时间线中间协议",
+      "team_ids": [
+        "ai-film",
+        "footage-post",
+        "motion-design"
+      ],
+      "verification_status": "official_source_reviewed",
+      "stars_observed": null,
+      "generation_tested": false,
+      "selection_policy": "Reference or conditional adapter only; not automatically installed/connected."
+    },
+    {
+      "id": "V08",
+      "name": "ffprobe 官方文档",
+      "url": "https://ffmpeg.org/ffprobe.html",
+      "kind": "本地媒体元数据/逐帧时间探针",
+      "category": "timebase_and_media_inventory",
+      "teams": [
+        "ai-film",
+        "footage-post",
+        "motion-design"
+      ],
+      "access": "公开。",
+      "requires_user_key_for_reading": false,
+      "execution_access": {
+        "status": "local_ready_no_manual_key",
+        "preconditions": "ffprobe可执行文件；当前环境已发现/usr/bin/ffprobe。",
+        "this_run": "仅检查可执行文件位置；未读取用户视频。"
+      },
+      "verified_at": "2026-12-07",
+      "evidence_note": "官方支持可机器解析的容器/流/帧信息输出，包括JSON与show_entries选择。",
+      "what_to_extract": [
+        "原始time_base、avg_frame_rate、r_frame_rate、PTS与每帧持续时间",
+        "音频采样率、声道、start_time、色彩与旋转信息",
+        "用真实帧时间防止VFR误标与29.97/30漂移"
+      ],
+      "limits": [
+        "元数据不会提供原剪辑工程或镜头语义",
+        "容器duration可能与可解码帧范围不同；应保留两者并说明"
+      ],
+      "license_note": "FFmpeg构建配置决定LGPL/GPL等适用条件；本次只使用文档与原创调用封装。",
+      "source_refs": [
+        "turn994060715view4"
+      ],
+      "decision": "核心必备探针",
+      "team_ids": [
+        "ai-film",
+        "footage-post",
+        "motion-design"
+      ],
+      "verification_status": "official_source_reviewed",
+      "stars_observed": null,
+      "generation_tested": false,
+      "selection_policy": "Reference or conditional adapter only; not automatically installed/connected."
+    },
+    {
+      "id": "V09",
+      "name": "FFmpeg Filters：合成、时间与质量检查",
+      "url": "https://ffmpeg.org/ffmpeg-filters.html",
+      "kind": "本地视频处理/比较工具",
+      "category": "local_compositing_and_qc",
+      "teams": [
+        "ai-film",
+        "footage-post",
+        "motion-design"
+      ],
+      "access": "公开。",
+      "requires_user_key_for_reading": false,
+      "execution_access": {
+        "status": "local_ready_no_manual_key",
+        "preconditions": "所需filter在当前构建可用；当前环境有/usr/bin/ffmpeg。",
+        "this_run": "未生成或转码媒体。"
+      },
+      "verified_at": "2026-12-07",
+      "evidence_note": "maskedmerge按第三路mask加权混合；文档包含trim/setpts、overlay、ssim、psnr、ebur128等相关过滤器。",
+      "what_to_extract": [
+        "保留原底片并把替换区域合成回去",
+        "按帧截取、同步、音轨与响度检查",
+        "在同尺寸/色彩/对齐条件下构建逐帧差异报告"
+      ],
+      "limits": [
+        "FFmpeg不自动求出可信追踪/遮罩",
+        "重新有损编码会影响全画面；严格像素验收应在同一解码/色彩域的无损母版上进行",
+        "SSIM/PSNR并不能证明语义正确或品牌标识准确"
+      ],
+      "license_note": "核验具体构建许可证及编码器；素材权利另行判断。",
+      "source_refs": [
+        "turn795042087view4",
+        "turn653504131view4"
+      ],
+      "decision": "本地合成与QC底座",
+      "team_ids": [
+        "ai-film",
+        "footage-post",
+        "motion-design"
+      ],
+      "verification_status": "official_source_reviewed",
+      "stars_observed": null,
+      "generation_tested": false,
+      "selection_policy": "Reference or conditional adapter only; not automatically installed/connected."
+    },
+    {
+      "id": "V10",
+      "name": "Blender Plane Track Deform / 平面追踪",
+      "url": "https://docs.blender.org/manual/en/latest/compositing/types/tracking/plane_track_deform.html",
+      "kind": "官方追踪与合成手册",
+      "category": "tracked_masked_compositing",
+      "teams": [
+        "ai-film",
+        "footage-post",
+        "motion-design",
+        "ui-design"
+      ],
+      "access": "官方搜索索引内容可读；直开页面本次报错，未把全文抓取当成功。",
+      "requires_user_key_for_reading": false,
+      "execution_access": {
+        "status": "local_ready_no_manual_key_manual_tracking_needed",
+        "preconditions": "本地Blender；当前环境已发现/usr/bin/blender。需有效平面点轨迹、遮挡matte与人工复核。",
+        "this_run": "未运行Blender或改媒体。"
+      },
+      "verified_at": "2026-12-07",
+      "evidence_note": "官方索引明确节点用平面轨迹替换屏幕/平面区域，输出透视变形图像和区域mask；追踪操作需至少四个同平面特征点。",
+      "what_to_extract": [
+        "屏幕、牌面、包装正面的透视替换",
+        "前景遮挡/运动模糊/反光合成检查",
+        "轨迹与mask分离保存"
+      ],
+      "limits": [
+        "平面模型不适用于明显非刚体形变和复杂三维翻转",
+        "被遮住的原背景无法由单张图精确恢复",
+        "手部、头发、反射通常要额外rotoscope/合成"
+      ],
+      "license_note": "Blender软件与手册分别按官方许可；素材权利独立。",
+      "supporting_urls": [
+        "https://docs.blender.org/manual/en/5.0/movie_clip/tracking/clip/editing/track.html"
+      ],
+      "source_refs": [
+        "turn455290014search0",
+        "turn455290014search5"
+      ],
+      "decision": "严格局部替换优先；证据层级标为官方索引",
+      "team_ids": [
+        "ai-film",
+        "footage-post",
+        "motion-design",
+        "ui-design"
+      ],
+      "verification_status": "official_source_reviewed",
+      "stars_observed": null,
+      "generation_tested": false,
+      "selection_policy": "Reference or conditional adapter only; not automatically installed/connected."
+    },
+    {
+      "id": "V11",
+      "name": "Runway Camera Terms, Prompts & Examples",
+      "url": "https://help.runwayml.com/hc/en-us/articles/46749315925395-Camera-Terms-Prompts-Examples",
+      "kind": "官方镜头词汇+提示词+生成样片",
+      "category": "model_prompt_and_camera_grammar",
+      "teams": [
+        "ai-film",
+        "copy-strategy",
+        "image-visual",
+        "motion-design"
+      ],
+      "access": "公开指南。",
+      "requires_user_key_for_reading": false,
+      "execution_access": {
+        "status": "read_now_generation_existing_account_conditional",
+        "preconditions": "生成须已有Runway或兼容已连接服务与配额；本次不接入。",
+        "this_run": "只读。"
+      },
+      "verified_at": "2026-12-07",
+      "evidence_note": "指南对应Gen-4.5，分景别、角度、运镜、焦点并配样片；官方也讨论静止镜头仍可能有微动。",
+      "what_to_extract": [
+        "pan/truck/dolly/zoom/arc等动作的语义边界",
+        "一个镜头的主体运动与摄影机运动分别描述",
+        "焦点转移与揭示信息的导演意图"
+      ],
+      "limits": [
+        "镜头词汇是模型指导，不是可精确求解的轨迹参数",
+        "静止、时长、身份一致性仍须结果检查"
+      ],
+      "license_note": "指南与样片按Runway条款；收录结构和术语，模板自行原创。",
+      "source_refs": [
+        "turn609812292view4",
+        "turn457850708search0"
+      ],
+      "decision": "优先镜头提示词来源",
+      "team_ids": [
+        "ai-film",
+        "copy-strategy",
+        "image-visual",
+        "motion-design"
+      ],
+      "verification_status": "official_source_reviewed",
+      "stars_observed": null,
+      "generation_tested": false,
+      "selection_policy": "Reference or conditional adapter only; not automatically installed/connected."
+    },
+    {
+      "id": "V12",
+      "name": "Runway Aleph 2.0 / Edit Studio",
+      "url": "https://help.runwayml.com/hc/en-us/articles/52150503729171-Aleph-2-0-Prompting-Guide",
+      "kind": "官方视频生成式编辑指南",
+      "category": "generative_approximate_editing",
+      "teams": [
+        "ai-film",
+        "footage-post",
+        "image-visual"
+      ],
+      "access": "公开指南。",
+      "requires_user_key_for_reading": false,
+      "execution_access": {
+        "status": "existing_account_and_credits_conditional",
+        "preconditions": "已具备账号与对应计划/credits；按实际入口支持的格式、长度与镜头数执行。",
+        "this_run": "未登录、上传或生成。"
+      },
+      "verified_at": "2026-12-07",
+      "evidence_note": "官方推荐目标明确的替换动作与编辑关键帧；Edit Studio文档当前标Single edit、最长30秒/30fps/1080p及切点限制。",
+      "what_to_extract": [
+        "先选能清楚表现目标的关键帧，再将修改传播到视频",
+        "一次写清一个变换目标，额外运动另设",
+        "局部时间范围的编辑请求"
+      ],
+      "limits": [
+        "官网‘preserve’为能力描述，不能作非编辑区域逐像素不变保证",
+        "当前文档Multi-edit/Expand写coming soon，不可当已交付",
+        "自动降帧/裁短会破坏严格锁定，输入不合格时先说明"
+      ],
+      "license_note": "执行遵守Runway计划和服务条款；参考素材授权不随订阅产生。",
+      "supporting_urls": [
+        "https://help.runwayml.com/hc/en-us/articles/51683104370451-Creating-with-Edit-Studio"
+      ],
+      "source_refs": [
+        "turn379805240view0",
+        "turn379805240view1"
+      ],
+      "decision": "仅当精确合成不足且允许近似时使用",
+      "team_ids": [
+        "ai-film",
+        "footage-post",
+        "image-visual"
+      ],
+      "verification_status": "official_source_reviewed",
+      "stars_observed": null,
+      "generation_tested": false,
+      "selection_policy": "Reference or conditional adapter only; not automatically installed/connected."
+    },
+    {
+      "id": "V13",
+      "name": "Google Veo 官方视频提示词指南",
+      "url": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/video/video-gen-prompt-guide?hl=en",
+      "kind": "官方多要素镜头提示词指南",
+      "category": "model_prompt_and_camera_grammar",
+      "teams": [
+        "ai-film",
+        "copy-strategy",
+        "image-visual",
+        "motion-design"
+      ],
+      "access": "公开。",
+      "requires_user_key_for_reading": false,
+      "execution_access": {
+        "status": "guide_only_no_manual_key_route_excluded",
+        "preconditions": "只推荐读取指南；未来若已有官方登录/ADC和项目权限才评估执行。要求用户手填API key的路径排除。",
+        "this_run": "未建立Cloud项目、认证或调用。"
+      },
+      "verified_at": "2026-12-07",
+      "evidence_note": "指南按主体、动作、场景、镜头、光线等维度组织；最佳实践建议图生视频侧重运动而非冗余重描首帧。",
+      "what_to_extract": [
+        "有意图的镜头语句结构",
+        "视觉与运动分开建字段",
+        "声音/对白作为独立描述并核验实际模型支持"
+      ],
+      "limits": [
+        "指南覆盖多个模型，支持参数不能跨型号直接继承",
+        "文本中的秒数与精确机位只是期望，需实际渲染验收"
+      ],
+      "license_note": "Google文档页许可/服务条款适用；不复制大量官方示例。",
+      "supporting_urls": [
+        "https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/video/best-practice?hl=en"
+      ],
+      "source_refs": [
+        "turn609812292view0",
+        "turn791266491search3"
+      ],
+      "decision": "指南纳入；key执行路径不纳入",
+      "team_ids": [
+        "ai-film",
+        "copy-strategy",
+        "image-visual",
+        "motion-design"
+      ],
+      "verification_status": "official_source_reviewed",
+      "stars_observed": null,
+      "generation_tested": false,
+      "selection_policy": "Reference or conditional adapter only; not automatically installed/connected."
+    },
+    {
+      "id": "V14",
+      "name": "Google Veo reference subject images",
+      "url": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/video/generate-videos-from-references?hl=en",
+      "kind": "官方参考素材能力说明",
+      "category": "reference_conditioned_generation",
+      "teams": [
+        "ai-film",
+        "footage-post",
+        "image-visual"
+      ],
+      "access": "公开。",
+      "requires_user_key_for_reading": false,
+      "execution_access": {
+        "status": "existing_google_auth_or_connected_provider_conditional",
+        "preconditions": "按真实已连接产品核验可用模型；不要求手填key，也不新建授权。",
+        "this_run": "只读。"
+      },
+      "verified_at": "2026-12-07",
+      "evidence_note": "Veo段落说明可用最多三张同一人/角色/产品的subject reference；模型与参数须按该任务对应规格判断。",
+      "what_to_extract": [
+        "身份参考与风格/首尾帧参考分型",
+        "同一商品不同角度的参考包",
+        "素材ID与每镜使用关系"
+      ],
+      "limits": [
+        "参考图约束外观，不等于重现原视频动作和每一像素",
+        "不能把其他Gemini Omni视频输入能力移植成Veo任意视频编辑能力",
+        "参考图任务的时长限制与纯文生视频不同，必须逐型号核验"
+      ],
+      "license_note": "Google条款与输入素材权利分别适用。",
+      "source_refs": [
+        "turn609812292view1",
+        "turn791266491search2"
+      ],
+      "decision": "条件生成参考，不作严格复制工具",
+      "team_ids": [
+        "ai-film",
+        "footage-post",
+        "image-visual"
+      ],
+      "verification_status": "official_source_reviewed",
+      "stars_observed": null,
+      "generation_tested": false,
+      "selection_policy": "Reference or conditional adapter only; not automatically installed/connected."
+    },
+    {
+      "id": "V15",
+      "name": "Kling VIDEO O1 官方多模态编辑指南",
+      "url": "https://kling.ai/quickstart/klingai-video-o1-user-guide",
+      "kind": "官方参考视频/元素/编辑指南",
+      "category": "generative_approximate_editing",
+      "teams": [
+        "ai-film",
+        "footage-post",
+        "image-visual"
+      ],
+      "access": "公开。",
+      "requires_user_key_for_reading": false,
+      "execution_access": {
+        "status": "existing_account_and_credits_conditional",
+        "preconditions": "已有Kling或已连接聚合服务，核验选定型号当前支持和credits。",
+        "this_run": "未登录/生成。"
+      },
+      "verified_at": "2026-12-07",
+      "evidence_note": "原指南包含参考生成、内容替换、首尾帧和视频参考；可用@引用素材，提供局部变换和前后镜延续示例。",
+      "what_to_extract": [
+        "明确@视频/@图片/@元素承担哪个约束",
+        "把替换与动作/相机参考分开",
+        "前后镜头的连续性要求"
+      ],
+      "limits": [
+        "此页是O1指南，不称截至核验日最新型号；官方首页另列Kling4.0",
+        "语义重建不等于原底片区域像素守恒",
+        "O1的输入数量/时长不可硬套给其他Kling型号"
+      ],
+      "license_note": "官方文档与服务条款；参考画面仅收录链接，模板原创。",
+      "source_refs": [
+        "turn994060715view2",
+        "turn457850708search4"
+      ],
+      "decision": "条件参考编辑",
+      "team_ids": [
+        "ai-film",
+        "footage-post",
+        "image-visual"
+      ],
+      "verification_status": "official_source_reviewed",
+      "stars_observed": null,
+      "generation_tested": false,
+      "selection_policy": "Reference or conditional adapter only; not automatically installed/connected."
+    },
+    {
+      "id": "V16",
+      "name": "Kling Motion Control 官方指南",
+      "url": "https://kling.ai/quickstart/motion-control-user-guide",
+      "kind": "官方动作参考控制指南",
+      "category": "motion_reference_transfer",
+      "teams": [
+        "ai-film",
+        "footage-post",
+        "image-visual",
+        "motion-design"
+      ],
+      "access": "公开。",
+      "requires_user_key_for_reading": false,
+      "execution_access": {
+        "status": "existing_account_and_credits_conditional",
+        "preconditions": "动作参考与人物图已获使用授权；按实际3.0或2.6功能核验。",
+        "this_run": "未上传或生成。"
+      },
+      "verified_at": "2026-12-07",
+      "evidence_note": "指南区分VIDEO3.0与2.6、人物朝向跟视频或跟图片；对连续动作片、角色比例、遮挡与速度有输入要求。",
+      "what_to_extract": [
+        "动作与相机是不同约束来源",
+        "半身/全身、朝向、活动空间的素材匹配",
+        "动作事件关键时刻与身份参考检查"
+      ],
+      "limits": [
+        "官方明确复杂/快速动作可能只提取有效片段而使成片缩短",
+        "面部元素引用不自动锁定衣服、头发、妆容、道具",
+        "多镜头剪辑不应直接塞入单连续动作路径"
+      ],
+      "license_note": "按Kling账号/模型条款；人物、动作及视频权利需独立确认。",
+      "source_refs": [
+        "turn609812292view3",
+        "turn457850708search3"
+      ],
+      "decision": "动作近似迁移；严格保时长时不默认采用",
+      "team_ids": [
+        "ai-film",
+        "footage-post",
+        "image-visual",
+        "motion-design"
+      ],
+      "verification_status": "official_source_reviewed",
+      "stars_observed": null,
+      "generation_tested": false,
+      "selection_policy": "Reference or conditional adapter only; not automatically installed/connected."
+    },
+    {
+      "id": "V17",
+      "name": "Krea Academy / Video & Nodes / OAuth MCP",
+      "url": "https://www.krea.ai/enterprise/academy/intro-to-krea",
+      "kind": "官方工作流学院与模型聚合入口",
+      "category": "reference_conditioned_workflow",
+      "teams": [
+        "ai-film",
+        "footage-post",
+        "image-visual",
+        "motion-design"
+      ],
+      "access": "指南和MCP介绍公开。",
+      "requires_user_key_for_reading": false,
+      "execution_access": {
+        "status": "oauth_existing_krea_plan_conditional",
+        "preconditions": "官方MCP明确无需API key，浏览器OAuth使用所选Krea工作区计算额度；仅在已有连接时选用。",
+        "this_run": "未安装MCP/CLI、登录或消费。"
+      },
+      "verified_at": "2026-12-07",
+      "evidence_note": "Video指南显示generate/edit/extend/swap等模式及@引用图/视频/音频；Nodes可串联流程；MCP页明确no API key与OAuth。",
+      "what_to_extract": [
+        "按镜头类型选择模式与模型",
+        "引用素材的ID化编排",
+        "可复用工作流中的审片节点"
+      ],
+      "limits": [
+        "聚合平台入口不意味着每个模型支持相同参考、时长或seed",
+        "本次没有证实用户已授权Krea；无需key不等于免费/即刻可执行"
+      ],
+      "license_note": "Krea工作区计划和服务条款；模型/资产使用条件另核验。",
+      "supporting_urls": [
+        "https://www.krea.ai/mcp"
+      ],
+      "source_refs": [
+        "turn994060715view0",
+        "turn653504131view0",
+        "turn653504131view1"
+      ],
+      "decision": "无需手填key的条件候选",
+      "team_ids": [
+        "ai-film",
+        "footage-post",
+        "image-visual",
+        "motion-design"
+      ],
+      "verification_status": "official_source_reviewed",
+      "stars_observed": null,
+      "generation_tested": false,
+      "selection_policy": "Reference or conditional adapter only; not automatically installed/connected."
+    },
+    {
+      "id": "V18",
+      "name": "FLORA Academy / Guides / MCP",
+      "url": "https://flora.ai/academy",
+      "kind": "官方模型指南与可复用视觉流程",
+      "category": "reference_conditioned_workflow",
+      "teams": [
+        "ai-film",
+        "copy-strategy",
+        "image-visual",
+        "motion-design",
+        "social-intelligence"
+      ],
+      "access": "模型指南、部分技巧和连接说明公开。",
+      "requires_user_key_for_reading": false,
+      "execution_access": {
+        "status": "oauth_existing_flora_account_conditional",
+        "preconditions": "官方提供MCP浏览器登录；生成消耗账号余额/额度，现有授权与价格需现场核验。",
+        "this_run": "未安装、登录、付费或生媒体。"
+      },
+      "verified_at": "2026-12-07",
+      "evidence_note": "Academy列模型适用性、参数和示例；官方指南展示锚定身份参考与节点复用；MCP页列Codex登录路径和执行前报价。",
+      "what_to_extract": [
+        "参考锚点→批准静帧→镜头→版本对比的流程",
+        "提示词/模型/参考节点的来源链",
+        "跨模型能力核验与成本记录"
+      ],
+      "limits": [
+        "画布工作流与素材参考并不能保证跨镜外观/时序完全一致",
+        "公开读取指南不代表账号已连接或有额度"
+      ],
+      "license_note": "服务与模型条款分别适用；原流程只做分析借鉴，交付模板为原创。",
+      "supporting_urls": [
+        "https://flora.ai/mcp",
+        "https://flora.ai/guides/how-to-keep-a-character-consistent-across-ai-images-and-video"
+      ],
+      "source_refs": [
+        "turn994060715view1",
+        "turn653504131view2",
+        "turn171599448search4"
+      ],
+      "decision": "无需手填key的条件候选",
+      "team_ids": [
+        "ai-film",
+        "copy-strategy",
+        "image-visual",
+        "motion-design",
+        "social-intelligence"
+      ],
+      "verification_status": "official_source_reviewed",
+      "stars_observed": null,
+      "generation_tested": false,
+      "selection_policy": "Reference or conditional adapter only; not automatically installed/connected."
+    },
+    {
+      "id": "V19",
+      "name": "ShotDeck",
+      "url": "https://shotdeck.com/",
+      "kind": "电影/广告/MV画面与片段参考库",
+      "category": "cinematic_reference_library",
+      "teams": [
+        "ai-film",
+        "footage-post",
+        "image-visual",
+        "motion-design"
+      ],
+      "access": "介绍公开；实际高级检索/收藏/Clips按账号与订阅，官方有两周试用。",
+      "requires_user_key_for_reading": false,
+      "execution_access": {
+        "status": "reference_only_subscription_conditional",
+        "preconditions": "复用已有合规账号；本次不注册或试用。",
+        "this_run": "只读介绍和pricing。"
+      },
+      "verified_at": "2026-12-07",
+      "evidence_note": "官方列构图、布光、镜头、色彩等搜索维度；当前还有广告/MV片段查看、裁切、GIF/MP4导出。",
+      "what_to_extract": [
+        "镜头距离、机位、光比、色板、布景的参考字段",
+        "经用户选择的参考来源和时间位置",
+        "商业片段的动态摄影机/运动参照"
+      ],
+      "limits": [
+        "不是提示词库，也不是本次已取得商用素材授权的stock库",
+        "静帧不能证明镜头运动；需要实际片段才能标注时序"
+      ],
+      "license_note": "未核实任何源画面可直接用于商业成片；默认只存引用链接与分析。",
+      "supporting_urls": [
+        "https://shotdeck.com/pricing"
+      ],
+      "source_refs": [
+        "turn605522225view0",
+        "turn362193131view3"
+      ],
+      "decision": "订阅条件参考",
+      "team_ids": [
+        "ai-film",
+        "footage-post",
+        "image-visual",
+        "motion-design"
+      ],
+      "verification_status": "official_source_reviewed",
+      "stars_observed": null,
+      "generation_tested": false,
+      "selection_policy": "Reference or conditional adapter only; not automatically installed/connected."
+    },
+    {
+      "id": "V20",
+      "name": "SHOT.CAFE",
+      "url": "https://shot.cafe/",
+      "kind": "电影/广告静帧检索参考库",
+      "category": "cinematic_reference_library",
+      "teams": [
+        "ai-film",
+        "image-visual",
+        "motion-design"
+      ],
+      "access": "公开浏览/搜索；收藏和collection需登录。",
+      "requires_user_key_for_reading": false,
+      "execution_access": {
+        "status": "public_reference_only",
+        "preconditions": "只浏览公开页面；不代注册。",
+        "this_run": "只读。"
+      },
+      "verified_at": "2026-12-07",
+      "evidence_note": "可按电影、导演、摄影、标签、颜色、画幅查询；站点明确影像仅供教育研究。",
+      "what_to_extract": [
+        "构图与布光分型",
+        "画幅/空间层次/配色",
+        "用语义查询找到对应参考而非复制所有图片"
+      ],
+      "limits": [
+        "单帧不证明切点、音轨、时序或摄影机轨迹",
+        "不应把免费浏览当作商用视频授权"
+      ],
+      "license_note": "页面声明educational and research purposes only；参考图版权未转授。",
+      "source_refs": [
+        "turn605522225view1"
+      ],
+      "decision": "无需key的公开参考优先",
+      "team_ids": [
+        "ai-film",
+        "image-visual",
+        "motion-design"
+      ],
+      "verification_status": "official_source_reviewed",
+      "stars_observed": null,
+      "generation_tested": false,
+      "selection_policy": "Reference or conditional adapter only; not automatically installed/connected."
+    },
+    {
+      "id": "V21",
+      "name": "FILMGRAB",
+      "url": "https://film-grab.com/",
+      "kind": "按影片整理的电影静帧库",
+      "category": "cinematic_reference_library",
+      "teams": [
+        "ai-film",
+        "copy-strategy",
+        "image-visual"
+      ],
+      "access": "公开片单与图集可浏览；本次未尝试账户功能。",
+      "requires_user_key_for_reading": false,
+      "execution_access": {
+        "status": "public_reference_only",
+        "preconditions": "只读公开图集和片目信息。",
+        "this_run": "只读。"
+      },
+      "verified_at": "2026-12-07",
+      "evidence_note": "首页按影片/导演/年份组织图库；部分影片页含摄影、机型、镜头等署名信息。",
+      "what_to_extract": [
+        "一部影片的色彩/布景/构图连续性",
+        "同一导演或摄影的视觉参照",
+        "参考图出处的片名/年份/作者记录"
+      ],
+      "limits": [
+        "不声称具备逐帧切点或视频运动数据",
+        "画廊是视觉学习来源，非可执行AI提示词模板"
+      ],
+      "license_note": "本次未核实图像再利用授权；默认不打包源图或放入商业成片。",
+      "source_refs": [
+        "turn605522225view2"
+      ],
+      "decision": "公开静帧参考",
+      "team_ids": [
+        "ai-film",
+        "copy-strategy",
+        "image-visual"
+      ],
+      "verification_status": "official_source_reviewed",
+      "stars_observed": null,
+      "generation_tested": false,
+      "selection_policy": "Reference or conditional adapter only; not automatically installed/connected."
+    },
+    {
+      "id": "V22",
+      "name": "Eyecandy Visual Technique Library",
+      "url": "https://eyecannndy.com/",
+      "kind": "视觉技法/GIF/拆解参考库",
+      "category": "motion_and_edit_reference_library",
+      "teams": [
+        "ai-film",
+        "footage-post",
+        "motion-design",
+        "social-intelligence",
+        "xiaohongshu-content"
+      ],
+      "access": "技法目录公开；收藏功能可需账户。",
+      "requires_user_key_for_reading": false,
+      "execution_access": {
+        "status": "public_reference_only",
+        "preconditions": "只读技法页，不下载或再利用片段。",
+        "this_run": "只读。"
+      },
+      "verified_at": "2026-12-07",
+      "evidence_note": "目录含match cut、match motion、dolly zoom、masking、speed ramp、typography等，配技法与拆解入口。",
+      "what_to_extract": [
+        "镜头技法→观看效果→执行手段的映射",
+        "转场与动作匹配的时机",
+        "品牌短片里节奏/焦点/信息揭示的方法"
+      ],
+      "limits": [
+        "社区策展分类可能不完全准确；要看具体片段复核",
+        "是动态视觉参考库，不保证有可直接复制的生成提示词"
+      ],
+      "license_note": "不把站点下载能力解释为源片段商业使用授权；只记录出处和原创分析。",
+      "source_refs": [
+        "turn605522225view3"
+      ],
+      "decision": "动态技法参考优先",
+      "team_ids": [
+        "ai-film",
+        "footage-post",
+        "motion-design",
+        "social-intelligence",
+        "xiaohongshu-content"
+      ],
+      "verification_status": "official_source_reviewed",
+      "stars_observed": null,
+      "generation_tested": false,
+      "selection_policy": "Reference or conditional adapter only; not automatically installed/connected."
+    },
+    {
+      "id": "V23",
+      "name": "Frame Set",
+      "url": "https://site.frameset.app/",
+      "kind": "商业片/MV/电影静帧与动作参考",
+      "category": "commercial_reference_library",
+      "teams": [
+        "ai-film",
+        "footage-post",
+        "image-visual",
+        "motion-design",
+        "social-intelligence"
+      ],
+      "access": "当前官方首页称Search、Sets、Treatments免费；历史页面仍含Pro说明，具体功能以实际入口为准。",
+      "requires_user_key_for_reading": false,
+      "execution_access": {
+        "status": "reference_only_account_conditional",
+        "preconditions": "公开介绍可读；若实际检索/收藏要求账号，复用已有授权，本次不新登录。",
+        "this_run": "只读官网；app页面为脚本壳，未声称检索成功。"
+      },
+      "verified_at": "2026-12-07",
+      "evidence_note": "当前官网提供自然语言检索Frames/Motions、商业片与MV资料、Sets/Treatments及播放动作参考。",
+      "what_to_extract": [
+        "商业镜头句子→视觉参考的映射",
+        "reference treatment的整理字段",
+        "画面与动态片段并排说明导演意图"
+      ],
+      "limits": [
+        "官网功能/计费文案有跨页差异，执行前核验",
+        "不是生成式视频的保真证明或商业footage授权库"
+      ],
+      "license_note": "未核实具体源素材可用于商业成片；仅作为参考检索入口。",
+      "source_refs": [
+        "turn379805240view4",
+        "turn653504131search7"
+      ],
+      "decision": "商业参考候选",
+      "team_ids": [
+        "ai-film",
+        "footage-post",
+        "image-visual",
+        "motion-design",
+        "social-intelligence"
+      ],
+      "verification_status": "official_source_reviewed",
+      "stars_observed": null,
+      "generation_tested": false,
+      "selection_policy": "Reference or conditional adapter only; not automatically installed/connected."
+    },
+    {
+      "id": "CD-01",
+      "name": "Humanizer-zh（op7418 原仓库）",
+      "url": "https://github.com/op7418/Humanizer-zh",
+      "kind": "execution_skill",
+      "category": "中文编辑与事实保真",
+      "teams": [
+        "ai-film",
+        "copy-strategy",
+        "social-intelligence",
+        "xiaohongshu-content"
+      ],
+      "access": "公开 GitHub 文本可读，无需登录或 API Key；本次未安装。",
+      "requires_user_key_for_reading": false,
+      "execution_access": "现有兼容 Agent 可读取文本规则；规则本身不依赖外部服务。实际安装与模型运行不在本次核验内。",
+      "verified_at": "2026-12-07",
+      "evidence_note": "README 明示 2026-09-23 修订，保留事实、确定程度和作者声音；明确不是作者身份检测或检测器通关工具；LICENSE 标注 MIT。",
+      "what_to_extract": [
+        "按句诊断空泛表达、翻译腔、重复与模板结构",
+        "修改边界与无需修改的反例",
+        "保留数字、条件、否定、归因、计划状态"
+      ],
+      "limits": [
+        "同名 fork 很多，必须按 owner/repo 识别",
+        "不是完整品牌策略或商业成效保证",
+        "不以检测器分数、字数下降或模型自评分验收"
+      ],
+      "license_note": "MIT；复制或分发较大部分仓库文本时保留版权与许可声明。",
+      "verification_status": "verified_public_page",
+      "source_refs": [
+        "turn670755685view0",
+        "turn670755685search1",
+        "turn872189777view4"
+      ],
+      "related_urls": [
+        "https://github.com/op7418/Humanizer-zh/blob/main/SKILL.md",
+        "https://github.com/op7418/Humanizer-zh/blob/main/LICENSE"
+      ],
+      "stars_observed": {
+        "display": "24.5k",
+        "observed_at": "2026-12-07",
+        "meaning": "仅页面观测，非精确计数或质量证据"
+      },
+      "team_ids": [
+        "ai-film",
+        "copy-strategy",
+        "social-intelligence",
+        "xiaohongshu-content"
+      ],
+      "generation_tested": false,
+      "selection_policy": "Reference or conditional adapter only; not automatically installed/connected."
+    },
+    {
+      "id": "CD-02",
+      "name": "MarketingSkills（Corey Haines 原仓库）",
+      "url": "https://github.com/coreyhaines31/marketingskills",
+      "kind": "execution_skill",
+      "category": "营销文案与转化策略",
+      "teams": [
+        "copy-strategy",
+        "social-intelligence",
+        "ui-design",
+        "xiaohongshu-content"
+      ],
+      "access": "公开 GitHub 文本可读，无需登录或 API Key；本次未安装。",
+      "requires_user_key_for_reading": false,
+      "execution_access": "copywriting / copy-editing 等纯文本任务可在现有 Agent 使用；广告平台、分析、邮件等外部集成可能需要服务账号、权限或凭据，不能统称免 Key 自动执行。",
+      "verified_at": "2026-12-07",
+      "evidence_note": "官方仓库列出 copywriting、copy-editing、customer-research 等；读取了两个 SKILL.md。copywriting 要求主张有证据，copy-editing 区分局部修改和全稿编辑。",
+      "what_to_extract": [
+        "受众、页面目的、单一主要行动与购买顾虑",
+        "功能—利益—证据对应",
+        "新写、保留作者声音、局部修改三种任务范围"
+      ],
+      "limits": [
+        "英语商业语境需中文本地化，不直接翻译套路",
+        "有营销与集成技能不表示本会话已接入所有平台",
+        "外部案例不自动证明自己的产品效果"
+      ],
+      "license_note": "MIT；分发仓库文本须保留版权与许可声明。",
+      "verification_status": "verified_public_page",
+      "source_refs": [
+        "turn670755685view1",
+        "turn433717792view0",
+        "turn433717792view1",
+        "turn670755685search2"
+      ],
+      "related_urls": [
+        "https://github.com/coreyhaines31/marketingskills/blob/main/skills/copywriting/SKILL.md",
+        "https://github.com/coreyhaines31/marketingskills/blob/main/skills/copy-editing/SKILL.md",
+        "https://github.com/coreyhaines31/marketingskills/blob/main/LICENSE"
+      ],
+      "stars_observed": {
+        "display": "64.8k",
+        "observed_at": "2026-12-07",
+        "meaning": "仅页面观测，非精确计数或质量证据"
+      },
+      "team_ids": [
+        "copy-strategy",
+        "social-intelligence",
+        "ui-design",
+        "xiaohongshu-content"
+      ],
+      "generation_tested": false,
+      "selection_policy": "Reference or conditional adapter only; not automatically installed/connected."
+    },
+    {
+      "id": "CD-03",
+      "name": "数英 DIGITALING 项目库与每周精选",
+      "url": "https://www.digitaling.com/projects",
+      "kind": "case_library",
+      "category": "中国广告与品牌案例",
+      "teams": [
+        "ai-film",
+        "copy-strategy",
+        "footage-post",
+        "image-visual",
+        "social-intelligence",
+        "xiaohongshu-content"
+      ],
+      "access": "官方公开搜索索引可见；本次正文抓取失败。收藏、发布等交互可能要求账号。",
+      "requires_user_key_for_reading": false,
+      "execution_access": "只读参考；不提供已连接的生成、发布或账户执行能力。",
+      "verified_at": "2026-12-07",
+      "evidence_note": "官方项目索引、每周精选与关于页面可检索；about 说明每周从收录作品中选出案例。当前工具未成功打开项目正文，不能声称已看完案例视频。",
+      "what_to_extract": [
+        "标题如何抓住受众的日常矛盾",
+        "一句核心创意如何在平面、影片和社交延展",
+        "品牌、代理商、出街时间与传播环境"
+      ],
+      "limits": [
+        "转载与作者自述的效果数字需另找原始证据",
+        "筛选同品类和同渠道，避免只按热度照搬",
+        "抓取失败时改用 CD-04 或 CD-05，或由用户提供具体案例页"
+      ],
+      "license_note": "公开展示不等于素材复用授权；仅索引与分析方法，成稿、图片、商标和视频的复用需按具体权利人授权。",
+      "verification_status": "verified_official_search_index",
+      "source_refs": [
+        "turn516765028search9",
+        "turn516765028search35",
+        "turn516765028search36",
+        "turn996314581view0"
+      ],
+      "related_urls": [
+        "https://www.digitaling.com/projects/weekly",
+        "https://www.digitaling.com/about"
+      ],
+      "fallback_ids": [
+        "CD-04",
+        "CD-05"
+      ],
+      "team_ids": [
+        "ai-film",
+        "copy-strategy",
+        "footage-post",
+        "image-visual",
+        "social-intelligence",
+        "xiaohongshu-content"
+      ],
+      "stars_observed": null,
+      "generation_tested": false,
+      "selection_policy": "Reference or conditional adapter only; not automatically installed/connected."
+    },
+    {
+      "id": "CD-04",
+      "name": "广告门案例库",
+      "url": "https://www.adquan.com/case_library/index",
+      "kind": "case_library",
+      "category": "中文广告策划与整合营销",
+      "teams": [
+        "ai-film",
+        "copy-strategy",
+        "footage-post",
+        "image-visual",
+        "social-intelligence",
+        "xiaohongshu-content"
+      ],
+      "access": "公开案例目录可读；页面同时有会员专享栏目，不能假定所有详情免费。",
+      "requires_user_key_for_reading": false,
+      "execution_access": "只读参考；不提供已连接的生成、发布或账户执行能力。",
+      "verified_at": "2026-12-07",
+      "evidence_note": "已打开官方案例库，看到行业、案例类型、地区、出街时间筛选，以及编辑精选和会员专享入口。",
+      "what_to_extract": [
+        "投放行业与渠道对应的创意强度",
+        "广告语与视觉锚点的关系",
+        "影视、平面、包装、社交项目的不同信息密度"
+      ],
+      "limits": [
+        "目录可读不等于全部案例媒体可播放",
+        "奖项和编辑推荐不是转化效果证明",
+        "会员内容按现有合法权限访问"
+      ],
+      "license_note": "公开展示不等于素材复用授权；仅索引与分析方法，成稿、图片、商标和视频的复用需按具体权利人授权。",
+      "verification_status": "verified_public_page",
+      "source_refs": [
+        "turn754324595view2",
+        "turn516765028search32"
+      ],
+      "team_ids": [
+        "ai-film",
+        "copy-strategy",
+        "footage-post",
+        "image-visual",
+        "social-intelligence",
+        "xiaohongshu-content"
+      ],
+      "stars_observed": null,
+      "generation_tested": false,
+      "selection_policy": "Reference or conditional adapter only; not automatically installed/connected."
+    },
+    {
+      "id": "CD-05",
+      "name": "梅花网营销作品库",
+      "url": "https://www.meihua.info/shots",
+      "kind": "case_library",
+      "category": "中国营销作品与商业设计",
+      "teams": [
+        "ai-film",
+        "copy-strategy",
+        "image-visual",
+        "social-intelligence",
+        "ui-design",
+        "xiaohongshu-content"
+      ],
+      "access": "公开作品目录可读；发布、推广、收藏等有账号或付费服务。",
+      "requires_user_key_for_reading": false,
+      "execution_access": "只读参考；不提供已连接的生成、发布或账户执行能力。",
+      "verified_at": "2026-12-07",
+      "evidence_note": "官方作品库按平面、视频广告、包装、VI、短视频等分类；收录规范要求真实使用、原创及具有创意实践。已核对用户协议。",
+      "what_to_extract": [
+        "真实商业物料的文案长度与画面分工",
+        "同一创意跨平面、包装、视频的系统性",
+        "成品的具体构图、字体用途、摄影主体"
+      ],
+      "limits": [
+        "平台收录规范是筛选机制，不代表对每条主张作独立审计",
+        "不要把学生草图或未出街概念当真实商业证据",
+        "网站禁止未经授权复制或建立镜像"
+      ],
+      "license_note": "按梅花网用户协议及各作品权利人许可使用；本包只链接与原创分析，不镜像作品。",
+      "verification_status": "verified_public_page",
+      "source_refs": [
+        "turn754324595view0",
+        "turn670755685search5",
+        "turn754324595search25"
+      ],
+      "related_urls": [
+        "https://www.meihua.info/rule/shots",
+        "https://www.meihua.info/agreement/user"
+      ],
+      "team_ids": [
+        "ai-film",
+        "copy-strategy",
+        "image-visual",
+        "social-intelligence",
+        "ui-design",
+        "xiaohongshu-content"
+      ],
+      "stars_observed": null,
+      "generation_tested": false,
+      "selection_policy": "Reference or conditional adapter only; not automatically installed/connected."
+    },
+    {
+      "id": "CD-06",
+      "name": "D&AD Awards Archive",
+      "url": "https://www.dandad.org/work/d-ad-awards-archive",
+      "kind": "case_library",
+      "category": "获奖广告、文案与设计工艺",
+      "teams": [
+        "ai-film",
+        "copy-strategy",
+        "footage-post",
+        "image-visual",
+        "motion-design",
+        "ui-design"
+      ],
+      "access": "公开档案和筛选页可读；完整互动需要 JavaScript；课程与参赛是另外的服务。",
+      "requires_user_key_for_reading": false,
+      "execution_access": "只读参考；不提供已连接的生成、发布或账户执行能力。",
+      "verified_at": "2026-12-07",
+      "evidence_note": "已打开官方档案；可按年份、奖项等级和 Writing for Advertising、Writing for Design、Typography、Art Direction、Film 等类别筛选。",
+      "what_to_extract": [
+        "文案与视觉如何只服务一个核心想法",
+        "字体、摄影、剪辑等 craft 的具体决策",
+        "品牌识别如何贯穿系列物料"
+      ],
+      "limits": [
+        "获奖代表特定评审标准，不等于适合每个预算和平台",
+        "档案条目不自动开放源文件或商用素材"
+      ],
+      "license_note": "公开展示不等于素材复用授权；仅索引与分析方法，成稿、图片、商标和视频的复用需按具体权利人授权。",
+      "verification_status": "verified_public_page",
+      "source_refs": [
+        "turn871351741view0",
+        "turn754324595search15"
+      ],
+      "related_urls": [
+        "https://www.dandad.org/work"
+      ],
+      "team_ids": [
+        "ai-film",
+        "copy-strategy",
+        "footage-post",
+        "image-visual",
+        "motion-design",
+        "ui-design"
+      ],
+      "stars_observed": null,
+      "generation_tested": false,
+      "selection_policy": "Reference or conditional adapter only; not automatically installed/connected."
+    },
+    {
+      "id": "CD-07",
+      "name": "The One Show Awards Archive",
+      "url": "https://www.oneclub.org/awards/theoneshow/",
+      "kind": "case_library",
+      "category": "广告创意与品牌声音奖项档案",
+      "teams": [
+        "ai-film",
+        "copy-strategy",
+        "footage-post",
+        "image-visual",
+        "motion-design"
+      ],
+      "access": "官方搜索索引可见；2026-12-07 直接访问返回维护提示，当前可用性受限。",
+      "requires_user_key_for_reading": false,
+      "execution_access": "只读参考；不提供已连接的生成、发布或账户执行能力。",
+      "verified_at": "2026-12-07",
+      "evidence_note": "官方索引显示历年 Awards Archive、Brand Voice、Film & Video 等分类；两次打开根档案与搜索页均返回临时维护。",
+      "what_to_extract": [
+        "品牌声音在真实项目中的一致性",
+        "文案、画面与媒介机制的配合",
+        "获奖条目的客户、团队、类别信息"
+      ],
+      "limits": [
+        "暂时维护，不能当作已可读取全文的默认检索源",
+        "恢复前使用 CD-06 / CD-08；不绕过维护或访问控制"
+      ],
+      "license_note": "公开展示不等于素材复用授权；仅索引与分析方法，成稿、图片、商标和视频的复用需按具体权利人授权。",
+      "verification_status": "temporarily_unavailable_official_index_verified",
+      "source_refs": [
+        "turn754324595search0",
+        "turn754324595search1",
+        "turn871351741view1",
+        "turn872189777view0"
+      ],
+      "fallback_ids": [
+        "CD-06",
+        "CD-08"
+      ],
+      "team_ids": [
+        "ai-film",
+        "copy-strategy",
+        "footage-post",
+        "image-visual",
+        "motion-design"
+      ],
+      "stars_observed": null,
+      "generation_tested": false,
+      "selection_policy": "Reference or conditional adapter only; not automatically installed/connected."
+    },
+    {
+      "id": "CD-08",
+      "name": "Ads of the World · Professional",
+      "url": "https://www.adsoftheworld.com/professional",
+      "kind": "case_library",
+      "category": "全球专业广告案例",
+      "teams": [
+        "ai-film",
+        "copy-strategy",
+        "footage-post",
+        "image-visual",
+        "motion-design",
+        "social-intelligence"
+      ],
+      "access": "公开专业案例目录和 About 页可读；保存书签需要注册。",
+      "requires_user_key_for_reading": false,
+      "execution_access": "只读参考；不提供已连接的生成、发布或账户执行能力。",
+      "verified_at": "2026-12-07",
+      "evidence_note": "官方 About 明确区分 Highlighted、Professional、Student 和 Collections；Professional 为符合提交要求的专业广告机构案例。",
+      "what_to_extract": [
+        "视觉隐喻如何落到产品功能",
+        "同一品类的不同国家与媒介表达",
+        "平面广告文案和图像的信息互补"
+      ],
+      "limits": [
+        "先确认 Professional/Student 与项目真实性，不能把所有帖子当已投放",
+        "案例简介或机构自报数字不是自己的产品证据"
+      ],
+      "license_note": "公开展示不等于素材复用授权；仅索引与分析方法，成稿、图片、商标和视频的复用需按具体权利人授权。",
+      "verification_status": "verified_public_page",
+      "source_refs": [
+        "turn754324595search3",
+        "turn871351741view2"
+      ],
+      "related_urls": [
+        "https://www.adsoftheworld.com/about",
+        "https://www.adsoftheworld.com/campaigns"
+      ],
+      "team_ids": [
+        "ai-film",
+        "copy-strategy",
+        "footage-post",
+        "image-visual",
+        "motion-design",
+        "social-intelligence"
+      ],
+      "stars_observed": null,
+      "generation_tested": false,
+      "selection_policy": "Reference or conditional adapter only; not automatically installed/connected."
+    },
+    {
+      "id": "CD-09",
+      "name": "LIONS · The Work",
+      "url": "https://www.lovethework.com/",
+      "kind": "case_library",
+      "category": "Cannes Lions 案例与创意解析",
+      "teams": [
+        "ai-film",
+        "copy-strategy",
+        "footage-post",
+        "image-visual",
+        "motion-design"
+      ],
+      "access": "介绍与部分元数据可读；完整案例、讲座和深度内容通常要求 The Work 订阅；无需为浏览手填 API Key。",
+      "requires_user_key_for_reading": false,
+      "execution_access": "只读参考；不提供已连接的生成、发布或账户执行能力。",
+      "verified_at": "2026-12-07",
+      "evidence_note": "官方 pricing-request 页说明 Campaign Library、Awards & Rankings、Talks 等；具体案例页明确提示需要订阅才能访问内容。",
+      "what_to_extract": [
+        "复杂创意的背景、执行和结果如何串联",
+        "case film 的问题—行动—证据结构",
+        "同一评审类别的成熟作品"
+      ],
+      "limits": [
+        "不是免费完整提示词库",
+        "不能因有官方页面就声称本次读取付费案例全文",
+        "订阅不自动授予广告素材再投放权"
+      ],
+      "license_note": "公开展示不等于素材复用授权；仅索引与分析方法，成稿、图片、商标和视频的复用需按具体权利人授权。",
+      "verification_status": "verified_public_access_boundary",
+      "source_refs": [
+        "turn433787053search7",
+        "turn433787053search6",
+        "turn433787053search8"
+      ],
+      "related_urls": [
+        "https://www.lovethework.com/pricing-request"
+      ],
+      "team_ids": [
+        "ai-film",
+        "copy-strategy",
+        "footage-post",
+        "image-visual",
+        "motion-design"
+      ],
+      "stars_observed": null,
+      "generation_tested": false,
+      "selection_policy": "Reference or conditional adapter only; not automatically installed/connected."
+    },
+    {
+      "id": "CD-11",
+      "name": "Behance · Branding / Graphic Design",
+      "url": "https://www.behance.net/galleries/graphic-design/branding",
+      "kind": "design_reference",
+      "category": "品牌展示与专业设计作品集",
+      "teams": [
+        "image-visual",
+        "motion-design",
+        "social-intelligence",
+        "ui-design",
+        "xiaohongshu-content"
+      ],
+      "access": "官方分类搜索索引可见；本次正文抓取失败。部分项目、资产、关注或下载可能需要 Adobe 账号或单独购买。",
+      "requires_user_key_for_reading": false,
+      "execution_access": "只读参考；不提供已连接的生成、发布或账户执行能力。",
+      "verified_at": "2026-12-07",
+      "evidence_note": "官方 Branding / Graphic Design 分类可检索；本次未成功打开图库正文，未验证任何付费资产下载权限。",
+      "what_to_extract": [
+        "全案展示中的排版、字体组合和摄影 art direction",
+        "系列模板的统一与变化",
+        "作品描述中的客户、实际交付与个人概念区别"
+      ],
+      "limits": [
+        "可能混有个人概念、练习或未投放作品",
+        "作品浏览与资产购买授权分开",
+        "不使用点赞数替代适配性判断"
+      ],
+      "license_note": "公开展示不等于素材复用授权；仅索引与分析方法，成稿、图片、商标和视频的复用需按具体权利人授权。",
+      "verification_status": "verified_official_search_index",
+      "source_refs": [
+        "turn647844298search0",
+        "turn647844298search6",
+        "turn996314581view1"
+      ],
+      "fallback_ids": [
+        "CD-10",
+        "CD-06"
+      ],
+      "team_ids": [
+        "image-visual",
+        "motion-design",
+        "social-intelligence",
+        "ui-design",
+        "xiaohongshu-content"
+      ],
+      "stars_observed": null,
+      "generation_tested": false,
+      "selection_policy": "Reference or conditional adapter only; not automatically installed/connected."
+    },
+    {
+      "id": "CD-12",
+      "name": "Landbook",
+      "url": "https://land-book.com/",
+      "kind": "design_reference",
+      "category": "网站首屏、页面与模块参考",
+      "teams": [
+        "copy-strategy",
+        "image-visual",
+        "ui-design"
+      ],
+      "access": "官方索引显示免费与 PRO 层级；PRO 有限预览。主要页面本次直接抓取受限，完整功能应以当前站内套餐为准。",
+      "requires_user_key_for_reading": false,
+      "execution_access": "只读参考；不提供已连接的生成、发布或账户执行能力。",
+      "verified_at": "2026-12-07",
+      "evidence_note": "官方 PRO 页搜索摘要说明可有限体验 PRO；官方 changelog 提及免费浏览与收藏；条款说明订阅和提交内容展示许可。",
+      "what_to_extract": [
+        "首屏信息顺序、标题长度、证据摆放",
+        "hero/pricing/testimonial 等模块的职责",
+        "内容照片如何取代纯装饰背景"
+      ],
+      "limits": [
+        "网站获收录不保证转化率",
+        "高级搜索、移动预览等具体额度本次未逐项登录验证",
+        "不要把历史套餐价格作为当前报价"
+      ],
+      "license_note": "图库截图、源网站和模板各自保留权利；模板市场需另查购买许可，PRO 不等于所有模板商用授权。",
+      "verification_status": "verified_official_search_index",
+      "source_refs": [
+        "turn647844298search20",
+        "turn647844298search45",
+        "turn647844298search46",
+        "turn433787053view0"
+      ],
+      "related_urls": [
+        "https://land-book.com/pro",
+        "https://land-book.com/terms-of-service"
+      ],
+      "fallback_ids": [
+        "CD-10",
+        "CD-13"
+      ],
+      "team_ids": [
+        "copy-strategy",
+        "image-visual",
+        "ui-design"
+      ],
+      "stars_observed": null,
+      "generation_tested": false,
+      "selection_policy": "Reference or conditional adapter only; not automatically installed/connected."
+    },
+    {
+      "id": "CD-14",
+      "name": "Material Design 3 · Typography",
+      "url": "https://m3.material.io/styles/typography/overview/",
+      "kind": "style_guide",
+      "category": "界面文字层级与设计 token",
+      "teams": [
+        "image-visual",
+        "motion-design",
+        "social-intelligence",
+        "ui-design",
+        "xiaohongshu-content"
+      ],
+      "access": "官方指南公开，无需 Key；搜索索引可读，本次 HTML 页面要求 JavaScript。",
+      "requires_user_key_for_reading": false,
+      "execution_access": "只读参考；不提供已连接的生成、发布或账户执行能力。",
+      "verified_at": "2026-12-07",
+      "evidence_note": "官方索引列出 display、headline、title、body、label 五类用途及字体、字号、行高、字距、字重 token。",
+      "what_to_extract": [
+        "按用途命名字体样式，不随手堆字号",
+        "层级与字体大小、行高、字重的联动",
+        "显示型字体与正文的不同职责"
+      ],
+      "limits": [
+        "Google 产品系统不是所有品牌的风格答案",
+        "英文默认字体/字距不可直接套到中文",
+        "不把网页文字样式单位直接套到海报像素"
+      ],
+      "license_note": "指南仅作方法参考；组件代码、字体及品牌资源分别核对其许可证，不能因公开指南而默认所有素材商用自由。",
+      "verification_status": "verified_official_search_index",
+      "source_refs": [
+        "turn777002387search0",
+        "turn777002387search5",
+        "turn996314581view2"
+      ],
+      "related_urls": [
+        "https://m3.material.io/styles/typography/applying-type"
+      ],
+      "team_ids": [
+        "image-visual",
+        "motion-design",
+        "social-intelligence",
+        "ui-design",
+        "xiaohongshu-content"
+      ],
+      "stars_observed": null,
+      "generation_tested": false,
+      "selection_policy": "Reference or conditional adapter only; not automatically installed/connected."
+    },
+    {
+      "id": "CD-15",
+      "name": "Apple Human Interface Guidelines · Typography",
+      "url": "https://developer.apple.com/design/human-interface-guidelines/typography",
+      "kind": "style_guide",
+      "category": "可读性、动态字号与平台排版",
+      "teams": [
+        "copy-strategy",
+        "image-visual",
+        "motion-design",
+        "ui-design"
+      ],
+      "access": "官方指南公开；HTML 需 JavaScript，官方 Markdown 已成功读取，无需 Key。",
+      "requires_user_key_for_reading": false,
+      "execution_access": "只读参考；不提供已连接的生成、发布或账户执行能力。",
+      "verified_at": "2026-12-07",
+      "evidence_note": "官方 Markdown 提供不同平台默认与最小字号、字重、层级、Dynamic Type 与真实环境可读性测试建议。",
+      "what_to_extract": [
+        "字号由平台、观看距离和内容重要性决定",
+        "放大字号后保持信息优先级",
+        "避免细字重和过多字体削弱可读性"
+      ],
+      "limits": [
+        "iOS pt、Web CSS px、视频/海报源像素不是同一单位",
+        "最低字号不是推荐正文大小",
+        "SF/NY 字体许可独立，不默认可用于任意广告"
+      ],
+      "license_note": "Apple 指南和设计资源有各自使用条件；仅提炼方法，字体下载与嵌入另按官方许可。",
+      "verification_status": "verified_public_page",
+      "source_refs": [
+        "turn872189777view1"
+      ],
+      "related_urls": [
+        "https://developer.apple.com/design/human-interface-guidelines/typography.md",
+        "https://developer.apple.com/fonts/"
+      ],
+      "team_ids": [
+        "copy-strategy",
+        "image-visual",
+        "motion-design",
+        "ui-design"
+      ],
+      "stars_observed": null,
+      "generation_tested": false,
+      "selection_policy": "Reference or conditional adapter only; not automatically installed/connected."
+    },
+    {
+      "id": "CD-16",
+      "name": "IBM Carbon · Typography",
+      "url": "https://www.carbondesignsystem.com/building-blocks/foundations/typography/overview",
+      "kind": "style_guide",
+      "category": "产品与品牌编辑排版",
+      "teams": [
+        "copy-strategy",
+        "image-visual",
+        "motion-design",
+        "ui-design"
+      ],
+      "access": "官方正文可读，无需登录或 Key；内网链接不是本包读取范围。",
+      "requires_user_key_for_reading": false,
+      "execution_access": "只读参考；不提供已连接的生成、发布或账户执行能力。",
+      "verified_at": "2026-12-07",
+      "evidence_note": "官方页最后更新 2026-09-29；说明 productive/expressive 字体集、字号 scale、字重和文字颜色的用途。",
+      "what_to_extract": [
+        "任务型页面与营销编辑页面的不同排版密度",
+        "固定与响应式标题体系",
+        "颜色和字重必须说明信息作用"
+      ],
+      "limits": [
+        "IBM Plex 参数需适配中文字体实际字面",
+        "不能机械把 expressive 大字系统用于每个界面",
+        "IBM 品牌资产与开源代码许可分开"
+      ],
+      "license_note": "公开文档作参考；具体代码/字体以相应仓库许可证为准；IBM 名称、商标和品牌资产不随指南授权。",
+      "verification_status": "verified_public_page",
+      "source_refs": [
+        "turn480915626view3"
+      ],
+      "related_urls": [
+        "https://www.carbondesignsystem.com/building-blocks/foundations/typography/type-sets"
+      ],
+      "team_ids": [
+        "copy-strategy",
+        "image-visual",
+        "motion-design",
+        "ui-design"
+      ],
+      "stars_observed": null,
+      "generation_tested": false,
+      "selection_policy": "Reference or conditional adapter only; not automatically installed/connected."
+    },
+    {
+      "id": "CD-17",
+      "name": "W3C《中文排版需求》CLReq",
+      "url": "https://www.w3.org/TR/clreq/",
+      "kind": "style_guide",
+      "category": "中文排版技术参考（工作草案）",
+      "teams": [
+        "copy-strategy",
+        "footage-post",
+        "image-visual",
+        "motion-design",
+        "social-intelligence",
+        "ui-design",
+        "xiaohongshu-content"
+      ],
+      "access": "公开中英双语技术文档，无需登录或 Key。",
+      "requires_user_key_for_reading": false,
+      "execution_access": "只读参考；不提供已连接的生成、发布或账户执行能力。",
+      "verified_at": "2026-12-07",
+      "evidence_note": "已读取 2026-11-04 版本，明确为 W3C Group Note Draft；目录包含行首行尾禁则、中西文混排、标点、行距等。",
+      "what_to_extract": [
+        "标点避头尾和不可分符号处理",
+        "中西文、数字、单位混排",
+        "横排、竖排与中文行段布局"
+      ],
+      "limits": [
+        "属于进行中的草案，不称作已定稿强制标准",
+        "简繁、地区排印习惯有区别，应按受众选择",
+        "技术正确不自动等于品牌有美感"
+      ],
+      "license_note": "页面标明 W3C permissive document license；转载或改作需保留对应许可要求并标明版本和草案状态。",
+      "verification_status": "verified_public_page",
+      "source_refs": [
+        "turn480915626view1"
+      ],
+      "related_urls": [
+        "https://www.w3.org/TR/2026/DNOTE-clreq-20261104/",
+        "https://www.w3.org/International/clreq/"
+      ],
+      "team_ids": [
+        "copy-strategy",
+        "footage-post",
+        "image-visual",
+        "motion-design",
+        "social-intelligence",
+        "ui-design",
+        "xiaohongshu-content"
+      ],
+      "stars_observed": null,
+      "generation_tested": false,
+      "selection_policy": "Reference or conditional adapter only; not automatically installed/connected."
+    },
+    {
+      "id": "CD-18",
+      "name": "W3C WCAG 2.2 · Contrast (Minimum)",
+      "url": "https://www.w3.org/WAI/WCAG22/Understanding/contrast-minimum.html",
+      "kind": "style_guide",
+      "category": "文字与背景对比度",
+      "teams": [
+        "footage-post",
+        "image-visual",
+        "motion-design",
+        "social-intelligence",
+        "ui-design",
+        "xiaohongshu-content"
+      ],
+      "access": "公开技术解释文档，无需登录或 Key。",
+      "requires_user_key_for_reading": false,
+      "execution_access": "只读参考；不提供已连接的生成、发布或账户执行能力。",
+      "verified_at": "2026-12-07",
+      "evidence_note": "已读官方解释：普通文本对比至少 4.5:1，符合 large-scale 定义的文字至少 3:1；另有装饰、非活动内容和标志例外，并提醒细字重可能仍难读。",
+      "what_to_extract": [
+        "用对比度核验替代主观的‘浅灰高级感’",
+        "文字叠图时检查实际背景区域",
+        "区分文本可读性和纯装饰"
+      ],
+      "limits": [
+        "本条是对比度检查，不代表完整 WCAG 合规",
+        "large text 按官方定义而不是凭目测",
+        "海报/视频可借鉴可读性原则，不能自动宣称符合整个网页规范"
+      ],
+      "license_note": "遵循 W3C 文档条款；本包转述阈值与用途，不复制规范全文。",
+      "verification_status": "verified_public_page",
+      "source_refs": [
+        "turn480915626view0"
+      ],
+      "related_urls": [
+        "https://www.w3.org/TR/WCAG22/"
+      ],
+      "team_ids": [
+        "footage-post",
+        "image-visual",
+        "motion-design",
+        "social-intelligence",
+        "ui-design",
+        "xiaohongshu-content"
+      ],
+      "stars_observed": null,
+      "generation_tested": false,
+      "selection_policy": "Reference or conditional adapter only; not automatically installed/connected."
+    },
+    {
+      "id": "CD-19",
+      "name": "Google Design · Choosing Web Fonts / Google Fonts",
+      "url": "https://design.google/library/choosing-web-fonts-beginners-guide",
+      "kind": "style_guide",
+      "category": "字体选型与多语言适配",
+      "teams": [
+        "image-visual",
+        "motion-design",
+        "social-intelligence",
+        "ui-design",
+        "xiaohongshu-content"
+      ],
+      "access": "官方选型文章可读，Google Fonts 可公开查阅；普通选字体不需要 API Key。",
+      "requires_user_key_for_reading": false,
+      "execution_access": "只读参考；不提供已连接的生成、发布或账户执行能力。",
+      "verified_at": "2026-12-07",
+      "evidence_note": "已读取 Google Design 官方选型文章；Google Fonts 开发者首页说明可用于商业与非商业项目。FAQ 重定向后未返回可读正文，因此许可按具体字体文件核对。",
+      "what_to_extract": [
+        "根据长短文本、显示尺寸、语言覆盖和项目周期选字体",
+        "先确定正文字体，再考虑展示字体",
+        "检查字重、数字、中文覆盖与替代字体"
+      ],
+      "limits": [
+        "不要把任意 Google 网站字体都认作可商用下载",
+        "具体字体以下载包许可证为准",
+        "字体存在不等于已装进本次执行环境"
+      ],
+      "license_note": "字体与文章是不同权利对象；字体按每个家族的具体许可证，文章只作参考和原创提炼。",
+      "verification_status": "verified_public_page",
+      "source_refs": [
+        "turn433717792view3",
+        "turn627545353search8",
+        "turn480915626view2"
+      ],
+      "related_urls": [
+        "https://fonts.google.com/",
+        "https://developers.google.com/fonts"
+      ],
+      "team_ids": [
+        "image-visual",
+        "motion-design",
+        "social-intelligence",
+        "ui-design",
+        "xiaohongshu-content"
+      ],
+      "stars_observed": null,
+      "generation_tested": false,
+      "selection_policy": "Reference or conditional adapter only; not automatically installed/connected."
+    },
+    {
+      "id": "CD-20",
+      "name": "Mailchimp Content Style Guide",
+      "url": "https://styleguide.mailchimp.com/",
+      "kind": "style_guide",
+      "category": "品牌声音、情境语气与渠道写作",
+      "teams": [
+        "copy-strategy",
+        "social-intelligence",
+        "ui-design",
+        "xiaohongshu-content"
+      ],
+      "access": "官方指南公开可读，无需 Mailchimp 账户或 Key。",
+      "requires_user_key_for_reading": false,
+      "execution_access": "只读参考；不提供已连接的生成、发布或账户执行能力。",
+      "verified_at": "2026-12-07",
+      "evidence_note": "官方主页明确 CC BY-NC 4.0；Voice and Tone 区分稳定的品牌声音与根据读者情境调整的语气。",
+      "what_to_extract": [
+        "用受众当前任务和情绪决定语气",
+        "幽默服务清晰，不能强行制造俏皮",
+        "社交、邮件、界面等渠道写作边界"
+      ],
+      "limits": [
+        "Mailchimp 的人格不应移植成所有品牌的统一口吻",
+        "非商业许可不能当作 MIT 商用模板包复制再卖",
+        "只提炼原则并原创中文模板，不整章翻译搬运"
+      ],
+      "license_note": "CC BY-NC 4.0（官方主页说明）；有署名与非商业限制。商业项目可参考写作思路，本包不复制或改装其受保护模板文本。",
+      "verification_status": "verified_public_page",
+      "source_refs": [
+        "turn627545353view2",
+        "turn786969969search2"
+      ],
+      "related_urls": [
+        "https://styleguide.mailchimp.com/voice-and-tone/"
+      ],
+      "team_ids": [
+        "copy-strategy",
+        "social-intelligence",
+        "ui-design",
+        "xiaohongshu-content"
+      ],
+      "stars_observed": null,
+      "generation_tested": false,
+      "selection_policy": "Reference or conditional adapter only; not automatically installed/connected."
+    },
+    {
+      "id": "CD-21",
+      "name": "Microsoft Writing Style Guide",
+      "url": "https://learn.microsoft.com/en-us/style-guide/welcome/",
+      "kind": "style_guide",
+      "category": "清晰、具体的产品与商务写作",
+      "teams": [
+        "copy-strategy",
+        "social-intelligence",
+        "ui-design"
+      ],
+      "access": "官方文档公开可读，无需登录或 Key。",
+      "requires_user_key_for_reading": false,
+      "execution_access": "只读参考；不提供已连接的生成、发布或账户执行能力。",
+      "verified_at": "2026-12-07",
+      "evidence_note": "官方品牌声音页强调读者任务、尽早给重点、减少行话和明确下一步；风格指南提供数字、缩写、术语等条目。",
+      "what_to_extract": [
+        "把产品抽象能力改成用户能做的事",
+        "先说重点，再给决定所需细节",
+        "统一同一功能、操作、数字的名称和写法"
+      ],
+      "limits": [
+        "英文标点、大小写和缩写规则需中文适配",
+        "‘自然’不代表强行口语化专业文本"
+      ],
+      "license_note": "Microsoft Learn 文档和代码的具体授权可能不同，遵守页面与仓库许可；本包仅链接和原创原则提炼。",
+      "verification_status": "verified_official_search_index",
+      "source_refs": [
+        "turn786969969search0",
+        "turn786969969search1",
+        "turn871351741search2"
+      ],
+      "related_urls": [
+        "https://learn.microsoft.com/en-us/style-guide/brand-voice-above-all-simple-human"
+      ],
+      "team_ids": [
+        "copy-strategy",
+        "social-intelligence",
+        "ui-design"
+      ],
+      "stars_observed": null,
+      "generation_tested": false,
+      "selection_policy": "Reference or conditional adapter only; not automatically installed/connected."
+    },
+    {
+      "id": "CD-24",
+      "name": "Adobe Source Han Sans · 思源黑体",
+      "url": "https://github.com/adobe-fonts/source-han-sans",
+      "kind": "font_resource",
+      "category": "中文商业排版字体资源",
+      "teams": [
+        "footage-post",
+        "image-visual",
+        "motion-design",
+        "social-intelligence",
+        "ui-design",
+        "xiaohongshu-content"
+      ],
+      "access": "官方 GitHub 仓库、说明和字体发行版公开，无需 Adobe 订阅或 API Key；本次未下载安装。",
+      "requires_user_key_for_reading": false,
+      "execution_access": "字体资源需在实际排版环境中加载并验证；它不是提示词或生成服务。",
+      "verified_at": "2026-12-07",
+      "evidence_note": "已打开 Adobe 官方仓库，包含简体中文 README 与 LICENSE；官方 LICENSE 明确 SIL Open Font License 1.1。",
+      "what_to_extract": [
+        "中文覆盖、地区字形和真实字重",
+        "在可控字体环境中做文本后排版",
+        "避免生成图内的伪中文和乱码"
+      ],
+      "limits": [
+        "不同区域版本字形不同，选择与目标语言一致的包",
+        "修改或再分发字体需遵守 OFL 与保留名称条件",
+        "不把展示字体直接替代全部正文字体"
+      ],
+      "license_note": "SIL Open Font License 1.1；可用于商业排版，字体本身的修改、再分发、命名与单独销售受 OFL 条款约束。",
+      "verification_status": "verified_public_page",
+      "source_refs": [
+        "turn433717792view2",
+        "turn871351741search0",
+        "turn871351741search8"
+      ],
+      "related_urls": [
+        "https://github.com/adobe-fonts/source-han-sans/blob/master/LICENSE.txt",
+        "https://github.com/adobe-fonts/source-han-sans/releases"
+      ],
+      "team_ids": [
+        "footage-post",
+        "image-visual",
+        "motion-design",
+        "social-intelligence",
+        "ui-design",
+        "xiaohongshu-content"
+      ],
+      "stars_observed": null,
+      "generation_tested": false,
+      "selection_policy": "Reference or conditional adapter only; not automatically installed/connected."
+    },
+    {
+      "id": "CD-25",
+      "name": "Awwwards Websites / Collections（备用链接）",
+      "url": "https://www.awwwards.com/websites/",
+      "kind": "design_reference",
+      "category": "网站视觉与交互参考",
+      "teams": [
+        "image-visual",
+        "motion-design",
+        "ui-design"
+      ],
+      "access": "本次官方页面两种路径均抓取失败，官方搜索未得到可用正文；未验证最新会员范围与收费。",
+      "requires_user_key_for_reading": false,
+      "execution_access": "只读参考；不提供已连接的生成、发布或账户执行能力。",
+      "verified_at": "2026-12-07",
+      "evidence_note": "只保留官方备用入口。由于没有取得本站可读正文，不纳入本包‘已完成官方内容核验’数量，也不据此陈述当前奖项、功能和价格。",
+      "what_to_extract": [
+        "恢复可访问后，记录真实案例的构图、动效节奏和移动适配",
+        "跟随案例链接查看品牌原站，区分展示页与可用产品"
+      ],
+      "limits": [
+        "不是已核验提示词库",
+        "不要用聚合转载补写官方现状",
+        "正式调用时需重试官方页；失败即转 CD-10 / CD-12 / CD-13"
+      ],
+      "license_note": "未核验具体内容许可；仅提供官方入口，作品与模板需按各自授权使用。",
+      "verification_status": "reference_unverified_fetch_failed",
+      "source_refs": [
+        "turn433787053view1",
+        "turn627545353view0"
+      ],
+      "related_urls": [
+        "https://www.awwwards.com/collections/"
+      ],
+      "fallback_ids": [
+        "CD-10",
+        "CD-12",
+        "CD-13"
+      ],
+      "team_ids": [
+        "image-visual",
+        "motion-design",
+        "ui-design"
+      ],
+      "stars_observed": null,
+      "generation_tested": false,
+      "selection_policy": "Reference or conditional adapter only; not automatically installed/connected."
+    }
+  ],
+  "id_aliases": {
+    "IMG-S-001": "IMG-S-001",
+    "IMG-S-002": "IMG-S-002",
+    "IMG-S-003": "IMG-S-003",
+    "IMG-S-004": "IMG-S-004",
+    "IMG-S-005": "IMG-S-005",
+    "IMG-S-006": "IMG-S-006",
+    "IMG-S-007": "IMG-S-007",
+    "IMG-S-008": "IMG-S-008",
+    "IMG-S-009": "IMG-S-009",
+    "IMG-S-010": "IMG-S-010",
+    "IMG-S-011": "IMG-S-011",
+    "IMG-S-012": "IMG-S-012",
+    "IMG-S-013": "IMG-S-013",
+    "IMG-S-014": "IMG-S-014",
+    "IMG-S-015": "IMG-S-015",
+    "IMG-S-016": "IMG-S-016",
+    "IMG-S-017": "IMG-S-017",
+    "IMG-S-018": "IMG-S-018",
+    "IMG-S-019": "IMG-S-019",
+    "IMG-S-020": "IMG-S-020",
+    "IMG-S-021": "IMG-S-021",
+    "IMG-S-022": "IMG-S-022",
+    "V01": "V01",
+    "V02": "V02",
+    "V03": "V03",
+    "V04": "V04",
+    "V05": "V05",
+    "V06": "V06",
+    "V07": "V07",
+    "V08": "V08",
+    "V09": "V09",
+    "V10": "V10",
+    "V11": "V11",
+    "V12": "V12",
+    "V13": "V13",
+    "V14": "V14",
+    "V15": "V15",
+    "V16": "V16",
+    "V17": "V17",
+    "V18": "V18",
+    "V19": "V19",
+    "V20": "V20",
+    "V21": "V21",
+    "V22": "V22",
+    "V23": "V23",
+    "V24": "V24",
+    "CD-01": "CD-01",
+    "CD-02": "CD-02",
+    "CD-03": "CD-03",
+    "CD-04": "CD-04",
+    "CD-05": "CD-05",
+    "CD-06": "CD-06",
+    "CD-07": "CD-07",
+    "CD-08": "CD-08",
+    "CD-09": "CD-09",
+    "CD-10": "IMG-S-016",
+    "CD-11": "CD-11",
+    "CD-12": "CD-12",
+    "CD-13": "CD-13",
+    "CD-14": "CD-14",
+    "CD-15": "CD-15",
+    "CD-16": "CD-16",
+    "CD-17": "CD-17",
+    "CD-18": "CD-18",
+    "CD-19": "CD-19",
+    "CD-20": "CD-20",
+    "CD-21": "CD-21",
+    "CD-22": "CD-22",
+    "CD-23": "CD-23",
+    "CD-24": "CD-24",
+    "CD-25": "CD-25"
+  },
+  "scope": "Curated source links and access evidence; not a mirror of copyrighted works or installed integrations."
+}

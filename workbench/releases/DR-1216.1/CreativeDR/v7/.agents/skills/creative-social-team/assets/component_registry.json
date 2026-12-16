@@ -1,0 +1,318 @@
+{
+  "as_of": "2026-12-07",
+  "components": [
+    {
+      "id": "native-search",
+      "name": "宿主原生网页搜索",
+      "type": "native_tool",
+      "source_url": null,
+      "no_key_route": "使用当前宿主提供的检索工具，不接独立搜索API",
+      "prerequisites": [
+        "当前任务可调用搜索；结果页能实际打开"
+      ],
+      "excluded_routes": [
+        "Brave/Exa/Serper/Parallel自管Key分支"
+      ],
+      "status": "tool_schema_available_target_runtime_unverified",
+      "verified_at": "2026-12-07"
+    },
+    {
+      "id": "authorized-browser",
+      "name": "已授权正常浏览器会话",
+      "type": "native_tool_or_bridge",
+      "source_url": null,
+      "no_key_route": "正常网页登录；按已授权范围只读",
+      "prerequisites": [
+        "目标站点可达",
+        "使用已选定账号和授权页面"
+      ],
+      "excluded_routes": [
+        "绕过登录/验证码",
+        "批量写操作",
+        "手填Cookie或Token"
+      ],
+      "status": "tool_schema_available_target_runtime_unverified",
+      "verified_at": "2026-12-07"
+    },
+    {
+      "id": "local-analysis",
+      "name": "Python / SQLite 数据分析",
+      "type": "local_runtime",
+      "source_url": null,
+      "no_key_route": "本地读取JSONL/CSV、计算和存储；模型解释使用当前宿主",
+      "prerequisites": [
+        "目标任务可执行Python",
+        "合法可读的数据文件"
+      ],
+      "excluded_routes": [
+        "远程模型/数据库Key"
+      ],
+      "status": "available_in_current_executor_target_unverified",
+      "verified_at": "2026-12-07"
+    },
+    {
+      "id": "native-scheduler",
+      "name": "原生 Automations / dot / 已有本地调度",
+      "type": "scheduler",
+      "source_url": null,
+      "no_key_route": "使用实际可用宿主任务能力或已部署本地调度；不配置第三方推送Key",
+      "prerequisites": [
+        "用户有具体重复任务需求",
+        "主题、时区、频率、来源、交付位置明确",
+        "实际服务可用"
+      ],
+      "excluded_routes": [
+        "没有回执便声称运行",
+        "本次规划自动启动",
+        "手填Webhook/Token通知"
+      ],
+      "status": "tool_schema_available_not_scheduled",
+      "verified_at": "2026-12-07"
+    },
+    {
+      "id": "opencli-browser",
+      "name": "OpenCLI + opencli-browser",
+      "type": "cli_browser_bridge_and_skill",
+      "source_url": "https://github.com/jackwener/OpenCLI/blob/main/docs/guide/browser-bridge.md",
+      "no_key_route": "本机Browser Bridge复用本人普通登录，选只读命令",
+      "prerequisites": [
+        "本机运行时",
+        "Browser Bridge",
+        "目标网站正常会话",
+        "一次实际只读试跑"
+      ],
+      "excluded_routes": [
+        "发布/点赞/关注/私信",
+        "第三方数据API替代",
+        "重复采集底座"
+      ],
+      "status": "docs_verified_not_installed",
+      "verified_at": "2026-12-07",
+      "skill_path": "skills/opencli-browser/SKILL.md",
+      "skill_path_status": "README_install_name_verified_path_requires_repository_check"
+    },
+    {
+      "id": "xiaohongshu-mcp",
+      "name": "xiaohongshu-mcp",
+      "type": "local_mcp_and_browser_service",
+      "source_url": "https://github.com/xpzouying/xiaohongshu-mcp/blob/main/README.md",
+      "no_key_route": "本人普通登录后搜索、详情、主页和评论读取",
+      "prerequisites": [
+        "本地服务或正常浏览器插件",
+        "账号普通登录",
+        "可达MCP端点",
+        "具体只读调用验收"
+      ],
+      "excluded_routes": [
+        "自动发布/互动",
+        "手填账号凭据Token",
+        "把默认评论样本称为全部评论"
+      ],
+      "status": "docs_verified_not_installed",
+      "verified_at": "2026-12-07",
+      "read_tools": [
+        "search_feeds",
+        "get_feed_detail",
+        "list_feeds",
+        "user_profile"
+      ],
+      "limits": [
+        "get_feed_detail 默认只返回部分评论",
+        "内容定位参数由正常会话工具内部提供，用户不手填",
+        "第三方开源项目，不是平台官方API"
+      ]
+    },
+    {
+      "id": "last30days-local",
+      "name": "last30days 有界免 Key 研究分支",
+      "type": "agent_skill_and_retrieval_engine",
+      "source_url": "https://github.com/mvanhorn/last30days-skill/blob/main/CONFIGURATION.md",
+      "no_key_route": "宿主传入研究计划并负责综合；本地评分；仅实际可用公开源、yt-dlp和已授权正常浏览器/小红书会话",
+      "prerequisites": [
+        "支持版本的本地运行时",
+        "宿主模式显式--plan",
+        "需要的视频源才配yt-dlp",
+        "平台会话读取先验证"
+      ],
+      "excluded_routes": [
+        "外部模型重排",
+        "付费代理或数据API",
+        "自动实体/竞品解析的Key依赖",
+        "无字幕转写API",
+        "手填Token/App Password"
+      ],
+      "status": "docs_verified_not_installed",
+      "verified_at": "2026-12-07",
+      "skill_path": "skills/last30days/SKILL.md",
+      "configuration_constraints": [
+        "LAST30DAYS_REASONING_PROVIDER=local 或 off",
+        "明确源白名单与实际后端",
+        "不运行凭据设置向导",
+        "诊断只输出后端类型不输出凭据",
+        "若不能保证无Key分支，改用原生搜索而非改动用户凭据"
+      ],
+      "coverage": [
+        "Reddit/HN/Polymarket/GitHub公开源",
+        "YouTube按yt-dlp实际返回",
+        "TikTok/Instagram免Key分支结果有限且无评论",
+        "X/小红书依赖已授权正常会话"
+      ],
+      "additional_sources": [
+        "https://github.com/mvanhorn/last30days-skill"
+      ]
+    },
+    {
+      "id": "trendradar-public",
+      "name": "TrendRadar 公共榜单与RSS",
+      "type": "local_app",
+      "source_url": "https://github.com/sansan0/TrendRadar/blob/master/config/config.yaml",
+      "no_key_route": "公共热榜、RSS、keyword筛选、历史排名与本地报告；分析由宿主完成",
+      "prerequisites": [
+        "Python/uv或Docker",
+        "已试读公共源",
+        "本地历史数据目录"
+      ],
+      "excluded_routes": [
+        "AI分析/翻译",
+        "DeepSeek联网搜索",
+        "Token/Webhook通知",
+        "榜单排名冒充点赞或全量内容"
+      ],
+      "status": "docs_verified_not_installed",
+      "verified_at": "2026-12-07",
+      "configuration_constraints": [
+        "filter.method=keyword",
+        "ai_analysis.enabled=false",
+        "ai_translation.enabled=false",
+        "web_search.enabled=false",
+        "notification.enabled=false"
+      ],
+      "note": "不要只关展示区域；源配置中AI分析/翻译/通知默认开关需要显式关闭。"
+    },
+    {
+      "id": "rsshub-public",
+      "name": "RSSHub 按路由筛选",
+      "type": "rss_service",
+      "source_url": "https://github.com/DIYgod/RSSHub",
+      "no_key_route": "仅逐条验证无需额外凭据的公共路由；原生RSS优先",
+      "prerequisites": [
+        "本地或可达实例",
+        "具体路由实测",
+        "字段和更新时间可观测"
+      ],
+      "excluded_routes": [
+        "要求手填Cookie/Key的路由",
+        "全平台或稳定性承诺"
+      ],
+      "status": "repository_verified_route_dependencies_unverified",
+      "verified_at": "2026-12-07",
+      "verification_gap": "https://docs.rsshub.app/deploy/ 本轮无法读取；不复述旧路由依赖为本轮验证。"
+    },
+    {
+      "id": "changedetection-oauth-ui",
+      "name": "changedetection.io UI / 只读 OAuth MCP",
+      "type": "monitoring_app_and_oauth_mcp",
+      "source_url": "https://changedetection.io/MCP",
+      "no_key_route": "本地网页UI，或普通OAuth 2.1登录连接可达 /mcp/v1；按需只读scope",
+      "prerequisites": [
+        "应用已部署或已有账号",
+        "MCP按需开启",
+        "可达端点",
+        "实际OAuth能力和权限验收"
+      ],
+      "excluded_routes": [
+        "命名access-token手填分支",
+        "外部模型摘要Key",
+        "当作全网热点搜索"
+      ],
+      "status": "docs_verified_not_installed",
+      "verified_at": "2026-12-07",
+      "configuration_constraints": [
+        "需要时使用只读连接或 ?readonly=1",
+        "先检查回传工具和访问范围",
+        "本次不创建监控"
+      ],
+      "correction_to_previous_research": "2026-11-18官方文档说明ChatGPT可用OAuth，不应把全部MCP连接排除为手填Token。",
+      "additional_sources": [
+        "https://github.com/dgtlmoon/changedetection.io"
+      ]
+    },
+    {
+      "id": "marketing-product-context",
+      "name": "Marketing Skills / product-marketing",
+      "type": "agent_skill",
+      "source_url": "https://github.com/coreyhaines31/marketingskills/blob/main/skills/product-marketing/SKILL.md",
+      "no_key_route": "使用当前宿主维护受众、产品事实、定位与品牌语气",
+      "prerequisites": [
+        "读取实际安装版本",
+        "用户已有资料或可验证公开材料"
+      ],
+      "excluded_routes": [
+        "付费外部集成",
+        "重复询问已有上下文",
+        "自动推广/广告写操作"
+      ],
+      "status": "docs_verified_not_installed",
+      "verified_at": "2026-12-07",
+      "skill_path": "skills/product-marketing/SKILL.md"
+    },
+    {
+      "id": "marketing-customer-research",
+      "name": "Marketing Skills / customer-research",
+      "type": "agent_skill",
+      "source_url": "https://github.com/coreyhaines31/marketingskills/blob/main/skills/customer-research/SKILL.md",
+      "no_key_route": "分析用户已给资料和已授权公开内容；由宿主归纳需求",
+      "prerequisites": [
+        "真实评论/访谈/问卷等证据",
+        "逐条来源定位"
+      ],
+      "excluded_routes": [
+        "未经授权联系受访者",
+        "付费数据平台Key分支",
+        "把模型推测当访谈结果"
+      ],
+      "status": "docs_verified_not_installed",
+      "verified_at": "2026-12-07",
+      "skill_path": "skills/customer-research/SKILL.md"
+    },
+    {
+      "id": "marketing-content-strategy",
+      "name": "Marketing Skills / content-strategy",
+      "type": "agent_skill",
+      "source_url": "https://github.com/coreyhaines31/marketingskills/blob/main/skills/content-strategy/SKILL.md",
+      "no_key_route": "以已验证用户需求和品牌资料决定内容结构与优先级",
+      "prerequisites": [
+        "事实简报",
+        "证据和可制作资源"
+      ],
+      "excluded_routes": [
+        "凭空填写搜索量/转化率",
+        "外部SEO或模型Key"
+      ],
+      "status": "docs_verified_not_installed",
+      "verified_at": "2026-12-07",
+      "skill_path": "skills/content-strategy/SKILL.md"
+    },
+    {
+      "id": "marketing-social",
+      "name": "Marketing Skills / social",
+      "type": "agent_skill",
+      "source_url": "https://github.com/coreyhaines31/marketingskills/blob/main/skills/social/SKILL.md",
+      "no_key_route": "当前宿主做平台内容改编；中文平台读对应参考",
+      "prerequisites": [
+        "事实主稿",
+        "平台和格式",
+        "实际当前规则需要核验"
+      ],
+      "excluded_routes": [
+        "整库发布/广告集成自动启用",
+        "API发布",
+        "未经用户授权发帖"
+      ],
+      "status": "docs_verified_not_installed",
+      "verified_at": "2026-12-07",
+      "skill_path": "skills/social/SKILL.md",
+      "reference_path": "skills/social/references/chinese-platforms.md"
+    }
+  ]
+}

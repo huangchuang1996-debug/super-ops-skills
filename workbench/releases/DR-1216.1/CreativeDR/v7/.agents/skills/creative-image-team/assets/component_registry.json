@@ -1,0 +1,165 @@
+{
+  "as_of": "2026-12-07",
+  "components": [
+    {
+      "id": "host-research",
+      "name": "宿主网页/图片检索与视觉读取",
+      "type": "native_tool",
+      "source_url": null,
+      "no_key_route": "用当前会话原生检索、公开来源和已实际读取的图片；不另接搜索 API。",
+      "prerequisites": [
+        "目标任务必须实际暴露搜索与图片查看工具",
+        "有访问权限的来源与素材"
+      ],
+      "excluded_routes": [
+        "外部付费搜索 Key",
+        "把缩略图标题当作已看过原图"
+      ],
+      "status": "available_current_session",
+      "observed_at": "2026-12-07",
+      "execution_verified": false,
+      "evidence": "当前工具契约提供 web search / image_query / view_image；本次未执行图片创作。",
+      "target_environment_verified": false
+    },
+    {
+      "id": "native-imagegen",
+      "name": "宿主原生图像生成与编辑",
+      "type": "native_tool",
+      "source_url": null,
+      "no_key_route": "使用当前 image_gen.imagegen 等实际暴露的原生能力及其参考图接口。",
+      "prerequisites": [
+        "目标任务有实际图像工具",
+        "真实参考图可通过受支持机制传入"
+      ],
+      "excluded_routes": [
+        "把可见 imagegen 技能名当成引擎已可用",
+        "自动切换到要求 OPENAI_API_KEY 的 CLI",
+        "编造 seed、mask、ControlNet 或精确尺寸参数"
+      ],
+      "status": "available_current_session",
+      "observed_at": "2026-12-07",
+      "execution_verified": false,
+      "evidence": "本会话原生工具契约明确支持文本提示与参考图编辑；目标桌面任务须自检。",
+      "target_environment_verified": false
+    },
+    {
+      "id": "youmind-prompts",
+      "name": "YouMind AI Image Prompts",
+      "type": "reference_retrieval_skill",
+      "source_url": "https://github.com/YouMind-OpenLab/ai-image-prompts-skill",
+      "no_key_route": "检索公开提示词及对应样图，用宿主模型解释可迁移的构图和光线；不承担生成。",
+      "prerequisites": [
+        "安装所选技能及其参考数据",
+        "能读取公开样图；更新脚本需要 Node/网络"
+      ],
+      "excluded_routes": [
+        "因提示词宣称跨模型就保证结果相同",
+        "把提示词图库当成生成引擎"
+      ],
+      "status": "needs_installation",
+      "observed_at": "2026-12-07",
+      "execution_verified": false,
+      "license_observed": "MIT",
+      "heat_observed": "GitHub 页面约 1.4k stars，整仓快照，不是质量评分。",
+      "source_refs": [
+        "turn193069285view1"
+      ]
+    },
+    {
+      "id": "baoyu-cover-image",
+      "name": "baoyu-cover-image",
+      "type": "planning_skill",
+      "source_url": "https://github.com/JimLiu/baoyu-skills/blob/main/skills/baoyu-cover-image/SKILL.md",
+      "no_key_route": "使用封面构图/色彩/文字/氛围规划，执行固定到已可用原生图像工具。",
+      "prerequisites": [
+        "按子技能安装并保留 references",
+        "生成后端另行核验"
+      ],
+      "excluded_routes": [
+        "整仓全装并默认启用 Key 后端",
+        "自动完整重生成来解决所有问题",
+        "把代码覆盖错字当作原生编辑"
+      ],
+      "status": "needs_installation",
+      "observed_at": "2026-12-07",
+      "execution_verified": false,
+      "integration": "用户已要求少操作时使用该组件支持的 --quick 路径，明确 aspect/language/backend；不自动接受新付费。",
+      "source_refs": [
+        "turn290381930view1",
+        "turn299193915view6"
+      ]
+    },
+    {
+      "id": "guizang-social-card",
+      "name": "Guizang Social Card Skill",
+      "type": "layout_skill_and_local_renderer",
+      "source_url": "https://github.com/op7418/guizang-social-card-skill",
+      "no_key_route": "用已有文本/图片在独立 HTML 卡片工程排版，经本地 Playwright 导出；主视觉新建/编辑仍交原生图像工具。",
+      "prerequisites": [
+        "Node/npm 与 Playwright 浏览器",
+        "可用字体及真实素材",
+        "保留原组件目录与许可"
+      ],
+      "excluded_routes": [
+        "把 HTML 排版冒充图像模型",
+        "用代码补丁擦改已生成图中文字",
+        "需图库或模型 Key 的素材分支",
+        "默认将 Live Photo 当成长视频剪辑"
+      ],
+      "status": "needs_installation",
+      "observed_at": "2026-12-07",
+      "execution_verified": false,
+      "license_observed": "AGPL-3.0；本规划不复制其源码。",
+      "integration": "总控在用户现有授权范围内安排一次常规版式验证，不重复询问是否审稿；字体首次下载属于部署依赖。",
+      "source_refs": [
+        "turn299193915view3",
+        "turn858507827view2"
+      ]
+    },
+    {
+      "id": "figma-official",
+      "name": "Figma 官方插件/MCP",
+      "type": "official_authenticated_design_tool",
+      "source_url": "https://help.figma.com/hc/en-us/articles/39888629089175-ChatGPT-Codex-CLI-and-Figma-Set-up-the-MCP-server",
+      "no_key_route": "官方插件中登录 Figma 并授权已有账号；用于读取设计上下文或真实画布写入。",
+      "prerequisites": [
+        "安装官方插件",
+        "普通登录并授权",
+        "目标文件权限与实际可用工具"
+      ],
+      "excluded_routes": [
+        "Southleft 等需 PAT 的控制台路线",
+        "把 CLI 加 MCP 当作已安装配套 Skills",
+        "未实际写入却宣称有可编辑稿"
+      ],
+      "status": "needs_connection",
+      "observed_at": "2026-12-07",
+      "execution_verified": false,
+      "source_refs": [
+        "turn290381930view4"
+      ]
+    },
+    {
+      "id": "canva-official",
+      "name": "Canva 官方 MCP",
+      "type": "official_authenticated_design_tool",
+      "source_url": "https://www.canva.dev/solutions/mcp/",
+      "no_key_route": "登录并授权 Canva 账号，通过官方工具创建、编辑及导出真实 Canva 设计。",
+      "prerequisites": [
+        "支持的宿主接入",
+        "账号登录授权",
+        "工具 schema、文件权限与导出能力核验"
+      ],
+      "excluded_routes": [
+        "自行编写 Connect API 集成并索要 Key",
+        "假称仅有图片就是可编辑 Canva 文件"
+      ],
+      "status": "needs_connection",
+      "observed_at": "2026-12-07",
+      "execution_verified": false,
+      "source_refs": [
+        "turn922685465view2"
+      ]
+    }
+  ]
+}

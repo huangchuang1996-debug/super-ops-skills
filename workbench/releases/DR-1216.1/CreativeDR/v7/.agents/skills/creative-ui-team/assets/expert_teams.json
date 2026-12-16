@@ -1,0 +1,1431 @@
+{
+  "schema_version": "4.0",
+  "as_of": "2026-12-07",
+  "timezone": "Asia/Shanghai",
+  "architecture": {
+    "coordinator_skills": 1,
+    "independent_team_skills": 8,
+    "member_skill_modules": 78,
+    "production_workflows": 12,
+    "production_stages": 90,
+    "base_modules": 64,
+    "replica_modules": 14
+  },
+  "status_contract": "Original member cards supplied; community component installation and target account/runtime readiness are tracked separately.",
+  "teams": [
+    {
+      "id": "ui-design",
+      "name": "UI与产品设计专家团",
+      "workflow_ids": [
+        "ui-product"
+      ],
+      "owner": "产品设计负责人，任务流与设计系统所有者",
+      "members": [
+        {
+          "id": "ui-task-research",
+          "name": "任务与参考流程研究",
+          "inputs": [
+            "brief.json",
+            "现有产品/项目"
+          ],
+          "outputs": [
+            "research/user_tasks.json",
+            "research/patterns.md"
+          ],
+          "steps": [
+            "明确主要用户、核心任务、内容与数据限制。",
+            "查看相近产品实际流程，保留3–5个有用途的模式。",
+            "把真实证据、用户要求、待验证假设分开；记录当前技术栈与设计系统。"
+          ],
+          "checks": [
+            "没有把猜测写成用户访谈",
+            "参考解决同类任务",
+            "保留现有项目行为和约束"
+          ],
+          "component_ids": [
+            "host-research",
+            "figma-official"
+          ],
+          "depends_on": [],
+          "repair_to": [
+            "ui-task-research"
+          ],
+          "implementation_kind": "original_specialist_module_with_optional_component_adapters",
+          "component_requirement": "候选映射；按现有能力和任务选择，不要求全装。",
+          "implementation_status": "supplied_original_skill_module",
+          "module_type": "original_member_workflow",
+          "module_file": "references/members/ui-task-research.md"
+        },
+        {
+          "id": "ui-architecture",
+          "name": "信息架构与状态建模",
+          "inputs": [
+            "research/user_tasks.json"
+          ],
+          "outputs": [
+            "design/flows.json",
+            "design/state_matrix.csv"
+          ],
+          "steps": [
+            "拆页面、导航、对象关系与主要操作。",
+            "逐关键流程补成功、加载、空、错误、权限不足和边界状态。",
+            "规定一个主行动及其完成反馈，选择最小可验证路径。"
+          ],
+          "checks": [
+            "核心任务可走通",
+            "没有死路或只有外观的按钮",
+            "状态与数据可实现"
+          ],
+          "component_ids": [],
+          "depends_on": [
+            "ui-task-research"
+          ],
+          "repair_to": [
+            "ui-architecture"
+          ],
+          "implementation_kind": "original_specialist_module_with_optional_component_adapters",
+          "component_requirement": "候选映射；按现有能力和任务选择，不要求全装。",
+          "implementation_status": "supplied_original_skill_module",
+          "module_type": "original_member_workflow",
+          "module_file": "references/members/ui-architecture.md"
+        },
+        {
+          "id": "ui-wireframe",
+          "name": "低保真交互与内容布局",
+          "inputs": [
+            "design/flows.json",
+            "真实内容样本"
+          ],
+          "outputs": [
+            "design/wireframes/",
+            "reviews/wireframe_walkthrough.md"
+          ],
+          "steps": [
+            "先用真实长短内容形成低保真布局。",
+            "走通核心任务，检查导航、表单、信息优先级。",
+            "确定一个结构方向再进入高保真，最多比较两个低成本方案。"
+          ],
+          "checks": [
+            "真实内容能容纳",
+            "主要控件可发现",
+            "不同状态布局稳定"
+          ],
+          "component_ids": [
+            "figma-official"
+          ],
+          "depends_on": [
+            "ui-architecture"
+          ],
+          "repair_to": [
+            "ui-wireframe",
+            "ui-architecture"
+          ],
+          "implementation_kind": "original_specialist_module_with_optional_component_adapters",
+          "component_requirement": "候选映射；按现有能力和任务选择，不要求全装。",
+          "implementation_status": "supplied_original_skill_module",
+          "module_type": "original_member_workflow",
+          "module_file": "references/members/ui-wireframe.md"
+        },
+        {
+          "id": "ui-design-system",
+          "name": "设计系统与品牌规范",
+          "inputs": [
+            "design/wireframes/",
+            "现有tokens",
+            "research/patterns.md"
+          ],
+          "outputs": [
+            "design/DESIGN.md",
+            "design/tokens.json"
+          ],
+          "steps": [
+            "用UI UX Pro Max基础资料匹配目标产品和技术栈。",
+            "保留或扩展现有语义tokens，锁定字阶、间距、颜色、圆角和交互反馈。",
+            "设定组件规则及动效用途，避免多套审美指令同时争夺主导。"
+          ],
+          "checks": [
+            "规范能映射到真实组件",
+            "品牌与可读性兼容",
+            "仅一次定方向并记录理由"
+          ],
+          "component_ids": [
+            "ui-ux-pro-max"
+          ],
+          "depends_on": [
+            "ui-wireframe"
+          ],
+          "repair_to": [
+            "ui-design-system"
+          ],
+          "implementation_kind": "original_specialist_module_with_optional_component_adapters",
+          "component_requirement": "候选映射；按现有能力和任务选择，不要求全装。",
+          "implementation_status": "supplied_original_skill_module",
+          "module_type": "original_member_workflow",
+          "module_file": "references/members/ui-design-system.md"
+        },
+        {
+          "id": "ui-content",
+          "name": "界面文案与微文案",
+          "inputs": [
+            "design/flows.json",
+            "design/state_matrix.csv",
+            "事实表"
+          ],
+          "outputs": [
+            "copy/ui_strings.json"
+          ],
+          "steps": [
+            "为按钮、字段、帮助、错误和空状态写准确短句。",
+            "统一术语、行动动词和反馈口吻，避免营销话替代操作信息。",
+            "保留可本地化键和长文本例子，核对重要承诺。"
+          ],
+          "checks": [
+            "错误信息给恢复动作",
+            "无虚构数据或夸大承诺",
+            "真实长度通过布局验证"
+          ],
+          "component_ids": [],
+          "depends_on": [
+            "ui-architecture"
+          ],
+          "repair_to": [
+            "ui-content"
+          ],
+          "implementation_kind": "original_specialist_module_with_optional_component_adapters",
+          "component_requirement": "候选映射；按现有能力和任务选择，不要求全装。",
+          "implementation_status": "supplied_original_skill_module",
+          "module_type": "original_member_workflow",
+          "module_file": "references/members/ui-content.md"
+        },
+        {
+          "id": "ui-implementation",
+          "name": "组件实现与可编辑交付",
+          "inputs": [
+            "design/tokens.json",
+            "design/flows.json",
+            "copy/ui_strings.json",
+            "现有项目"
+          ],
+          "outputs": [
+            "app/",
+            "design/editable_source_when_requested"
+          ],
+          "steps": [
+            "选一个实现主台：现有前端栈或真实Figma画布，按最终交付决定。",
+            "兼容React项目优先公开shadcn真实组件；其他栈用其原生组件。",
+            "先完成一条关键流程的响应式和状态，再推广其组件；按项目约定实现。"
+          ],
+          "checks": [
+            "代码/画布真实存在且能打开",
+            "调用的是实际组件接口",
+            "未把截图当成可运行界面"
+          ],
+          "component_ids": [
+            "shadcn-ui",
+            "figma-official"
+          ],
+          "depends_on": [
+            "ui-design-system",
+            "ui-content"
+          ],
+          "repair_to": [
+            "ui-implementation"
+          ],
+          "implementation_kind": "original_specialist_module_with_optional_component_adapters",
+          "component_requirement": "候选映射；按现有能力和任务选择，不要求全装。",
+          "implementation_status": "supplied_original_skill_module",
+          "module_type": "original_member_workflow",
+          "module_file": "references/members/ui-implementation.md"
+        },
+        {
+          "id": "ui-functional-qa",
+          "name": "浏览器交互与响应式验收",
+          "inputs": [
+            "app/",
+            "design/state_matrix.csv",
+            "brief.json"
+          ],
+          "outputs": [
+            "reviews/interaction_qa.json",
+            "reviews/screenshots/"
+          ],
+          "steps": [
+            "启动实际项目并在目标视口运行关键流程。",
+            "检查键盘焦点、表单恢复、溢出、长文字、空/错/加载状态。",
+            "记录已跑场景和没跑的设备；修后只复测受影响流程。"
+          ],
+          "checks": [
+            "有实际运行/观察证据",
+            "截图审美与功能测试分开",
+            "关键流程可完成"
+          ],
+          "component_ids": [
+            "playwright-cli"
+          ],
+          "depends_on": [
+            "ui-implementation"
+          ],
+          "repair_to": [
+            "ui-implementation",
+            "ui-architecture",
+            "ui-content"
+          ],
+          "implementation_kind": "original_specialist_module_with_optional_component_adapters",
+          "component_requirement": "候选映射；按现有能力和任务选择，不要求全装。",
+          "implementation_status": "supplied_original_skill_module",
+          "module_type": "original_member_workflow",
+          "module_file": "references/members/ui-functional-qa.md"
+        },
+        {
+          "id": "ui-design-critique",
+          "name": "独立设计审查与精修",
+          "inputs": [
+            "实际页面/截图",
+            "design/DESIGN.md",
+            "brief.json"
+          ],
+          "outputs": [
+            "reviews/design_critique.json",
+            "reviews/polish_patch.md"
+          ],
+          "steps": [
+            "用Impeccable或等价原创检查执行一次目标明确的critique/audit。",
+            "逐组件检查层级、节奏、对比、字体和与既定方向的偏差。",
+            "仅将有证据问题送回对应组件精修；保留品牌合理例外，不为检测器过关任意改风格。"
+          ],
+          "checks": [
+            "不只扫描源码就声称页面通过",
+            "每项改动有位置和用途",
+            "真实限制留在交付说明"
+          ],
+          "component_ids": [
+            "impeccable",
+            "playwright-cli"
+          ],
+          "depends_on": [
+            "ui-implementation"
+          ],
+          "repair_to": [
+            "ui-design-system",
+            "ui-implementation",
+            "ui-content"
+          ],
+          "implementation_kind": "original_specialist_module_with_optional_component_adapters",
+          "component_requirement": "候选映射；按现有能力和任务选择，不要求全装。",
+          "implementation_status": "supplied_original_skill_module",
+          "module_type": "original_member_workflow",
+          "module_file": "references/members/ui-design-critique.md"
+        }
+      ],
+      "light_mode": {
+        "use_when": "单页面或一个关键流程，已有项目和技术栈。",
+        "active_members": [
+          "ui-task-research",
+          "ui-architecture",
+          "ui-wireframe",
+          "ui-design-system",
+          "ui-content",
+          "ui-implementation",
+          "ui-functional-qa",
+          "ui-design-critique"
+        ],
+        "behavior": "线框以简洁结构说明完成，不另建大型Figma项目；轻量审查可由独立审稿者一次覆盖功能与设计，但记录两类证据。直接复用现有组件。",
+        "role_merges": {
+          "ui-architecture": [
+            "ui-wireframe"
+          ],
+          "ui-functional-qa": [
+            "ui-design-critique"
+          ]
+        },
+        "invariant": "合并执行不等于漏掉必要产物和审查；可省略不适用的工具/文件，不能假造上游已经产出。"
+      },
+      "full_mode": {
+        "use_when": "新产品、多页面、多状态、团队交付或设计系统迁移。",
+        "active_members": [
+          "ui-task-research",
+          "ui-architecture",
+          "ui-wireframe",
+          "ui-design-system",
+          "ui-content",
+          "ui-implementation",
+          "ui-functional-qa",
+          "ui-design-critique"
+        ],
+        "behavior": "先打通一条代表性复杂流程再扩展页面，始终用一个token系统。"
+      },
+      "parallelism": {
+        "max_simultaneous_workers": 3,
+        "parallel_groups": [
+          [
+            "ui-design-system",
+            "ui-content"
+          ],
+          [
+            "ui-functional-qa",
+            "ui-design-critique"
+          ]
+        ],
+        "serial_constraints": [
+          "IA确定后才能线框/内容",
+          "同一个组件目录只由一个实现者写",
+          "审查者输出问题清单，修改回到实现负责人"
+        ]
+      },
+      "budget": {
+        "wireframe_alternatives_max": 2,
+        "selected_design_systems": 1,
+        "pilot_flows": 1,
+        "default_review_viewports_css_px": [
+          360,
+          768,
+          1440
+        ],
+        "viewport_note": "规划的初始测试点，可按项目改变；未经实际运行不能写已测。",
+        "routine_repair_rounds_max": 2,
+        "image_generation": "仅实际需要新主视觉才调用图片团，不默认生图。"
+      },
+      "cross_team_handoffs": [
+        {
+          "to": "image-visual",
+          "when": "需品牌主视觉/图标场景素材",
+          "artifact": "资产尺寸用途、tokens、保留区域",
+          "return": "已审图素材+来源+编辑限制"
+        },
+        {
+          "to": "copy-strategy",
+          "when": "需要产品定位/营销页叙事",
+          "artifact": "用户任务与事实表",
+          "return": "准确价值主张与页面文案"
+        },
+        {
+          "to": "motion-design",
+          "when": "真实产品演示视频",
+          "artifact": "已验收可运行界面、演示状态与流程",
+          "return": "产品演示成片"
+        }
+      ],
+      "skill_name": "creative-ui-team",
+      "mode_note": "轻量模式合并执行者和中间文档；仍保留必要检查。active_members 是分工建议，不自动删除依赖或冒充完成。 V4按workflow_member_ids选择分工；复刻专项不在普通任务中强制运行。",
+      "workflow_member_ids": {
+        "ui-product": [
+          "ui-task-research",
+          "ui-architecture",
+          "ui-wireframe",
+          "ui-design-system",
+          "ui-content",
+          "ui-implementation",
+          "ui-functional-qa",
+          "ui-design-critique"
+        ]
+      },
+      "commercial_resources": {
+        "source_registry": "assets/commercial_sources.json",
+        "prompt_registry": "assets/commercial_prompts.json",
+        "quality_contract": "references/commercial-quality.md"
+      }
+    }
+  ],
+  "components": [
+    {
+      "id": "host-research",
+      "name": "宿主网页/图片检索与视觉读取",
+      "type": "native_tool",
+      "source_url": null,
+      "no_key_route": "用当前会话原生检索、公开来源和已实际读取的图片；不另接搜索 API。",
+      "prerequisites": [
+        "目标任务必须实际暴露搜索与图片查看工具",
+        "有访问权限的来源与素材"
+      ],
+      "excluded_routes": [
+        "外部付费搜索 Key",
+        "把缩略图标题当作已看过原图"
+      ],
+      "status": "available_current_session",
+      "observed_at": "2026-12-07",
+      "execution_verified": false,
+      "evidence": "当前工具契约提供 web search / image_query / view_image；本次未执行图片创作。",
+      "target_environment_verified": false
+    },
+    {
+      "id": "native-imagegen",
+      "name": "宿主原生图像生成与编辑",
+      "type": "native_tool",
+      "source_url": null,
+      "no_key_route": "使用当前 image_gen.imagegen 等实际暴露的原生能力及其参考图接口。",
+      "prerequisites": [
+        "目标任务有实际图像工具",
+        "真实参考图可通过受支持机制传入"
+      ],
+      "excluded_routes": [
+        "把可见 imagegen 技能名当成引擎已可用",
+        "自动切换到要求 OPENAI_API_KEY 的 CLI",
+        "编造 seed、mask、ControlNet 或精确尺寸参数"
+      ],
+      "status": "available_current_session",
+      "observed_at": "2026-12-07",
+      "execution_verified": false,
+      "evidence": "本会话原生工具契约明确支持文本提示与参考图编辑；目标桌面任务须自检。",
+      "target_environment_verified": false
+    },
+    {
+      "id": "youmind-prompts",
+      "name": "YouMind AI Image Prompts",
+      "type": "reference_retrieval_skill",
+      "source_url": "https://github.com/YouMind-OpenLab/ai-image-prompts-skill",
+      "no_key_route": "检索公开提示词及对应样图，用宿主模型解释可迁移的构图和光线；不承担生成。",
+      "prerequisites": [
+        "安装所选技能及其参考数据",
+        "能读取公开样图；更新脚本需要 Node/网络"
+      ],
+      "excluded_routes": [
+        "因提示词宣称跨模型就保证结果相同",
+        "把提示词图库当成生成引擎"
+      ],
+      "status": "needs_installation",
+      "observed_at": "2026-12-07",
+      "execution_verified": false,
+      "license_observed": "MIT",
+      "heat_observed": "GitHub 页面约 1.4k stars，整仓快照，不是质量评分。",
+      "source_refs": [
+        "turn193069285view1"
+      ]
+    },
+    {
+      "id": "baoyu-cover-image",
+      "name": "baoyu-cover-image",
+      "type": "planning_skill",
+      "source_url": "https://github.com/JimLiu/baoyu-skills/blob/main/skills/baoyu-cover-image/SKILL.md",
+      "no_key_route": "使用封面构图/色彩/文字/氛围规划，执行固定到已可用原生图像工具。",
+      "prerequisites": [
+        "按子技能安装并保留 references",
+        "生成后端另行核验"
+      ],
+      "excluded_routes": [
+        "整仓全装并默认启用 Key 后端",
+        "自动完整重生成来解决所有问题",
+        "把代码覆盖错字当作原生编辑"
+      ],
+      "status": "needs_installation",
+      "observed_at": "2026-12-07",
+      "execution_verified": false,
+      "integration": "用户已要求少操作时使用该组件支持的 --quick 路径，明确 aspect/language/backend；不自动接受新付费。",
+      "source_refs": [
+        "turn290381930view1",
+        "turn299193915view6"
+      ]
+    },
+    {
+      "id": "baoyu-xhs-images",
+      "name": "baoyu-xhs-images",
+      "type": "editorial_storyboard_skill",
+      "source_url": "https://github.com/JimLiu/baoyu-skills/blob/main/skills/baoyu-xhs-images/SKILL.md",
+      "no_key_route": "用于受众角度、分页大纲与每页画面规划，图像执行固定为原生生图；交接文字卡片时只取已冻结大纲。",
+      "prerequisites": [
+        "按子技能安装",
+        "使用真实内容素材",
+        "实际图像能力或独立排版执行器"
+      ],
+      "excluded_routes": [
+        "把完整生成页再交另一个排版器重复渲染",
+        "宣称会自动发布小红书",
+        "外部模型/图库 Key 后端"
+      ],
+      "status": "needs_installation",
+      "observed_at": "2026-12-07",
+      "execution_verified": false,
+      "integration": "使用其支持的 --yes 路径承接用户少操作偏好。只选一个分页策略，不默认生成三整套。",
+      "source_refs": [
+        "turn290381930view2",
+        "turn299193915view6"
+      ]
+    },
+    {
+      "id": "guizang-social-card",
+      "name": "Guizang Social Card Skill",
+      "type": "layout_skill_and_local_renderer",
+      "source_url": "https://github.com/op7418/guizang-social-card-skill",
+      "no_key_route": "用已有文本/图片在独立 HTML 卡片工程排版，经本地 Playwright 导出；主视觉新建/编辑仍交原生图像工具。",
+      "prerequisites": [
+        "Node/npm 与 Playwright 浏览器",
+        "可用字体及真实素材",
+        "保留原组件目录与许可"
+      ],
+      "excluded_routes": [
+        "把 HTML 排版冒充图像模型",
+        "用代码补丁擦改已生成图中文字",
+        "需图库或模型 Key 的素材分支",
+        "默认将 Live Photo 当成长视频剪辑"
+      ],
+      "status": "needs_installation",
+      "observed_at": "2026-12-07",
+      "execution_verified": false,
+      "license_observed": "AGPL-3.0；本规划不复制其源码。",
+      "integration": "总控在用户现有授权范围内安排一次常规版式验证，不重复询问是否审稿；字体首次下载属于部署依赖。",
+      "source_refs": [
+        "turn299193915view3",
+        "turn858507827view2"
+      ]
+    },
+    {
+      "id": "ui-ux-pro-max",
+      "name": "UI UX Pro Max 基础开源版",
+      "type": "design_system_skill",
+      "source_url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+      "no_key_route": "本地 Python 标准库搜索与设计规范生成，已有 Codex 执行实现。",
+      "prerequisites": [
+        "Python 3",
+        "安装时用当前官方 CLI 或宿主机制",
+        "目标项目的技术栈与现有 tokens"
+      ],
+      "excluded_routes": [
+        "Premium 品牌/生图能力当作基础版已包含",
+        "另接外部生成 API",
+        "给已有项目另建互不兼容的设计系统"
+      ],
+      "status": "needs_installation",
+      "observed_at": "2026-12-07",
+      "execution_verified": false,
+      "license_observed": "MIT",
+      "heat_observed": "GitHub 页面约 160.1k stars，整仓快照。",
+      "source_refs": [
+        "turn193069285view4"
+      ]
+    },
+    {
+      "id": "shadcn-ui",
+      "name": "shadcn/ui 公开组件与官方 MCP",
+      "type": "component_library_and_tool",
+      "source_url": "https://ui.shadcn.com/docs/mcp",
+      "no_key_route": "使用公开 registry 的真实组件源码/CLI或 MCP；标准 registry 不要求第三方 Key。",
+      "prerequisites": [
+        "兼容前端项目",
+        "Node/npm",
+        "正确 components.json 与已有组件约定"
+      ],
+      "excluded_routes": [
+        "私有或付费 registry Token",
+        "在非 React 兼容栈硬套组件",
+        "只复制静态外观不实现状态"
+      ],
+      "status": "needs_installation",
+      "observed_at": "2026-12-07",
+      "execution_verified": false,
+      "source_refs": [
+        "turn922685465view1",
+        "turn299193915view5"
+      ]
+    },
+    {
+      "id": "impeccable",
+      "name": "Impeccable 开源技能与检测器",
+      "type": "design_review_skill_and_local_checker",
+      "source_url": "https://github.com/pbakaus/impeccable",
+      "no_key_route": "本地 skills 与 detector 对实际源码/页面进行审查，选择 critique/audit/polish/harden 等明确动作。",
+      "prerequisites": [
+        "安装组件",
+        "页面检测需要可用 Chrome/Edge 或等价环境",
+        "初次检测引擎下载"
+      ],
+      "excluded_routes": [
+        "以分数代替实际问题证据",
+        "自动批准项目 hook",
+        "整站反复变体生成",
+        "外部付费服务或 Key 分支"
+      ],
+      "status": "needs_installation",
+      "observed_at": "2026-12-07",
+      "execution_verified": false,
+      "license_observed": "Apache-2.0",
+      "heat_observed": "GitHub 页面约 123.1k stars，整仓快照。",
+      "integration": "源码静态检查与实际页面检查分开；可按任务直接运行一次检测，hook 非必需。",
+      "source_refs": [
+        "turn299193915view2",
+        "turn858507827view0"
+      ]
+    },
+    {
+      "id": "figma-official",
+      "name": "Figma 官方插件/MCP",
+      "type": "official_authenticated_design_tool",
+      "source_url": "https://help.figma.com/hc/en-us/articles/39888629089175-ChatGPT-Codex-CLI-and-Figma-Set-up-the-MCP-server",
+      "no_key_route": "官方插件中登录 Figma 并授权已有账号；用于读取设计上下文或真实画布写入。",
+      "prerequisites": [
+        "安装官方插件",
+        "普通登录并授权",
+        "目标文件权限与实际可用工具"
+      ],
+      "excluded_routes": [
+        "Southleft 等需 PAT 的控制台路线",
+        "把 CLI 加 MCP 当作已安装配套 Skills",
+        "未实际写入却宣称有可编辑稿"
+      ],
+      "status": "needs_connection",
+      "observed_at": "2026-12-07",
+      "execution_verified": false,
+      "source_refs": [
+        "turn290381930view4"
+      ]
+    },
+    {
+      "id": "canva-official",
+      "name": "Canva 官方 MCP",
+      "type": "official_authenticated_design_tool",
+      "source_url": "https://www.canva.dev/solutions/mcp/",
+      "no_key_route": "登录并授权 Canva 账号，通过官方工具创建、编辑及导出真实 Canva 设计。",
+      "prerequisites": [
+        "支持的宿主接入",
+        "账号登录授权",
+        "工具 schema、文件权限与导出能力核验"
+      ],
+      "excluded_routes": [
+        "自行编写 Connect API 集成并索要 Key",
+        "假称仅有图片就是可编辑 Canva 文件"
+      ],
+      "status": "needs_connection",
+      "observed_at": "2026-12-07",
+      "execution_verified": false,
+      "source_refs": [
+        "turn922685465view2"
+      ]
+    },
+    {
+      "id": "playwright-cli",
+      "name": "Playwright CLI / 已有浏览器验证能力",
+      "type": "browser_verification_tool",
+      "source_url": "https://github.com/microsoft/playwright-cli",
+      "no_key_route": "在目标项目实际运行页面，检查布局和交互；若已有宿主浏览器能力足够，不重复安装。",
+      "prerequisites": [
+        "目标任务可控制的浏览器",
+        "本地项目可启动",
+        "选官方 CLI 时 Node 20+ 与浏览器运行时"
+      ],
+      "excluded_routes": [
+        "把截图审查当作交互已测试",
+        "同时维护多套浏览器读取层",
+        "未获准读取其他账号会话"
+      ],
+      "status": "needs_installation",
+      "observed_at": "2026-12-07",
+      "execution_verified": false,
+      "source_refs": [
+        "turn858507827view1"
+      ]
+    },
+    {
+      "id": "native-search",
+      "name": "宿主原生网页搜索",
+      "type": "native_tool",
+      "source_url": null,
+      "no_key_route": "使用当前宿主提供的检索工具，不接独立搜索API",
+      "prerequisites": [
+        "当前任务可调用搜索；结果页能实际打开"
+      ],
+      "excluded_routes": [
+        "Brave/Exa/Serper/Parallel自管Key分支"
+      ],
+      "status": "tool_schema_available_target_runtime_unverified",
+      "verified_at": "2026-12-07"
+    },
+    {
+      "id": "authorized-browser",
+      "name": "已授权正常浏览器会话",
+      "type": "native_tool_or_bridge",
+      "source_url": null,
+      "no_key_route": "正常网页登录；按已授权范围只读",
+      "prerequisites": [
+        "目标站点可达",
+        "使用已选定账号和授权页面"
+      ],
+      "excluded_routes": [
+        "绕过登录/验证码",
+        "批量写操作",
+        "手填Cookie或Token"
+      ],
+      "status": "tool_schema_available_target_runtime_unverified",
+      "verified_at": "2026-12-07"
+    },
+    {
+      "id": "local-analysis",
+      "name": "Python / SQLite 数据分析",
+      "type": "local_runtime",
+      "source_url": null,
+      "no_key_route": "本地读取JSONL/CSV、计算和存储；模型解释使用当前宿主",
+      "prerequisites": [
+        "目标任务可执行Python",
+        "合法可读的数据文件"
+      ],
+      "excluded_routes": [
+        "远程模型/数据库Key"
+      ],
+      "status": "available_in_current_executor_target_unverified",
+      "verified_at": "2026-12-07"
+    },
+    {
+      "id": "native-scheduler",
+      "name": "原生 Automations / dot / 已有本地调度",
+      "type": "scheduler",
+      "source_url": null,
+      "no_key_route": "使用实际可用宿主任务能力或已部署本地调度；不配置第三方推送Key",
+      "prerequisites": [
+        "用户有具体重复任务需求",
+        "主题、时区、频率、来源、交付位置明确",
+        "实际服务可用"
+      ],
+      "excluded_routes": [
+        "没有回执便声称运行",
+        "本次规划自动启动",
+        "手填Webhook/Token通知"
+      ],
+      "status": "tool_schema_available_not_scheduled",
+      "verified_at": "2026-12-07"
+    },
+    {
+      "id": "opencli-browser",
+      "name": "OpenCLI + opencli-browser",
+      "type": "cli_browser_bridge_and_skill",
+      "source_url": "https://github.com/jackwener/OpenCLI/blob/main/docs/guide/browser-bridge.md",
+      "no_key_route": "本机Browser Bridge复用本人普通登录，选只读命令",
+      "prerequisites": [
+        "本机运行时",
+        "Browser Bridge",
+        "目标网站正常会话",
+        "一次实际只读试跑"
+      ],
+      "excluded_routes": [
+        "发布/点赞/关注/私信",
+        "第三方数据API替代",
+        "重复采集底座"
+      ],
+      "status": "docs_verified_not_installed",
+      "verified_at": "2026-12-07",
+      "skill_path": "skills/opencli-browser/SKILL.md",
+      "skill_path_status": "README_install_name_verified_path_requires_repository_check"
+    },
+    {
+      "id": "xiaohongshu-mcp",
+      "name": "xiaohongshu-mcp",
+      "type": "local_mcp_and_browser_service",
+      "source_url": "https://github.com/xpzouying/xiaohongshu-mcp/blob/main/README.md",
+      "no_key_route": "本人普通登录后搜索、详情、主页和评论读取",
+      "prerequisites": [
+        "本地服务或正常浏览器插件",
+        "账号普通登录",
+        "可达MCP端点",
+        "具体只读调用验收"
+      ],
+      "excluded_routes": [
+        "自动发布/互动",
+        "手填账号凭据Token",
+        "把默认评论样本称为全部评论"
+      ],
+      "status": "docs_verified_not_installed",
+      "verified_at": "2026-12-07",
+      "read_tools": [
+        "search_feeds",
+        "get_feed_detail",
+        "list_feeds",
+        "user_profile"
+      ],
+      "limits": [
+        "get_feed_detail 默认只返回部分评论",
+        "内容定位参数由正常会话工具内部提供，用户不手填",
+        "第三方开源项目，不是平台官方API"
+      ]
+    },
+    {
+      "id": "last30days-local",
+      "name": "last30days 有界免 Key 研究分支",
+      "type": "agent_skill_and_retrieval_engine",
+      "source_url": "https://github.com/mvanhorn/last30days-skill/blob/main/CONFIGURATION.md",
+      "no_key_route": "宿主传入研究计划并负责综合；本地评分；仅实际可用公开源、yt-dlp和已授权正常浏览器/小红书会话",
+      "prerequisites": [
+        "支持版本的本地运行时",
+        "宿主模式显式--plan",
+        "需要的视频源才配yt-dlp",
+        "平台会话读取先验证"
+      ],
+      "excluded_routes": [
+        "外部模型重排",
+        "付费代理或数据API",
+        "自动实体/竞品解析的Key依赖",
+        "无字幕转写API",
+        "手填Token/App Password"
+      ],
+      "status": "docs_verified_not_installed",
+      "verified_at": "2026-12-07",
+      "skill_path": "skills/last30days/SKILL.md",
+      "configuration_constraints": [
+        "LAST30DAYS_REASONING_PROVIDER=local 或 off",
+        "明确源白名单与实际后端",
+        "不运行凭据设置向导",
+        "诊断只输出后端类型不输出凭据",
+        "若不能保证无Key分支，改用原生搜索而非改动用户凭据"
+      ],
+      "coverage": [
+        "Reddit/HN/Polymarket/GitHub公开源",
+        "YouTube按yt-dlp实际返回",
+        "TikTok/Instagram免Key分支结果有限且无评论",
+        "X/小红书依赖已授权正常会话"
+      ],
+      "additional_sources": [
+        "https://github.com/mvanhorn/last30days-skill"
+      ]
+    },
+    {
+      "id": "trendradar-public",
+      "name": "TrendRadar 公共榜单与RSS",
+      "type": "local_app",
+      "source_url": "https://github.com/sansan0/TrendRadar/blob/master/config/config.yaml",
+      "no_key_route": "公共热榜、RSS、keyword筛选、历史排名与本地报告；分析由宿主完成",
+      "prerequisites": [
+        "Python/uv或Docker",
+        "已试读公共源",
+        "本地历史数据目录"
+      ],
+      "excluded_routes": [
+        "AI分析/翻译",
+        "DeepSeek联网搜索",
+        "Token/Webhook通知",
+        "榜单排名冒充点赞或全量内容"
+      ],
+      "status": "docs_verified_not_installed",
+      "verified_at": "2026-12-07",
+      "configuration_constraints": [
+        "filter.method=keyword",
+        "ai_analysis.enabled=false",
+        "ai_translation.enabled=false",
+        "web_search.enabled=false",
+        "notification.enabled=false"
+      ],
+      "note": "不要只关展示区域；源配置中AI分析/翻译/通知默认开关需要显式关闭。"
+    },
+    {
+      "id": "rsshub-public",
+      "name": "RSSHub 按路由筛选",
+      "type": "rss_service",
+      "source_url": "https://github.com/DIYgod/RSSHub",
+      "no_key_route": "仅逐条验证无需额外凭据的公共路由；原生RSS优先",
+      "prerequisites": [
+        "本地或可达实例",
+        "具体路由实测",
+        "字段和更新时间可观测"
+      ],
+      "excluded_routes": [
+        "要求手填Cookie/Key的路由",
+        "全平台或稳定性承诺"
+      ],
+      "status": "repository_verified_route_dependencies_unverified",
+      "verified_at": "2026-12-07",
+      "verification_gap": "https://docs.rsshub.app/deploy/ 本轮无法读取；不复述旧路由依赖为本轮验证。"
+    },
+    {
+      "id": "changedetection-oauth-ui",
+      "name": "changedetection.io UI / 只读 OAuth MCP",
+      "type": "monitoring_app_and_oauth_mcp",
+      "source_url": "https://changedetection.io/MCP",
+      "no_key_route": "本地网页UI，或普通OAuth 2.1登录连接可达 /mcp/v1；按需只读scope",
+      "prerequisites": [
+        "应用已部署或已有账号",
+        "MCP按需开启",
+        "可达端点",
+        "实际OAuth能力和权限验收"
+      ],
+      "excluded_routes": [
+        "命名access-token手填分支",
+        "外部模型摘要Key",
+        "当作全网热点搜索"
+      ],
+      "status": "docs_verified_not_installed",
+      "verified_at": "2026-12-07",
+      "configuration_constraints": [
+        "需要时使用只读连接或 ?readonly=1",
+        "先检查回传工具和访问范围",
+        "本次不创建监控"
+      ],
+      "correction_to_previous_research": "2026-11-18官方文档说明ChatGPT可用OAuth，不应把全部MCP连接排除为手填Token。",
+      "additional_sources": [
+        "https://github.com/dgtlmoon/changedetection.io"
+      ]
+    },
+    {
+      "id": "marketing-product-context",
+      "name": "Marketing Skills / product-marketing",
+      "type": "agent_skill",
+      "source_url": "https://github.com/coreyhaines31/marketingskills/blob/main/skills/product-marketing/SKILL.md",
+      "no_key_route": "使用当前宿主维护受众、产品事实、定位与品牌语气",
+      "prerequisites": [
+        "读取实际安装版本",
+        "用户已有资料或可验证公开材料"
+      ],
+      "excluded_routes": [
+        "付费外部集成",
+        "重复询问已有上下文",
+        "自动推广/广告写操作"
+      ],
+      "status": "docs_verified_not_installed",
+      "verified_at": "2026-12-07",
+      "skill_path": "skills/product-marketing/SKILL.md"
+    },
+    {
+      "id": "marketing-customer-research",
+      "name": "Marketing Skills / customer-research",
+      "type": "agent_skill",
+      "source_url": "https://github.com/coreyhaines31/marketingskills/blob/main/skills/customer-research/SKILL.md",
+      "no_key_route": "分析用户已给资料和已授权公开内容；由宿主归纳需求",
+      "prerequisites": [
+        "真实评论/访谈/问卷等证据",
+        "逐条来源定位"
+      ],
+      "excluded_routes": [
+        "未经授权联系受访者",
+        "付费数据平台Key分支",
+        "把模型推测当访谈结果"
+      ],
+      "status": "docs_verified_not_installed",
+      "verified_at": "2026-12-07",
+      "skill_path": "skills/customer-research/SKILL.md"
+    },
+    {
+      "id": "marketing-content-strategy",
+      "name": "Marketing Skills / content-strategy",
+      "type": "agent_skill",
+      "source_url": "https://github.com/coreyhaines31/marketingskills/blob/main/skills/content-strategy/SKILL.md",
+      "no_key_route": "以已验证用户需求和品牌资料决定内容结构与优先级",
+      "prerequisites": [
+        "事实简报",
+        "证据和可制作资源"
+      ],
+      "excluded_routes": [
+        "凭空填写搜索量/转化率",
+        "外部SEO或模型Key"
+      ],
+      "status": "docs_verified_not_installed",
+      "verified_at": "2026-12-07",
+      "skill_path": "skills/content-strategy/SKILL.md"
+    },
+    {
+      "id": "marketing-copywriting",
+      "name": "Marketing Skills / copywriting",
+      "type": "agent_skill",
+      "source_url": "https://github.com/coreyhaines31/marketingskills/blob/main/skills/copywriting/SKILL.md",
+      "no_key_route": "现有宿主起草页面型主文案、标题、CTA",
+      "prerequisites": [
+        "明确页面目的",
+        "可支持的产品事实"
+      ],
+      "excluded_routes": [
+        "未经支持的结果承诺",
+        "把页面文案模板机械套在所有社媒格式"
+      ],
+      "status": "docs_verified_not_installed",
+      "verified_at": "2026-12-07",
+      "skill_path": "skills/copywriting/SKILL.md"
+    },
+    {
+      "id": "marketing-social",
+      "name": "Marketing Skills / social",
+      "type": "agent_skill",
+      "source_url": "https://github.com/coreyhaines31/marketingskills/blob/main/skills/social/SKILL.md",
+      "no_key_route": "当前宿主做平台内容改编；中文平台读对应参考",
+      "prerequisites": [
+        "事实主稿",
+        "平台和格式",
+        "实际当前规则需要核验"
+      ],
+      "excluded_routes": [
+        "整库发布/广告集成自动启用",
+        "API发布",
+        "未经用户授权发帖"
+      ],
+      "status": "docs_verified_not_installed",
+      "verified_at": "2026-12-07",
+      "skill_path": "skills/social/SKILL.md",
+      "reference_path": "skills/social/references/chinese-platforms.md"
+    },
+    {
+      "id": "marketing-copy-editing",
+      "name": "Marketing Skills / copy-editing",
+      "type": "agent_skill",
+      "source_url": "https://github.com/coreyhaines31/marketingskills/blob/main/skills/copy-editing/SKILL.md",
+      "no_key_route": "现有宿主分项修订清晰度、声音、证据和表达",
+      "prerequisites": [
+        "完整实际稿件",
+        "事实台账",
+        "语气约束"
+      ],
+      "excluded_routes": [
+        "为润色改动数字/主体/确定程度",
+        "机械为每句重写"
+      ],
+      "status": "docs_verified_not_installed",
+      "verified_at": "2026-12-07",
+      "skill_path": "skills/copy-editing/SKILL.md"
+    },
+    {
+      "id": "humanizer-zh",
+      "name": "Humanizer-zh",
+      "type": "agent_skill",
+      "source_url": "https://github.com/op7418/Humanizer-zh/blob/main/SKILL.md",
+      "no_key_route": "现有宿主执行中文保真编辑，移除冗余和生硬套话",
+      "prerequisites": [
+        "可读文本",
+        "明确要保留的事实和作者声音"
+      ],
+      "excluded_routes": [
+        "AI检测绕过保证",
+        "编造亲历或身份",
+        "将编辑指导当生成引擎"
+      ],
+      "status": "docs_verified_not_installed",
+      "verified_at": "2026-12-07",
+      "skill_path": "SKILL.md"
+    },
+    {
+      "id": "vid-native-research",
+      "name": "原生检索与视觉参考检查",
+      "type": "native_capability",
+      "source_url": null,
+      "no_key_route": "使用本会话实际提供的网页/图片搜索及视觉读取；不接付费搜索 API。",
+      "prerequisites": [
+        "实际可调用的检索工具",
+        "可访问且已查看的参考"
+      ],
+      "excluded_routes": [
+        "第三方搜索 API Key",
+        "只凭搜索摘要宣称看过视频"
+      ],
+      "status": "available_in_current_context",
+      "evidence": "工具定义可见，已实际检索作者仓库"
+    },
+    {
+      "id": "vid-native-image",
+      "name": "原生图像生成与编辑",
+      "type": "native_capability",
+      "source_url": null,
+      "no_key_route": "以宿主原生图像工具完成身份、场景和关键帧。",
+      "prerequisites": [
+        "工具入口",
+        "参考文件可读",
+        "对应使用额度"
+      ],
+      "excluded_routes": [
+        "自管外部模型 Key",
+        "虚构 seed/depth/精确相机轨迹支持"
+      ],
+      "status": "tool_exposed_not_run_in_this_subtask",
+      "evidence": "本会话 image_gen 工具定义"
+    },
+    {
+      "id": "vid-drama-story",
+      "name": "Drama Skills：develop/write",
+      "type": "community_skill_subset",
+      "source_url": "https://github.com/zenstory-ai/drama-skills",
+      "no_key_route": "仅采用宿主模型写作、剧作拆解及本地文档检查。",
+      "prerequisites": [
+        "作者源码按具体子技能读取",
+        "使用脚本时满足其 Python 版本要求"
+      ],
+      "excluded_routes": [
+        "short-drama-produce 内置平台密钥生成"
+      ],
+      "status": "author_docs_verified_not_installed",
+      "source_paths": [
+        "skills/short-drama-develop/SKILL.md",
+        "skills/short-drama-write/SKILL.md"
+      ]
+    },
+    {
+      "id": "vid-drama-assets",
+      "name": "Drama Skills：assets/image-prompts",
+      "type": "community_skill_subset",
+      "source_url": "https://github.com/zenstory-ai/drama-skills",
+      "no_key_route": "设定、参考图提示词和连续性文档由宿主执行；实际生图交原生能力。",
+      "prerequisites": [
+        "可访问角色/场景/产品资料",
+        "对应子技能"
+      ],
+      "excluded_routes": [
+        "平台 Key 生图后端"
+      ],
+      "status": "author_docs_verified_not_installed",
+      "source_paths": [
+        "skills/short-drama-assets/SKILL.md",
+        "skills/short-drama-image-prompts/SKILL.md"
+      ]
+    },
+    {
+      "id": "vid-drama-shots",
+      "name": "Drama Skills：storyboard/video-prompts",
+      "type": "community_skill_subset",
+      "source_url": "https://github.com/zenstory-ai/drama-skills",
+      "no_key_route": "仅使用分镜与内容提示词方法；由本方案适配真实生成接口。",
+      "prerequisites": [
+        "已锁定剧本和资产",
+        "对应子技能"
+      ],
+      "excluded_routes": [
+        "把提示词写出的多参考/尾帧等当作已支持接口",
+        "内置 API 生产分支"
+      ],
+      "status": "author_docs_verified_not_installed",
+      "source_paths": [
+        "skills/short-drama-storyboard/SKILL.md",
+        "skills/short-drama-video-prompts/SKILL.md"
+      ]
+    },
+    {
+      "id": "vid-drama-review",
+      "name": "Drama Skills：review/edit 的本地子集",
+      "type": "community_skill_subset",
+      "source_url": "https://github.com/zenstory-ai/drama-skills",
+      "no_key_route": "检查剧本提示词与本地已有镜头；本地剪辑仅按真实文件执行。",
+      "prerequisites": [
+        "作者子技能",
+        "剪辑时 FFmpeg/FFprobe"
+      ],
+      "excluded_routes": [
+        "外部付费模型/生产 API",
+        "把文档审查代替看真实成片"
+      ],
+      "status": "author_docs_verified_not_installed",
+      "source_paths": [
+        "skills/short-drama-review/SKILL.md",
+        "skills/short-drama-edit/SKILL.md"
+      ]
+    },
+    {
+      "id": "vid-blender",
+      "name": "Blender 白模与三维预演",
+      "type": "local_application",
+      "source_url": "https://www.blender.org/",
+      "no_key_route": "现有本地 Blender 创建几何、站位、相机与动画并渲染。",
+      "prerequisites": [
+        "真实可运行的 Blender",
+        "场景文件及可用 CPU/GPU",
+        "输出路径"
+      ],
+      "excluded_routes": [
+        "第三方云渲染 Key",
+        "把静态白底图称三维白模"
+      ],
+      "status": "reported_verified_on_user_desktop",
+      "evidence": "用户本轮截图报告已打开原白模并检查192个相机采样；本会话有原白模执行记录，目标当前状态仍需从该任务实际继承"
+    },
+    {
+      "id": "vid-capcut-generate",
+      "name": "CapCut generate-media 与原生生成工具",
+      "type": "official_connected_app",
+      "source_url": null,
+      "no_key_route": "使用普通已连接账号及工具卡片支持的图像/视频生成。",
+      "prerequisites": [
+        "支持的桌面宿主",
+        "正确账号与实际权限",
+        "当前模型 schema 与额度",
+        "工具要求的参数/费用确认"
+      ],
+      "excluded_routes": [
+        "外部平台 Key",
+        "未暴露的尾帧/depth/轨迹控制",
+        "把连接成功当任意模型可用"
+      ],
+      "status": "tool_exposed_user_reports_account_connected",
+      "source_skill": "capcut:generate-media",
+      "evidence": "当前 CapCut generation 工具定义可见；桌面连接为用户截图报告；本子任务未提交生成"
+    },
+    {
+      "id": "vid-capcut-edit",
+      "name": "CapCut video-editing + stdraft-builder + web-collaborative-editing",
+      "type": "official_skill_suite",
+      "source_url": null,
+      "no_key_route": "普通已连接账户下进行粗剪、字幕、原子后期和草稿保存；导出单独取回结果。",
+      "prerequisites": [
+        "支持的桌面宿主",
+        "实际草稿/媒体 ID",
+        "具体字幕/编辑/导出工具"
+      ],
+      "excluded_routes": [
+        "字幕任务错误路由至 AI rough cut",
+        "把草稿保存当导出成片",
+        "绕过实际版本检查"
+      ],
+      "status": "installed_skill_read_runtime_not_retested",
+      "source_skill": "capcut:video-editing",
+      "source_resource": "skill://plugin_asdk_app_6af426e55dd48191a33a7827d92c12dd/video-editing/SKILL.md"
+    },
+    {
+      "id": "vid-capcut-motion",
+      "name": "CapCut motion-video / HyperFrames",
+      "type": "official_skill_suite",
+      "source_url": null,
+      "no_key_route": "在已确认本地 Codex Desktop 使用 HTML/HyperFrames 组织动效与官方交付。",
+      "prerequisites": [
+        "支持的本地桌面任务",
+        "当前 HyperFrames 运行时",
+        "所选交付通道与工具"
+      ],
+      "excluded_routes": [
+        "不支持宿主强行生成",
+        "未经支持的 HTML 到可编辑 CapCut 图层转换",
+        "外部生图/配音 Key"
+      ],
+      "status": "installed_skill_read_runtime_not_retested",
+      "source_skill": "capcut:motion-video",
+      "source_resource": "skill://plugin_asdk_app_6af426e55dd48191a33a7827d92c12dd/motion-video/SKILL.md"
+    },
+    {
+      "id": "vid-remotion-create",
+      "name": "Remotion Create/Studio",
+      "type": "official_skill_suite",
+      "source_url": "https://www.remotion.dev/docs/agents/skills",
+      "no_key_route": "本地 Node/React 工程与预览，不启用云渲染。",
+      "prerequisites": [
+        "Node.js/npm",
+        "工程依赖",
+        "受支持浏览器",
+        "适用软件许可或现有权益"
+      ],
+      "excluded_routes": [
+        "Lambda/Cloud Run 账户与付费 API",
+        "要求手填 license key 的分支"
+      ],
+      "status": "installed_skill_read_runtime_not_retested",
+      "source_skill": "remotion:remotion-create; remotion:remotion-studio"
+    },
+    {
+      "id": "vid-remotion-markup",
+      "name": "Remotion Markup",
+      "type": "official_skill",
+      "source_url": "https://www.remotion.dev/docs/agents/skills",
+      "no_key_route": "本地实现组成、动画、布局、媒体、声音和时间。",
+      "prerequisites": [
+        "既有 Remotion 工程",
+        "真实素材",
+        "当前文档"
+      ],
+      "excluded_routes": [
+        "运行时 Date.now/无种子随机影响帧渲染",
+        "外部模型或图库 Key"
+      ],
+      "status": "available_skill_catalog_official_docs_verified",
+      "source_skill": "remotion:remotion-markup"
+    },
+    {
+      "id": "vid-remotion-render",
+      "name": "Remotion Render",
+      "type": "official_skill",
+      "source_url": "https://www.remotion.dev/docs/cli/render",
+      "no_key_route": "本地渲染视频/静帧，复用已有项目。",
+      "prerequisites": [
+        "本地运行环境",
+        "能解析的 composition",
+        "输出路径"
+      ],
+      "excluded_routes": [
+        "未经核实启用云渲染"
+      ],
+      "status": "installed_skill_read_runtime_not_retested",
+      "source_skill": "remotion:remotion-render"
+    },
+    {
+      "id": "vid-remotion-captions",
+      "name": "Remotion Captions",
+      "type": "official_skill",
+      "source_url": "https://www.remotion.dev/docs/agents/skills",
+      "no_key_route": "使用已有/本地转写字幕，按 Caption JSON 处理与显示。",
+      "prerequisites": [
+        "真实字幕/音轨",
+        "本地转写或用户提供SRT",
+        "工程依赖"
+      ],
+      "excluded_routes": [
+        "云转写 Key 路线",
+        "根据提纲编造真实逐字稿"
+      ],
+      "status": "installed_skill_read_runtime_not_retested",
+      "source_skill": "remotion:remotion-captions"
+    },
+    {
+      "id": "vid-shotcraft",
+      "name": "Video Shotcraft：镜头、声音、剪映交接子集",
+      "type": "community_skill",
+      "source_url": "https://github.com/Vincentwei1021/video-shotcraft",
+      "no_key_route": "本地 Remotion，真实页面采集与镜头配方；按需使用无需 Key 的素材搜索。",
+      "prerequisites": [
+        "作者完整选定卡/对应 demo",
+        "Node/Remotion",
+        "采集浏览器",
+        "所选声音路线需FFmpeg",
+        "适用许可"
+      ],
+      "excluded_routes": [
+        "publish/upload_post.py",
+        "UPLOAD_POST_API_KEY",
+        "未经核验的Windows剪映导出"
+      ],
+      "status": "author_skill_read_not_installed",
+      "source_paths": [
+        "SKILL.md",
+        "references/pipeline.md",
+        "references/shots/",
+        "references/music-beat-sync.md",
+        "references/sound-design.md",
+        "references/sfx-sourcing.md",
+        "references/jianying-export.md"
+      ],
+      "evidence": "原作者入口本轮可读；单个项目文件按真正使用时继续读取"
+    },
+    {
+      "id": "vid-whisper",
+      "name": "Whisper 本地转写",
+      "type": "local_model_tool",
+      "source_url": "https://github.com/openai/whisper",
+      "no_key_route": "本地已有模型推理，输出真实时间码。",
+      "prerequisites": [
+        "Python/PyTorch",
+        "FFmpeg",
+        "已下载的合适模型",
+        "可访问音轨"
+      ],
+      "excluded_routes": [
+        "OpenAI/其他云转写 API",
+        "无音轨编造台词"
+      ],
+      "status": "reported_verified_on_user_desktop",
+      "evidence": "用户截图报告中文测试音频已生成带时码字幕；本子任务只读官方源"
+    },
+    {
+      "id": "vid-storytoolkit",
+      "name": "StoryToolkitAI 本地转录与选段",
+      "type": "local_application",
+      "source_url": "https://github.com/octimot/StoryToolkitAI",
+      "no_key_route": "本地转录/索引、Story Editor 与 EDL/XML 交接；可由宿主完成文本推理。",
+      "prerequisites": [
+        "应用/依赖/本地模型",
+        "原始媒体",
+        "目标编辑器导入兼容"
+      ],
+      "excluded_routes": [
+        "OpenAI或其他外部LLM/翻译Key",
+        "未核实的说话人模型授权分支"
+      ],
+      "status": "author_docs_verified_not_installed"
+    },
+    {
+      "id": "vid-ffmpeg",
+      "name": "FFmpeg / FFprobe",
+      "type": "local_tool",
+      "source_url": "https://ffmpeg.org/ffprobe.html",
+      "no_key_route": "本地媒体探测、代理、转码、混音、解码与技术检查。",
+      "prerequisites": [
+        "真实可运行的二进制",
+        "源媒体和输出路径"
+      ],
+      "excluded_routes": [
+        "未必要的外部云渲染"
+      ],
+      "status": "reported_verified_on_user_desktop",
+      "evidence": "用户截图与本会话原示例记录；本子任务未重新执行"
+    }
+  ]
+}

@@ -1,0 +1,148 @@
+{
+  "as_of": "2026-12-07",
+  "components": [
+    {
+      "id": "host-research",
+      "name": "宿主网页/图片检索与视觉读取",
+      "type": "native_tool",
+      "source_url": null,
+      "no_key_route": "用当前会话原生检索、公开来源和已实际读取的图片；不另接搜索 API。",
+      "prerequisites": [
+        "目标任务必须实际暴露搜索与图片查看工具",
+        "有访问权限的来源与素材"
+      ],
+      "excluded_routes": [
+        "外部付费搜索 Key",
+        "把缩略图标题当作已看过原图"
+      ],
+      "status": "available_current_session",
+      "observed_at": "2026-12-07",
+      "execution_verified": false,
+      "evidence": "当前工具契约提供 web search / image_query / view_image；本次未执行图片创作。",
+      "target_environment_verified": false
+    },
+    {
+      "id": "ui-ux-pro-max",
+      "name": "UI UX Pro Max 基础开源版",
+      "type": "design_system_skill",
+      "source_url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+      "no_key_route": "本地 Python 标准库搜索与设计规范生成，已有 Codex 执行实现。",
+      "prerequisites": [
+        "Python 3",
+        "安装时用当前官方 CLI 或宿主机制",
+        "目标项目的技术栈与现有 tokens"
+      ],
+      "excluded_routes": [
+        "Premium 品牌/生图能力当作基础版已包含",
+        "另接外部生成 API",
+        "给已有项目另建互不兼容的设计系统"
+      ],
+      "status": "needs_installation",
+      "observed_at": "2026-12-07",
+      "execution_verified": false,
+      "license_observed": "MIT",
+      "heat_observed": "GitHub 页面约 160.1k stars，整仓快照。",
+      "source_refs": [
+        "turn193069285view4"
+      ]
+    },
+    {
+      "id": "shadcn-ui",
+      "name": "shadcn/ui 公开组件与官方 MCP",
+      "type": "component_library_and_tool",
+      "source_url": "https://ui.shadcn.com/docs/mcp",
+      "no_key_route": "使用公开 registry 的真实组件源码/CLI或 MCP；标准 registry 不要求第三方 Key。",
+      "prerequisites": [
+        "兼容前端项目",
+        "Node/npm",
+        "正确 components.json 与已有组件约定"
+      ],
+      "excluded_routes": [
+        "私有或付费 registry Token",
+        "在非 React 兼容栈硬套组件",
+        "只复制静态外观不实现状态"
+      ],
+      "status": "needs_installation",
+      "observed_at": "2026-12-07",
+      "execution_verified": false,
+      "source_refs": [
+        "turn922685465view1",
+        "turn299193915view5"
+      ]
+    },
+    {
+      "id": "impeccable",
+      "name": "Impeccable 开源技能与检测器",
+      "type": "design_review_skill_and_local_checker",
+      "source_url": "https://github.com/pbakaus/impeccable",
+      "no_key_route": "本地 skills 与 detector 对实际源码/页面进行审查，选择 critique/audit/polish/harden 等明确动作。",
+      "prerequisites": [
+        "安装组件",
+        "页面检测需要可用 Chrome/Edge 或等价环境",
+        "初次检测引擎下载"
+      ],
+      "excluded_routes": [
+        "以分数代替实际问题证据",
+        "自动批准项目 hook",
+        "整站反复变体生成",
+        "外部付费服务或 Key 分支"
+      ],
+      "status": "needs_installation",
+      "observed_at": "2026-12-07",
+      "execution_verified": false,
+      "license_observed": "Apache-2.0",
+      "heat_observed": "GitHub 页面约 123.1k stars，整仓快照。",
+      "integration": "源码静态检查与实际页面检查分开；可按任务直接运行一次检测，hook 非必需。",
+      "source_refs": [
+        "turn299193915view2",
+        "turn858507827view0"
+      ]
+    },
+    {
+      "id": "figma-official",
+      "name": "Figma 官方插件/MCP",
+      "type": "official_authenticated_design_tool",
+      "source_url": "https://help.figma.com/hc/en-us/articles/39888629089175-ChatGPT-Codex-CLI-and-Figma-Set-up-the-MCP-server",
+      "no_key_route": "官方插件中登录 Figma 并授权已有账号；用于读取设计上下文或真实画布写入。",
+      "prerequisites": [
+        "安装官方插件",
+        "普通登录并授权",
+        "目标文件权限与实际可用工具"
+      ],
+      "excluded_routes": [
+        "Southleft 等需 PAT 的控制台路线",
+        "把 CLI 加 MCP 当作已安装配套 Skills",
+        "未实际写入却宣称有可编辑稿"
+      ],
+      "status": "needs_connection",
+      "observed_at": "2026-12-07",
+      "execution_verified": false,
+      "source_refs": [
+        "turn290381930view4"
+      ]
+    },
+    {
+      "id": "playwright-cli",
+      "name": "Playwright CLI / 已有浏览器验证能力",
+      "type": "browser_verification_tool",
+      "source_url": "https://github.com/microsoft/playwright-cli",
+      "no_key_route": "在目标项目实际运行页面，检查布局和交互；若已有宿主浏览器能力足够，不重复安装。",
+      "prerequisites": [
+        "目标任务可控制的浏览器",
+        "本地项目可启动",
+        "选官方 CLI 时 Node 20+ 与浏览器运行时"
+      ],
+      "excluded_routes": [
+        "把截图审查当作交互已测试",
+        "同时维护多套浏览器读取层",
+        "未获准读取其他账号会话"
+      ],
+      "status": "needs_installation",
+      "observed_at": "2026-12-07",
+      "execution_verified": false,
+      "source_refs": [
+        "turn858507827view1"
+      ]
+    }
+  ]
+}

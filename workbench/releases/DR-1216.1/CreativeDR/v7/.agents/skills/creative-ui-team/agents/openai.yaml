@@ -1,0 +1,13 @@
+interface:
+  display_name: UI与产品设计专家团
+  short_description: 真实任务、品牌设计系统、交互验收与图文排版支持，按实际画面定向改进
+  default_prompt: 使用 $creative-ui-team，读取项目与品牌规范，完成真实界面或指定可编辑排版，检查实际渲染、文字与交互，并保留已有设计和文案锁定。
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

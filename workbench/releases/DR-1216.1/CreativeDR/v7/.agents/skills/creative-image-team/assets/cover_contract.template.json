@@ -1,0 +1,38 @@
+{
+  "schema_version": "6.2",
+  "template_note": "For new Xiaohongshu/social-carousel cover production. Fill the actual context and page plan; unknown inputs must be labeled as assumptions. Empty templates are not deliverables. Existing 6.1 projects remain historical; never silently upgrade their acceptance.",
+  "topic": "",
+  "content_mode": "general_guide",
+  "locked_copy": [],
+  "pages": [
+    {
+      "id": "p01",
+      "purpose": "",
+      "reader_takeaway": "",
+      "headline": "",
+      "body": "",
+      "visual_role": "context",
+      "expected_visual": "",
+      "relation_reason": "",
+      "must_not_imply": [],
+      "asset_ids": [],
+      "final_file": "exports/01.png"
+    }
+  ],
+  "cover_context": {
+    "cover_page_id": "p01",
+    "account": "",
+    "content_type": "",
+    "target_reader": "",
+    "concrete_payoff": "",
+    "cover_promise": "",
+    "note_title": "",
+    "asset_basis": "",
+    "click_hypothesis": "",
+    "research_status": "limited",
+    "reference_evidence": [],
+    "limitations": [
+      "Reference access and task context have not been recorded."
+    ]
+  }
+}

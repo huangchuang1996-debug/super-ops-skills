@@ -1,0 +1,13 @@
+interface:
+  display_name: 图片与视觉设计专家团
+  short_description: 参考分工、图文一致、原生图像与可编辑中文字层，保留品牌表达并定向精修
+  default_prompt: 使用 $creative-image-team，结合本项目素材和偏好，先确定图文关系与参考分工，再完成有具体场景和材质的图片及准确排版；保留已认可文案。
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

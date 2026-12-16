@@ -1,0 +1,815 @@
+{
+  "research_date": "2026-12-08",
+  "scope": "静态一手研究精选；全部外部执行器本轮未运行；只吸收具体方法，用户授权与偏好不由外部文档改写",
+  "items": [
+    {
+      "id": "xpzouying__xiaohongshu-mcp",
+      "name": "xpzouying/xiaohongshu-mcp",
+      "repo_url": "https://github.com/xpzouying/xiaohongshu-mcp",
+      "stars": 17569,
+      "stars_as_of": "2026-12-08",
+      "updated_at": "2026-12-07T17:23:46Z",
+      "license": {
+        "spdx": "Apache-2.0",
+        "source": "https://github.com/xpzouying/xiaohongshu-mcp/blob/main/LICENSE",
+        "verification": "GitHub metadata or README/license declaration; full legal review not performed"
+      },
+      "key_policy": {
+        "classification": "login_required",
+        "dependencies": "Go或预编译包、浏览器、用户正常登录；本地服务鉴权不是付费数据Key",
+        "default_route": "仅选择不需要第三方Key/付费数据API的本地、原生或普通登录分支；未探测不视为当前可用"
+      },
+      "decision": "conditional_adapter",
+      "strengths": [
+        "本机浏览器MCP",
+        "图文/视频、搜索详情与账户功能",
+        "参数结构明确区分父评论/回复加载"
+      ],
+      "weaknesses": [
+        "load_all_comments默认仍有数量上限",
+        "reply_limit会跳过回复多的线程",
+        "写功能存在不等于已获本用户授权",
+        "未实测平台当前兼容性"
+      ],
+      "read_files": [
+        {
+          "path": "README.md",
+          "scope": "readme_excerpts",
+          "detail": "overview, dependencies/auth, feature/status and license sections where available; not full repository audit",
+          "url": "https://github.com/xpzouying/xiaohongshu-mcp/blob/main/README.md"
+        },
+        {
+          "path": "mcp_server.go",
+          "scope": "source_excerpt",
+          "detail": "lines 1–120; parameter schemas incl. comments/replies limits",
+          "url": "https://github.com/xpzouying/xiaohongshu-mcp/blob/main/mcp_server.go"
+        }
+      ],
+      "runtime_test": {
+        "status": "not_run",
+        "details": "仅读取公开文档/代码；未安装、执行第三方代码、登录社媒、采集用户会话或发布"
+      }
+    },
+    {
+      "id": "chang-zy__xiaohongshu-skill",
+      "name": "chang-zy/xiaohongshu-skill",
+      "repo_url": "https://github.com/chang-zy/xiaohongshu-skill",
+      "stars": 8,
+      "stars_as_of": "2026-12-08",
+      "updated_at": "2026-10-04T06:43:30Z",
+      "license": {
+        "spdx": "MIT",
+        "source": "https://github.com/chang-zy/xiaohongshu-skill/blob/main/LICENSE",
+        "verification": "GitHub metadata or README/license declaration; full legal review not performed"
+      },
+      "key_policy": {
+        "classification": "login_required",
+        "dependencies": "Python3.11、uv、Chrome Bridge扩展、正常登录",
+        "default_route": "仅选择不需要第三方Key/付费数据API的本地、原生或普通登录分支；未探测不视为当前可用"
+      },
+      "decision": "conditional_adapter",
+      "strengths": [
+        "Codex本机适配",
+        "有序图片与文字分读",
+        "评论加载状态、主页去重/结束条件",
+        "发布分步"
+      ],
+      "weaknesses": [
+        "技能夹带独占工具指令",
+        "验证页重试/绕路不能照搬",
+        "回复完整仅限已加载父评论",
+        "文档存在脚本路径漂移"
+      ],
+      "read_files": [
+        {
+          "path": "README.md",
+          "scope": "readme_excerpts",
+          "detail": "overview, dependencies/auth, feature/status and license sections where available; not full repository audit",
+          "url": "https://github.com/chang-zy/xiaohongshu-skill/blob/main/README.md"
+        },
+        {
+          "path": "SKILL.md",
+          "scope": "skill_full",
+          "detail": "full",
+          "url": "https://github.com/chang-zy/xiaohongshu-skill/blob/main/SKILL.md"
+        },
+        {
+          "path": "skills/xhs-explore/SKILL.md",
+          "scope": "skill_full",
+          "detail": "full",
+          "url": "https://github.com/chang-zy/xiaohongshu-skill/blob/main/skills/xhs-explore/SKILL.md"
+        },
+        {
+          "path": "scripts/xhs/feed_detail.py",
+          "scope": "source_excerpt",
+          "detail": "first approximately 14k characters; extraction, comments/replies, state/fallback routines",
+          "url": "https://github.com/chang-zy/xiaohongshu-skill/blob/main/scripts/xhs/feed_detail.py"
+        }
+      ],
+      "runtime_test": {
+        "status": "not_run",
+        "details": "仅读取公开文档/代码；未安装、执行第三方代码、登录社媒、采集用户会话或发布"
+      }
+    },
+    {
+      "id": "atian-create__lingzao-skill",
+      "name": "atian-create/lingzao-skill",
+      "repo_url": "https://github.com/atian-create/lingzao-skill",
+      "stars": 311,
+      "stars_as_of": "2026-12-08",
+      "updated_at": "2026-07-02T02:43:08Z",
+      "license": {
+        "spdx": "MIT-0",
+        "source": "https://github.com/atian-create/lingzao-skill/blob/main/LICENSE",
+        "verification": "GitHub metadata or README/license declaration; full legal review not performed"
+      },
+      "key_policy": {
+        "classification": "third_party_key_required",
+        "dependencies": "LINGZAO_API_KEY外部服务，执行排除；方法文本可参考",
+        "default_route": "仅选择不需要第三方Key/付费数据API的本地、原生或普通登录分支；未探测不视为当前可用"
+      },
+      "decision": "method_only_excluded_runtime",
+      "strengths": [
+        "研究→内容brief→视觉brief→生成→分层返修",
+        "有账号证据、样本与知识库路线"
+      ],
+      "weaknesses": [
+        "实际客户端强制LINGZAO_API_KEY",
+        "大量默认卡片/页数/标签公式不能适配用户",
+        "样例图未真实检查"
+      ],
+      "read_files": [
+        {
+          "path": "README.md",
+          "scope": "readme_excerpts",
+          "detail": "overview, dependencies/auth, feature/status and license sections where available; not full repository audit",
+          "url": "https://github.com/atian-create/lingzao-skill/blob/main/README.md"
+        },
+        {
+          "path": "SKILL.md",
+          "scope": "skill_excerpt",
+          "detail": "first approximately 13k characters",
+          "url": "https://github.com/atian-create/lingzao-skill/blob/main/SKILL.md"
+        },
+        {
+          "path": "playbooks/visual-generation-and-cover-workflow.md",
+          "scope": "workflow_full",
+          "detail": "full",
+          "url": "https://github.com/atian-create/lingzao-skill/blob/main/playbooks/visual-generation-and-cover-workflow.md"
+        },
+        {
+          "path": "playbooks/image-generation-execution-workflow.md",
+          "scope": "workflow_full",
+          "detail": "full",
+          "url": "https://github.com/atian-create/lingzao-skill/blob/main/playbooks/image-generation-execution-workflow.md"
+        },
+        {
+          "path": "scripts/lingzao_client.py",
+          "scope": "source_excerpt",
+          "detail": "API-key resolution, missing-key exception and Bearer header excerpts",
+          "url": "https://github.com/atian-create/lingzao-skill/blob/main/scripts/lingzao_client.py"
+        }
+      ],
+      "runtime_test": {
+        "status": "not_run",
+        "details": "仅读取公开文档/代码；未安装、执行第三方代码、登录社媒、采集用户会话或发布"
+      }
+    },
+    {
+      "id": "nanmicoder__mediacrawler",
+      "name": "NanmiCoder/MediaCrawler",
+      "repo_url": "https://github.com/NanmiCoder/MediaCrawler",
+      "stars": 72109,
+      "stars_as_of": "2026-12-08",
+      "updated_at": "2026-12-07T07:42:15Z",
+      "license": {
+        "spdx": null,
+        "source": null,
+        "verification": "GitHub metadata or README/license declaration; full legal review not performed"
+      },
+      "key_policy": {
+        "classification": "retired",
+        "dependencies": "当前无可安装源码",
+        "default_route": "仅选择不需要第三方Key/付费数据API的本地、原生或普通登录分支；未探测不视为当前可用"
+      },
+      "decision": "retired_excluded",
+      "strengths": [
+        "保留历史关注度与退役证据，提醒工具目录需要新鲜度管理"
+      ],
+      "weaknesses": [
+        "当前主仓已永久停维并删除历史代码",
+        "2026-12-07归档",
+        "不能按旧教程推荐安装"
+      ],
+      "read_files": [
+        {
+          "path": "README.md",
+          "scope": "readme_excerpts",
+          "detail": "overview, dependencies/auth, feature/status and license sections where available; not full repository audit",
+          "url": "https://github.com/NanmiCoder/MediaCrawler/blob/deprecated/README.md"
+        }
+      ],
+      "runtime_test": {
+        "status": "not_run",
+        "details": "仅读取公开文档/代码；未安装、执行第三方代码、登录社媒、采集用户会话或发布"
+      }
+    },
+    {
+      "id": "sansan0__trendradar",
+      "name": "sansan0/TrendRadar",
+      "repo_url": "https://github.com/sansan0/TrendRadar",
+      "stars": 64195,
+      "stars_as_of": "2026-12-08",
+      "updated_at": "2026-12-06T11:07:19Z",
+      "license": {
+        "spdx": "GPL-3.0",
+        "source": "https://github.com/sansan0/TrendRadar/blob/master/LICENSE",
+        "verification": "GitHub metadata or README/license declaration; full legal review not performed"
+      },
+      "key_policy": {
+        "classification": "branch_specific",
+        "dependencies": "Python、公开NewsNow/RSS；排除AI key、付费搜索/带Key推送路径",
+        "default_route": "仅选择不需要第三方Key/付费数据API的本地、原生或普通登录分支；未探测不视为当前可用"
+      },
+      "decision": "conditional_no_key_branch",
+      "strengths": [
+        "公开热榜/RSS、关键词过滤和历史报告",
+        "fetcher区分success/cache"
+      ],
+      "weaknesses": [
+        "默认AI分析与翻译启用，需显式关闭",
+        "公共NewsNow端点仍有外部可用性依赖",
+        "单热榜不代表用户需求"
+      ],
+      "read_files": [
+        {
+          "path": "README.md",
+          "scope": "readme_excerpts",
+          "detail": "overview, dependencies/auth, feature/status and license sections where available; not full repository audit",
+          "url": "https://github.com/sansan0/TrendRadar/blob/master/README.md"
+        },
+        {
+          "path": "config/config.yaml",
+          "scope": "config_excerpt",
+          "detail": "scheduler, platforms, RSS, websearch, notifications, AI and translation excerpts",
+          "url": "https://github.com/sansan0/TrendRadar/blob/master/config/config.yaml"
+        },
+        {
+          "path": "trendradar/crawler/fetcher.py",
+          "scope": "source_excerpt",
+          "detail": "lines 1–135; NewsNow request construction and response cache/success status",
+          "url": "https://github.com/sansan0/TrendRadar/blob/master/trendradar/crawler/fetcher.py"
+        }
+      ],
+      "runtime_test": {
+        "status": "not_run",
+        "details": "仅读取公开文档/代码；未安装、执行第三方代码、登录社媒、采集用户会话或发布"
+      }
+    },
+    {
+      "id": "mf-yang__douyin-creator",
+      "name": "mf-yang/douyin-creator",
+      "repo_url": "https://github.com/mf-yang/douyin-creator",
+      "stars": 19,
+      "stars_as_of": "2026-12-08",
+      "updated_at": "2026-04-02T17:26:20Z",
+      "license": {
+        "spdx": null,
+        "source": null,
+        "verification": "GitHub metadata or README/license declaration; full legal review not performed"
+      },
+      "key_policy": {
+        "classification": "login_required",
+        "dependencies": "Node/Playwright/浏览器；分析能力当前未实现",
+        "default_route": "仅选择不需要第三方Key/付费数据API的本地、原生或普通登录分支；未探测不视为当前可用"
+      },
+      "decision": "exclude_analytics_stub",
+      "strengths": [
+        "技能的账号/作品/粉丝模块拆分可学习"
+      ],
+      "weaknesses": [
+        "实际analytics.js四函数均直接抛未实现错误",
+        "不能作为分析引擎",
+        "发布登录路线未测试",
+        "License未确认"
+      ],
+      "read_files": [
+        {
+          "path": "README.md",
+          "scope": "readme_excerpts",
+          "detail": "overview, dependencies/auth, feature/status and license sections where available; not full repository audit",
+          "url": "https://github.com/mf-yang/douyin-creator/blob/main/README.md"
+        },
+        {
+          "path": "SKILL.md",
+          "scope": "skill_full",
+          "detail": "full",
+          "url": "https://github.com/mf-yang/douyin-creator/blob/main/SKILL.md"
+        },
+        {
+          "path": "cli/src/analytics.js",
+          "scope": "source_full",
+          "detail": "full; all four exported analytics functions throw not-implemented errors",
+          "url": "https://github.com/mf-yang/douyin-creator/blob/main/cli/src/analytics.js"
+        }
+      ],
+      "runtime_test": {
+        "status": "not_run",
+        "details": "仅读取公开文档/代码；未安装、执行第三方代码、登录社媒、采集用户会话或发布"
+      }
+    },
+    {
+      "id": "nero-engine__social-media-analytics-skills",
+      "name": "Nero-Engine/social-media-analytics-skills",
+      "repo_url": "https://github.com/Nero-Engine/social-media-analytics-skills",
+      "stars": 0,
+      "stars_as_of": "2026-12-08",
+      "updated_at": "2026-11-03T08:19:06Z",
+      "license": {
+        "spdx": "MIT",
+        "source": "https://github.com/Nero-Engine/social-media-analytics-skills/blob/main/LICENSE",
+        "verification": "GitHub metadata or README/license declaration; full legal review not performed"
+      },
+      "key_policy": {
+        "classification": "none_local",
+        "dependencies": "Node18；输入用户导出；Apify等抓取适配不加入",
+        "default_route": "仅选择不需要第三方Key/付费数据API的本地、原生或普通登录分支；未探测不视为当前可用"
+      },
+      "decision": "adopt_methods_local_analysis",
+      "strengths": [
+        "Node本地JSON/CSV分析",
+        "按创作者中位数、剔除置顶、数据缺失状态",
+        "四类分析分工"
+      ],
+      "weaknesses": [
+        "基线0被硬设99倍",
+        "未知日期入窗口",
+        "hook只是caption首句",
+        "累计日均不是真实时增速",
+        "评论词典不含中文"
+      ],
+      "read_files": [
+        {
+          "path": "README.md",
+          "scope": "readme_excerpts",
+          "detail": "overview, dependencies/auth, feature/status and license sections where available; not full repository audit",
+          "url": "https://github.com/Nero-Engine/social-media-analytics-skills/blob/main/README.md"
+        },
+        {
+          "path": "skills/viral-outlier-finder/SKILL.md",
+          "scope": "skill_full",
+          "detail": "full",
+          "url": "https://github.com/Nero-Engine/social-media-analytics-skills/blob/main/skills/viral-outlier-finder/SKILL.md"
+        },
+        {
+          "path": "skills/comment-buyer-intent/SKILL.md",
+          "scope": "skill_full",
+          "detail": "full",
+          "url": "https://github.com/Nero-Engine/social-media-analytics-skills/blob/main/skills/comment-buyer-intent/SKILL.md"
+        },
+        {
+          "path": "skills/viral-outlier-finder/scripts/viral-outliers.cjs",
+          "scope": "source_excerpt",
+          "detail": "lines 330–460 plus normalization/defaults/function search excerpts",
+          "url": "https://github.com/Nero-Engine/social-media-analytics-skills/blob/main/skills/viral-outlier-finder/scripts/viral-outliers.cjs"
+        }
+      ],
+      "runtime_test": {
+        "status": "not_run",
+        "details": "仅读取公开文档/代码；未安装、执行第三方代码、登录社媒、采集用户会话或发布"
+      }
+    },
+    {
+      "id": "datou202307-design__trend-opportunity-radar",
+      "name": "datou202307-design/trend-opportunity-radar",
+      "repo_url": "https://github.com/datou202307-design/trend-opportunity-radar",
+      "stars": 43,
+      "stars_as_of": "2026-12-08",
+      "updated_at": "2026-08-26T07:03:33Z",
+      "license": {
+        "spdx": "MIT",
+        "source": "https://github.com/datou202307-design/trend-opportunity-radar/blob/main/LICENSE",
+        "verification": "GitHub metadata or README/license declaration; full legal review not performed"
+      },
+      "key_policy": {
+        "classification": "none_method_or_local_import",
+        "dependencies": "宿主浏览器或用户导出；外部适配需逐支核验",
+        "default_route": "仅选择不需要第三方Key/付费数据API的本地、原生或普通登录分支；未探测不视为当前可用"
+      },
+      "decision": "adopt_evidence_contract",
+      "strengths": [
+        "先留原始证据",
+        "来源详情/搜索卡分级",
+        "评论需求和帖子热度分开",
+        "支持/反证/中性",
+        "可从本地导入"
+      ],
+      "weaknesses": [
+        "较重的阶段门禁与固定样本阈值不应机械复制",
+        "本轮主要读SKILL，未核全套脚本",
+        "不声称自动已接通平台"
+      ],
+      "read_files": [
+        {
+          "path": "README.md",
+          "scope": "readme_excerpts",
+          "detail": "overview, dependencies/auth, feature/status and license sections where available; not full repository audit",
+          "url": "https://github.com/datou202307-design/trend-opportunity-radar/blob/main/README.md"
+        },
+        {
+          "path": "skills/trend-opportunity-radar/SKILL.md",
+          "scope": "skill_excerpt",
+          "detail": "first approximately 16k characters; immutable evidence, sample/coverage rules and stage routing",
+          "url": "https://github.com/datou202307-design/trend-opportunity-radar/blob/main/skills/trend-opportunity-radar/SKILL.md"
+        }
+      ],
+      "runtime_test": {
+        "status": "not_run",
+        "details": "仅读取公开文档/代码；未安装、执行第三方代码、登录社媒、采集用户会话或发布"
+      }
+    },
+    {
+      "id": "huntersunsun__social-media-research-ops",
+      "name": "HunterSUNSUN/social-media-research-ops",
+      "repo_url": "https://github.com/HunterSUNSUN/social-media-research-ops",
+      "stars": 55,
+      "stars_as_of": "2026-12-08",
+      "updated_at": "2026-07-18T14:42:29Z",
+      "license": {
+        "spdx": "MIT",
+        "source": "https://github.com/HunterSUNSUN/social-media-research-ops/blob/main/LICENSE",
+        "verification": "GitHub metadata or README/license declaration; full legal review not performed"
+      },
+      "key_policy": {
+        "classification": "none_method_only",
+        "dependencies": "现有原生搜索与已授权浏览器/本地资料",
+        "default_route": "仅选择不需要第三方Key/付费数据API的本地、原生或普通登录分支；未探测不视为当前可用"
+      },
+      "decision": "adopt_methods",
+      "strengths": [
+        "直接/相邻/需求社区三层样本",
+        "正文和评论证据",
+        "平台分稿",
+        "研究结果与偏好持久化"
+      ],
+      "weaknesses": [
+        "无独立采集实现",
+        "默认平台顺序和Obsidian路径不适合所有用户"
+      ],
+      "read_files": [
+        {
+          "path": "README.md",
+          "scope": "readme_excerpts",
+          "detail": "overview, dependencies/auth, feature/status and license sections where available; not full repository audit",
+          "url": "https://github.com/HunterSUNSUN/social-media-research-ops/blob/main/README.md"
+        },
+        {
+          "path": "social-media-research-ops/SKILL.md",
+          "scope": "skill_full",
+          "detail": "full",
+          "url": "https://github.com/HunterSUNSUN/social-media-research-ops/blob/main/social-media-research-ops/SKILL.md"
+        }
+      ],
+      "runtime_test": {
+        "status": "not_run",
+        "details": "仅读取公开文档/代码；未安装、执行第三方代码、登录社媒、采集用户会话或发布"
+      }
+    },
+    {
+      "id": "scrapecreators__social-media-research-skills",
+      "name": "ScrapeCreators/social-media-research-skills",
+      "repo_url": "https://github.com/ScrapeCreators/social-media-research-skills",
+      "stars": 9024,
+      "stars_as_of": "2026-12-08",
+      "updated_at": "2026-08-26T17:26:01Z",
+      "license": {
+        "spdx": "MIT",
+        "source": "https://github.com/ScrapeCreators/social-media-research-skills/blob/main/LICENSE",
+        "verification": "GitHub metadata or README/license declaration; full legal review not performed"
+      },
+      "key_policy": {
+        "classification": "third_party_key_required",
+        "dependencies": "ScrapeCreators付费数据API，默认执行排除",
+        "default_route": "仅选择不需要第三方Key/付费数据API的本地、原生或普通登录分支；未探测不视为当前可用"
+      },
+      "decision": "method_only_excluded_runtime",
+      "strengths": [
+        "分平台/账号/格式中位数",
+        "原始指标保留",
+        "获胜样本再补细节和评论",
+        "来源链接和小样本提示"
+      ],
+      "weaknesses": [
+        "SCRAPECREATORS_API_KEY必需",
+        "5x/2x阈值是作者方法非通用统计定律",
+        "引用hook还需核真正视频画面"
+      ],
+      "read_files": [
+        {
+          "path": "README.md",
+          "scope": "readme_excerpts",
+          "detail": "overview, dependencies/auth, feature/status and license sections where available; not full repository audit",
+          "url": "https://github.com/ScrapeCreators/social-media-research-skills/blob/main/README.md"
+        },
+        {
+          "path": "skills/outlier-post-finder/SKILL.md",
+          "scope": "skill_full",
+          "detail": "full",
+          "url": "https://github.com/ScrapeCreators/social-media-research-skills/blob/main/skills/outlier-post-finder/SKILL.md"
+        }
+      ],
+      "runtime_test": {
+        "status": "not_run",
+        "details": "仅读取公开文档/代码；未安装、执行第三方代码、登录社媒、采集用户会话或发布"
+      }
+    },
+    {
+      "id": "scrapeatlas__social-media-agent-skills",
+      "name": "ScrapeAtlas/social-media-agent-skills",
+      "repo_url": "https://github.com/ScrapeAtlas/social-media-agent-skills",
+      "stars": 79,
+      "stars_as_of": "2026-12-08",
+      "updated_at": "2026-12-05T09:15:57Z",
+      "license": {
+        "spdx": "MIT",
+        "source": "https://github.com/ScrapeAtlas/social-media-agent-skills/blob/main/LICENSE",
+        "verification": "GitHub metadata or README/license declaration; full legal review not performed"
+      },
+      "key_policy": {
+        "classification": "external_service_oauth_or_key",
+        "dependencies": "ScrapeAtlas账户OAuth或Key及额度；未加入无服务默认链",
+        "default_route": "仅选择不需要第三方Key/付费数据API的本地、原生或普通登录分支；未探测不视为当前可用"
+      },
+      "decision": "conditional_external_not_default",
+      "strengths": [
+        "支持OAuth无需手抄Key",
+        "评论样本范围/分页/coverage",
+        "问题/异议/场景/期望等分类"
+      ],
+      "weaknesses": [
+        "仍依赖外部数据服务与credits，不是纯本地免费",
+        "高赞/最新评论切片不能代表全体",
+        "本轮未连接服务"
+      ],
+      "read_files": [
+        {
+          "path": "README.md",
+          "scope": "readme_excerpts",
+          "detail": "overview, dependencies/auth, feature/status and license sections where available; not full repository audit",
+          "url": "https://github.com/ScrapeAtlas/social-media-agent-skills/blob/main/README.md"
+        },
+        {
+          "path": "skills/comment-mining/SKILL.md",
+          "scope": "skill_full",
+          "detail": "full",
+          "url": "https://github.com/ScrapeAtlas/social-media-agent-skills/blob/main/skills/comment-mining/SKILL.md"
+        }
+      ],
+      "runtime_test": {
+        "status": "not_run",
+        "details": "仅读取公开文档/代码；未安装、执行第三方代码、登录社媒、采集用户会话或发布"
+      }
+    },
+    {
+      "id": "panniantong__agent-reach",
+      "name": "Panniantong/Agent-Reach",
+      "repo_url": "https://github.com/Panniantong/Agent-Reach",
+      "stars": 118375,
+      "stars_as_of": "2026-12-08",
+      "updated_at": "2026-12-04T13:06:06Z",
+      "license": {
+        "spdx": "MIT",
+        "source": "https://github.com/Panniantong/Agent-Reach/blob/main/LICENSE",
+        "verification": "GitHub metadata or README/license declaration; full legal review not performed"
+      },
+      "key_policy": {
+        "classification": "branch_specific",
+        "dependencies": "选择性OpenCLI/Chrome、yt-dlp、FFmpeg、Whisper；不默认安装所有依赖",
+        "default_route": "仅选择不需要第三方Key/付费数据API的本地、原生或普通登录分支；未探测不视为当前可用"
+      },
+      "decision": "conditional_adapter",
+      "strengths": [
+        "当前XHS/X用OpenCLI浏览器",
+        "明确loaded_comments非全量",
+        "YouTube本地yt-dlp/Whisper路线",
+        "错误类型可区分"
+      ],
+      "weaknesses": [
+        "各平台成熟度不同",
+        "X是experimental、XHSoptional",
+        "历史bird架构资料已过期",
+        "安装脚本与所有连接器未运行"
+      ],
+      "read_files": [
+        {
+          "path": "README.md",
+          "scope": "readme_excerpts",
+          "detail": "overview, dependencies/auth, feature/status and license sections where available; not full repository audit",
+          "url": "https://github.com/Panniantong/Agent-Reach/blob/main/README.md"
+        },
+        {
+          "path": "agent_reach/channels/xiaohongshu.py",
+          "scope": "source_full",
+          "detail": "full",
+          "url": "https://github.com/Panniantong/Agent-Reach/blob/main/agent_reach/channels/xiaohongshu.py"
+        },
+        {
+          "path": "agent_reach/channels/twitter.py",
+          "scope": "source_full",
+          "detail": "full",
+          "url": "https://github.com/Panniantong/Agent-Reach/blob/main/agent_reach/channels/twitter.py"
+        },
+        {
+          "path": "agent_reach/channels/youtube.py",
+          "scope": "source_excerpt",
+          "detail": "first approximately 6500 characters",
+          "url": "https://github.com/Panniantong/Agent-Reach/blob/main/agent_reach/channels/youtube.py"
+        }
+      ],
+      "runtime_test": {
+        "status": "not_run",
+        "details": "仅读取公开文档/代码；未安装、执行第三方代码、登录社媒、采集用户会话或发布"
+      }
+    },
+    {
+      "id": "666ghj__bettafish",
+      "name": "666ghj/BettaFish",
+      "repo_url": "https://github.com/666ghj/BettaFish",
+      "stars": null,
+      "stars_as_of": null,
+      "updated_at": null,
+      "license": {
+        "spdx": null,
+        "source": null,
+        "verification": "GitHub metadata or README/license declaration; full legal review not performed"
+      },
+      "key_policy": {
+        "classification": "retired_or_rebuild",
+        "dependencies": "当前旧执行链排除",
+        "default_route": "仅选择不需要第三方Key/付费数据API的本地、原生或普通登录分支；未探测不视为当前可用"
+      },
+      "decision": "retired_excluded",
+      "strengths": [
+        "当前公告提醒舆情系统架构/数据供应链需要重新设计"
+      ],
+      "weaknesses": [
+        "2026-12-04后主分支为重建公告",
+        "历史完整工作流不可当当前可安装源码",
+        "公开星数仅近似42.9k"
+      ],
+      "read_files": [
+        {
+          "path": "README.md",
+          "scope": "readme_excerpts",
+          "detail": "overview, dependencies/auth, feature/status and license sections where available; not full repository audit",
+          "url": "https://github.com/666ghj/BettaFish/blob/master/README.md"
+        }
+      ],
+      "runtime_test": {
+        "status": "not_run",
+        "details": "仅读取公开文档/代码；未安装、执行第三方代码、登录社媒、采集用户会话或发布"
+      }
+    },
+    {
+      "id": "crayon-ai__workbuddy-studio",
+      "name": "crayon-ai/workbuddy-studio",
+      "repo_url": "https://github.com/crayon-ai/workbuddy-studio",
+      "stars": null,
+      "stars_as_of": null,
+      "updated_at": null,
+      "license": {
+        "spdx": null,
+        "source": null,
+        "verification": "GitHub metadata or README/license declaration; full legal review not performed"
+      },
+      "key_policy": {
+        "classification": "third_party_key_required",
+        "dependencies": "应用Key排除；本地ffmpeg/Whisper方法可另行适配",
+        "default_route": "仅选择不需要第三方Key/付费数据API的本地、原生或普通登录分支；未探测不视为当前可用"
+      },
+      "decision": "method_only_excluded_runtime",
+      "strengths": [
+        "拆解技能支持逐篇原文归档、单篇九维、主题横向比较和内容空白"
+      ],
+      "weaknesses": [
+        "Studio应用需要Anthropic/智谱Key",
+        "SKILL的parse_link/analyze_image/user_exec不是Codex已安装API",
+        "图片偏OCR、视频偏逐字稿不够完整视觉拆解",
+        "License未确认"
+      ],
+      "read_files": [
+        {
+          "path": "README.md",
+          "scope": "readme_excerpts",
+          "detail": "overview, dependencies/auth, feature/status and license sections where available; not full repository audit",
+          "url": "https://github.com/crayon-ai/workbuddy-studio/blob/main/README.md"
+        },
+        {
+          "path": ".claude/skills/baokuan-chaijie/SKILL.md",
+          "scope": "skill_full",
+          "detail": "full",
+          "url": "https://github.com/crayon-ai/workbuddy-studio/blob/main/.claude/skills/baokuan-chaijie/SKILL.md"
+        }
+      ],
+      "runtime_test": {
+        "status": "not_run",
+        "details": "仅读取公开文档/代码；未安装、执行第三方代码、登录社媒、采集用户会话或发布"
+      }
+    },
+    {
+      "id": "social-media-skills__skills",
+      "name": "social-media-skills/skills",
+      "repo_url": "https://github.com/social-media-skills/skills",
+      "stars": null,
+      "stars_as_of": null,
+      "updated_at": null,
+      "license": {
+        "spdx": "MIT",
+        "source": "https://github.com/social-media-skills/skills/blob/main/LICENSE",
+        "verification": "GitHub metadata or README/license declaration; full legal review not performed"
+      },
+      "key_policy": {
+        "classification": "branch_specific",
+        "dependencies": "纯方法无Key；工具分支单独审计",
+        "default_route": "仅选择不需要第三方Key/付费数据API的本地、原生或普通登录分支；未探测不视为当前可用"
+      },
+      "decision": "adopt_selected_methods",
+      "strengths": [
+        "品牌语气/支柱→产能日历→分稿→分析复用的交接清楚",
+        "content-calendar区分周期骨架与具体排期"
+      ],
+      "weaknesses": [
+        "106为作者自述，未逐个读完",
+        "排程/工具分支依赖WoopSocial等服务",
+        "20–30%机动比例是方法建议",
+        "不能把平台算法自述当事实"
+      ],
+      "read_files": [
+        {
+          "path": "README.md",
+          "scope": "readme_excerpts",
+          "detail": "overview, dependencies/auth, feature/status and license sections where available; not full repository audit",
+          "url": "https://github.com/social-media-skills/skills/blob/main/README.md"
+        },
+        {
+          "path": "skills/content-calendar/SKILL.md",
+          "scope": "skill_full",
+          "detail": "full",
+          "url": "https://github.com/social-media-skills/skills/blob/main/skills/content-calendar/SKILL.md"
+        }
+      ],
+      "runtime_test": {
+        "status": "not_run",
+        "details": "仅读取公开文档/代码；未安装、执行第三方代码、登录社媒、采集用户会话或发布"
+      }
+    },
+    {
+      "id": "coreyhaines31__marketingskills",
+      "name": "coreyhaines31/marketingskills",
+      "repo_url": "https://github.com/coreyhaines31/marketingskills",
+      "stars": null,
+      "stars_as_of": null,
+      "updated_at": null,
+      "license": {
+        "spdx": "MIT",
+        "source": "https://github.com/coreyhaines31/marketingskills/blob/main/LICENSE",
+        "verification": "GitHub metadata or README/license declaration; full legal review not performed"
+      },
+      "key_policy": {
+        "classification": "branch_specific",
+        "dependencies": "纯文本方法无Key；工具集成逐项审计",
+        "default_route": "仅选择不需要第三方Key/付费数据API的本地、原生或普通登录分支；未探测不视为当前可用"
+      },
+      "decision": "adopt_selected_methods",
+      "strengths": [
+        "先复用已有产品上下文",
+        "选题须说明比已有资料多什么信息",
+        "产出与分发同计划",
+        "保留用户问题原话"
+      ],
+      "weaknesses": [
+        "泛B2B/SEO偏好不能直接当小红书最佳策略",
+        "固定比例/分数需校准",
+        "付费/凭证工具分支不默认启用"
+      ],
+      "read_files": [
+        {
+          "path": "README.md",
+          "scope": "readme_excerpts",
+          "detail": "overview, dependencies/auth, feature/status and license sections where available; not full repository audit",
+          "url": "https://github.com/coreyhaines31/marketingskills/blob/main/README.md"
+        },
+        {
+          "path": "skills/content-strategy/SKILL.md",
+          "scope": "skill_excerpt",
+          "detail": "most sections including brand context, evidence gain, distribution, prioritization; one central output segment truncated",
+          "url": "https://github.com/coreyhaines31/marketingskills/blob/main/skills/content-strategy/SKILL.md"
+        }
+      ],
+      "runtime_test": {
+        "status": "not_run",
+        "details": "仅读取公开文档/代码；未安装、执行第三方代码、登录社媒、采集用户会话或发布"
+      }
+    }
+  ]
+}
