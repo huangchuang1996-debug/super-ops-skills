@@ -1,0 +1,29 @@
+$ python3 scripts/search_catalog.py --route "后面那一盘连着菜像贴纸一样揭起来，前盘别动，原盘原菜都保留"
+查询: 后面那一盘连着菜像贴纸一样揭起来，前盘别动，原盘原菜都保留
+命中链: product-replacement(像贴纸一样揭起来,前盘别动,后面那一盘,原盘原菜都保留)
+唯一主链: product-replacement（产品替换图）
+辅链: 无
+排除: 无
+裁决依据: 整盘贴纸揭起走产品保真:前盘静止,后盘菜与原盘沿整体揭起不重绘,不是揭透明膜
+停点/门槛: 失败先说瑕疵再重做；整盘贴纸揭起前盘静止后盘菜与原盘沿整体不重绘不是揭透明膜
+专家团: image-visual
+选中资源: [产品保真] reference_faithful_short_video | 状态:实际跑通 | 出处:custom-skills/reference_faithful_short_video/SKILL.md:L8 | 用于:原菜品盘子不变的镜头 | 采用动作:先运行 `python3 ~/workspace/custom-skills/kavi-all-workbench/scripts/search_catalog.py --route "<用户原话>"` 并读输出的选中资源内容再回答，不得未查先答或只写没查。整盘揭贴不是揭透明膜：前盘静止不动，后盘的菜与原盘沿作为一个整体像贴纸一样揭起，原
+选中资源: [产品保真] reference_faithful_still_image | 状态:实际跑通 | 出处:custom-skills/reference_faithful_still_image/SKILL.md | 用于:首帧/静帧双锁 | 缺:正文未读到与当前镜头相关的方法
+状态区分: 已登记=目录有条目; 可读=入口文件实读; 仅查阅=读了未执行; 实际执行=本命令/工具真跑; 未命中=触发词与规则均无; 缺资源=条目在但入口文件缺失
+
+===
+$ python3 scripts/search_catalog.py --route "两人背身再朝镜头转正，只写导演稿"
+查询: 两人背身再朝镜头转正，只写导演稿
+命中链: media-replica(背身再朝镜头转正,朝镜头转正)
+唯一主链: media-replica（媒体生产/参考复刻）
+辅链: ai-short-drama
+排除: 无
+裁决依据: 复刻/指定真人优先复刻链加角色链，跳过普通生成
+停点/门槛: 静帧不冒充视频驱动；复刻先保留原片可用部分只补缺口；指定真人按角色绑脸图加全身图先核同框；核能否同时输入原动作与独立人物缺口如实停不默认白模或提示词模拟；长片只用已验尾帧切镜重挂原定妆查接缝与累计漂移；只改字幕跳过生成只走后期；方法1逐镜时码保留与替换层动作落点验收差异复用已有拆镜；方法3缺案例才索引舞蹈自拍肖像主题不批量加载；给模型只送中文导演描述任务号额度审核工具回执不送生成框FACS后台转可见变化
+专家团: ai-film
+选中资源: [表演] media-dance-choreography | 状态:实际跑通 | 出处:custom-skills/media-dance-choreography/SKILL.md:L11 | 用于:本镜动作时序 | 采用动作:0. 回正＝面向镜头（相向→转背→回正的终点是面向镜头，不改成重新相向）。无源片／无动作证据时，只写用户明确给的动作与必要可见衔接，不虚构支撑脚、停顿、步型、重心细节冒充原舞；推测须标注。
+选中资源: [动作证据] media-motion-reference | 状态:实际跑通 | 出处:custom-skills/media-motion-reference/SKILL.md:L8 | 用于:原片动作能否沿用/双输入核查 | 采用动作:先运行 `python3 ~/workspace/custom-skills/kavi-all-workbench/scripts/search_catalog.py --route "<用户原话>"` 并读输出的选中资源内容再回答，不得未查先答或只写没查。先分别确认角色图与动作参考视频。当前 Muse 内置 `media.generat
+选中资源: [定妆] character-consistency | 状态:已安装 | 出处:custom-skills/character-consistency/SKILL.md | 用于:角色身份参考 | 缺:正文未读到与当前镜头相关的方法
+选中资源: [连续性] character-continuity | 状态:已安装 | 出处:custom-skills/character-continuity/SKILL.md | 用于:跨镜漂移审计 | 缺:正文未读到与当前镜头相关的方法
+状态区分: 已登记=目录有条目; 可读=入口文件实读; 仅查阅=读了未执行; 实际执行=本命令/工具真跑; 未命中=触发词与规则均无; 缺资源=条目在但入口文件缺失
+模型文本: 只送中文导演描述进生成框；任务号/额度/审核/工具/回执等技术与调度内容与模型文本完全分离，不送生成框；FACS仅后台转成可见变化

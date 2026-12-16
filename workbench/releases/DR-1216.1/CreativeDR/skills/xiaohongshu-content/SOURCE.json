@@ -1,0 +1,8 @@
+{
+  "kind": "local-adaptation",
+  "repo": "https://github.com/hekaixin66-sketch/libra-skill",
+  "revision": "8da05e2716e03688e092fa8ba46ae95eed643c27",
+  "upstream_entrypoint": "https://github.com/hekaixin66-sketch/libra-skill/blob/8da05e2716e03688e092fa8ba46ae95eed643c27/SKILL.md",
+  "upstream_license": null,
+  "scope": "method adapted for native Codex routing"
+}

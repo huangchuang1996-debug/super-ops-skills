@@ -1,0 +1,8 @@
+{
+  "kind": "local-adaptation",
+  "repo": "https://github.com/jackbauerxu/workbuddy-xhs-skills",
+  "revision": "8070632e3f31026ed00b948da12e60a9c41b6f88",
+  "upstream_entrypoint": "https://github.com/jackbauerxu/workbuddy-xhs-skills/blob/8070632e3f31026ed00b948da12e60a9c41b6f88/wb-xhs-low-follower-pattern/SKILL.md",
+  "upstream_license": null,
+  "scope": "method adapted for native Codex routing"
+}

@@ -1,0 +1,6 @@
+interface:
+  display_name: "yuwen-publish-precheck"
+  short_description: "国内文本发布风险与保意修复，仅检查实际提供的文稿或发布包；按目标平台及商业场景判断，不负责视频全画面识别或账号发布。"
+  default_prompt: "用 $yuwen-publish-precheck 完成当前任务的对应阶段，并核查实际产物与未覆盖项。"
+policy:
+  allow_implicit_invocation: true

@@ -1,0 +1,5 @@
+interface:
+  display_name: "实拍剪辑与可编辑草稿"
+  short_description: "根据真实原片、实际语音和镜头证据编排剪辑，用已安装FFmpeg处理，并可生成独立剪映草稿；不擅自改写讲话或把草稿文件当原生导出成功。"
+policy:
+  allow_implicit_invocation: true

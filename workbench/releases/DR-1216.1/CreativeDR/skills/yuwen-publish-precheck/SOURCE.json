@@ -1,0 +1,10 @@
+{
+  "repo": "yuwen-cool/yuwen-publish-precheck",
+  "ref": "b9efdc6bc1938b40ad1c556fba65c562fc182be0",
+  "path": ".",
+  "source_url": "https://github.com/yuwen-cool/yuwen-publish-precheck/tree/b9efdc6bc1938b40ad1c556fba65c562fc182be0",
+  "adapted_at": "2026-11-01",
+  "upstream_skill_sha256": "fa8d77f6dcf971650b268f1cf2f5f222f131339736b5ed4ef0c65d853b0f4a0e",
+  "adaptation": "Codex原生执行、任务范围、客户隔离与本地后端适配；上游技术资料保留。",
+  "portable_bundle_version": "2026.11.01.3"
+}
