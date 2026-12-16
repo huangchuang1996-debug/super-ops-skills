@@ -1,0 +1,519 @@
+{
+  "schema_version": "1.0",
+  "title": "小红书图文与商业视觉定向源码深读证据",
+  "observed_at": "2026-12-08",
+  "observed_timezone": "Asia/Shanghai",
+  "scope": "5 个项目；一次定向补充研究，不是整个市场覆盖，也不是成品效果测评。",
+  "execution_boundary": "本轮仅做官方文档、源文件与 GitHub API 审读；未安装项目，未实跑其生图或渲染后端，未修改技能或 Git。",
+  "important_limits": [
+    "当前技能包与 FJ 反例项目之间没有本轮证据证明的使用关系。",
+    "689 条原始提示词与参考图未在本轮取得、内置、验证或获得商用授权。",
+    "stars_observed 为 2026-12-08 的 GitHub API 读取快照，不代表效果、商业适用性或安全保证。",
+    "源码内容与默认分支可能继续变化；file_blob_sha 标识本轮读取的 Git blob，不能当作 Git commit SHA。",
+    "下列 adopt/avoid 为本轮分析建议，须结合用户明确偏好实施，不代表已经完成技能修改。"
+  ],
+  "sources": [
+    {
+      "id": "BY01",
+      "project": "JimLiu/baoyu-skills",
+      "url": "https://github.com/JimLiu/baoyu-skills/blob/main/skills/baoyu-xhs-images/SKILL.md",
+      "file_read": "skills/baoyu-xhs-images/SKILL.md",
+      "observed_at": "2026-12-08",
+      "observed_timezone": "Asia/Shanghai",
+      "file_blob_sha": "e51d4e9c49668be54d896d0e1cb37026e333231f",
+      "evidence_level": "primary_skill_read",
+      "findings": [
+        "主技能记录版本 2.0.1，流程包含内容分析、逐页大纲、保存提示词、生成系列图；原生 Codex imagegen 在可用后端中优先。",
+        "包含以首图作为后续系列参考的机制，但这不是对语义和审美质量的实测证明。"
+      ],
+      "adopt": [
+        "保存逐页提示词及大纲；系列一致性参考有明确用途；优先使用当前宿主能力。"
+      ],
+      "avoid": [
+        "不把生成成功当成语义与美术通过；不把用户已授权的自动工作流重新变成反复确认。"
+      ],
+      "no_key_route": "当前主技能优先使用宿主原生 imagegen；另有已登录 Codex CLI 路由。第三方 API 路由不纳入用户的免自配 Key 路径；本轮未实跑。",
+      "runtime_tested": false,
+      "stars_observed": 28278,
+      "license": "MIT",
+      "project_metadata_url": "https://api.github.com/repos/JimLiu/baoyu-skills"
+    },
+    {
+      "id": "BY02",
+      "project": "JimLiu/baoyu-skills",
+      "url": "https://github.com/JimLiu/baoyu-skills/blob/main/skills/baoyu-xhs-images/references/workflows/prompt-assembly.md",
+      "file_read": "skills/baoyu-xhs-images/references/workflows/prompt-assembly.md",
+      "observed_at": "2026-12-08",
+      "observed_timezone": "Asia/Shanghai",
+      "file_blob_sha": "1e275d5cac5e9dea7bde798dd9ea3e292feb020a",
+      "evidence_level": "primary_prompt_template_read",
+      "findings": [
+        "基础提示词偏向手绘信息图，含排除摄影和要求手绘文字的约束，并残留特定模型的结尾指令。",
+        "更换调色板不会取消渲染风格的约束。"
+      ],
+      "adopt": [
+        "沿用核心信息、文字层级、视觉构想分别组织的结构。"
+      ],
+      "avoid": [
+        "不可把该默认组装稿作为商业摄影、真实门店或产品大片的统一提示词；不得混入与宿主路由冲突的模型指令。"
+      ],
+      "no_key_route": "当前主技能优先使用宿主原生 imagegen；另有已登录 Codex CLI 路由。第三方 API 路由不纳入用户的免自配 Key 路径；本轮未实跑。",
+      "runtime_tested": false,
+      "stars_observed": 28278,
+      "license": "MIT",
+      "project_metadata_url": "https://api.github.com/repos/JimLiu/baoyu-skills"
+    },
+    {
+      "id": "BY03",
+      "project": "JimLiu/baoyu-skills",
+      "url": "https://github.com/JimLiu/baoyu-skills/blob/main/skills/baoyu-xhs-images/references/workflows/analysis-framework.md",
+      "file_read": "skills/baoyu-xhs-images/references/workflows/analysis-framework.md",
+      "observed_at": "2026-12-08",
+      "observed_timezone": "Asia/Shanghai",
+      "file_blob_sha": "cf81bf57e4b9c4b9a6b69be1fae748eec3f6eb7a",
+      "evidence_level": "primary_method_reference_read",
+      "findings": [
+        "提供内容类型、受众、视觉机会与翻页节奏分析。",
+        "文件包含没有就地附证据的互动比例断言及夸张钩子示例。"
+      ],
+      "adopt": [
+        "内容类型与视觉表达对应；按信息推进规划页面。"
+      ],
+      "avoid": [
+        "不复制未证实的互动比例、效率倍数或泛化爆款话术；不把资料示例当平台事实或用户语气。"
+      ],
+      "no_key_route": "当前主技能优先使用宿主原生 imagegen；另有已登录 Codex CLI 路由。第三方 API 路由不纳入用户的免自配 Key 路径；本轮未实跑。",
+      "runtime_tested": false,
+      "stars_observed": 28278,
+      "license": "MIT",
+      "project_metadata_url": "https://api.github.com/repos/JimLiu/baoyu-skills"
+    },
+    {
+      "id": "BY04",
+      "project": "JimLiu/baoyu-skills",
+      "url": "https://github.com/JimLiu/baoyu-skills/blob/main/skills/baoyu-article-illustrator/references/workflow.md",
+      "file_read": "skills/baoyu-article-illustrator/references/workflow.md",
+      "observed_at": "2026-12-08",
+      "observed_timezone": "Asia/Shanghai",
+      "file_blob_sha": "aa75683c37130f50e4a6419142b093115925887e",
+      "evidence_level": "primary_method_reference_read",
+      "findings": [
+        "逐图记录所在位置、用途与具体画面；要求识别插图真正增加价值的位置。",
+        "区分直接参考、风格参考与颜色参考；要求具体区域与来源内容，排除泛化装饰图。"
+      ],
+      "adopt": [
+        "图片必须说明支持哪个命题、为什么需要这张图；参考图用途分工。"
+      ],
+      "avoid": [
+        "不只按文章里的名词找装饰图；不把修辞字面画出来而忽略真实含义。"
+      ],
+      "no_key_route": "当前主技能优先使用宿主原生 imagegen；另有已登录 Codex CLI 路由。第三方 API 路由不纳入用户的免自配 Key 路径；本轮未实跑。",
+      "runtime_tested": false,
+      "stars_observed": 28278,
+      "license": "MIT",
+      "project_metadata_url": "https://api.github.com/repos/JimLiu/baoyu-skills"
+    },
+    {
+      "id": "BY05",
+      "project": "JimLiu/baoyu-skills",
+      "url": "https://github.com/JimLiu/baoyu-skills/blob/main/skills/baoyu-cover-image/SKILL.md",
+      "file_read": "skills/baoyu-cover-image/SKILL.md",
+      "observed_at": "2026-12-08",
+      "observed_timezone": "Asia/Shanghai",
+      "file_blob_sha": "e8df53dd0fb32098bb89cee60755e266f043bd27",
+      "evidence_level": "primary_skill_read",
+      "findings": [
+        "版本字段为 1.117.5，分开选择画面类型、配色、渲染、文字和情绪，保存参考及完整提示词。",
+        "对参考图要求抽取具体构成，并区分直接输入与文字化风格描述。"
+      ],
+      "adopt": [
+        "把主视觉类型、文案层级和画面约束分别记录。"
+      ],
+      "avoid": [
+        "不让某套预设的固定风格取代品牌需求；不以封面文件存在证明整篇可发布。"
+      ],
+      "no_key_route": "当前主技能优先使用宿主原生 imagegen；另有已登录 Codex CLI 路由。第三方 API 路由不纳入用户的免自配 Key 路径；本轮未实跑。",
+      "runtime_tested": false,
+      "stars_observed": 28278,
+      "license": "MIT",
+      "project_metadata_url": "https://api.github.com/repos/JimLiu/baoyu-skills"
+    },
+    {
+      "id": "BY06",
+      "project": "JimLiu/baoyu-skills",
+      "url": "https://github.com/JimLiu/baoyu-skills/blob/main/skills/baoyu-image-gen/SKILL.md",
+      "file_read": "skills/baoyu-image-gen/SKILL.md",
+      "observed_at": "2026-12-08",
+      "observed_timezone": "Asia/Shanghai",
+      "file_blob_sha": "006987b19926d67c2b03bcbd00b99f95a889a897",
+      "evidence_level": "primary_skill_read",
+      "findings": [
+        "版本字段为 2.2.0，列有多种 API 后端及使用已有 Codex 登录的 codex-cli 路径。",
+        "身份保持说明强调原始参考与明确的不重设计约束，且提示新生成结果继续作身份参考可能累积偏差。"
+      ],
+      "adopt": [
+        "原始身份或产品参考与系列风格参考分别管理；如实记录实际后端与已验证能力。"
+      ],
+      "avoid": [
+        "不因存在免 Key 分支就宣称所有 API 后端免费；不承诺生成式身份与像素绝对一致。"
+      ],
+      "no_key_route": "当前主技能优先使用宿主原生 imagegen；另有已登录 Codex CLI 路由。第三方 API 路由不纳入用户的免自配 Key 路径；本轮未实跑。",
+      "runtime_tested": false,
+      "stars_observed": 28278,
+      "license": "MIT",
+      "project_metadata_url": "https://api.github.com/repos/JimLiu/baoyu-skills"
+    },
+    {
+      "id": "QM01",
+      "project": "joeseesun/qiaomu-codex-imagegen",
+      "url": "https://github.com/joeseesun/qiaomu-codex-imagegen/blob/main/SKILL.md",
+      "file_read": "SKILL.md",
+      "observed_at": "2026-12-08",
+      "observed_timezone": "Asia/Shanghai",
+      "file_blob_sha": "d8b89fdfcef64896bf31f0fcb59385124282c99d",
+      "evidence_level": "primary_skill_read",
+      "findings": [
+        "版本字段为 0.3.0，按不同视觉机制提出方向，再展开提示词并对实际成图审阅。",
+        "文档提到 24 类模板、48 个预设及由第三方公开区样本提炼的方法；689 条原始提示词和参考图不随仓库分发。"
+      ],
+      "adopt": [
+        "先按用途与画面机制选方向；真实成图与参考并看，定位具体失败关系。"
+      ],
+      "avoid": [
+        "不宣传本次内置或获得授权的 689 条素材；不把标题和照片各自漂亮当图文相关性通过。"
+      ],
+      "no_key_route": "通过已登录的 Codex CLI / app-server 调用内置生图，使用现有 Codex 额度；已有原生 imagegen 时可直接移植方法，无需安装中转。未实跑。",
+      "runtime_tested": false,
+      "stars_observed": 142,
+      "license": "MIT",
+      "project_metadata_url": "https://api.github.com/repos/joeseesun/qiaomu-codex-imagegen"
+    },
+    {
+      "id": "QM02",
+      "project": "joeseesun/qiaomu-codex-imagegen",
+      "url": "https://github.com/joeseesun/qiaomu-codex-imagegen/blob/main/references/design-system/agent-guide.md",
+      "file_read": "references/design-system/agent-guide.md",
+      "observed_at": "2026-12-08",
+      "observed_timezone": "Asia/Shanghai",
+      "file_blob_sha": "59fbd550175352141e9dfab87347fbdd33460106",
+      "evidence_level": "primary_method_reference_read",
+      "findings": [
+        "先满足用途，再按主体、动作和可见关系选视觉机制；每个象征须解释与主题的联系。",
+        "将参考分为身份、产品、风格和布局，强调提示词检查与成图通过分开。"
+      ],
+      "adopt": [
+        "在逐页计划中写可见关系与图文联系；设置成图可观察的验收项；减少无目标重试。"
+      ],
+      "avoid": [
+        "不堆砌高级、精致等形容词替代具体返工；不把不同用途的参考约束自动混用。"
+      ],
+      "no_key_route": "通过已登录的 Codex CLI / app-server 调用内置生图，使用现有 Codex 额度；已有原生 imagegen 时可直接移植方法，无需安装中转。未实跑。",
+      "runtime_tested": false,
+      "stars_observed": 142,
+      "license": "MIT",
+      "project_metadata_url": "https://api.github.com/repos/joeseesun/qiaomu-codex-imagegen"
+    },
+    {
+      "id": "QM03",
+      "project": "joeseesun/qiaomu-codex-imagegen",
+      "url": "https://github.com/joeseesun/qiaomu-codex-imagegen/blob/main/scripts/lib/templates.mjs",
+      "file_read": "scripts/lib/templates.mjs",
+      "observed_at": "2026-12-08",
+      "observed_timezone": "Asia/Shanghai",
+      "file_blob_sha": "2d269b819d3c70ac85b225f77011cee6c9dc3039",
+      "evidence_level": "primary_source_code_review",
+      "findings": [
+        "代码将模板约束组装进 acceptance_checks；返回 validation_status 为 prompt_review_only。",
+        "输出同时包含缺失变量、弱变量和结构替换信息，避免不完整提示词被静默当成最终方案。"
+      ],
+      "adopt": [
+        "提示词审查和图像验收保持独立状态；缺少必要变量时显式指出。"
+      ],
+      "avoid": [
+        "不把程序返回的 acceptance_checks 视作已经完成视觉检查。"
+      ],
+      "no_key_route": "通过已登录的 Codex CLI / app-server 调用内置生图，使用现有 Codex 额度；已有原生 imagegen 时可直接移植方法，无需安装中转。未实跑。",
+      "runtime_tested": false,
+      "stars_observed": 142,
+      "license": "MIT",
+      "project_metadata_url": "https://api.github.com/repos/joeseesun/qiaomu-codex-imagegen"
+    },
+    {
+      "id": "QM04",
+      "project": "joeseesun/qiaomu-codex-imagegen",
+      "url": "https://github.com/joeseesun/qiaomu-codex-imagegen/blob/main/scripts/lib/codex.mjs",
+      "file_read": "scripts/lib/codex.mjs",
+      "observed_at": "2026-12-08",
+      "observed_timezone": "Asia/Shanghai",
+      "file_blob_sha": "c226e3bd794b7cdb8cfd5d4ff20365f58af74c96",
+      "evidence_level": "primary_source_code_review",
+      "findings": [
+        "代码启动 codex app-server，通过回合消息接收 imageGeneration 输出，并处理本地参考图。",
+        "这是已有 Codex 能力的调用中转，不是独立图片模型或免额度承诺。"
+      ],
+      "adopt": [
+        "已有原生生图时直接使用宿主工具；记录真实生成输出与提示词。"
+      ],
+      "avoid": [
+        "不为已有能力添加无必要中转；不宣称本轮已验证该 CLI 在用户设备可用。"
+      ],
+      "no_key_route": "通过已登录的 Codex CLI / app-server 调用内置生图，使用现有 Codex 额度；已有原生 imagegen 时可直接移植方法，无需安装中转。未实跑。",
+      "runtime_tested": false,
+      "stars_observed": 142,
+      "license": "MIT",
+      "project_metadata_url": "https://api.github.com/repos/joeseesun/qiaomu-codex-imagegen"
+    },
+    {
+      "id": "XQ01",
+      "project": "xuanqing-lab/xuanqing-visual-explainer-cards",
+      "url": "https://github.com/xuanqing-lab/xuanqing-visual-explainer-cards/blob/main/SKILL.md",
+      "file_read": "SKILL.md",
+      "observed_at": "2026-12-08",
+      "observed_timezone": "Asia/Shanghai",
+      "file_blob_sha": "6ab3fcdbf78613dfc32efad5f827bc5c0b64b2f7",
+      "evidence_level": "primary_skill_read",
+      "findings": [
+        "要求先建立逐页 storyboard、message、visual role 和 image_slot，再生成并排版。",
+        "提供宿主 imagegen 导入路径；实际验收要求看最终 PNG，并检查图像单独表达与整页解释。",
+        "项目面向知识解释卡片，带固定编辑风格、配色和线稿约束。"
+      ],
+      "adopt": [
+        "逐页语义、图片槽位、提示词、文件和实际页面绑定；生成后执行视觉审核。"
+      ],
+      "avoid": [
+        "不将固定蓝黄、线稿和知识封面规定复制成用户所有品牌的审美；不将小型项目描述为高星成熟方案。"
+      ],
+      "no_key_route": "文档提供宿主 imagegen 生成后导入的无自配 Key 路径；兼容图片 API 为另一路径，不采用。Node、Python、Playwright 等本地依赖仍需满足。未实跑。",
+      "runtime_tested": false,
+      "stars_observed": 1,
+      "license": "AGPL-3.0",
+      "project_metadata_url": "https://api.github.com/repos/xuanqing-lab/xuanqing-visual-explainer-cards"
+    },
+    {
+      "id": "XQ02",
+      "project": "xuanqing-lab/xuanqing-visual-explainer-cards",
+      "url": "https://github.com/xuanqing-lab/xuanqing-visual-explainer-cards/blob/main/references/qa-checklist.md",
+      "file_read": "references/qa-checklist.md",
+      "observed_at": "2026-12-08",
+      "observed_timezone": "Asia/Shanghai",
+      "file_blob_sha": "48d2d656e1f9c02067f939e69f4cdefe4d96b782",
+      "evidence_level": "primary_qa_reference_read",
+      "findings": [
+        "检查隐藏正文后图片能否表达输入、动作和结果，恢复正文后能否解释关系。",
+        "要求检查最终 PNG 原尺寸与手机缩略图；机械校验通过不能覆盖明显视觉问题。"
+      ],
+      "adopt": [
+        "图片单看与图文合看两道审稿；审核者必须指出具体画面证据。"
+      ],
+      "avoid": [
+        "不原样采用所有页面必须满足同一种知识因果链、固定占比或轮廓数量的规则。"
+      ],
+      "no_key_route": "文档提供宿主 imagegen 生成后导入的无自配 Key 路径；兼容图片 API 为另一路径，不采用。Node、Python、Playwright 等本地依赖仍需满足。未实跑。",
+      "runtime_tested": false,
+      "stars_observed": 1,
+      "license": "AGPL-3.0",
+      "project_metadata_url": "https://api.github.com/repos/xuanqing-lab/xuanqing-visual-explainer-cards"
+    },
+    {
+      "id": "XQ03",
+      "project": "xuanqing-lab/xuanqing-visual-explainer-cards",
+      "url": "https://github.com/xuanqing-lab/xuanqing-visual-explainer-cards/blob/main/references/visual-routing.md",
+      "file_read": "references/visual-routing.md",
+      "observed_at": "2026-12-08",
+      "observed_timezone": "Asia/Shanghai",
+      "file_blob_sha": "5687c49a33160be5903c757d92e27a96b229a1ee",
+      "evidence_level": "primary_method_reference_read",
+      "findings": [
+        "根据内容形态在场景、比较、流程、清单、数据和行动页面之间选表达方式。",
+        "指出真实截图更有证据价值、精确数据或清单无需装饰插图时，可以不生成插图。"
+      ],
+      "adopt": [
+        "允许图片、实拍、截图、图表或文字承担不同任务，以帮助理解为准。"
+      ],
+      "avoid": [
+        "不强制每页配一张生图；不生成虚构路线或场景充当真实门店证明。"
+      ],
+      "no_key_route": "文档提供宿主 imagegen 生成后导入的无自配 Key 路径；兼容图片 API 为另一路径，不采用。Node、Python、Playwright 等本地依赖仍需满足。未实跑。",
+      "runtime_tested": false,
+      "stars_observed": 1,
+      "license": "AGPL-3.0",
+      "project_metadata_url": "https://api.github.com/repos/xuanqing-lab/xuanqing-visual-explainer-cards"
+    },
+    {
+      "id": "XQ04",
+      "project": "xuanqing-lab/xuanqing-visual-explainer-cards",
+      "url": "https://github.com/xuanqing-lab/xuanqing-visual-explainer-cards/blob/main/scripts/validate.mjs",
+      "file_read": "scripts/validate.mjs",
+      "observed_at": "2026-12-08",
+      "observed_timezone": "Asia/Shanghai",
+      "file_blob_sha": "d3362d86784b4a1b35f2401e4af33df6f53d70c5",
+      "evidence_level": "primary_source_code_review",
+      "findings": [
+        "代码核对 storyboard 与 HTML 的页 ID、版式、图片 ID、输出路径和槽位对应。",
+        "核查生成来源记录、提示词及图片哈希、尺寸和文件产物；这些是结构和来源检查，不是自动语义审美判定。"
+      ],
+      "adopt": [
+        "技术检查与视觉检查分开；计划中的图片必须在实际页面找到对应文件。"
+      ],
+      "avoid": [
+        "不把哈希一致、文件存在与尺寸正确写成图文语义已经通过。"
+      ],
+      "no_key_route": "文档提供宿主 imagegen 生成后导入的无自配 Key 路径；兼容图片 API 为另一路径，不采用。Node、Python、Playwright 等本地依赖仍需满足。未实跑。",
+      "runtime_tested": false,
+      "stars_observed": 1,
+      "license": "AGPL-3.0",
+      "project_metadata_url": "https://api.github.com/repos/xuanqing-lab/xuanqing-visual-explainer-cards"
+    },
+    {
+      "id": "A201",
+      "project": "threerocks/article2media",
+      "url": "https://github.com/threerocks/article2media/blob/main/skills/image-cards/SKILL.md",
+      "file_read": "skills/image-cards/SKILL.md",
+      "observed_at": "2026-12-08",
+      "observed_timezone": "Asia/Shanghai",
+      "file_blob_sha": "37fbf4891e5f7502119014c879d468a7ab5297bf",
+      "evidence_level": "primary_skill_read",
+      "findings": [
+        "版本字段为 2.4.0，区分总结卡片和保留全文的卡片，提供总览与发帖文案。",
+        "要求先看总览再检查问题页，修改输入并重新渲染；只运行检查脚本不算完成视觉修订。"
+      ],
+      "adopt": [
+        "结构化内容驱动排版；总览与单页联合检查；明确实际出图与检查结果。"
+      ],
+      "avoid": [
+        "不把排版工具当参考图检索、生图或内容主编；不因存在主题模板就视作品牌设计已完成。"
+      ],
+      "no_key_route": "所研究的卡片排版路径由 Node 与 Chrome/Chromium 本地渲染；不需要用户填写图片 API Key，也不能据此声称已接入生图能力。未实跑。",
+      "runtime_tested": false,
+      "stars_observed": 652,
+      "license": "MIT",
+      "project_metadata_url": "https://api.github.com/repos/threerocks/article2media"
+    },
+    {
+      "id": "A202",
+      "project": "threerocks/article2media",
+      "url": "https://github.com/threerocks/article2media/blob/main/skills/image-cards/references/xhs-guide.md",
+      "file_read": "skills/image-cards/references/xhs-guide.md",
+      "observed_at": "2026-12-08",
+      "observed_timezone": "Asia/Shanghai",
+      "file_blob_sha": "9459acf5e6b396b4685a448dbb3b5f7a5b293dae",
+      "evidence_level": "primary_method_reference_read",
+      "findings": [
+        "逐节指定正文和关联图片，可拆页而不是强行挤入；明确页面数量应服务内容。",
+        "提供标题与图内数字对应、不同页面节奏和缩略图检查要求。"
+      ],
+      "adopt": [
+        "每页一项明确任务；图片选择字段显式绑定；溢出时修改结构而不是静默丢失重要信息。"
+      ],
+      "avoid": [
+        "不照搬文档里的平台上限或增长判断作为当前平台事实；不机械追求填满画布。"
+      ],
+      "no_key_route": "所研究的卡片排版路径由 Node 与 Chrome/Chromium 本地渲染；不需要用户填写图片 API Key，也不能据此声称已接入生图能力。未实跑。",
+      "runtime_tested": false,
+      "stars_observed": 652,
+      "license": "MIT",
+      "project_metadata_url": "https://api.github.com/repos/threerocks/article2media"
+    },
+    {
+      "id": "A203",
+      "project": "threerocks/article2media",
+      "url": "https://github.com/threerocks/article2media/blob/main/skills/article2media/engine/scripts/lib/qa.mjs",
+      "file_read": "skills/article2media/engine/scripts/lib/qa.mjs",
+      "observed_at": "2026-12-08",
+      "observed_timezone": "Asia/Shanghai",
+      "file_blob_sha": "9fe07d0e04439f3efb972c0c7e6d1f86c49d7afb",
+      "evidence_level": "primary_source_code_review",
+      "findings": [
+        "代码检查溢出、图片加载、字体回退、图片缩小及内容占用过少等排版问题。",
+        "这些规则不能单独识别杯子图是否支持停车说明。"
+      ],
+      "adopt": [
+        "将可确定的排版问题自动检测，并保留后续语义审稿。"
+      ],
+      "avoid": [
+        "不以机械检查无报错作为全部内容质量保证。"
+      ],
+      "no_key_route": "所研究的卡片排版路径由 Node 与 Chrome/Chromium 本地渲染；不需要用户填写图片 API Key，也不能据此声称已接入生图能力。未实跑。",
+      "runtime_tested": false,
+      "stars_observed": 652,
+      "license": "MIT",
+      "project_metadata_url": "https://api.github.com/repos/threerocks/article2media"
+    },
+    {
+      "id": "FJ01",
+      "project": "FJ900817/xiaohongshu-skills",
+      "url": "https://github.com/FJ900817/xiaohongshu-skills/blob/main/skills/visual/SKILL.md",
+      "file_read": "skills/visual/SKILL.md",
+      "observed_at": "2026-12-08",
+      "observed_timezone": "Asia/Shanghai",
+      "file_blob_sha": "0e897dba1ca8ec45471fce06430c4b47c8ee472b",
+      "evidence_level": "primary_skill_read",
+      "findings": [
+        "Visual 路径从已批准正文到页面计划、SVG、QA 与 Manifest；文档要求最终视觉审阅。",
+        "该路径固定 8 页并使用本地几何矢量，不调用图片服务。"
+      ],
+      "adopt": [
+        "交接记录正文身份、版本和内容一致性。"
+      ],
+      "avoid": [
+        "不将固定页数、SVG 占位输出当商业生图能力；本轮仅作为方法与失败对照。"
+      ],
+      "no_key_route": "所读 Visual 路径用本地 Python 生成 SVG，不调用图片服务；只可作为结构流程研究对象，不能当商业生图后端。未实跑。",
+      "runtime_tested": false,
+      "stars_observed": 2,
+      "license": "MIT",
+      "project_metadata_url": "https://api.github.com/repos/FJ900817/xiaohongshu-skills"
+    },
+    {
+      "id": "FJ02",
+      "project": "FJ900817/xiaohongshu-skills",
+      "url": "https://github.com/FJ900817/xiaohongshu-skills/blob/main/scripts/render_visual.py",
+      "file_read": "scripts/render_visual.py",
+      "observed_at": "2026-12-08",
+      "observed_timezone": "Asia/Shanghai",
+      "file_blob_sha": "8b16e659dbc7c6742054fbfdae0bebeb7bcce34f",
+      "evidence_level": "primary_source_code_review",
+      "findings": [
+        "代码固定拆成 8 页，P5 生成通用几何占位图。",
+        "生成器写入 qa_result.status=pass，同时 human_visual_review=pending，production_manifest.qa_status 也为 pass。",
+        "这能证明该文件的状态设计问题；不能证明用户现有包采用了这个项目。"
+      ],
+      "adopt": [
+        "以该例为回归用例：视觉审阅待完成时不得获得最终交付通过状态。"
+      ],
+      "avoid": [
+        "不移植其固定页数与占位图生产路径；不把结构成功自动升级成品通过。"
+      ],
+      "no_key_route": "所读 Visual 路径用本地 Python 生成 SVG，不调用图片服务；只可作为结构流程研究对象，不能当商业生图后端。未实跑。",
+      "runtime_tested": false,
+      "stars_observed": 2,
+      "license": "MIT",
+      "project_metadata_url": "https://api.github.com/repos/FJ900817/xiaohongshu-skills"
+    },
+    {
+      "id": "FJ03",
+      "project": "FJ900817/xiaohongshu-skills",
+      "url": "https://github.com/FJ900817/xiaohongshu-skills/blob/main/validators/visual_output_validator.py",
+      "file_read": "validators/visual_output_validator.py",
+      "observed_at": "2026-12-08",
+      "observed_timezone": "Asia/Shanghai",
+      "file_blob_sha": "f36fe8efe903e051939bd3042e6c33f556587ddd",
+      "evidence_level": "primary_source_code_review",
+      "findings": [
+        "代码检查批准状态、正文哈希、页面 ID、文件哈希、SVG 尺寸、文本节点和 QA 状态。",
+        "没有将 human_visual_review=pending 作为失败条件，也没有图像语义判断。"
+      ],
+      "adopt": [
+        "状态合并必须检查实际完成的审核维度，而不是只接受上游 pass 字符串。"
+      ],
+      "avoid": [
+        "不宣称路径、哈希、尺寸的检查已证明图片与正文相关。"
+      ],
+      "no_key_route": "所读 Visual 路径用本地 Python 生成 SVG，不调用图片服务；只可作为结构流程研究对象，不能当商业生图后端。未实跑。",
+      "runtime_tested": false,
+      "stars_observed": 2,
+      "license": "MIT",
+      "project_metadata_url": "https://api.github.com/repos/FJ900817/xiaohongshu-skills"
+    }
+  ]
+}

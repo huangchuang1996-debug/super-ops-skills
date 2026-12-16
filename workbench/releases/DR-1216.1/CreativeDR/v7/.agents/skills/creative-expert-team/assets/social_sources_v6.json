@@ -1,0 +1,2881 @@
+{
+  "version": 6,
+  "checked_on": "2026-12-07",
+  "timezone": "Asia/Shanghai",
+  "count": 92,
+  "scope": "Source evidence records, not installed plugin count. No account live tests were performed.",
+  "sources": [
+    {
+      "id": "XHS-01",
+      "name": "xiaohongshu-mcp：公开检索与笔记阅读",
+      "url": "https://github.com/xpzouying/xiaohongshu-mcp/blob/main/README_EN.md",
+      "category": "mcp",
+      "access_route": "本机服务＋官方页面正常扫码登录；登录工具自动保存本站会话",
+      "key_required": false,
+      "verified_level": "readme_and_source_read",
+      "read_evidence": "核读搜索筛选、feed_id+xsec_token、公开笔记与主页字段；xsec_token沿用搜索结果URL而不向用户索要密钥",
+      "source_ref": [
+        "turn207126546search1",
+        "turn207126546search3"
+      ],
+      "metrics_scope": "公开标题、正文、图片/视频、作者、可见点赞收藏评论等；无他人后台曝光",
+      "limits": "平台页面变化、会话失效、评论加载不全均可失败；公开值可能是格式化值",
+      "recommendation": "核心：已有MCP工作台优先此路线",
+      "used_by_stage": [
+        "reference_research",
+        "comment_analysis",
+        "public_snapshot"
+      ],
+      "checked_on": "2026-12-07",
+      "timezone": "Asia/Shanghai",
+      "installed": false,
+      "account_live_tested": false,
+      "repository_snapshot": {
+        "full_name": "xpzouying/xiaohongshu-mcp",
+        "stargazers_count": 17512,
+        "pushed_at": "2026-12-07T04:38:38Z",
+        "archived": false,
+        "metric_scope": "entire_repository_not_individual_skill",
+        "source_url": "https://api.github.com/repos/xpzouying/xiaohongshu-mcp"
+      }
+    },
+    {
+      "id": "XHS-02",
+      "name": "xiaohongshu-mcp：本人后台统计源码",
+      "url": "https://github.com/xpzouying/xiaohongshu-mcp/blob/main/xiaohongshu/creator_stats.go",
+      "category": "creator_analytics",
+      "access_route": "已登录本人creator中心，读取浏览器页面自行请求的接口响应",
+      "key_required": false,
+      "verified_level": "source_read_no_account_test",
+      "read_evidence": "745行源码；accountMetrics/noteCore/noteAudience/captureAPIs及mcp_server注册说明；7/30天账户窗、单篇详情与趋势，notes仅第一页最多10条",
+      "source_ref": [
+        "turn207126546search0",
+        "turn420445341view0"
+      ],
+      "metrics_scope": "本人曝光、观看、CTR、均时、完播、5秒完播、2秒退出、粉丝和来源等，以页面实际可用为准",
+      "limits": "-1表示不可用，不是0；不保证所有账户有全部字段；一次账户统计打开3页，不可当高频全站监测",
+      "recommendation": "核心：本人复盘优先；保留raw与缺失原因",
+      "used_by_stage": [
+        "own_account_review",
+        "experiment_measurement"
+      ],
+      "checked_on": "2026-12-07",
+      "timezone": "Asia/Shanghai",
+      "installed": false,
+      "account_live_tested": false,
+      "repository_snapshot": {
+        "full_name": "xpzouying/xiaohongshu-mcp",
+        "stargazers_count": 17512,
+        "pushed_at": "2026-12-07T04:38:38Z",
+        "archived": false,
+        "metric_scope": "entire_repository_not_individual_skill",
+        "source_url": "https://api.github.com/repos/xpzouying/xiaohongshu-mcp"
+      },
+      "evidence_sha256": "b6b09ccf7df798dea8f47fdacf98aafa100bf43bdd093d3d714267c1c493b4ef"
+    },
+    {
+      "id": "XHS-03",
+      "name": "xiaohongshu-mcp：创作者登录会话",
+      "url": "https://github.com/xpzouying/xiaohongshu-mcp/blob/main/xiaohongshu/creator_session.go",
+      "category": "session",
+      "access_route": "本机登录工具/创作者页面正常登录",
+      "key_required": false,
+      "verified_level": "source_read_no_account_test",
+      "read_evidence": "核读113行creator_session源码，独立检查创作者中心登录状态；API文档说明本地服务AUTH_TOKEN为可选配置",
+      "source_ref": [
+        "turn420445341view1"
+      ],
+      "metrics_scope": "会话可用性；不属于数据指标",
+      "limits": "不要求手填Cookie；若已有本地服务启用认证须沿用获准连接，不擅改安全配置",
+      "recommendation": "选定工具时配套，不额外重复安装",
+      "used_by_stage": [
+        "preflight"
+      ],
+      "checked_on": "2026-12-07",
+      "timezone": "Asia/Shanghai",
+      "installed": false,
+      "account_live_tested": false,
+      "repository_snapshot": {
+        "full_name": "xpzouying/xiaohongshu-mcp",
+        "stargazers_count": 17512,
+        "pushed_at": "2026-12-07T04:38:38Z",
+        "archived": false,
+        "metric_scope": "entire_repository_not_individual_skill",
+        "source_url": "https://api.github.com/repos/xpzouying/xiaohongshu-mcp"
+      },
+      "evidence_sha256": "378b11735c7dfdc89035b411fa7de011ffc116720748ebcccf38b965918b8bd6"
+    },
+    {
+      "id": "XHS-04",
+      "name": "OpenCLI：小红书适配器",
+      "url": "https://github.com/jackwener/OpenCLI/blob/main/docs/adapters/browser/xiaohongshu.md",
+      "category": "browser_cli",
+      "access_route": "正常登录的Chrome＋官方项目浏览器扩展",
+      "key_required": false,
+      "verified_level": "adapter_doc_and_source_read",
+      "read_evidence": "阅读完整命令表、search过滤、note/comments/feed/saved/liked、creator-*和comment回执；token从返回URL保留",
+      "source_ref": [
+        "turn270763429view0",
+        "turn207126546search4"
+      ],
+      "metrics_scope": "公开搜索/正文/评论与本人后台两层；点点回答附sources但不是原始热度证据",
+      "limits": "posted-unverified不等于发布已验证；发布/评论/follow等写操作需任务明确授权；不能当平台官方API",
+      "recommendation": "核心：已用浏览器工作流优先；与MCP二选一常用读取入口",
+      "used_by_stage": [
+        "reference_research",
+        "comment_analysis",
+        "publish_preparation"
+      ],
+      "checked_on": "2026-12-07",
+      "timezone": "Asia/Shanghai",
+      "installed": false,
+      "account_live_tested": false,
+      "repository_snapshot": {
+        "full_name": "jackwener/OpenCLI",
+        "stargazers_count": 31959,
+        "pushed_at": "2026-12-07T08:15:51Z",
+        "archived": false,
+        "metric_scope": "entire_repository_not_individual_skill",
+        "source_url": "https://api.github.com/repos/jackwener/OpenCLI"
+      }
+    },
+    {
+      "id": "XHS-05",
+      "name": "OpenCLI：creator-stats实现与缺失值问题",
+      "url": "https://github.com/jackwener/OpenCLI/blob/main/clis/xiaohongshu/creator-stats.js",
+      "category": "metric_adapter",
+      "access_route": "本人creator页面会话",
+      "key_required": false,
+      "verified_level": "source_read_no_account_test",
+      "read_evidence": "76行源码；seven/thirty；多字段使用null合并为0；avg view time标注ms，趋势串只保留count序列",
+      "source_ref": [
+        "turn270763429view0"
+      ],
+      "metrics_scope": "本人7/30天观看、平均观看时长ms、互动、主页访问和涨粉",
+      "limits": "缺失值会被上游适配器转成0；仅凭当前输出不能反推这个0是真实0，需raw或页面佐证",
+      "recommendation": "作为备选；先修适配规范，缺失记null，保留单位和趋势日期",
+      "used_by_stage": [
+        "own_account_review",
+        "data_quality"
+      ],
+      "checked_on": "2026-12-07",
+      "timezone": "Asia/Shanghai",
+      "installed": false,
+      "account_live_tested": false,
+      "repository_snapshot": {
+        "full_name": "jackwener/OpenCLI",
+        "stargazers_count": 31959,
+        "pushed_at": "2026-12-07T08:15:51Z",
+        "archived": false,
+        "metric_scope": "entire_repository_not_individual_skill",
+        "source_url": "https://api.github.com/repos/jackwener/OpenCLI"
+      },
+      "evidence_sha256": "7219824c15c3c0704b5f0efb5b57ad622a27b8d99216be4cd49be9a521aa70e0"
+    },
+    {
+      "id": "XHS-06",
+      "name": "OpenCLI：creator-note-detail当前解析",
+      "url": "https://github.com/jackwener/OpenCLI/blob/main/clis/xiaohongshu/creator-note-detail.js",
+      "category": "metric_adapter",
+      "access_route": "本人单篇creator详情页面",
+      "key_required": false,
+      "verified_level": "source_read_no_account_test",
+      "read_evidence": "482行源码，读取渲染核心指标并捕获同页趋势/人群接口；输出section/metric/value/extra；无核心指标时报错",
+      "source_ref": [
+        "turn270763429view0"
+      ],
+      "metrics_scope": "本人单篇指标与来源/人群/趋势，不是竞争账号私有指标",
+      "limits": "legacy接口不稳定，源码已改当前页解析；空字符串不可转0；数值单位需按label解析",
+      "recommendation": "适合补齐深复盘，保留原标签",
+      "used_by_stage": [
+        "own_account_review",
+        "data_quality"
+      ],
+      "checked_on": "2026-12-07",
+      "timezone": "Asia/Shanghai",
+      "installed": false,
+      "account_live_tested": false,
+      "repository_snapshot": {
+        "full_name": "jackwener/OpenCLI",
+        "stargazers_count": 31959,
+        "pushed_at": "2026-12-07T08:15:51Z",
+        "archived": false,
+        "metric_scope": "entire_repository_not_individual_skill",
+        "source_url": "https://api.github.com/repos/jackwener/OpenCLI"
+      },
+      "evidence_sha256": "fdcd3bf17aa6b7dbf3f51962b64576786fbe3762ed630cd3419420cd77657a3b"
+    },
+    {
+      "id": "XHS-07",
+      "name": "XiaohongshuSkills / RedBookSkills",
+      "url": "https://github.com/white0dew/XiaohongshuSkills",
+      "category": "browser_skill",
+      "access_route": "Python＋Chrome CDP，正常页面扫码，复用本地profile",
+      "key_required": false,
+      "verified_level": "skill_and_source_read",
+      "read_evidence": "README、316行SKILL及publish_pipeline/cdp_publish源码；实际skill名称RedBookSkills；主站与creator登录检查分开",
+      "source_ref": [
+        "turn207126546search5",
+        "turn207126546search6"
+      ],
+      "metrics_scope": "搜索、详情、评论、主页、通知、内容表；可发布图文与视频",
+      "limits": "不要将安装仓库名误作skill name；页面选择器可变；默认publish_pipeline会真发",
+      "recommendation": "核心发布/导出备选：准备稿必须显式--preview",
+      "used_by_stage": [
+        "reference_research",
+        "publish_preparation",
+        "own_account_review"
+      ],
+      "checked_on": "2026-12-07",
+      "timezone": "Asia/Shanghai",
+      "installed": false,
+      "account_live_tested": false,
+      "repository_snapshot": {
+        "full_name": "white0dew/XiaohongshuSkills",
+        "stargazers_count": 3655,
+        "pushed_at": "2026-12-07T11:31:53Z",
+        "archived": false,
+        "metric_scope": "entire_repository_not_individual_skill",
+        "source_url": "https://api.github.com/repos/white0dew/XiaohongshuSkills"
+      },
+      "evidence_sha256": "a78ed2958818d4dad0fabf05c6421cbb9891144b2a40d719e73dfcb8d08a713f"
+    },
+    {
+      "id": "XHS-08",
+      "name": "XiaohongshuSkills：默认发布行为核查",
+      "url": "https://github.com/white0dew/XiaohongshuSkills/blob/main/scripts/publish_pipeline.py",
+      "category": "publish_adapter",
+      "access_route": "正常已登录creator UI",
+      "key_required": false,
+      "verified_level": "source_read_no_execution",
+      "read_evidence": "629行源码：should_publish=not args.preview；--auto-publish现在仅兼容；preview只填内容并跳过发布点击",
+      "source_ref": [
+        "turn207126546search5"
+      ],
+      "metrics_scope": "状态码PUBLISHED或READY_TO_PUBLISH；不含业务效果",
+      "limits": "程序exit0或PUBLISHED字样仍需原站URL/状态回读验证，不可伪报发布完成",
+      "recommendation": "接入配置必须显式区分prepare与execute",
+      "used_by_stage": [
+        "publish_preparation",
+        "publication_receipt"
+      ],
+      "checked_on": "2026-12-07",
+      "timezone": "Asia/Shanghai",
+      "installed": false,
+      "account_live_tested": false,
+      "repository_snapshot": {
+        "full_name": "white0dew/XiaohongshuSkills",
+        "stargazers_count": 3655,
+        "pushed_at": "2026-12-07T11:31:53Z",
+        "archived": false,
+        "metric_scope": "entire_repository_not_individual_skill",
+        "source_url": "https://api.github.com/repos/white0dew/XiaohongshuSkills"
+      },
+      "evidence_sha256": "d39fd120f6709790a2942d40db8b811f55cd4bc6390cc939a14cd90cd53b4928"
+    },
+    {
+      "id": "XHS-09",
+      "name": "XiaohongshuSkills：本人内容表导出",
+      "url": "https://github.com/white0dew/XiaohongshuSkills/blob/main/scripts/cdp_publish.py",
+      "category": "creator_export",
+      "access_route": "本人creator中心正常登录后content-data导出CSV",
+      "key_required": false,
+      "verified_level": "source_read_no_account_test",
+      "read_evidence": "核读_map_note_infos_to_content_rows及CSV列：曝光、观看、封面CTR、点赞评论收藏涨粉分享、人均观看秒、弹幕、note id",
+      "source_ref": [
+        "turn207126546search5"
+      ],
+      "metrics_scope": "本人笔记表，非全站全量",
+      "limits": "CTR有启发式0..1乘100，需和原始接口单位对照；-1与缺失不可照显示数值分析",
+      "recommendation": "实用CSV复盘入口；保留原始payload与格式化值",
+      "used_by_stage": [
+        "own_account_review",
+        "export"
+      ],
+      "checked_on": "2026-12-07",
+      "timezone": "Asia/Shanghai",
+      "installed": false,
+      "account_live_tested": false,
+      "repository_snapshot": {
+        "full_name": "white0dew/XiaohongshuSkills",
+        "stargazers_count": 3655,
+        "pushed_at": "2026-12-07T11:31:53Z",
+        "archived": false,
+        "metric_scope": "entire_repository_not_individual_skill",
+        "source_url": "https://api.github.com/repos/white0dew/XiaohongshuSkills"
+      },
+      "evidence_sha256": "c3b919af418487d215dd65fcc71b5fe58770d301489916d699e919766c8dc6b6"
+    },
+    {
+      "id": "XHS-10",
+      "name": "Agent Reach：当前小红书channel",
+      "url": "https://github.com/Panniantong/Agent-Reach/blob/main/agent_reach/channels/xiaohongshu.py",
+      "category": "cross_platform_router",
+      "access_route": "Agent Reach专用浏览器＋OpenCLI；正常登录；可自动复用已有授权本站会话",
+      "key_required": false,
+      "verified_level": "current_source_and_session_doc_read",
+      "read_evidence": "当前132行channel只包装search/read/comments；comments默认20、上限50顶层，输出exhaustive=false；旧setup-xiaohongshu.md已404",
+      "source_ref": [
+        "turn434286561view0",
+        "turn434286561view1"
+      ],
+      "metrics_scope": "公开搜索/单帖/已加载评论；未包装全部OpenCLI creator或发布动作",
+      "limits": "不是完整小红书运营插件；专用浏览器首次会话复用行为须被纳入实际授权；手填Cookie-Editor旧路线不采用",
+      "recommendation": "可选跨平台入口；XHS单平台不必叠加第三层",
+      "used_by_stage": [
+        "cross_platform_research",
+        "comment_analysis"
+      ],
+      "checked_on": "2026-12-07",
+      "timezone": "Asia/Shanghai",
+      "installed": false,
+      "account_live_tested": false,
+      "repository_snapshot": {
+        "full_name": "Panniantong/Agent-Reach",
+        "stargazers_count": 117774,
+        "pushed_at": "2026-12-04T13:06:06Z",
+        "archived": false,
+        "metric_scope": "entire_repository_not_individual_skill",
+        "source_url": "https://api.github.com/repos/Panniantong/Agent-Reach"
+      },
+      "evidence_sha256": "07618298ea2ce9268235d5e88e15ca880c6adf73ff5a030c0adf40fd8b5971f3"
+    },
+    {
+      "id": "XHS-11",
+      "name": "Agent Reach：会话与正常登录规则",
+      "url": "https://github.com/Panniantong/Agent-Reach/blob/main/agent_reach/skill/references/sessions.md",
+      "category": "session",
+      "access_route": "agent-reach login xiaohongshu打开专用窗口，本人完成登录",
+      "key_required": false,
+      "verified_level": "source_read_no_account_test",
+      "read_evidence": "41行文档：只复制该站会话、不读密码库；本人专用窗口登录过后不再自动复制；失败用本机Chrome回退；有并发和间隔约束",
+      "source_ref": [
+        "turn434286561view0"
+      ],
+      "metrics_scope": "正常会话状态",
+      "limits": "CloakBrowser/代理赞助商不是本方案必要能力；不承诺无风控；不提出导出Cookie",
+      "recommendation": "保留正常登录路径，排除凭证手填及代理绕过分支",
+      "used_by_stage": [
+        "preflight"
+      ],
+      "checked_on": "2026-12-07",
+      "timezone": "Asia/Shanghai",
+      "installed": false,
+      "account_live_tested": false,
+      "repository_snapshot": {
+        "full_name": "Panniantong/Agent-Reach",
+        "stargazers_count": 117774,
+        "pushed_at": "2026-12-04T13:06:06Z",
+        "archived": false,
+        "metric_scope": "entire_repository_not_individual_skill",
+        "source_url": "https://api.github.com/repos/Panniantong/Agent-Reach"
+      },
+      "evidence_sha256": "2b15b340db21838680659b4694a419f6799036e49ddb4b8042e7b893a4dbadd3"
+    },
+    {
+      "id": "XHS-12",
+      "name": "baoyu-xhs-images",
+      "url": "https://github.com/JimLiu/baoyu-skills/blob/main/skills/baoyu-xhs-images/SKILL.md",
+      "category": "image_story_skill",
+      "access_route": "当前宿主原生imagegen优先；无原生时仅已有可用codex login等免key分支",
+      "key_required": false,
+      "verified_level": "skill_read_no_generation_test",
+      "read_evidence": "382行skill：12视觉风格/8布局/3色板；内容拆分、每页完整提示词、参考连续性、EXTEND偏好；原生工具优先高于自带可选API provider",
+      "source_ref": [
+        "turn270763429view1",
+        "turn278302415search2"
+      ],
+      "metrics_scope": "无平台采集；生成卡片的规划与提示词",
+      "limits": "合集星数不是本skill星数；默认cartoon/可爱审美不应覆盖品牌；外部key provider排除；原生生图可用性运行时确认",
+      "recommendation": "核心：图片专家团的图文叙事与原生生图路由",
+      "used_by_stage": [
+        "page_storyboard",
+        "image_prompt",
+        "image_generation"
+      ],
+      "checked_on": "2026-12-07",
+      "timezone": "Asia/Shanghai",
+      "installed": false,
+      "account_live_tested": false,
+      "repository_snapshot": {
+        "full_name": "JimLiu/baoyu-skills",
+        "stargazers_count": 28272,
+        "pushed_at": "2026-11-20T05:47:41Z",
+        "archived": false,
+        "metric_scope": "entire_repository_not_individual_skill",
+        "source_url": "https://api.github.com/repos/JimLiu/baoyu-skills"
+      },
+      "evidence_sha256": "03cf6ace98316c8d2caaaa6209b4ec8e5c6656f2f8075cdf1367dce891c5202f"
+    },
+    {
+      "id": "XHS-13",
+      "name": "Guizang Social Card",
+      "url": "https://github.com/op7418/guizang-social-card-skill/blob/main/SKILL.md",
+      "category": "editorial_design_skill",
+      "access_route": "本地HTML/CSS＋浏览器渲染；用户素材优先；生图仅宿主现成能力",
+      "key_required": false,
+      "verified_level": "skill_and_reference_read",
+      "read_evidence": "338行SKILL＋content-planning/style-system/qa/title-shortener；编辑杂志/Swiss两套系统；支持短Live Photo布局和静态卡片",
+      "source_ref": [
+        "turn270763429view2",
+        "turn278302415search4"
+      ],
+      "metrics_scope": "不采集后台；生成可编辑卡片、封面和短布局动画",
+      "limits": "不是通用长视频生成器；模板化大字/口语hook/删标题须被品牌指令覆盖；素材网站可搜不等于均可商业复用",
+      "recommendation": "核心：图片/设计/小红书共同的精确文字版式路线",
+      "used_by_stage": [
+        "art_direction",
+        "layout",
+        "motion_cards"
+      ],
+      "checked_on": "2026-12-07",
+      "timezone": "Asia/Shanghai",
+      "installed": false,
+      "account_live_tested": false,
+      "repository_snapshot": {
+        "full_name": "op7418/guizang-social-card-skill",
+        "stargazers_count": 8422,
+        "pushed_at": "2026-10-30T12:48:55Z",
+        "archived": false,
+        "metric_scope": "entire_repository_not_individual_skill",
+        "source_url": "https://api.github.com/repos/op7418/guizang-social-card-skill"
+      },
+      "evidence_sha256": "cb23d959fb7fd4ab44db9ea6da5e2696e21271db92e91b7fc8e63fc7ebc0b4f5"
+    },
+    {
+      "id": "XHS-14",
+      "name": "Guizang QA与视觉系统参考",
+      "url": "https://github.com/op7418/guizang-social-card-skill/blob/main/references/qa-checklist.md",
+      "category": "design_reference",
+      "access_route": "本地文档，无账户",
+      "key_required": false,
+      "verified_level": "source_read",
+      "read_evidence": "110行QA与188行style-system；移动缩略图、主体安全区、图文叠放、溢出测量、重排而非乱加装饰",
+      "source_ref": [
+        "turn270763429view2"
+      ],
+      "metrics_scope": "排版质量，不是平台表现",
+      "limits": "作者的固定填充率/字体字重是风格参数，不是所有品牌硬标准；留白不等于坏设计",
+      "recommendation": "吸收检查维度，禁止照搬密度阈值为普适审美",
+      "used_by_stage": [
+        "visual_review"
+      ],
+      "checked_on": "2026-12-07",
+      "timezone": "Asia/Shanghai",
+      "installed": false,
+      "account_live_tested": false,
+      "repository_snapshot": {
+        "full_name": "op7418/guizang-social-card-skill",
+        "stargazers_count": 8422,
+        "pushed_at": "2026-10-30T12:48:55Z",
+        "archived": false,
+        "metric_scope": "entire_repository_not_individual_skill",
+        "source_url": "https://api.github.com/repos/op7418/guizang-social-card-skill"
+      },
+      "evidence_sha256": "b7e5be78c46370c72cbf0cc073763c441ae5f3ff3a6d4bc9d82e8906b9e35309"
+    },
+    {
+      "id": "XHS-15",
+      "name": "article2media：组合工作流",
+      "url": "https://github.com/threerocks/article2media",
+      "category": "content_pipeline",
+      "access_route": "本地Node22＋Chrome；图文主路径无需key；可选配音/视频依赖单独检查",
+      "key_required": false,
+      "verified_level": "readme_multiple_skills_and_script_read",
+      "read_evidence": "README＋总控/改写/image-cards/explainer-video和stats engine；content.json和主题分离；原文/总结/翻译路由；发布清单与快照记录",
+      "source_ref": [
+        "turn270763429view3"
+      ],
+      "metrics_scope": "发布快照由用户或获准读取工具输入；不会凭空采集所有平台",
+      "limits": "不要把21套目录主题、13套主推主题当矛盾；无key不等于环境无依赖；声称自动验收不是审美或效果保证",
+      "recommendation": "核心：一份结构化内容驱动平台版本",
+      "used_by_stage": [
+        "content_model",
+        "cross_platform_adaptation",
+        "archive"
+      ],
+      "checked_on": "2026-12-07",
+      "timezone": "Asia/Shanghai",
+      "installed": false,
+      "account_live_tested": false,
+      "repository_snapshot": {
+        "full_name": "threerocks/article2media",
+        "stargazers_count": 649,
+        "pushed_at": "2026-11-23T05:33:49Z",
+        "archived": false,
+        "metric_scope": "entire_repository_not_individual_skill",
+        "source_url": "https://api.github.com/repos/threerocks/article2media"
+      },
+      "evidence_sha256": "f3222c2d73b8a1b6de51bd0efa0f41267353ac45272bdc310ce3af9780e00087"
+    },
+    {
+      "id": "XHS-16",
+      "name": "article2media：原文卡片与锁稿",
+      "url": "https://github.com/threerocks/article2media/blob/main/skills/image-cards/SKILL.md",
+      "category": "exact_copy_layout",
+      "access_route": "本地Node22＋Chrome",
+      "key_required": false,
+      "verified_level": "skill_read",
+      "read_evidence": "56行skill；article.md原文卡片逐块一致性校验；content.json总结卡片；主题/比例切换不用重写内容",
+      "source_ref": [
+        "turn270763429view3"
+      ],
+      "metrics_scope": "文字一致性与版式检查",
+      "limits": "未指定原文时默认改写；用户锁定的品牌口号需显式locked/verbatim路径；不允许以溢出为由偷删已确认文字",
+      "recommendation": "核心：保护品牌主张并减少反复抽卡",
+      "used_by_stage": [
+        "locked_copy",
+        "layout"
+      ],
+      "checked_on": "2026-12-07",
+      "timezone": "Asia/Shanghai",
+      "installed": false,
+      "account_live_tested": false,
+      "repository_snapshot": {
+        "full_name": "threerocks/article2media",
+        "stargazers_count": 649,
+        "pushed_at": "2026-11-23T05:33:49Z",
+        "archived": false,
+        "metric_scope": "entire_repository_not_individual_skill",
+        "source_url": "https://api.github.com/repos/threerocks/article2media"
+      },
+      "evidence_sha256": "ebfa241f45c065d6e9efc4317e31c0ba2ba2540b5b65020bb28a1fdaa2bae646"
+    },
+    {
+      "id": "XHS-17",
+      "name": "article2media：发布统计实现",
+      "url": "https://github.com/threerocks/article2media/blob/main/skills/article2media/engine/scripts/stats.mjs",
+      "category": "learning_ledger",
+      "access_route": "本地JSON记录与报告，无key",
+      "key_required": false,
+      "verified_level": "source_read_no_post_data",
+      "read_evidence": "engine中views=opt.views??opt.impressions，收藏率saves/views，互动率按已给互动项合计/views；保留多次快照；n<5提醒样本不足",
+      "source_ref": [
+        "turn270763429view3"
+      ],
+      "metrics_scope": "按平台/主题/封面汇总，手工或授权数据输入",
+      "limits": "曝光与阅读同名、互动分子可不完整、跨平台overall主题汇总可能误导；n>=5不代表因果或统计充分",
+      "recommendation": "借用版本与快照理念，外接严格指标字典后再计算",
+      "used_by_stage": [
+        "experiment_measurement",
+        "memory_update"
+      ],
+      "checked_on": "2026-12-07",
+      "timezone": "Asia/Shanghai",
+      "installed": false,
+      "account_live_tested": false,
+      "repository_snapshot": {
+        "full_name": "threerocks/article2media",
+        "stargazers_count": 649,
+        "pushed_at": "2026-11-23T05:33:49Z",
+        "archived": false,
+        "metric_scope": "entire_repository_not_individual_skill",
+        "source_url": "https://api.github.com/repos/threerocks/article2media"
+      },
+      "evidence_sha256": "c607840a8fc6556b83e038efbbe04e0ebe2b1fb720a7e248ff956556efab6fc9"
+    },
+    {
+      "id": "XHS-18",
+      "name": "gbro-cover-design",
+      "url": "https://github.com/pyang5166/gbro-cover-design",
+      "category": "prompt_library",
+      "access_route": "纯提示词＋本地参考图，不自带生图API",
+      "key_required": false,
+      "verified_level": "readme_and_skill_read",
+      "read_evidence": "10种构图；references/style-XX及examples.md少样本；3:4与安全区；默认素材/配置记忆；明确无需API key",
+      "source_ref": [
+        "turn798559941view2"
+      ],
+      "metrics_scope": "不采集社媒；不保证人脸一致或生图成功",
+      "limits": "原生工作流有三轮问答，与用户少操作要求冲突；应从brief/记忆预填，只对缺失关键输入集中询问",
+      "recommendation": "精选提示库：产品/UI/真人封面按任务启用",
+      "used_by_stage": [
+        "cover_prompt",
+        "reference_roles"
+      ],
+      "checked_on": "2026-12-07",
+      "timezone": "Asia/Shanghai",
+      "installed": false,
+      "account_live_tested": false,
+      "evidence_sha256": "141de1c65d23322dd22d44bf52e8af84f5a51eb5cf81e40ff33b51ca0dc45bcc",
+      "repository_snapshot": {
+        "full_name": "pyang5166/gbro-cover-design",
+        "stargazers_count": 1037,
+        "pushed_at": "2026-07-15T13:36:54Z",
+        "metric_scope": "entire_repository_not_individual_skill",
+        "source_url": "https://api.github.com/repos/pyang5166/gbro-cover-design"
+      }
+    },
+    {
+      "id": "XHS-19",
+      "name": "atutun-xhs-cover-v2",
+      "url": "https://github.com/panggungunvibe/atutun-xhs-cover-v2",
+      "category": "prompt_library",
+      "access_route": "纯提示词文件＋agents/openai.yaml",
+      "key_required": false,
+      "verified_level": "readme_and_skill_read",
+      "read_evidence": "8种封面风格；人物/辅助图/标题/风格/用色五输入；逐一发问默认；真人35%-55%/粗描边/高密度是作者风格规则",
+      "source_ref": [
+        "turn798559941view1"
+      ],
+      "metrics_scope": "图文封面提示词，不是图像生成服务",
+      "limits": "139星为抓取页面值；不适合当全局商业品牌风格；目录无明确许可证信息未确认前不打包再分发作者提示词全文",
+      "recommendation": "精选选用：教程/测评账号；复用输入结构，品牌任务另选视觉语言",
+      "used_by_stage": [
+        "cover_prompt"
+      ],
+      "checked_on": "2026-12-07",
+      "timezone": "Asia/Shanghai",
+      "installed": false,
+      "account_live_tested": false,
+      "evidence_sha256": "352fc61a7211b1213fb522d8e768647bcdb58134b6f774b0739855c340857b19",
+      "repository_snapshot": {
+        "full_name": "panggungunvibe/atutun-xhs-cover-v2",
+        "stargazers_count": 139,
+        "pushed_at": "2026-07-02T06:23:09Z",
+        "metric_scope": "entire_repository_not_individual_skill",
+        "source_url": "https://api.github.com/repos/panggungunvibe/atutun-xhs-cover-v2"
+      }
+    },
+    {
+      "id": "XHS-20",
+      "name": "xiaohongshu-ops-skill",
+      "url": "https://github.com/Xiangyu-CAS/xiaohongshu-ops-skill",
+      "category": "operations_workflow",
+      "access_route": "正常扫码浏览器分析路线；外部gemini_api_key生图分支排除",
+      "key_required": "mixed_branches",
+      "verified_level": "readme_and_skill_read",
+      "read_evidence": "persona.md、知识库、推荐流/账号分析、选题、复盘/复刻；README明确nano banana封面需gemini_api_key",
+      "source_ref": [
+        "turn585405780view0"
+      ],
+      "metrics_scope": "公开样本和Markdown知识积累；无全站算法内幕",
+      "limits": "示例用少量高赞笔记推断原因，不足以因果归因；不要自动学习情绪冲突文风；全流程原样不符合免key约束；SKILL固定OpenClaw内置browser/profile=openclaw，Codex不能假定原样运行。",
+      "recommendation": "局部借鉴：persona与复盘结构；禁止整包即装即跑宣传",
+      "used_by_stage": [
+        "account_positioning",
+        "memory_update"
+      ],
+      "checked_on": "2026-12-07",
+      "timezone": "Asia/Shanghai",
+      "installed": false,
+      "account_live_tested": false,
+      "evidence_sha256": "2c1a1097ec19866554b781274a905162158108e13253eed39b57abf942808cc1",
+      "repository_snapshot": {
+        "full_name": "Xiangyu-CAS/xiaohongshu-ops-skill",
+        "stargazers_count": 2676,
+        "pushed_at": "2026-03-19T11:40:45Z",
+        "metric_scope": "entire_repository_not_individual_skill",
+        "source_url": "https://api.github.com/repos/Xiangyu-CAS/xiaohongshu-ops-skill"
+      }
+    },
+    {
+      "id": "XHS-21",
+      "name": "xhs-ai-workflow：主控与分工Agent",
+      "url": "https://github.com/554022647henry-boop/xhs-ai-workflow",
+      "category": "prompt_workflow",
+      "access_route": "Markdown策划无需key；发布另配真实工具",
+      "key_required": false,
+      "verified_level": "readme_read",
+      "read_evidence": "README：主控Prompt/agents/项目主旨/写作指南/选题库/发布进程；读写分工与调研→起草→审稿→准备发布",
+      "source_ref": [
+        "turn585405780view1"
+      ],
+      "metrics_scope": "无独立采集器、无运行时多agent保障",
+      "limits": "40星不称高星；纯提示词角色并不等于自动并行专家团；发布依赖另外安装MCP；未运行作者全流程",
+      "recommendation": "结构参考；使用原创任务合同接到现有专家团",
+      "used_by_stage": [
+        "orchestration",
+        "content_review"
+      ],
+      "checked_on": "2026-12-07",
+      "timezone": "Asia/Shanghai",
+      "installed": false,
+      "account_live_tested": false,
+      "evidence_sha256": "de07a508a955acda29efc787f0dda525b619d8296046b2794dd0fc53c7af694d",
+      "repository_snapshot": {
+        "full_name": "554022647henry-boop/xhs-ai-workflow",
+        "stargazers_count": 40,
+        "pushed_at": "2026-05-13T09:34:06Z",
+        "metric_scope": "entire_repository_not_individual_skill",
+        "source_url": "https://api.github.com/repos/554022647henry-boop/xhs-ai-workflow"
+      }
+    },
+    {
+      "id": "XHS-22",
+      "name": "self-media-content-workflow",
+      "url": "https://github.com/yanhua1010/self-media-content-workflow",
+      "category": "modular_workflow",
+      "access_route": "纯skill规划与本地文件；每个可选production/publish后端独立核查",
+      "key_required": "mixed_branches",
+      "verified_level": "readme_read",
+      "read_evidence": "brief、策略、热点竞争研究、平台原生文案、短视频、可选数字人动画、发布、复盘和交付模块；工具无关设计；README深读明确overseas comparison用AIsa REST API key；固定五次审批门。",
+      "source_ref": [
+        "turn585405780view2"
+      ],
+      "metrics_scope": "流程设计，不等于全部外部服务已接通",
+      "limits": "生产/发布可选后端不一，未逐一保证全部免key；不应因总README声称兼容直接安装全部；海外对比key分支排除，五次门控需按用户已授权范围改为预填交接。",
+      "recommendation": "精选工作流参考：brief与交接验收",
+      "used_by_stage": [
+        "brief",
+        "handoff_contract",
+        "analytics"
+      ],
+      "checked_on": "2026-12-07",
+      "timezone": "Asia/Shanghai",
+      "installed": false,
+      "account_live_tested": false,
+      "evidence_sha256": "23361b40fbd9bcea36c6e8a14f74701019583a67f97fef2db9fdb4e72390ab35",
+      "repository_snapshot": {
+        "full_name": "yanhua1010/self-media-content-workflow",
+        "stargazers_count": 764,
+        "pushed_at": "2026-11-09T10:54:15Z",
+        "metric_scope": "entire_repository_not_individual_skill",
+        "source_url": "https://api.github.com/repos/yanhua1010/self-media-content-workflow"
+      }
+    },
+    {
+      "id": "XHS-23",
+      "name": "awesome-social-media-skills发现目录",
+      "url": "https://github.com/UnderleveledBuilder/awesome-social-media-skills",
+      "category": "discovery_index",
+      "access_route": "公开GitHub",
+      "key_required": false,
+      "verified_level": "index_read",
+      "read_evidence": "1926行README索引，按任务/平台拆分；声称149项小红书相关；发现gbro/atutun/ops/self-media/xhs-ai等后回原仓核查",
+      "source_ref": [
+        "turn798559941view0"
+      ],
+      "metrics_scope": "目录收录和仓库星数，不是运行验证或效果排行",
+      "limits": "目录人工核验/安全扫描是作者主张；149项不能写成我逐个已实测；大量条目有API key收费分支",
+      "recommendation": "继续挖掘入口，禁止目录全量安装",
+      "used_by_stage": [
+        "source_discovery"
+      ],
+      "checked_on": "2026-12-07",
+      "timezone": "Asia/Shanghai",
+      "installed": false,
+      "account_live_tested": false,
+      "evidence_sha256": "e9e43af9d351cc554a8cf13b3587edb6525f1bd93546910f7de15d9bb013f4bc"
+    },
+    {
+      "id": "XHS-24",
+      "name": "MediaCrawler当前停止维护公告",
+      "url": "https://github.com/NanmiCoder/MediaCrawler",
+      "category": "excluded_archived",
+      "access_route": "主仓库当前仅公告和赞助商",
+      "key_required": null,
+      "verified_level": "current_repository_api_and_readme_read",
+      "read_evidence": "当前API archived=true/default_branch=deprecated；网页1commit、README公告删除代码；旧索引归档日期冲突，不采用具体归档日",
+      "source_ref": [
+        "turn975604815view4"
+      ],
+      "metrics_scope": "72123仓库星数快照；无可供当前安装的主线采集源码",
+      "limits": "历史高星不能当当前可用；不借助旧fork规避来源缺失",
+      "recommendation": "排除本轮安装主线",
+      "used_by_stage": [
+        "exclusion_registry"
+      ],
+      "checked_on": "2026-12-07",
+      "timezone": "Asia/Shanghai",
+      "installed": false,
+      "account_live_tested": false,
+      "repository_snapshot": {
+        "full_name": "NanmiCoder/MediaCrawler",
+        "stargazers_count": 72123,
+        "pushed_at": "2026-12-07T07:42:15Z",
+        "archived": true,
+        "metric_scope": "entire_repository_not_individual_skill",
+        "source_url": "https://api.github.com/repos/NanmiCoder/MediaCrawler"
+      }
+    },
+    {
+      "id": "XHS-25",
+      "name": "小红书官方创意中心热门笔记",
+      "url": "https://school.xiaohongshu.com/helper/detail/1987?jumpFrom=school",
+      "category": "official_reference_library",
+      "access_route": "蒲公英/聚光/千帆入口，正常对应账户登录，无自管API key",
+      "key_required": false,
+      "verified_level": "official_search_index_content_read",
+      "read_evidence": "官方页检索正文：近14天高曝光/点击笔记，每日更新；商业与非商业＋按营销诉求的竞价推广筛选；具体字段需当前账户验证",
+      "source_ref": [
+        "turn379398777search0",
+        "turn165423382search0"
+      ],
+      "metrics_scope": "官方筛选样本，分商业/非商业/竞价推广；点击率与7日支付等有适用范围",
+      "limits": "打开网页正文不可读；内容原发2023并非2026新功能；不声称已登录看最新榜；筛选样本不代表全站自然流量",
+      "recommendation": "核心官方参考入口，参考前先记录流量范围与日期",
+      "used_by_stage": [
+        "commercial_reference",
+        "trend_research"
+      ],
+      "checked_on": "2026-12-07",
+      "timezone": "Asia/Shanghai",
+      "installed": false,
+      "account_live_tested": false
+    },
+    {
+      "id": "XHS-26",
+      "name": "小红书种草学当前官方营销学习平台",
+      "url": "https://xue.xiaohongshu.com/",
+      "category": "official_knowledge_library",
+      "access_route": "官方网页正常访问/账号登录",
+      "key_required": false,
+      "verified_level": "official_index_read",
+      "read_evidence": "检索可见2026-09-24课程、双11全域增长、种草经营指南等；旧xue1目录只到2023/2024应避作最新来源",
+      "source_ref": [
+        "turn815646246search5",
+        "turn815646246search7",
+        "turn815646246search12"
+      ],
+      "metrics_scope": "行业/营销知识，不是本人账号表现",
+      "limits": "官方页面动态渲染打开无正文；没有逐课观看视频；方法适用行业/营销阶段需标记",
+      "recommendation": "核心知识库入口；年度报告与案例按版本标注",
+      "used_by_stage": [
+        "strategy_reference",
+        "industry_context"
+      ],
+      "checked_on": "2026-12-07",
+      "timezone": "Asia/Shanghai",
+      "installed": false,
+      "account_live_tested": false
+    },
+    {
+      "id": "XHS-27",
+      "name": "小红书官方商品笔记创作课程",
+      "url": "https://school.xiaohongshu.com/lesson/normal/af0fe7e97bb0433fac9da5d1df52b07f",
+      "category": "official_course",
+      "access_route": "网页内容/正常登录",
+      "key_required": false,
+      "verified_level": "official_search_index_content_read",
+      "read_evidence": "阅读检索完整段落：封面/标题/内容/商品一致性、真实生活场景；creator/千帆本人数据入口；3:4/4-6张/1分钟等是该课程建议",
+      "source_ref": [
+        "turn379398777search5"
+      ],
+      "metrics_scope": "商品笔记教学，不是全品类全账号算法公式",
+      "limits": "课程封面不加文案等建议仅适用上下文；不应硬编码所有小红书账号必须1分钟/不能加标题",
+      "recommendation": "选读：选取真实场景与承诺兑现，保留品牌语气",
+      "used_by_stage": [
+        "product_story",
+        "quality_review"
+      ],
+      "checked_on": "2026-12-07",
+      "timezone": "Asia/Shanghai",
+      "installed": false,
+      "account_live_tested": false
+    },
+    {
+      "id": "XHS-28",
+      "name": "小红书商品内容虚假失真官方规则",
+      "url": "https://school.xiaohongshu.com/rule/detail/10081",
+      "category": "official_quality_rule",
+      "access_route": "公开规则网页",
+      "key_required": false,
+      "verified_level": "official_search_index_content_read",
+      "read_evidence": "官方意见征集/公告文本说明2025-12-17公示、12-25生效；产品比例、颜色与AIGC严重失真场景，适用带货商家/买手",
+      "source_ref": [
+        "turn379398777search1",
+        "turn379398777search6"
+      ],
+      "metrics_scope": "商品呈现一致性；不含一般艺术图禁止AI规则",
+      "limits": "使用前应查现行正式版本（另有10126等URL）；不把该规则泛化为AI禁令或凭此给法律结论",
+      "recommendation": "作为换素材后的产品事实验收项",
+      "used_by_stage": [
+        "asset_replacement",
+        "product_integrity"
+      ],
+      "checked_on": "2026-12-07",
+      "timezone": "Asia/Shanghai",
+      "installed": false,
+      "account_live_tested": false
+    },
+    {
+      "id": "XHS-29",
+      "name": "金投赏原始获奖案例：林氏家居×小红书",
+      "url": "https://winner.roifestival.com/cn/winners/detail/c400bjij?year=2024",
+      "category": "commercial_case_library",
+      "access_route": "公开获奖案例",
+      "key_required": false,
+      "verified_level": "full_primary_case_read",
+      "read_evidence": "主办方完整85行案例；2024铜奖，品牌林氏家居，案例描述家生活趋势→人群→场景→IP/UGC的链路",
+      "source_ref": [
+        "turn798559941view4"
+      ],
+      "metrics_scope": "参赛方案例自报预算/曝光/效果；不是独立随机试验证据",
+      "limits": "不是2026新案例；不把平台大预算IP的结果当普通账号可复现承诺；素材商业复用权不随网页开放",
+      "recommendation": "精选品牌叙事参考，借方法不照搬作品",
+      "used_by_stage": [
+        "brand_narrative",
+        "commercial_reference"
+      ],
+      "checked_on": "2026-12-07",
+      "timezone": "Asia/Shanghai",
+      "installed": false,
+      "account_live_tested": false
+    },
+    {
+      "id": "DY01",
+      "name": "抖音创作者中心",
+      "url": "https://creator.douyin.com/",
+      "category": "官方自有账号分析",
+      "access_route": "本人普通登录；后台可见页或本人导出",
+      "key_required": "无需用户自管开发者Key",
+      "verified_level": "入口核验；未登录",
+      "read_evidence": [
+        "入口可达但网页正文不可由公开读取器取得；没有读取个人账号或发布内容"
+      ],
+      "source_ref": [
+        "turn663246767view0"
+      ],
+      "metrics_scope": "本人作品后台；实际指标以登录页和导出字典为准",
+      "limits": [
+        "不把公开互动数推算为完播率/观看时长/粉丝转化",
+        "未验证当前账号支持的导出字段"
+      ],
+      "recommendation": "核心：自有数据的事实源",
+      "used_by_stage": [
+        "DY-S01",
+        "DY-S03",
+        "DY-S12"
+      ],
+      "checked_date": "2026-12-07",
+      "timezone": "Asia/Shanghai",
+      "execution_status": "未执行账号内端到端测试；仅文档/源码研究"
+    },
+    {
+      "id": "DY02",
+      "name": "巨量创意 / 即创",
+      "url": "https://cc.oceanengine.com/",
+      "category": "官方灵感与视频拆解",
+      "access_route": "普通网页登录；部分能力受账号和业务资格限制",
+      "key_required": "网页不需自管Key；API不纳入",
+      "verified_level": "官方入口与索引核验",
+      "read_evidence": [
+        "主页直接打开跳转至 https://aic.oceanengine.com/；旧索引仍显示灵感、案例、行业洞察；不能当成已登录试用"
+      ],
+      "source_ref": [
+        "turn663246767view1",
+        "turn371089531search8"
+      ],
+      "metrics_scope": "公开/登录可见的广告灵感与平台热度",
+      "limits": [
+        "网页热度不等于播放量；账号资格、次数和付费条件未实测",
+        "前测诊断为平台输出，不能承诺上线表现"
+      ],
+      "recommendation": "核心：商业素材参考台",
+      "used_by_stage": [
+        "DY-S01",
+        "DY-S02",
+        "DY-S05"
+      ],
+      "checked_date": "2026-12-07",
+      "timezone": "Asia/Shanghai",
+      "execution_status": "未执行账号内端到端测试；仅文档/源码研究"
+    },
+    {
+      "id": "DY03",
+      "name": "即创官方课程：创意拆解、AI脚本、同款生成",
+      "url": "https://school.jinritemai.com/doudian/web/course-series/cJZHjLnhaLyw/cJZHjLnhaLywlJZJUawr9Aqg?from=school_banner&from_school=1&should_full_screen=1&should_hide_bottom_nav=1",
+      "category": "官方原始功能说明",
+      "access_route": "普通浏览器登录和手动上传素材；不接开发者API",
+      "key_required": "无需用户自管Key",
+      "verified_level": "官方索引正文精读；交互页未实测",
+      "read_evidence": [
+        "官方课程列出：灵感库/上传视频拆分镜、创意挖掘、同款脚本、原料上传提示、AI口播/直播/分镜脚本、投前/投后诊断",
+        "产品输入包括产品ID/名称/卖点/活动/人群"
+      ],
+      "source_ref": [
+        "turn710563084search4",
+        "turn663246767view3"
+      ],
+      "metrics_scope": "广告素材工作台；秒级互动能力的实际可见范围需登录核验",
+      "limits": [
+        "不能假定用户上传任意视频就带有真实历史互动曲线",
+        "同款生成不保证其他像素、演员、文字、节奏全部不变"
+      ],
+      "recommendation": "核心功能依据；默认产出可审核分镜与脚本",
+      "used_by_stage": [
+        "DY-S02",
+        "DY-S04",
+        "DY-S05"
+      ],
+      "checked_date": "2026-12-07",
+      "timezone": "Asia/Shanghai",
+      "execution_status": "未执行账号内端到端测试；仅文档/源码研究"
+    },
+    {
+      "id": "DY04",
+      "name": "巨量创意：星图灵感榜单",
+      "url": "https://cc.oceanengine.com/sub/inspiration/creative-hot/xingtu",
+      "category": "品牌广告参考/榜单",
+      "access_route": "公开索引及普通登录网页",
+      "key_required": "无需用户自管Key",
+      "verified_level": "官方索引正文精读",
+      "read_evidence": [
+        "页面标明视频热度榜/电商带货榜/组件转化榜，发布3/7/14天过滤，行业与达人垂类过滤；显示热度、互动率标签"
+      ],
+      "source_ref": [
+        "turn710563084search6"
+      ],
+      "metrics_scope": "平台定义热度/广告相关榜单，不是全抖音真实播放总榜",
+      "limits": [
+        "定义不明则保存原名与截图；不可跨榜合成假热度分",
+        "索引可滞后；取数须记录观察时间和筛选条件"
+      ],
+      "recommendation": "核心参考入口补充",
+      "used_by_stage": [
+        "DY-S01",
+        "DY-S02"
+      ],
+      "checked_date": "2026-12-07",
+      "timezone": "Asia/Shanghai",
+      "execution_status": "未执行账号内端到端测试；仅文档/源码研究"
+    },
+    {
+      "id": "DY05",
+      "name": "抖音电商罗盘·策略官方介绍",
+      "url": "https://school.jinritemai.com/doudian/web/course-series/cHXYPm4k5tCn/cHXYPm4k5tCnlHsBbDReqvga?from=href&from_school=1&should_full_screen=1&should_hide_bottom_nav=1",
+      "category": "电商内容诊断",
+      "access_route": "拥有对应权限的普通后台登录；无权限改用导出/本地分析",
+      "key_required": "无需用户自管Key；资格未核验",
+      "verified_level": "官方索引正文精读",
+      "read_evidence": [
+        "官方课程描述镜头/高光/商品画面按秒展示与互动时序，类型、情节、美学、音乐标签"
+      ],
+      "source_ref": [
+        "turn710563084search5"
+      ],
+      "metrics_scope": "账号业务内的电商分析",
+      "limits": [
+        "不是所有公众账号可免费获得；不作为启动必要条件",
+        "卖点标签属于平台识别，需要核对商品真实属性"
+      ],
+      "recommendation": "可选：账号已有则接入",
+      "used_by_stage": [
+        "DY-S03",
+        "DY-S04",
+        "DY-S12"
+      ],
+      "checked_date": "2026-12-07",
+      "timezone": "Asia/Shanghai",
+      "execution_status": "未执行账号内端到端测试；仅文档/源码研究"
+    },
+    {
+      "id": "DY06",
+      "name": "TikTok Creative Center / Top Ads",
+      "url": "https://ads.tiktok.com/resources/help/article/how-to-use-the-top-ads-dashboard",
+      "category": "国际商业广告参考",
+      "access_route": "普通登录网页；未登录仅少量样例",
+      "key_required": "网页无需自管Key；Symphony API分支排除",
+      "verified_level": "官方帮助文档精读",
+      "read_evidence": [
+        "可按地区/行业/广告目标/时间筛选；可按CTR/2秒和6秒观看率等排序；分析图是逐秒相对表现",
+        "帮助文档说明未登录仅能看到5条广告"
+      ],
+      "source_ref": [
+        "turn569659488search7",
+        "turn710563084search3"
+      ],
+      "metrics_scope": "TikTok广告样本；相对表现图，不是抖音自然流量数据",
+      "limits": [
+        "按地区/广告目标分组，禁止直接套到中国抖音",
+        "公开参考可用不意味着素材拥有可再发布版权"
+      ],
+      "recommendation": "核心：商业镜头与叙事参考库",
+      "used_by_stage": [
+        "DY-S01",
+        "DY-S02",
+        "DY-S05"
+      ],
+      "checked_date": "2026-12-07",
+      "timezone": "Asia/Shanghai",
+      "execution_status": "未执行账号内端到端测试；仅文档/源码研究"
+    },
+    {
+      "id": "DY07",
+      "name": "TikTok Creative Center 当前产品说明",
+      "url": "https://ads.tiktok.com/help/article/about-the-creative-tips-finder",
+      "category": "官方资源入口",
+      "access_route": "普通网页/登录；Symphony Creative Studio为账号能力",
+      "key_required": "网页无需自管Key；Symphony API需另行接入并排除",
+      "verified_level": "官方帮助文档精读",
+      "read_evidence": [
+        "2026年7月更新：Top Ads、趋势标签与Symphony Creative Studio/Automation/API分别列明；不能把Studio和API混为同一路由"
+      ],
+      "source_ref": [
+        "turn710563084search1",
+        "turn569659488search8"
+      ],
+      "metrics_scope": "广告创意/趋势",
+      "limits": [
+        "当前入口与旧教程可能变动；API不属于无Key工作流"
+      ],
+      "recommendation": "核心参考导航",
+      "used_by_stage": [
+        "DY-S01",
+        "DY-S05"
+      ],
+      "checked_date": "2026-12-07",
+      "timezone": "Asia/Shanghai",
+      "execution_status": "未执行账号内端到端测试；仅文档/源码研究"
+    },
+    {
+      "id": "DY08",
+      "name": "TikTok Creative Tips Finder",
+      "url": "https://ads.tiktok.com/business/creativecenter/tiktok-creative-tips-finder/pc/en",
+      "category": "脚本与创意方法库",
+      "access_route": "普通网页",
+      "key_required": "无需用户自管Key",
+      "verified_level": "官方页面目录精读",
+      "read_evidence": [
+        "有CTA、Key Messages、Hook、Script Structure、Product Showcase、Text & Graphics、Visual、Sound等具体分类"
+      ],
+      "source_ref": [
+        "turn710563084search8"
+      ],
+      "metrics_scope": "方法与案例，不提供效果保证",
+      "limits": [
+        "广告方法需按品牌表达选择；用户高概念品牌风格优先于UGC模板"
+      ],
+      "recommendation": "核心：结构检索词典",
+      "used_by_stage": [
+        "DY-S02",
+        "DY-S05",
+        "DY-S09"
+      ],
+      "checked_date": "2026-12-07",
+      "timezone": "Asia/Shanghai",
+      "execution_status": "未执行账号内端到端测试；仅文档/源码研究"
+    },
+    {
+      "id": "DY09",
+      "name": "TikTok Symphony Assistant",
+      "url": "https://ads.tiktok.com/business/en-US/blog/tiktok-creative-assistant-smart-ai-tool",
+      "category": "脚本辅助/案例分析",
+      "access_route": "Creative Center普通登录网页；账号内能力需核验",
+      "key_required": "网页无需用户自管Key",
+      "verified_level": "官方介绍精读",
+      "read_evidence": [
+        "官方说明可分析Top Ads的口播脚本/视频组件、趋势、创意、脚本改写；当前说明包含中文输入输出"
+      ],
+      "source_ref": [
+        "turn710563084search7"
+      ],
+      "metrics_scope": "平台案例辅助分析",
+      "limits": [
+        "模型总结是建议，热点原因是推断；不得作为已证实因果",
+        "旧PDF只支持英语的内容已不应替代当前介绍"
+      ],
+      "recommendation": "可选：补充脚本台，ChatGPT自身亦能承担分析",
+      "used_by_stage": [
+        "DY-S02",
+        "DY-S05"
+      ],
+      "checked_date": "2026-12-07",
+      "timezone": "Asia/Shanghai",
+      "execution_status": "未执行账号内端到端测试；仅文档/源码研究"
+    },
+    {
+      "id": "DY10",
+      "name": "OpenCLI 抖音读取适配器",
+      "url": "https://github.com/jackwener/OpenCLI/blob/main/docs/adapters/browser/douyin.md",
+      "category": "普通登录的浏览器读取",
+      "access_route": "本人Chrome已登录抖音/创作者中心，Browser Bridge；仅使用read命令",
+      "key_required": "无用户自管第三方Key；浏览器登录会话由工具使用",
+      "verified_level": "当前原始源码与文档精读；未登录实测",
+      "read_evidence": [
+        "clis/douyin/search.js：读取可见DOM；MAX_SEARCH_LIMIT=30，search固定plays/comments/shares为0占位；like显示值可能已四舍五入",
+        "clis/douyin/detail.js：公开详情digg/comment/collect/share缺失也??0；duration_s以毫秒转秒后四舍五入",
+        "clis/douyin/hashtag.js：hot_value被映射进view_count；必须重新命名trend_heat，不可算播放",
+        "clis/douyin/stats.js：新入口web/api/creator/item/list，按本账号分页最多50页每页50项；返回metric/value；没有找到则明确错误",
+        "当前树SHA=98c19c700fcd811027515a0d026f9083f6800322；源文件SHA256附code_read_manifest；pushed快照见github_snapshot",
+        "stats的Number近似ID匹配不得作为确证；需string ID加标题/发布时间/URL二次核对。"
+      ],
+      "source_ref": [
+        "turn663246767view2",
+        "turn935703826view0",
+        "turn935703826view1"
+      ],
+      "metrics_scope": "search公共可见点赞；detail公共互动；stats仅登录账号本人作品",
+      "limits": [
+        "只读命令属于读取；publish/update/delete不会自动启用",
+        "search占位0必须null；detail无原始字段存在证据时0为unverified而不是真零",
+        "公开详情不输出真实完播/留存；登录状态变化/页面结构更新可能失效",
+        "sameAwemeId有数字精度回退；后端id数字化可丢精度，须结合本人URL核验作品"
+      ],
+      "recommendation": "核心（有条件）：需一次本人登录和每次轻量连通检查；保留用户导出后备",
+      "used_by_stage": [
+        "DY-S01",
+        "DY-S03",
+        "DY-S12"
+      ],
+      "checked_date": "2026-12-07",
+      "timezone": "Asia/Shanghai",
+      "execution_status": "未执行账号内端到端测试；仅文档/源码研究",
+      "github_snapshot": {
+        "repo": "jackwener/OpenCLI",
+        "stars": 31959,
+        "pushed_at": "2026-12-07T08:15:51Z",
+        "default_branch": "main",
+        "license_spdx": "Apache-2.0",
+        "api_url": "https://api.github.com/repos/jackwener/OpenCLI",
+        "observation_date": "2026-12-07",
+        "popularity_meaning": "项目收藏数，不代表平台连通、合规、效果或质量验证"
+      },
+      "code_read_manifest": [
+        {
+          "id": "opencli_search",
+          "url": "https://raw.githubusercontent.com/jackwener/OpenCLI/main/clis/douyin/search.js",
+          "path": "research_v6/source_reads/opencli_search.js",
+          "sha256": "28c508c4bb80282858e036ba2c3b57c91de8651293d2c12234c3486fe535fbe1",
+          "bytes": 13152,
+          "git_blob_sha": "22079c18b170a4ff1c2e904ae278381e3139070e",
+          "git_blob_matches_read_tree": true
+        },
+        {
+          "id": "opencli_detail",
+          "url": "https://raw.githubusercontent.com/jackwener/OpenCLI/main/clis/douyin/detail.js",
+          "path": "research_v6/source_reads/opencli_detail.js",
+          "sha256": "3262fac62fdb9703c1aac36cfdd54bce76bbb4b5d1f11c0f4f75da6521c16e95",
+          "bytes": 6025,
+          "git_blob_sha": "d73e01c77480ff04e91c074137b57956d91f41ef",
+          "git_blob_matches_read_tree": true
+        },
+        {
+          "id": "opencli_stats",
+          "url": "https://raw.githubusercontent.com/jackwener/OpenCLI/main/clis/douyin/stats.js",
+          "path": "research_v6/source_reads/opencli_stats.js",
+          "sha256": "baac5cff947d7848bca84303de8c1cfcd75a24b488e64f1c644fa04eec388aba",
+          "bytes": 3268,
+          "git_blob_sha": "0e6cfae354e7dc84be0f1b2dd86862c0f5e8df41",
+          "git_blob_matches_read_tree": true
+        },
+        {
+          "id": "opencli_hashtag",
+          "url": "https://raw.githubusercontent.com/jackwener/OpenCLI/main/clis/douyin/hashtag.js",
+          "path": "research_v6/source_reads/opencli_hashtag.js",
+          "sha256": "7952fb0240669b86d1b5b254fddc0758797677df0830047ca5e7a6ed565f86ad",
+          "bytes": 5996,
+          "git_blob_sha": "ee942374b11abc6451c904763379dd73e66b4540",
+          "git_blob_matches_read_tree": true
+        },
+        {
+          "id": "opencli_browser_fetch",
+          "url": "https://raw.githubusercontent.com/jackwener/OpenCLI/main/clis/douyin/_shared/browser-fetch.js",
+          "path": "research_v6/source_reads/opencli_browser_fetch.js",
+          "sha256": "50117bc3144a7d4824150a04da173758747b16e77405bbce9f47dbf2d2c6e525",
+          "bytes": 3429,
+          "git_blob_sha": "1b7a3d647193ebda0fa8b4a85926e5cf8cf1c642",
+          "git_blob_matches_read_tree": true
+        }
+      ],
+      "git_tree_sha": "98c19c700fcd811027515a0d026f9083f6800322",
+      "field_normalization_contract": {
+        "douyin.search.plays": {
+          "to": null,
+          "status": "unavailable",
+          "reason": "source_adapter_placeholder_zero"
+        },
+        "douyin.search.comments": {
+          "to": null,
+          "status": "unavailable",
+          "reason": "source_adapter_placeholder_zero"
+        },
+        "douyin.search.shares": {
+          "to": null,
+          "status": "unavailable",
+          "reason": "source_adapter_placeholder_zero"
+        },
+        "douyin.search.likes": {
+          "status": "approximate_display_value",
+          "require": [
+            "raw_display_text",
+            "observed_at"
+          ]
+        },
+        "douyin.detail.zero_counts": {
+          "status": "unverified_zero_unless_raw_field_present",
+          "require": [
+            "raw_payload_field_presence_or_ui_evidence"
+          ]
+        },
+        "douyin.hashtag.hot.view_count": {
+          "rename_to": "trend_heat",
+          "denominator_for_engagement_rate": false
+        },
+        "douyin.detail.duration_s": {
+          "precision": "rounded_seconds",
+          "use_for_frame_timing": false
+        },
+        "douyin.stats": {
+          "account_scope": "authenticated_creator_owned",
+          "preserve_raw_metric_name": true
+        }
+      }
+    },
+    {
+      "id": "DY11",
+      "name": "OpenCLI 历史问题与当前修复交叉核验",
+      "url": "https://github.com/jackwener/OpenCLI/issues/2197",
+      "category": "维护证据",
+      "access_route": "公开GitHub",
+      "key_required": "否",
+      "verified_level": "issue与当前源码交叉精读",
+      "read_evidence": [
+        "#2197 stats旧metrics_trend失败已经Closed并关联#2307；当前源码已经换item/list，不能宣称今天仍必定坏",
+        "#2205 hashtag search空响应已Closed并关联#2254；当前源码换challengesug并验证返回列表"
+      ],
+      "source_ref": [
+        "turn935703826view0",
+        "turn935703826view1"
+      ],
+      "metrics_scope": "适配器维护状态",
+      "limits": [
+        "关闭issue不是端到端验证；实际可用状态另测"
+      ],
+      "recommendation": "维护观察依据",
+      "used_by_stage": [
+        "DY-S00",
+        "DY-S03"
+      ],
+      "checked_date": "2026-12-07",
+      "timezone": "Asia/Shanghai",
+      "execution_status": "未执行账号内端到端测试；仅文档/源码研究"
+    },
+    {
+      "id": "DY12",
+      "name": "Agent-Reach 当前channel注册表",
+      "url": "https://github.com/Panniantong/Agent-Reach/blob/main/agent_reach/channels/__init__.py",
+      "category": "聚合工具能力核验",
+      "access_route": "本地项目；抖音路径未实装",
+      "key_required": "本地框架不强制Key；各channel另审",
+      "verified_level": "当前原始源码及目录树精读",
+      "read_evidence": [
+        "当前ALL_CHANNELS注册14个，未有Douyin；tree SHA=8d9ecc1f5521fe7d223cde782aaa4005695e2671；不依README声明抖音已接通"
+      ],
+      "source_ref": [
+        "turn935703826view3"
+      ],
+      "metrics_scope": "不适用；此条核验功能存在性",
+      "limits": [
+        "文档历史描述与当前channel不等价",
+        "可保留其其他已核验channel，但抖音应直接路由OpenCLI/网页"
+      ],
+      "recommendation": "抖音默认链路排除；待实际代码合并再评估",
+      "used_by_stage": [
+        "DY-S00"
+      ],
+      "checked_date": "2026-12-07",
+      "timezone": "Asia/Shanghai",
+      "execution_status": "未执行账号内端到端测试；仅文档/源码研究",
+      "github_snapshot": {
+        "repo": "Panniantong/Agent-Reach",
+        "stars": 117774,
+        "pushed_at": "2026-12-04T13:06:06Z",
+        "default_branch": "main",
+        "license_spdx": "MIT",
+        "api_url": "https://api.github.com/repos/Panniantong/Agent-Reach",
+        "observation_date": "2026-12-07",
+        "popularity_meaning": "项目收藏数，不代表平台连通、合规、效果或质量验证"
+      },
+      "code_read_manifest": [
+        {
+          "id": "agentreach_channels",
+          "url": "https://raw.githubusercontent.com/Panniantong/Agent-Reach/main/agent_reach/channels/__init__.py",
+          "path": "research_v6/source_reads/agentreach_channels.py",
+          "sha256": "8c19e8f4988542a0371cabde5aaa2bb3d68b742909d7b7324bac982a2c9cb015",
+          "bytes": 1397
+        }
+      ]
+    },
+    {
+      "id": "DY13",
+      "name": "FFprobe",
+      "url": "https://www.ffmpeg.org/ffprobe.html",
+      "category": "媒体技术探针",
+      "access_route": "本地CLI；用户媒体文件",
+      "key_required": "否",
+      "verified_level": "官方手册精读",
+      "read_evidence": [
+        "-show_streams/-show_format/-show_frames与JSON输出提供流/容器/时间戳等机器可读数据；不适用字段可能省略"
+      ],
+      "source_ref": [
+        "turn403156851view5",
+        "turn145965952search5"
+      ],
+      "metrics_scope": "本地技术元数据，不是社媒运营数据",
+      "limits": [
+        "文件声明帧率不能替代逐帧PTS；VFR素材保留时间基准映射",
+        "无法知道原始剪辑工程的隐藏轨道/特效参数"
+      ],
+      "recommendation": "核心：全部视频先探针",
+      "used_by_stage": [
+        "DY-S04",
+        "DY-S06",
+        "DY-S11"
+      ],
+      "checked_date": "2026-12-07",
+      "timezone": "Asia/Shanghai",
+      "execution_status": "未执行账号内端到端测试；仅文档/源码研究"
+    },
+    {
+      "id": "DY14",
+      "name": "PySceneDetect",
+      "url": "https://www.scenedetect.com/docs/latest/",
+      "category": "镜头切分与接触表",
+      "access_route": "本地CLI/Python；模型不需Key",
+      "key_required": "否",
+      "verified_level": "官方v0.7.4手册精读",
+      "read_evidence": [
+        "当前默认detect-adaptive；可detect-content/threshold等；list-scenes/save-images/export/save-otio；分割视频需ffmpeg/mkvmerge"
+      ],
+      "source_ref": [
+        "turn403156851view2"
+      ],
+      "metrics_scope": "检测候选剪点/时间码",
+      "limits": [
+        "检测的是视觉变化，不能自动理解完整导演意图",
+        "遮挡、闪光、甩镜、叠化需人工/视觉复核；不保证每个边界准帧"
+      ],
+      "recommendation": "核心：先生成候选镜头表再校正",
+      "used_by_stage": [
+        "DY-S04",
+        "DY-S06"
+      ],
+      "checked_date": "2026-12-07",
+      "timezone": "Asia/Shanghai",
+      "execution_status": "未执行账号内端到端测试；仅文档/源码研究",
+      "github_snapshot": {
+        "repo": "Breakthrough/PySceneDetect",
+        "stars": 5773,
+        "pushed_at": "2026-12-05T20:04:25Z",
+        "default_branch": "main",
+        "license_spdx": "BSD-3-Clause",
+        "api_url": "https://api.github.com/repos/Breakthrough/PySceneDetect",
+        "observation_date": "2026-12-07",
+        "popularity_meaning": "项目收藏数，不代表平台连通、合规、效果或质量验证"
+      }
+    },
+    {
+      "id": "DY15",
+      "name": "OpenAI Whisper 本地实现",
+      "url": "https://github.com/openai/whisper",
+      "category": "本地音频转写",
+      "access_route": "本地Python/PyTorch/FFmpeg，首次下载公开模型",
+      "key_required": "否；不是云转写API",
+      "verified_level": "官方README原始文件精读",
+      "read_evidence": [
+        "官方pip包为openai-whisper；依赖FFmpeg；代码与模型MIT；本地运行无需OpenAI API key"
+      ],
+      "source_ref": [
+        "turn856455882view0"
+      ],
+      "metrics_scope": "语音转写与时间段",
+      "limits": [
+        "音乐/静音/方言/重叠人声可能误转写；品牌词需校对",
+        "不是字幕OCR；画面字与口播必须两条轨"
+      ],
+      "recommendation": "核心：口播文字轨",
+      "used_by_stage": [
+        "DY-S04",
+        "DY-S05"
+      ],
+      "checked_date": "2026-12-07",
+      "timezone": "Asia/Shanghai",
+      "execution_status": "未执行账号内端到端测试；仅文档/源码研究",
+      "github_snapshot": {
+        "repo": "openai/whisper",
+        "stars": 114358,
+        "pushed_at": "2026-08-31T17:19:19Z",
+        "default_branch": "main",
+        "license_spdx": "MIT",
+        "api_url": "https://api.github.com/repos/openai/whisper",
+        "observation_date": "2026-12-07",
+        "popularity_meaning": "项目收藏数，不代表平台连通、合规、效果或质量验证"
+      },
+      "code_read_manifest": [
+        {
+          "id": "whisper_readme",
+          "url": "https://raw.githubusercontent.com/openai/whisper/main/README.md",
+          "path": "research_v6/source_reads/whisper_readme.md",
+          "sha256": "38c180c2a8d8ba628a3e131ad42bf06c8a51bb681efb30fbe28d5a0f4b65f288",
+          "bytes": 8246
+        }
+      ]
+    },
+    {
+      "id": "DY16",
+      "name": "WhisperX 只用本地转写/强制对齐",
+      "url": "https://github.com/m-bain/whisperX",
+      "category": "字词级对齐",
+      "access_route": "本地CPU/GPU；明确使用silero VAD；只选择可公开下载的对齐模型",
+      "key_required": "本地无门控模型路径不需Key；diarization路径需HF token并排除",
+      "verified_level": "原始transcribe.py及__main__.py精读",
+      "read_evidence": [
+        "命令默认VAD=pyannote可切silero；transcribe先ASR再align；if diarize分支传hf_token到DiarizationPipeline",
+        "不启用--diarize；音色/说话人角色由原素材人工核验，不能冒充自动说话人分离完成"
+      ],
+      "source_ref": [
+        "turn326956631view4",
+        "turn719803386search0"
+      ],
+      "metrics_scope": "单词/字符与音频时间位置",
+      "limits": [
+        "对齐不是转写正确性证明；短句/数字/多语种对齐可能缺失",
+        "模型需下载和本机资源；若下载要求token则切回Whisper段级输出"
+      ],
+      "recommendation": "核心可选精度层：通过能力检查才启用",
+      "used_by_stage": [
+        "DY-S04",
+        "DY-S11"
+      ],
+      "checked_date": "2026-12-07",
+      "timezone": "Asia/Shanghai",
+      "execution_status": "未执行账号内端到端测试；仅文档/源码研究",
+      "github_snapshot": {
+        "repo": "m-bain/whisperX",
+        "stars": 26567,
+        "pushed_at": "2026-11-21T12:32:21Z",
+        "default_branch": "main",
+        "license_spdx": "BSD-2-Clause",
+        "api_url": "https://api.github.com/repos/m-bain/whisperX",
+        "observation_date": "2026-12-07",
+        "popularity_meaning": "项目收藏数，不代表平台连通、合规、效果或质量验证"
+      },
+      "code_read_manifest": [
+        {
+          "id": "whisperx_transcribe",
+          "url": "https://raw.githubusercontent.com/m-bain/whisperX/main/whisperx/transcribe.py",
+          "path": "research_v6/source_reads/whisperx_transcribe.py",
+          "sha256": "34d5e5f50e4efd4b41ad3df80423955bf7e617f921629df2adbd1a0df34c50fb",
+          "bytes": 9130
+        },
+        {
+          "id": "whisperx_main",
+          "url": "https://raw.githubusercontent.com/m-bain/whisperX/main/whisperx/__main__.py",
+          "path": "research_v6/source_reads/whisperx_main.py",
+          "sha256": "da0743d4ca113ce51eda476e45f18a96b7f4b7c2cf058fae38d5a6e31344020c",
+          "bytes": 9424
+        }
+      ]
+    },
+    {
+      "id": "DY17",
+      "name": "PaddleOCR / PaddleX General OCR 本地管线",
+      "url": "https://paddlepaddle.github.io/PaddleX/latest/en/pipeline_usage/tutorials/ocr_pipelines/OCR.html",
+      "category": "画面字幕与版式识别",
+      "access_route": "本地Paddle/PaddleX；从关键帧输入",
+      "key_required": "本地传统OCR不需Key；不接genai_client等云分支",
+      "verified_level": "官方管线本地集成/输出字段精读",
+      "read_evidence": [
+        "rec_texts/rec_scores/rec_polys/rec_boxes；text_rec_score_thresh过滤；可本地CLI或Python载入配置"
+      ],
+      "source_ref": [
+        "turn403156851view3",
+        "turn217507900search6"
+      ],
+      "metrics_scope": "画面文字、置信度、多边形位置",
+      "limits": [
+        "不是字体识别/文字动效逆向；字形字号字体来源需其他核验",
+        "视频需按时间抽帧并追踪去重；关键帧漏字要加密采样"
+      ],
+      "recommendation": "核心：独立OCR字幕和版式轨",
+      "used_by_stage": [
+        "DY-S04",
+        "DY-S09",
+        "DY-S11"
+      ],
+      "checked_date": "2026-12-07",
+      "timezone": "Asia/Shanghai",
+      "execution_status": "未执行账号内端到端测试；仅文档/源码研究",
+      "github_snapshot": {
+        "repo": "PaddlePaddle/PaddleOCR",
+        "stars": 93918,
+        "pushed_at": "2026-12-03T07:14:18Z",
+        "default_branch": "main",
+        "license_spdx": "Apache-2.0",
+        "api_url": "https://api.github.com/repos/PaddlePaddle/PaddleOCR",
+        "observation_date": "2026-12-07",
+        "popularity_meaning": "项目收藏数，不代表平台连通、合规、效果或质量验证"
+      }
+    },
+    {
+      "id": "DY18",
+      "name": "OpenTimelineIO adapter能力矩阵",
+      "url": "https://opentimelineio.readthedocs.io/en/latest/tutorials/feature-matrix.html",
+      "category": "编辑时间线交换",
+      "access_route": "本地OTIO/Python；附加adapter按需安装",
+      "key_required": "否",
+      "verified_level": "官方能力矩阵与adapter文档精读",
+      "read_evidence": [
+        "OTIO保留时间线结构/引用；adapter支持范围不一致；矩阵中常用FCP7/FCP X转换不保存通用A/V效果，复杂变速不支持",
+        "只有otio原生格式对OTIO可表达内容无损，不等于原剪辑工程视觉无损"
+      ],
+      "source_ref": [
+        "turn403156851view4",
+        "turn217507900search1",
+        "turn217507900search4"
+      ],
+      "metrics_scope": "镜头/轨道/时间范围/媒体引用",
+      "limits": [
+        "不是渲染器，不能把CapCut所有效果完整逆向成OTIO",
+        "要保留原生工程；交付OTIO+effect_manifest+参考渲染并做往返验证"
+      ],
+      "recommendation": "核心：中立分镜/素材映射交付",
+      "used_by_stage": [
+        "DY-S06",
+        "DY-S08",
+        "DY-S10"
+      ],
+      "checked_date": "2026-12-07",
+      "timezone": "Asia/Shanghai",
+      "execution_status": "未执行账号内端到端测试；仅文档/源码研究",
+      "github_snapshot": {
+        "repo": "AcademySoftwareFoundation/OpenTimelineIO",
+        "stars": 2143,
+        "pushed_at": "2026-12-03T18:18:08Z",
+        "default_branch": "main",
+        "license_spdx": "Apache-2.0",
+        "api_url": "https://api.github.com/repos/AcademySoftwareFoundation/OpenTimelineIO",
+        "observation_date": "2026-12-07",
+        "popularity_meaning": "项目收藏数，不代表平台连通、合规、效果或质量验证"
+      },
+      "code_read_manifest": [
+        {
+          "id": "otio_readme",
+          "url": "https://raw.githubusercontent.com/AcademySoftwareFoundation/OpenTimelineIO/main/README.md",
+          "path": "research_v6/source_reads/otio_readme.md",
+          "sha256": "fc636466b740c636d6ceb488e00d2b5a95f8fdb5c46de142b2a227fda928aeca",
+          "bytes": 9396
+        }
+      ]
+    },
+    {
+      "id": "DY19",
+      "name": "CapCut 可替换素材模板官方说明",
+      "url": "https://www.capcut.com/help/how-to-set-replaceable-material-clips",
+      "category": "锁定结构替换素材",
+      "access_route": "本人CapCut普通登录；现有原生项目或模板入口",
+      "key_required": "无需用户手填第三方Key；订阅/地区资格可能影响",
+      "verified_level": "官方帮助正文精读；未账号实测",
+      "read_evidence": [
+        "只标记的槽可换素材，其余滤镜/动效/音频可锁；某些槽可限媒体类型/时长",
+        "说明以2025年12月平台能力为界：Mobile/Web可定义槽，Desktop不可按此页默认支持"
+      ],
+      "source_ref": [
+        "turn217507900search7"
+      ],
+      "metrics_scope": "编辑项目结构，不是运营分析",
+      "limits": [
+        "这是CapCut文档，不自动外推国内剪映版本",
+        "制作/发布模板不属于本任务授权；先在原项目副本替换，不公开发布",
+        "模板锁定结构不保证任意扁平MP4可自动恢复为原工程"
+      ],
+      "recommendation": "核心：有模板/原工程时最接近其他不变",
+      "used_by_stage": [
+        "DY-S06",
+        "DY-S07",
+        "DY-S10"
+      ],
+      "checked_date": "2026-12-07",
+      "timezone": "Asia/Shanghai",
+      "execution_status": "未执行账号内端到端测试；仅文档/源码研究"
+    },
+    {
+      "id": "DY20",
+      "name": "CapCut 重复使用模板的官方流程",
+      "url": "https://www.capcut.com/resource/how-to-choose-a-video-template-and-reuse-it-for-your-next-video",
+      "category": "素材槽与复用",
+      "access_route": "普通登录，保存原模板链接，重新建项目",
+      "key_required": "无需用户自管Key",
+      "verified_level": "官方正文精读",
+      "read_evidence": [
+        "先数素材槽/固定文字与特效/可用屏幕时长；第二项目重开原模板，换素材与商品文案，并检查继承时长/版式"
+      ],
+      "source_ref": [
+        "turn569659488search9"
+      ],
+      "metrics_scope": "项目级模板复用",
+      "limits": [
+        "平台控件不同；替换素材长度不足或动作不匹配时不得偷偷改变时长"
+      ],
+      "recommendation": "核心模板补充",
+      "used_by_stage": [
+        "DY-S06",
+        "DY-S07",
+        "DY-S10"
+      ],
+      "checked_date": "2026-12-07",
+      "timezone": "Asia/Shanghai",
+      "execution_status": "未执行账号内端到端测试；仅文档/源码研究"
+    },
+    {
+      "id": "DY21",
+      "name": "auto-editor 最新源码与授权边界",
+      "url": "https://github.com/WyattBlue/auto-editor",
+      "category": "自动剪辑/分析候选",
+      "access_route": "本地CLI官方binary；当前不再发布pip新版本",
+      "key_required": "部分功能需license key；本工作流排除这些分支",
+      "verified_level": "README/skill/license.nim源码精读",
+      "read_evidence": [
+        "当前LICENSE声明源代码Unlicense但CLI存在requireLicense；单源免费尺寸长边3200短边1800，多源免费长边720短边576（按源码常量，非效能承诺）",
+        "skill支持info/--preview，不等于严格复刻自动剪；自动去静音会改变锁定时长"
+      ],
+      "source_ref": [
+        "turn145965952search0",
+        "turn145965952search13",
+        "turn326956631view3",
+        "turn145965952search14"
+      ],
+      "metrics_scope": "响度/运动等本地剪辑信号",
+      "limits": [
+        "不能按旧教程写pip install即可获取最新全功能",
+        "正式多源高分辨率需要Key的路径从默认栈移除；不改授权校验",
+        "仅可选无Key预览/单源能力，具体当前命令需安装后确认"
+      ],
+      "recommendation": "不进入严格复刻默认栈；改用FFmpeg/原生编辑器",
+      "used_by_stage": [
+        "DY-S00",
+        "DY-S04"
+      ],
+      "checked_date": "2026-12-07",
+      "timezone": "Asia/Shanghai",
+      "execution_status": "未执行账号内端到端测试；仅文档/源码研究",
+      "github_snapshot": {
+        "repo": "WyattBlue/auto-editor",
+        "stars": 6346,
+        "pushed_at": "2026-12-07T01:12:10Z",
+        "default_branch": "master",
+        "license_spdx": "Unlicense",
+        "api_url": "https://api.github.com/repos/WyattBlue/auto-editor",
+        "observation_date": "2026-12-07",
+        "popularity_meaning": "项目收藏数，不代表平台连通、合规、效果或质量验证"
+      },
+      "code_read_manifest": [
+        {
+          "id": "autoeditor_license",
+          "url": "https://raw.githubusercontent.com/WyattBlue/auto-editor/master/src/license.nim",
+          "path": "research_v6/source_reads/autoeditor_license.nim",
+          "sha256": "4c6ef18d57f05113956deee2b4dcd9dd092e3bc2b7d2a128f1a478771864a35c",
+          "bytes": 11461
+        },
+        {
+          "id": "autoeditor_readme",
+          "url": "https://raw.githubusercontent.com/WyattBlue/auto-editor/master/README.md",
+          "path": "research_v6/source_reads/autoeditor_readme.md",
+          "sha256": "16d6e54f564302f0177522cadd5b43ce4f42d106b969f3a72b5ee1df6a114387",
+          "bytes": 4503
+        },
+        {
+          "id": "autoeditor_skill",
+          "url": "https://raw.githubusercontent.com/WyattBlue/auto-editor/master/skills/auto-editor/SKILL.md",
+          "path": "research_v6/source_reads/autoeditor_skill.md",
+          "sha256": "c962e580b1f07896ee92ce21850f9bf424d64db3d843f165d823079483a9606c",
+          "bytes": 7090
+        }
+      ]
+    },
+    {
+      "id": "DY22",
+      "name": "yt-dlp Douyin extractor 当前代码",
+      "url": "https://github.com/yt-dlp/yt-dlp/blob/master/yt_dlp/extractor/tiktok.py",
+      "category": "素材获取工具核验",
+      "access_route": "本地CLI；仅成功的公开/用户授权来源；失败后用户提供本地文件",
+      "key_required": "框架无Key；需要手工cookie/token的分支不采用",
+      "verified_level": "原始DouyinIE源码精读",
+      "read_evidence": [
+        "DouyinIE._real_extract读取aweme/detail；无detail抛Fresh cookies needed，源码尚有验证挑战TODO",
+        "supportedsites包含Douyin不代表当前链接一定下载成功"
+      ],
+      "source_ref": [
+        "turn719803386search18",
+        "turn719803386search4"
+      ],
+      "metrics_scope": "下载提取器可能返回标题/时长/公开计数，非创作者完整运营数据",
+      "limits": [
+        "不把手填Cookie、签名、PO token或代理规避作为后备",
+        "默认抖音来源采用普通浏览器读取+用户提供/官方可下载文件"
+      ],
+      "recommendation": "保留其他合法直链能力；抖音不作为可靠默认入口",
+      "used_by_stage": [
+        "DY-S00",
+        "DY-S04"
+      ],
+      "checked_date": "2026-12-07",
+      "timezone": "Asia/Shanghai",
+      "execution_status": "未执行账号内端到端测试；仅文档/源码研究",
+      "github_snapshot": {
+        "repo": "yt-dlp/yt-dlp",
+        "stars": 213560,
+        "pushed_at": "2026-12-06T23:03:52Z",
+        "default_branch": "master",
+        "license_spdx": "Unlicense",
+        "api_url": "https://api.github.com/repos/yt-dlp/yt-dlp",
+        "observation_date": "2026-12-07",
+        "popularity_meaning": "项目收藏数，不代表平台连通、合规、效果或质量验证"
+      },
+      "code_read_manifest": [
+        {
+          "id": "yt_dlp_douyin",
+          "url": "https://raw.githubusercontent.com/yt-dlp/yt-dlp/master/yt_dlp/extractor/tiktok.py",
+          "path": "research_v6/source_reads/yt_dlp_douyin.py",
+          "sha256": "3257fdea744811ea2e1bfee665a97d6ab85517339ee672f2e43e238e6b997c9e",
+          "bytes": 78054
+        }
+      ]
+    },
+    {
+      "id": "DY23",
+      "name": "F2 抖音当前CLI和crawler",
+      "url": "https://github.com/Johnserf-Seed/f2",
+      "category": "爬取项目排除审计",
+      "access_route": "本地但需会话提取/签名生成；不采用",
+      "key_required": "无商业API Key并不等于符合本任务；Cookie/签名机制排除",
+      "verified_level": "cli.py/crawler.py/model.py原始源码精读",
+      "read_evidence": [
+        "CLI既有--cookie也有--auto-cookie，不可误称只允许手填；自动路径提取浏览器cookie并写配置",
+        "crawler使用ABogusManager/XBogusManager并生成相关token，超出允许的普通浏览器可见读取路线"
+      ],
+      "source_ref": [
+        "turn633825741search13",
+        "turn633825741search18"
+      ],
+      "metrics_scope": "多个作品与用户端点，真实性/当前连通未测试",
+      "limits": [
+        "不推荐按手工cookie或独立签名路线部署；不用它弥补平台不可见数据"
+      ],
+      "recommendation": "从默认栈排除；记录原因而非漏检",
+      "used_by_stage": [
+        "DY-S00"
+      ],
+      "checked_date": "2026-12-07",
+      "timezone": "Asia/Shanghai",
+      "execution_status": "未执行账号内端到端测试；仅文档/源码研究",
+      "github_snapshot": {
+        "repo": "Johnserf-Seed/f2",
+        "stars": 2765,
+        "pushed_at": "2026-10-19T11:15:45Z",
+        "default_branch": "v0.0.1.8-pw3",
+        "license_spdx": "Apache-2.0",
+        "api_url": "https://api.github.com/repos/Johnserf-Seed/f2",
+        "observation_date": "2026-12-07",
+        "popularity_meaning": "项目收藏数，不代表平台连通、合规、效果或质量验证"
+      },
+      "code_read_manifest": [
+        {
+          "id": "f2_douyin_cli",
+          "url": "https://raw.githubusercontent.com/Johnserf-Seed/f2/main/f2/apps/douyin/cli.py",
+          "path": "research_v6/source_reads/f2_douyin_cli.py",
+          "sha256": "c57744eaa477f58aab80a097075de5fb507ec730105892fbb0c016f8f976cac1",
+          "bytes": 13723
+        },
+        {
+          "id": "f2_douyin_crawler",
+          "url": "https://raw.githubusercontent.com/Johnserf-Seed/f2/main/f2/apps/douyin/crawler.py",
+          "path": "research_v6/source_reads/f2_douyin_crawler.py",
+          "sha256": "26769fe9bb69a003a3dd0d33fb60f10a365f21c39031de742adbe4fd45c28841",
+          "bytes": 51636
+        },
+        {
+          "id": "f2_douyin_model",
+          "url": "https://raw.githubusercontent.com/Johnserf-Seed/f2/main/f2/apps/douyin/model.py",
+          "path": "research_v6/source_reads/f2_douyin_model.py",
+          "sha256": "3e978fb5ca2503159451387223a38fe6f5066f766ab753baae4060c641e9f2c8",
+          "bytes": 9217
+        }
+      ]
+    },
+    {
+      "id": "DY24",
+      "name": "Douyin_TikTok_Download_API v5",
+      "url": "https://github.com/Evil0ctal/Douyin_TikTok_Download_API/blob/main/documents/en/04-concepts.md",
+      "category": "API/MCP项目排除审计",
+      "access_route": "自托管Postgres/Redis/浏览器身份池",
+      "key_required": "是：agent REST/MCP路线需API凭证；部署DTK_SECRET_KEY亦必需",
+      "verified_level": "v5官方Concepts/Configuration/Quickstart精读",
+      "read_evidence": [
+        "Console用session；脚本/agent使用X-API-Key或Bearer；配置要求DTK_SECRET_KEY；无浏览器的抖音/TikTok路径需导入cookie",
+        "main已是v5，不能只拿v4旧cookie过期问题说明当前所有功能"
+      ],
+      "source_ref": [
+        "turn935703826view2",
+        "turn633825741search0",
+        "turn633825741search6"
+      ],
+      "metrics_scope": "平台读取/归档服务",
+      "limits": [
+        "可自托管不等于无需Key；自动身份池不是用户要求的普通账号浏览器路由"
+      ],
+      "recommendation": "按用户要求排除，不安装",
+      "used_by_stage": [
+        "DY-S00"
+      ],
+      "checked_date": "2026-12-07",
+      "timezone": "Asia/Shanghai",
+      "execution_status": "未执行账号内端到端测试；仅文档/源码研究",
+      "github_snapshot": {
+        "repo": "Evil0ctal/Douyin_TikTok_Download_API",
+        "stars": 21789,
+        "pushed_at": "2026-12-06T07:26:04Z",
+        "default_branch": "main",
+        "license_spdx": "Apache-2.0",
+        "api_url": "https://api.github.com/repos/Evil0ctal/Douyin_TikTok_Download_API",
+        "observation_date": "2026-12-07",
+        "popularity_meaning": "项目收藏数，不代表平台连通、合规、效果或质量验证"
+      }
+    },
+    {
+      "id": "DY25",
+      "name": "抖音开放平台：视频数据权限",
+      "url": "https://open.douyin.com/platform/resource/docs/openapi/video-management/douyin/search-video/video-data",
+      "category": "官方API排除依据",
+      "access_route": "开发者应用+权限申请+用户OAuth授权",
+      "key_required": "是：开发者应用与access-token；不纳入",
+      "verified_level": "官方公开文档精读；该旧文档非当前可用承诺",
+      "read_evidence": [
+        "video.data需要申请和用户授权；请求头access-token；不能当成全网无Key公用接口",
+        "旧文档站有迁移提醒；当前可申请能力必须开发者控制台核验"
+      ],
+      "source_ref": [
+        "turn569659488search0",
+        "turn569659488search1",
+        "turn569659488search6"
+      ],
+      "metrics_scope": "授权用户作品；不能任意读取全网用户留存",
+      "limits": [
+        "此条仅说明排除理由，不承诺旧端点仍运行"
+      ],
+      "recommendation": "排除，改用本人登录后台/本人导出",
+      "used_by_stage": [
+        "DY-S00",
+        "DY-S03"
+      ],
+      "checked_date": "2026-12-07",
+      "timezone": "Asia/Shanghai",
+      "execution_status": "未执行账号内端到端测试；仅文档/源码研究"
+    },
+    {
+      "id": "DY26",
+      "name": "TikTok创意广告实践官方指南",
+      "url": "https://ads.tiktok.com/resources/help/article/creative-best-practices?redirected=1",
+      "category": "商业脚本启发",
+      "access_route": "公开网页",
+      "key_required": "否",
+      "verified_level": "官方正文精读",
+      "read_evidence": [
+        "指南明确通用经验需持续测试；包含hook、卖点与CTA、UI安全区；这些是广告建议，不是平台算法公式"
+      ],
+      "source_ref": [
+        "turn710563084search9"
+      ],
+      "metrics_scope": "TikTok广告制作方法",
+      "limits": [
+        "不能把首3秒/6秒建议伪造成所有抖音视频流量阈值",
+        "其UGC审美建议不覆盖用户高端品牌广告方向"
+      ],
+      "recommendation": "方法库；用用户brief筛选而不是全盘照搬",
+      "used_by_stage": [
+        "DY-S05",
+        "DY-S09",
+        "DY-S12"
+      ],
+      "checked_date": "2026-12-07",
+      "timezone": "Asia/Shanghai",
+      "execution_status": "未执行账号内端到端测试；仅文档/源码研究"
+    },
+    {
+      "id": "DY27",
+      "name": "TikTok Keyword Insights 官方创意学习页",
+      "url": "https://ads.tiktok.com/business/creativecenter/quicktok/online/tiktok_creative_accelerator/pc/en",
+      "category": "广告文案案例词库",
+      "access_route": "公开页/普通账号登录；实际入口随版本变化",
+      "key_required": "网页无需用户自管Key",
+      "verified_level": "官方原始学习页精读",
+      "read_evidence": [
+        "解释Keyword Insights按地区、行业、目标浏览广告常用/高表现短语，并能看广告上下文"
+      ],
+      "source_ref": [
+        "turn710563084search0"
+      ],
+      "metrics_scope": "广告用词样本；不是自然搜索词绝对搜索量",
+      "limits": [
+        "页面历史较久，当前入口可能已并入Creative Center；只收藏链接不声称已抓取全库"
+      ],
+      "recommendation": "补充链接；从上下文学习语气和结构，不机械堆高频词",
+      "used_by_stage": [
+        "DY-S02",
+        "DY-S05"
+      ],
+      "checked_date": "2026-12-07",
+      "timezone": "Asia/Shanghai",
+      "execution_status": "未执行账号内端到端测试；仅文档/源码研究"
+    },
+    {
+      "id": "DY28",
+      "name": "FFmpeg filters 官方文档",
+      "url": "https://ffmpeg.org/ffmpeg-filters.html",
+      "category": "本地合成与验收",
+      "access_route": "本地FFmpeg",
+      "key_required": "否",
+      "verified_level": "官方filters目录及ffprobe手册已读；具体安装版滤镜未实测",
+      "read_evidence": [
+        "推荐使用本地裁切/叠加/音频处理；具体滤镜能力按安装版ffmpeg -filters检查，不把安装版功能假设为已运行"
+      ],
+      "source_ref": [
+        "turn856455882view1",
+        "turn403156851view5"
+      ],
+      "metrics_scope": "时间、画面、音轨技术结果",
+      "limits": [
+        "重编码会改变像素；严格不变需声明是工程参数一致还是导出像素一致",
+        "不同编译/字体/色彩配置导致结果差异"
+      ],
+      "recommendation": "核心本地执行底座；环境能力检查后使用",
+      "used_by_stage": [
+        "DY-S08",
+        "DY-S10",
+        "DY-S11"
+      ],
+      "checked_date": "2026-12-07",
+      "timezone": "Asia/Shanghai",
+      "execution_status": "未执行账号内端到端测试；仅文档/源码研究"
+    },
+    {
+      "id": "SG01",
+      "name": "OpenCLI 命令目录",
+      "url": "https://github.com/jackwener/opencli",
+      "category": "browser_cli",
+      "access_route": "本地 CLI + Browser Bridge + 用户已有普通登录",
+      "key_required": false,
+      "verified_level": "primary_document_read",
+      "read_evidence": "README 明列 xiaohongshu search/note/comments/creator-stats 与 X search/thread 等读命令，同时也有 publish/post/like 等写命令；JSON 默认输出，CSV 可选，错误码区分无结果、桥接失败、登录需求。",
+      "source_ref": [
+        "turn232505959view1",
+        "turn582332412view3"
+      ],
+      "metrics_scope": "公开可见内容和当前登录账号可见的指定后台数据；按实际命令返回字段记录。",
+      "limits": "命令存在不代表已实测；读写共存，研究工作流只选择读命令；不承诺跨平台完整覆盖。",
+      "recommendation": "优先作为登录态读取的单一主适配器，按平台/动作验收。",
+      "used_by_stage": [
+        "能力预检",
+        "样本采集",
+        "自己后台回收"
+      ],
+      "verified_at": "2026-12-07",
+      "timezone": "Asia/Shanghai",
+      "live_connected": false,
+      "github_stars_observed": "32.0k",
+      "github_stars_ref": "turn582332412view3"
+    },
+    {
+      "id": "SG02",
+      "name": "OpenCLI Browser Bridge",
+      "url": "https://github.com/jackwener/opencli/blob/main/docs/guide/browser-bridge.md",
+      "category": "browser_session",
+      "access_route": "Chrome 扩展复用正常登录；不手填 Token",
+      "key_required": false,
+      "verified_level": "primary_document_read",
+      "read_evidence": "文档明确扩展+本地 daemon 自动连接；浏览器命令必须指定 session，多步同 session，跨任务分离；doctor 只检连接，页面实际读取另验。",
+      "source_ref": [
+        "turn806260169view2"
+      ],
+      "metrics_scope": "连接/会话状态，不是内容业务指标。",
+      "limits": "本地 Chrome 必须有会话；云端不能自动读另一台电脑；可见性影响原生输入；不可把登录态写入知识记忆。",
+      "recommendation": "复用已有浏览器入口；不要为每位专家各装一套浏览器。",
+      "used_by_stage": [
+        "能力预检",
+        "素材采集"
+      ],
+      "verified_at": "2026-12-07",
+      "timezone": "Asia/Shanghai",
+      "live_connected": false
+    },
+    {
+      "id": "SG03",
+      "name": "Agent Reach 平台能力表",
+      "url": "https://github.com/Panniantong/Agent-Reach/blob/main/docs/README_en.md",
+      "category": "capability_router",
+      "access_route": "本地安装；默认开放来源；可选渠道普通登录",
+      "key_required": false,
+      "verified_level": "primary_document_read",
+      "read_evidence": "默认 YouTube/GitHub/网页/B站等；小红书可选需登录；X/Facebook/Instagram 被标实验性；语音转录 Groq/OpenAI 分支另需 Key。README 特别说明 PyPI 同名包不是本项目。",
+      "source_ref": [
+        "turn806260169view0",
+        "turn582332412view4"
+      ],
+      "metrics_scope": "按 channel/action 读取，不保证整个平台评论、播放、后台。",
+      "limits": "无 Key 只适用于选定通道；带 Key 的转录和搜索后备关闭；实验性通道可能失效。",
+      "recommendation": "作为平台探测和备选，主适配器优先一个，防止重复配置。",
+      "used_by_stage": [
+        "能力预检",
+        "跨平台采集"
+      ],
+      "verified_at": "2026-12-07",
+      "timezone": "Asia/Shanghai",
+      "live_connected": false,
+      "github_stars_observed": "117.8k",
+      "github_stars_ref": "turn582332412view4"
+    },
+    {
+      "id": "SG04",
+      "name": "Agent Reach 运行健康定义",
+      "url": "https://github.com/Panniantong/Agent-Reach/blob/main/docs/troubleshooting.md",
+      "category": "health_contract",
+      "access_route": "本地 doctor/check",
+      "key_required": false,
+      "verified_level": "primary_document_read",
+      "read_evidence": "unverified 表示24小时内无实测；search_ready 仅表示搜索非空；ready 仍只覆盖记录过的动作。限流进入 cooldown，不通过切账户继续抓取。",
+      "source_ref": [
+        "turn806260169view1"
+      ],
+      "metrics_scope": "能力最近核验时间、动作集合、失败类别。",
+      "limits": "搜索通不等于详情/评论/下载/发布通。",
+      "recommendation": "采用这一状态思想记录专家团能力，不能把已安装写成已可执行。",
+      "used_by_stage": [
+        "能力预检",
+        "故障降级"
+      ],
+      "verified_at": "2026-12-07",
+      "timezone": "Asia/Shanghai",
+      "live_connected": false
+    },
+    {
+      "id": "SG05",
+      "name": "last30days 安装与本地研究",
+      "url": "https://github.com/mvanhorn/last30days-skill",
+      "category": "research_skill",
+      "access_route": "本地技能及宿主搜索能力；受限无 Key 来源子集",
+      "key_required": false,
+      "verified_level": "primary_document_read",
+      "read_evidence": "支持 Agent Skills 安装到 Codex；--preflight 输出配置来源、计划命令及可能写入；README 指向 skills/last30days/SKILL.md 为运行契约。",
+      "source_ref": [
+        "turn347881206search1",
+        "turn529561923view3"
+      ],
+      "metrics_scope": "近期公开讨论样本；各源覆盖不同。",
+      "limits": "无 Key 不等于全部15+来源可用；初次只运行预检；不要按README宣传语认定“全网”。",
+      "recommendation": "作为研究规划/综合层，不作为必装全能抓取器。",
+      "used_by_stage": [
+        "研究任务规划",
+        "跨平台综述"
+      ],
+      "verified_at": "2026-12-07",
+      "timezone": "Asia/Shanghai",
+      "live_connected": false,
+      "github_stars_observed": "81.6k",
+      "github_stars_ref": "turn529561923view3"
+    },
+    {
+      "id": "SG06",
+      "name": "last30days 配置与隐式凭据",
+      "url": "https://github.com/mvanhorn/last30days-skill/blob/main/CONFIGURATION.md",
+      "category": "config_audit",
+      "access_route": "仅本地/宿主原生搜索/无 Key 数据源",
+      "key_required": false,
+      "verified_level": "primary_document_read",
+      "read_evidence": "配置存在环境、用户目录与凭据存储继承；reasoning 可用 LAST30DAYS_REASONING_PROVIDER=off/local 限定；YouTube yt-dlp、GitHub 公共请求可无 Key；XHS 依赖已登录本地服务。",
+      "source_ref": [
+        "turn347881206search0",
+        "turn347881206search2"
+      ],
+      "metrics_scope": "采样结果及本地研究存储；STORE 开关可用 SQLite。",
+      "limits": "X/ScrapeCreators/云转录/若干网页搜索分支需凭据；禁止静默走已有付费Key；本地关键字记忆不等于用户偏好记忆。",
+      "recommendation": "无Key白名单运行，先预检再跑；显式拒绝需要手填的 AUTH_TOKEN/CT0 等分支。",
+      "used_by_stage": [
+        "能力预检",
+        "近期研究"
+      ],
+      "verified_at": "2026-12-07",
+      "timezone": "Asia/Shanghai",
+      "live_connected": false
+    },
+    {
+      "id": "SG07",
+      "name": "TrendRadar 实际配置",
+      "url": "https://github.com/sansan0/TrendRadar/blob/master/config/config.yaml",
+      "category": "hotspot_monitor",
+      "access_route": "本地热榜/RSS/关键词筛选；分析交给当前宿主",
+      "key_required": false,
+      "verified_level": "primary_document_read",
+      "read_evidence": "配置显示 filter.method=keyword、web_search.enabled=false；ai_analysis.enabled 与 ai_translation.enabled 默认均 true；AI 可继承 AI_API_KEY；report 支持 current/daily/incremental。",
+      "source_ref": [
+        "turn560228742view0",
+        "turn232505959view2",
+        "turn582332412view5"
+      ],
+      "metrics_scope": "热榜排名、在榜频次、标题时间线；不是曝光/播放/转化。",
+      "limits": "必须关掉两个AI执行总开关及联网搜索Key分支，关闭推送外联；榜单数据来源依赖上游。",
+      "recommendation": "保留本地采集+增量报告，后续由已授权宿主总结。",
+      "used_by_stage": [
+        "热点监测",
+        "热点筛选"
+      ],
+      "verified_at": "2026-12-07",
+      "timezone": "Asia/Shanghai",
+      "live_connected": false,
+      "github_stars_observed": "64.2k",
+      "github_stars_ref": "turn582332412view5"
+    },
+    {
+      "id": "SG08",
+      "name": "RSSHub 配置范围",
+      "url": "https://github.com/DIYgod/RSSHub/blob/master/lib/config.ts",
+      "category": "rss_router",
+      "access_route": "按单条 route 核验",
+      "key_required": "route_dependent",
+      "verified_level": "primary_document_read",
+      "read_evidence": "配置源同时含 TWITTER_AUTH_TOKEN、XIAOHONGSHU_COOKIE、YOUTUBE_KEY 及 OAuth client secret 等；不能把整个开源项目标为无 Key。",
+      "source_ref": [
+        "turn529561923search0",
+        "turn333656740view1"
+      ],
+      "metrics_scope": "订阅条目变化与更新。",
+      "limits": "官方文档站本轮读取失败，改读GitHub源码；没有执行任何路由。",
+      "recommendation": "公开无凭据route可选；按route列出依赖及失败后停止策略。",
+      "used_by_stage": [
+        "持续监测"
+      ],
+      "verified_at": "2026-12-07",
+      "timezone": "Asia/Shanghai",
+      "live_connected": false,
+      "github_stars_observed": "47.6k",
+      "github_stars_ref": "turn333656740view1"
+    },
+    {
+      "id": "SG09",
+      "name": "RSSHub X 路由认证",
+      "url": "https://github.com/DIYgod/RSSHub/blob/master/lib/routes/twitter/namespace.ts",
+      "category": "excluded_route",
+      "access_route": "手填网页登录 auth_token 或开发者Key",
+      "key_required": true,
+      "verified_level": "primary_document_read",
+      "read_evidence": "当前 namespace 明写 TWITTER_AUTH_TOKEN cookie，或消费密钥/secret；旧账号密码手机API路线已不再工作。",
+      "source_ref": [
+        "turn529561923search2"
+      ],
+      "metrics_scope": "X条目订阅。",
+      "limits": "此实现需要人工提取会话Token或开发者Key，不符合本次用户条件。",
+      "recommendation": "排除此路线；使用已有登录浏览器读取作为有条件备选。",
+      "used_by_stage": [
+        "路线排除"
+      ],
+      "verified_at": "2026-12-07",
+      "timezone": "Asia/Shanghai",
+      "live_connected": false
+    },
+    {
+      "id": "SG10",
+      "name": "RSSHub YouTube 路由失效案例",
+      "url": "https://github.com/DIYgod/RSSHub/issues/22658",
+      "category": "maintenance_evidence",
+      "access_route": "无 YOUTUBE_KEY 的 youtubei.js 路线",
+      "key_required": false,
+      "verified_level": "first_party_issue_read",
+      "read_evidence": "项目问题报告给出 LockupView 响应格式改变导致原 video_id 过滤返回空的复现及环境。",
+      "source_ref": [
+        "turn529561923search1"
+      ],
+      "metrics_scope": "仅代表报告时的路由缺陷证据。",
+      "limits": "这是历史Issue，不证明当前版本仍坏；不能把配置合法当作路由可用。",
+      "recommendation": "每次部署做单条非空读验证；失败退回官方页面或用户导出。",
+      "used_by_stage": [
+        "故障降级"
+      ],
+      "verified_at": "2026-12-07",
+      "timezone": "Asia/Shanghai",
+      "live_connected": false
+    },
+    {
+      "id": "SG11",
+      "name": "RSSHub 小红书源码",
+      "url": "https://github.com/DIYgod/RSSHub/blob/master/lib/routes/xiaohongshu/user.ts",
+      "category": "conditional_route",
+      "access_route": "页面读取；可选手填Cookie增强",
+      "key_required": "optional_manual_cookie_excluded",
+      "verified_level": "primary_document_read",
+      "read_evidence": "源码标 antiCrawler/requirePuppeteer；XIAOHONGSHU_COOKIE optional，Cookie分支失败再回普通逻辑；notes与collect类别不同。",
+      "source_ref": [
+        "turn529561923search3"
+      ],
+      "metrics_scope": "用户页笔记列表，不证明全站搜索/后台/评论完整。",
+      "limits": "手填Cookie增强不纳入；普通分支未实测，不能承诺可用。",
+      "recommendation": "仅记备选；小红书主线优先普通登录的专门适配器。",
+      "used_by_stage": [
+        "持续监测"
+      ],
+      "verified_at": "2026-12-07",
+      "timezone": "Asia/Shanghai",
+      "live_connected": false
+    },
+    {
+      "id": "SG12",
+      "name": "changedetection.io 原生 MCP",
+      "url": "https://changedetection.io/MCP",
+      "category": "page_change_monitor",
+      "access_route": "已运行实例或SaaS OAuth；本地网页直接使用",
+      "key_required": false,
+      "verified_level": "primary_document_read",
+      "read_evidence": "官方2026年11月文章说明0.70.1新增MCP；/mcp/v1 支持OAuth2.1，按区域读写权限和标签范围；readonly参数可限制读。",
+      "source_ref": [
+        "turn877345805view2",
+        "turn529561923view2"
+      ],
+      "metrics_scope": "页面历史差分、变更时间、监测器状态。",
+      "limits": "是页面变化监测，不等于社媒舆情全量；云连接需可达HTTPS；手填访问Token路线排除。",
+      "recommendation": "用于竞品落地页/活动页/官方规则变化；本地优先，不默认开付费实例。",
+      "used_by_stage": [
+        "持续监测",
+        "官方规则更新"
+      ],
+      "verified_at": "2026-12-07",
+      "timezone": "Asia/Shanghai",
+      "live_connected": false,
+      "github_stars_observed": "36.3k",
+      "github_stars_ref": "turn529561923view2"
+    },
+    {
+      "id": "SG13",
+      "name": "Buffer 官方 ChatGPT/Codex OAuth",
+      "url": "https://developers.buffer.com/guides/integrations/chatgpt.html",
+      "category": "oauth_publisher",
+      "access_route": "官方 OAuth MCP https://mcp.buffer.com/mcp",
+      "key_required": false,
+      "verified_level": "primary_document_read",
+      "read_evidence": "官方集成页明确ChatGPT/Codex通过浏览器OAuth，无需API Key；可读渠道、草稿、排期和已发内容。",
+      "source_ref": [
+        "turn798005172search2"
+      ],
+      "metrics_scope": "自己已连接渠道内容与队列。",
+      "limits": "账号套餐和平台发布规则仍适用；不能支持中国抖音/小红书的推断。",
+      "recommendation": "海外发布备选，只在用户授权发布/排期时调用写工具。",
+      "used_by_stage": [
+        "发布准备",
+        "发布回收"
+      ],
+      "verified_at": "2026-12-07",
+      "timezone": "Asia/Shanghai",
+      "live_connected": false
+    },
+    {
+      "id": "SG14",
+      "name": "Buffer MCP 实际指标契约",
+      "url": "https://developers.buffer.com/guides/integrations/mcp.html",
+      "category": "analytics_contract",
+      "access_route": "已连接账号OAuth",
+      "key_required": false,
+      "verified_level": "primary_document_read",
+      "read_evidence": "list/get_post有includeMetrics；get_aggregated_post_metrics返回帖子数、反应、评论，其余指标仅当过滤渠道全部支持；日更有metricsUpdatedAt；日期窗口最多365天，Free起点限31天。",
+      "source_ref": [
+        "turn460778628view0",
+        "turn560228742view2"
+      ],
+      "metrics_scope": "已授权账号的帖子与聚合指标，按平台支持。",
+      "limits": "指标可能滞后一天；跨渠道缺失字段不是0；先读allowedActions和实际工具权限。",
+      "recommendation": "适用于自有账号复盘；可用字段动态绑定，保留时间戳。",
+      "used_by_stage": [
+        "自己后台回收",
+        "效果复盘"
+      ],
+      "verified_at": "2026-12-07",
+      "timezone": "Asia/Shanghai",
+      "live_connected": false
+    },
+    {
+      "id": "SG15",
+      "name": "Buffer 文档冲突记录",
+      "url": "https://support.buffer.com/en-us/articles/what-is-buffers-api-GtIYIQilz5",
+      "category": "documentation_conflict",
+      "access_route": "旧API帮助页与新MCP文档交叉核验",
+      "key_required": "route_dependent",
+      "verified_level": "primary_document_read",
+      "read_evidence": "帮助页仍说analytics不完整、实验性post-metrics偏个人Key；最新MCP文档却已有includeMetrics及聚合工具。",
+      "source_ref": [
+        "turn798005172search0",
+        "turn798005172search1",
+        "turn560228742view2"
+      ],
+      "metrics_scope": "权限和指标是否可用需以实际返回为准。",
+      "limits": "本轮没有连接账号，不能决定哪个租户已获得新能力。",
+      "recommendation": "保留冲突记录；切勿断言OAuth没有分析，也勿承诺全量分析。",
+      "used_by_stage": [
+        "能力预检",
+        "指标验收"
+      ],
+      "verified_at": "2026-12-07",
+      "timezone": "Asia/Shanghai",
+      "live_connected": false
+    },
+    {
+      "id": "SG16",
+      "name": "Postiz 官方 OAuth MCP",
+      "url": "https://postiz.com/mcp",
+      "category": "oauth_publisher",
+      "access_route": "https://mcp.postiz.com/mcp-oauth-dynamic 普通账号OAuth",
+      "key_required": false,
+      "verified_level": "primary_document_read",
+      "read_evidence": "当前官方说明统一OAuth端点，ChatGPT/Codex可用；CLI技能仍要求POSTIZ_API_KEY；支持已连接海外平台并含渠道/帖子分析。",
+      "source_ref": [
+        "turn333656740search0",
+        "turn119540868view3",
+        "turn333656740view0"
+      ],
+      "metrics_scope": "用户已连接频道、队列、发布与支持的指标。",
+      "limits": "无Key不等于免费或可自托管免开发者凭据；小红书/抖音未验证；生成服务消耗另核验。",
+      "recommendation": "海外运营备选，与Buffer二选一；不默认启用付费消耗。",
+      "used_by_stage": [
+        "发布准备",
+        "自己后台回收"
+      ],
+      "verified_at": "2026-12-07",
+      "timezone": "Asia/Shanghai",
+      "live_connected": false,
+      "github_stars_observed": "43.2k",
+      "github_stars_ref": "turn333656740view0"
+    },
+    {
+      "id": "SG17",
+      "name": "Postiz 分析工具细则",
+      "url": "https://docs.postiz.com/mcp/tools",
+      "category": "analytics_contract",
+      "access_route": "已连接渠道OAuth",
+      "key_required": false,
+      "verified_level": "primary_document_read",
+      "read_evidence": "integrationAnalyticsTool返回按平台异构指标，缓存至多1小时；postAnalyticsTool需各平台独立帖子ID；average:true是比率，要平均而非求和；空数组有多种原因。",
+      "source_ref": [
+        "turn582332412view6"
+      ],
+      "metrics_scope": "自己账号/已发布帖；followers、impressions、engagement等视渠道。",
+      "limits": "Token刷新导致工具未标readOnly；空数组可能不支持、未发布、无数据或需重新连接，不能解释成零互动。",
+      "recommendation": "保留原始label/average/breakdowns/date，映射后再分析。",
+      "used_by_stage": [
+        "自己后台回收",
+        "效果复盘"
+      ],
+      "verified_at": "2026-12-07",
+      "timezone": "Asia/Shanghai",
+      "live_connected": false
+    },
+    {
+      "id": "SG18",
+      "name": "Postiz 旧 MCP Key 设置页",
+      "url": "https://docs.postiz.com/mcp/setup",
+      "category": "excluded_route",
+      "access_route": "把API Key放MCP URL的旧设置",
+      "key_required": true,
+      "verified_level": "primary_document_read",
+      "read_evidence": "同站旧设置页仍展示 /mcp/your-api-key，而当前官方产品页为OAuth动态端点。",
+      "source_ref": [
+        "turn582332412view2",
+        "turn333656740search0"
+      ],
+      "metrics_scope": "无额外指标。",
+      "limits": "两个入口并存；不要照旧页把key写入配置、聊天或路径。",
+      "recommendation": "排除Key设置；交接只给OAuth候选并注明版本差异。",
+      "used_by_stage": [
+        "路线排除"
+      ],
+      "verified_at": "2026-12-07",
+      "timezone": "Asia/Shanghai",
+      "live_connected": false
+    },
+    {
+      "id": "SG19",
+      "name": "Firecrawl Keyless 与 OAuth",
+      "url": "https://docs.firecrawl.dev/mcp-server",
+      "category": "public_web_fetch",
+      "access_route": "限量Keyless MCP或已订阅团队OAuth",
+      "key_required": false,
+      "verified_level": "primary_document_read",
+      "read_evidence": "官方Get Started写明无账户/Key可Search、Scrape、Parse；OAuth /v2/mcp-oauth无需headers；更多工具受套餐和授权限制。",
+      "source_ref": [
+        "turn119540868view1",
+        "turn877345805view3"
+      ],
+      "metrics_scope": "公开网页正文与搜索结果，不自动获得社媒登录态或后台数据。",
+      "limits": "Keyless有限额；付费消耗不默认开；API-key Bearer、本地依赖云Key的分支排除。",
+      "recommendation": "可作为公开网页采集后备，不能列为全网社媒采集器。",
+      "used_by_stage": [
+        "公开来源补充",
+        "参考库更新"
+      ],
+      "verified_at": "2026-12-07",
+      "timezone": "Asia/Shanghai",
+      "live_connected": false
+    },
+    {
+      "id": "SG20",
+      "name": "Apify 当前远程 OAuth",
+      "url": "https://docs.apify.com/mcp",
+      "category": "conditional_actor_platform",
+      "access_route": "远程https://mcp.apify.com OAuth；发现文档可无账户",
+      "key_required": false,
+      "verified_level": "primary_document_read",
+      "read_evidence": "官方将Token列为可选，local stdio/Bearer才需手填；未认证工具仅找Actors和文档，运行与读存储需认证；单Actor返回声明schema。",
+      "source_ref": [
+        "turn119540868view2"
+      ],
+      "metrics_scope": "按每个Actor声明及实际输出确定。",
+      "limits": "按量成本、Actor能力/字段/平台可达性另核验；零Key不是零费；不会默认执行抓取Actor。",
+      "recommendation": "保留OAuth付费备选；排除APIFY_TOKEN配置路线，核心不依赖它。",
+      "used_by_stage": [
+        "平台故障备选",
+        "公开采集备选"
+      ],
+      "verified_at": "2026-12-07",
+      "timezone": "Asia/Shanghai",
+      "live_connected": false
+    },
+    {
+      "id": "SG21",
+      "name": "Meta Ad Library",
+      "url": "https://business.facebook.com/ads/library",
+      "category": "official_creative_library",
+      "access_route": "公开网页检索",
+      "key_required": false,
+      "verified_level": "primary_document_read",
+      "read_evidence": "官方页覆盖当前运行广告及不同地区/类别的历史范围；按广告主或关键词检索；普通商业广告与政治广告报告范围不同。",
+      "source_ref": [
+        "turn550063613search0"
+      ],
+      "metrics_scope": "广告素材、在投/展示时间等公开字段。",
+      "limits": "商业广告并不普遍提供转化或完整花费；库中存在不等于高效；API路线另需开发者授权。",
+      "recommendation": "图片/视频/文案专家共享竞品创意来源，记录样本选择偏差。",
+      "used_by_stage": [
+        "参考采集",
+        "创意拆解"
+      ],
+      "verified_at": "2026-12-07",
+      "timezone": "Asia/Shanghai",
+      "live_connected": false
+    },
+    {
+      "id": "SG22",
+      "name": "Google Ads Transparency Center",
+      "url": "https://support.google.com/adspolicy/answer/13733850?co=GENIE.CountryCode%3DES&hl=en",
+      "category": "official_creative_library",
+      "access_route": "公开网页按广告主/站点检索",
+      "key_required": false,
+      "verified_level": "primary_document_read",
+      "read_evidence": "官方说明覆盖Google Search/Display/Gmail/YouTube等广告，可按广告主、站点、日期和投放位置过滤。",
+      "source_ref": [
+        "turn550063613search3",
+        "turn550063613search2"
+      ],
+      "metrics_scope": "广告素材与广告主透明信息。",
+      "limits": "不把广告可见性当CTR/转化证据；受地区与日期筛选影响。",
+      "recommendation": "用于商业创意和品牌表达参考。",
+      "used_by_stage": [
+        "参考采集",
+        "品牌表达研究"
+      ],
+      "verified_at": "2026-12-07",
+      "timezone": "Asia/Shanghai",
+      "live_connected": false
+    },
+    {
+      "id": "SG23",
+      "name": "TikTok Creative Center Top Ads",
+      "url": "https://ads.tiktok.com/resources/help/article/how-to-use-the-top-ads-dashboard?lang=en-0",
+      "category": "official_creative_library",
+      "access_route": "网页；普通登录看更多",
+      "key_required": false,
+      "verified_level": "primary_document_read",
+      "read_evidence": "官方教程未登录仅看5条；地区/行业/目标/时间过滤；可看按秒相对表现并按CTR或2s/6s指标筛选。",
+      "source_ref": [
+        "turn560228742search2",
+        "turn560228742search3"
+      ],
+      "metrics_scope": "获广告主授权且达门槛的广告样本。",
+      "limits": "不是全站自然热视频；TikTok不是中国抖音；页面排序不证明因果。",
+      "recommendation": "导演/剪辑专家用于开头、证据镜头、利益点、节奏拆解。",
+      "used_by_stage": [
+        "短视频参考",
+        "广告拆解"
+      ],
+      "verified_at": "2026-12-07",
+      "timezone": "Asia/Shanghai",
+      "live_connected": false
+    },
+    {
+      "id": "SG24",
+      "name": "TikTok Top Ads 指数口径",
+      "url": "https://ads.tiktok.com/business/library/NA_Creative_Center_Top_Ads_One_Pager.pdf",
+      "category": "metric_definition",
+      "access_route": "公开官方PDF",
+      "key_required": false,
+      "verified_level": "primary_document_read",
+      "read_evidence": "官方一页说明将按秒表现指数化为0–100，100是所选指标在本视频内峰值；Top Ads需广告主授权。",
+      "source_ref": [
+        "turn560228742search5",
+        "turn560228742search6"
+      ],
+      "metrics_scope": "相对时间序列指数与页面给出的百分位。",
+      "limits": "曲线值80不是80%留存；不可把跨广告指数直接比成绝对效率。",
+      "recommendation": "拆解证据注明relative_index，禁改写为绝对留存。",
+      "used_by_stage": [
+        "镜头结构分析",
+        "指标解释"
+      ],
+      "verified_at": "2026-12-07",
+      "timezone": "Asia/Shanghai",
+      "live_connected": false
+    },
+    {
+      "id": "SG25",
+      "name": "TikTok Comment Insights",
+      "url": "https://support.tiktok.com/en/using-tiktok/growing-your-audience/comment-insights-on-tiktok",
+      "category": "official_audience_research",
+      "access_route": "TikTok/TikTok Studio普通账号",
+      "key_required": false,
+      "verified_level": "primary_document_read",
+      "read_evidence": "官方允许自己帖子或其他创作者的评论主题洞察，涵盖问题、建议、积极情绪；地区和年龄有可用性限制；网页入口为Studio Inspiration等。",
+      "source_ref": [
+        "turn806260169search5"
+      ],
+      "metrics_scope": "评论主题摘要；不是完整评论普查。",
+      "limits": "平台AI摘要与原评论分开存储；功能并非所有区域都有；不能冒充直接用户引语。",
+      "recommendation": "作为评论选题入口，重要结论回链原评论。",
+      "used_by_stage": [
+        "评论研究",
+        "选题生成"
+      ],
+      "verified_at": "2026-12-07",
+      "timezone": "Asia/Shanghai",
+      "live_connected": false
+    },
+    {
+      "id": "SG26",
+      "name": "TikTok Studio 官方运营后台",
+      "url": "https://newsroom.tiktok.com/helping-creators-bring-creativity-to-life-with-tiktok-studio?lang=en",
+      "category": "official_creator_backend",
+      "access_route": "普通账号登录",
+      "key_required": false,
+      "verified_level": "primary_document_read",
+      "read_evidence": "官方介绍创作、上传、排期、评论管理和账号/内容表现，网页及App入口；具账号/地区条件。",
+      "source_ref": [
+        "turn806260169search8"
+      ],
+      "metrics_scope": "自己的内容、账号与受权限支持的后台分析。",
+      "limits": "不能跨账户取得私有留存或转化；不把TikTok后台当抖音后台。",
+      "recommendation": "无第三方Key的自有数据第一来源。",
+      "used_by_stage": [
+        "自己后台回收",
+        "发布准备"
+      ],
+      "verified_at": "2026-12-07",
+      "timezone": "Asia/Shanghai",
+      "live_connected": false
+    },
+    {
+      "id": "SG27",
+      "name": "Instagram Insights 官方课程",
+      "url": "https://business-auth.facebook.com/business/learn/lessons/instagram-insights-course",
+      "category": "official_creator_backend",
+      "access_route": "专业/商业账号Professional dashboard",
+      "key_required": false,
+      "verified_level": "primary_document_read",
+      "read_evidence": "Meta官方课程解释触达账号、内容互动、收藏/分享等自己的内容分析，并区分reach与重复展示。",
+      "source_ref": [
+        "turn806260169search0",
+        "turn806260169search2"
+      ],
+      "metrics_scope": "账号/内容后台数据。",
+      "limits": "竞品公开点赞不能反推出收藏、触达、粉丝构成或转化；账号可用性以实际为准。",
+      "recommendation": "本账号用后台/已授权OAuth；竞品只记公开字段。",
+      "used_by_stage": [
+        "自己后台回收",
+        "指标解释"
+      ],
+      "verified_at": "2026-12-07",
+      "timezone": "Asia/Shanghai",
+      "live_connected": false
+    },
+    {
+      "id": "SG28",
+      "name": "YouTube 最新内容表现定义",
+      "url": "https://support.google.com/youtube/answer/12220281?hl=en-See",
+      "category": "official_metric_definition",
+      "access_route": "公开帮助文档；Studio普通账号",
+      "key_required": false,
+      "verified_level": "primary_document_read",
+      "read_evidence": "本次打开当前正文写2026年11月公共观看量纳入TV共看人数估算，并说明所有格式开始播放计views；区分unique reach、views(co-viewed)、co-view rate，后台有Advanced Mode导出。",
+      "source_ref": [
+        "turn119540868view0"
+      ],
+      "metrics_scope": "当前页面定义下的views及自己账号内容指标。",
+      "limits": "页面与较早抓取版本存在变化；必须保存抓取时间/定义版本/格式/有无共看估算；不和旧观看量直拼。",
+      "recommendation": "最新口径优先；未知历史口径保留unknown，不编造可比曲线。",
+      "used_by_stage": [
+        "指标字典",
+        "自己后台回收",
+        "效果复盘"
+      ],
+      "verified_at": "2026-12-07",
+      "timezone": "Asia/Shanghai",
+      "live_connected": false
+    },
+    {
+      "id": "SG29",
+      "name": "YouTube 视频内容分析基础",
+      "url": "https://support.google.com/youtube/answer/12942217?hl=en",
+      "category": "official_metric_definition",
+      "access_route": "Studio普通账号",
+      "key_required": false,
+      "verified_level": "primary_document_read",
+      "read_evidence": "官方将标题封面吸引力、观看及平均时长分开，并说明YouTube缩略图曝光不含外站；建议相同格式内容比较。",
+      "source_ref": [
+        "turn529561923view1"
+      ],
+      "metrics_scope": "自己视频的impressions/CTR/平均观看时长/留存。",
+      "limits": "CTR分母不是所有播放；不能拿shorts与长视频指标混成一个排行。",
+      "recommendation": "按格式和流量来源建立自己的基线。",
+      "used_by_stage": [
+        "指标解释",
+        "封面复盘"
+      ],
+      "verified_at": "2026-12-07",
+      "timezone": "Asia/Shanghai",
+      "live_connected": false
+    },
+    {
+      "id": "SG30",
+      "name": "YouTube 2025 Shorts 历史口径",
+      "url": "https://support.google.com/youtube/thread/333869549?hl=en&msgid=356184789",
+      "category": "historical_metric_definition",
+      "access_route": "公开官方公告",
+      "key_required": false,
+      "verified_level": "primary_document_read",
+      "read_evidence": "2025-03-31 Shorts播放/重播开始计数，无最小时长；原口径改称engaged views。",
+      "source_ref": [
+        "turn560228742search1"
+      ],
+      "metrics_scope": "历史Shorts定义变更。",
+      "limits": "不能用这则历史公告替代2026当前定义。",
+      "recommendation": "仅在读取跨期数据时标记断点。",
+      "used_by_stage": [
+        "历史数据归一化"
+      ],
+      "verified_at": "2026-12-07",
+      "timezone": "Asia/Shanghai",
+      "live_connected": false
+    },
+    {
+      "id": "SG31",
+      "name": "X 看板/列表/CSV口径差异",
+      "url": "https://help.x.com/en/business-and-advertising/common-analytics-discrepancies",
+      "category": "official_metric_definition",
+      "access_route": "自己的X分析/广告后台",
+      "key_required": false,
+      "verified_level": "primary_document_read",
+      "read_evidence": "官方说明看板聚合期间内所有历史帖活动，列表筛发帖时间却显示累计，导出又有相应发帖/活动范围差别。",
+      "source_ref": [
+        "turn550063613search5"
+      ],
+      "metrics_scope": "自己的后台数据，窗口和集合不同。",
+      "limits": "访问套餐与界面可能变化；本轮未登录；不能把三个表直接相减或误判数据错误。",
+      "recommendation": "记录published_window与activity_window，报告使用同一种集合。",
+      "used_by_stage": [
+        "自己后台回收",
+        "指标解释"
+      ],
+      "verified_at": "2026-12-07",
+      "timezone": "Asia/Shanghai",
+      "live_connected": false
+    },
+    {
+      "id": "SG32",
+      "name": "X 广告指标定义",
+      "url": "https://help.x.com/en/business-and-advertising/export-csv-definitions",
+      "category": "official_metric_definition",
+      "access_route": "自己的广告后台导出",
+      "key_required": false,
+      "verified_level": "primary_document_read",
+      "read_evidence": "官方区分视频开始、2秒/可见占比定义、四分位完成、link clicks等；自然帖应使用Post Activity Dashboard而非广告CSV。",
+      "source_ref": [
+        "turn550063613search6"
+      ],
+      "metrics_scope": "付费广告口径，不自动代表公开视频播放或自然内容。",
+      "limits": "平台/投放类型混用会造成假高效；公开点赞不等于广告engagements。",
+      "recommendation": "保留organic/paid标志与原始名称。",
+      "used_by_stage": [
+        "指标字典",
+        "效果复盘"
+      ],
+      "verified_at": "2026-12-07",
+      "timezone": "Asia/Shanghai",
+      "live_connected": false
+    },
+    {
+      "id": "SG33",
+      "name": "SQLite FTS5",
+      "url": "https://sqlite.org/fts5.html",
+      "category": "local_memory_storage",
+      "access_route": "标准本地SQLite，无云服务",
+      "key_required": false,
+      "verified_level": "primary_document_read",
+      "read_evidence": "官方模块支持MATCH检索、列过滤、排序、trigram等；可用结构化筛选后全文搜索。",
+      "source_ref": [
+        "turn877345805view0"
+      ],
+      "metrics_scope": "记忆/证据检索，非社媒业务指标。",
+      "limits": "FTS5是否编译可用需检测；中文检索不能默认等同中文语义检索；缺扩展时回退结构化标签/字符串。",
+      "recommendation": "轻量持久记忆可用，无需嵌入API或向量服务。",
+      "used_by_stage": [
+        "偏好召回",
+        "证据检索"
+      ],
+      "verified_at": "2026-12-07",
+      "timezone": "Asia/Shanghai",
+      "live_connected": false
+    },
+    {
+      "id": "SG34",
+      "name": "SQLite WAL 与并发边界",
+      "url": "https://sqlite.org/wal.html",
+      "category": "local_memory_storage",
+      "access_route": "本地数据库事务",
+      "key_required": false,
+      "verified_level": "primary_document_read",
+      "read_evidence": "官方说明读写可并行但同数据库同时只有一个writer；WAL依赖同机共享内存，不适用于跨机网络文件系统。",
+      "source_ref": [
+        "turn877345805view1"
+      ],
+      "metrics_scope": "事务一致性/并发状态。",
+      "limits": "采用WAL不能取消写锁/重试/备份策略；不在多个机器同步写同一活跃库。",
+      "recommendation": "单写入管理器、事务、快照/导出；跨机用完成后的版本文件同步。",
+      "used_by_stage": [
+        "记忆落盘",
+        "进化回滚"
+      ],
+      "verified_at": "2026-12-07",
+      "timezone": "Asia/Shanghai",
+      "live_connected": false
+    },
+    {
+      "id": "SG35",
+      "name": "V5 用户附件记忆实现核读",
+      "url": "user-attachment:Creative_Expert_Team_V5_Knowledge_Memory_Evolution.zip",
+      "category": "local_baseline_audit",
+      "access_route": "只读本次用户附件解包代码",
+      "key_required": false,
+      "verified_level": "user_attachment_source_read",
+      "read_evidence": "已读creative_memory.py/test_memory.py及MEMORY_POLICY/INTEGRATION：show和snapshot仅遍历preferences，项目锁在projects；CLI没有rollback；更新JSON无事务，原测试仅核项目文件存在。",
+      "source_ref": [
+        "local:baseline/v5/Creative_Expert_System_V5/tools/creative_memory.py",
+        "local:baseline/v5/Creative_Expert_System_V5/tools/test_memory.py",
+        "local:baseline/v5/Creative_Expert_System_V5/05_MEMORY_EVOLUTION/MEMORY_POLICY.md"
+      ],
+      "metrics_scope": "仅本次附件V5实现的静态核读。",
+      "limits": "未声称代码运行验证或任何本机账户记忆已写；父任务正在独立实现修正。",
+      "recommendation": "保持原政策的作用域原则，补真正的recall/retract/supersede和完整snapshot。",
+      "used_by_stage": [
+        "基线审计",
+        "记忆升级"
+      ],
+      "verified_at": "2026-12-07",
+      "timezone": "Asia/Shanghai",
+      "live_connected": false,
+      "bundle_evidence_path": "knowledge/V5_original/tools/creative_memory.py"
+    }
+  ]
+}

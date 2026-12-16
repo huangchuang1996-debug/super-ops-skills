@@ -1,0 +1,67 @@
+{
+  "version": "7.0",
+  "origin": "本包原创流程组件，不是外部提示词摘录",
+  "components": [
+    {
+      "id": "reference-roles",
+      "input": [
+        "可见参考",
+        "当前任务",
+        "用户素材"
+      ],
+      "instruction": "给每个参考绑定identity/layout/light/material/type角色，记录实际看见的细节和不采纳项；不从风格参考迁移产品身份。",
+      "output": "reference ledger"
+    },
+    {
+      "id": "scene-compiler",
+      "input": [
+        "reader_takeaway",
+        "subject_mode",
+        "visual_variables"
+      ],
+      "instruction": "写出主体、行动、空间、光与材质的相容关系。安静区描述物理外观。使用真实工具schema决定尺寸/透明/遮罩，不编造参数。",
+      "output": "单资产原生生成prompt"
+    },
+    {
+      "id": "minimum-change",
+      "input": [
+        "原始图",
+        "用户替换素材",
+        "冻结项",
+        "变化项"
+      ],
+      "instruction": "先列保留的结构、视角、文字和周围关系，再写目标区域变化；背景反射等确实受新主体影响的部分单列允许变化。",
+      "output": "编辑delta与返修范围"
+    },
+    {
+      "id": "brand-copy-lock",
+      "input": [
+        "用户认可语句",
+        "文案角色",
+        "事实来源"
+      ],
+      "instruction": "品牌主张可有高度。逐字锁定认可表达，解释文案和证据另写；只修实际语病、逻辑、冗余与事实漂移，不以词表改掉语气。",
+      "output": "copy units与locked_strings"
+    },
+    {
+      "id": "editable-type",
+      "input": [
+        "实际图像",
+        "copy units",
+        "交付规格"
+      ],
+      "instruction": "按可见画面安排准确中文文字层，检查CJK字体、对比、断行、主体遮挡；改字只动文字层，不擦改生成图中文字。",
+      "output": "layer plan与真实可编辑源稿"
+    },
+    {
+      "id": "independent-review",
+      "input": [
+        "实际合成页",
+        "brief",
+        "认可范例"
+      ],
+      "instruction": "先记录最影响理解的可见问题，再做结构检查；分开审美、语义、文字、文件、用户反馈与真实表现。",
+      "output": "带位置和最小修复的review"
+    }
+  ]
+}

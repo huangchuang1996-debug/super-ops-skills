@@ -1,0 +1,194 @@
+{
+  "family-dinner": {
+    "schema_version": "7.0",
+    "status": "planning_example_not_generated",
+    "example_notice": "原创虚构教学输入；没有真实门店/产品事实、样图或表现验证",
+    "surface": {
+      "page_id": "cover",
+      "platform": "xiaohongshu",
+      "output": "cover",
+      "reader_takeaway": "带父母聚餐前，先核对到达入口、座位需求和停车安排"
+    },
+    "context": {
+      "subject_mode": "fictional_concept",
+      "identity_reference_id": null,
+      "verified_facts": [],
+      "fictional_setting": "窗边茶室的家人到店场景",
+      "must_not_imply": [
+        "真实门店实拍",
+        "停车优惠",
+        "无障碍设施已经存在"
+      ]
+    },
+    "execution": {
+      "route": "native_image",
+      "capability_verified": false,
+      "requires_external_key": false
+    },
+    "copy": {
+      "voice": "克制、有品牌感，可用有力度的宋体；不强制俏皮口语",
+      "text_delivery": "separate_layout",
+      "locked_strings": {
+        "C01": "带爸妈聚餐"
+      },
+      "units": [
+        {
+          "id": "C01",
+          "role": "cover_promise",
+          "text": "带爸妈聚餐"
+        },
+        {
+          "id": "C02",
+          "role": "support",
+          "text": "出发前，先确认三件事"
+        }
+      ]
+    },
+    "references": [],
+    "reference_limitations": "这是可编辑计划示例，不是假装完成参考检索；实际制作按任务补已看过的参考或明确缺口",
+    "design": {
+      "asset_topology": "continuous_scene",
+      "variables": {
+        "focal_subject": "家人抵达、被迎接与落座的关系",
+        "composition": "门口与餐椅形成视觉动线，标题在墙面安静区",
+        "lighting": "暖黄侧光，有明暗过渡和真实接触阴影",
+        "materials": "木纹、亚麻、瓷面与蒸汽区分",
+        "typography": "中文展示字体按品牌与授权选，不以宋体判AI味",
+        "color_roles": "暖木/深绿来自环境，文字对比由实际背景决定",
+        "density": "主画面承担情境，少量文字承担承诺，不把所有正文塞封面"
+      }
+    },
+    "assets": [
+      {
+        "id": "hero",
+        "expected_visual": "能看出家人抵达餐厅和有人拉椅迎接",
+        "relation_reason": "到达与落座承接聚餐准备，车钥匙只作出行线索，细则留给内页",
+        "prompt": "虚构餐饮品牌的生活场景摄影。暖黄侧光穿过木窗，一位成年家人正拉开餐椅，门口两位父母与家人刚刚抵达；只保留自然可信的人体和椅子接触关系。前景桌角放一串车钥匙，桌面有克制的家庭餐具与少量热菜蒸汽。人物抵达和被迎接是主体，木纹、布料、瓷面有各自质感。左上墙面连续、低细节、明暗均匀，无器物和高对比纹路。构图有生活现场感，不把杯子单独做主角。",
+        "reference_ids": [],
+        "preserve": [
+          "页面主题与准确文案由各自图层负责"
+        ],
+        "change": [],
+        "actual_path": null,
+        "version": null
+      }
+    ],
+    "layers": [
+      {
+        "id": "scene",
+        "kind": "raster",
+        "asset_id": "hero",
+        "z": 0
+      },
+      {
+        "id": "headline",
+        "kind": "live_text",
+        "text_id": "C01",
+        "z": 2
+      },
+      {
+        "id": "support",
+        "kind": "live_text",
+        "text_id": "C02",
+        "z": 2
+      }
+    ],
+    "review": {
+      "status": "not_reviewed",
+      "pixels_inspected": false,
+      "actual_files": [],
+      "user_feedback": "not_received",
+      "performance_evidence": null
+    }
+  },
+  "folding-table": {
+    "schema_version": "7.0",
+    "status": "planning_example_not_generated",
+    "example_notice": "原创虚构教学输入；没有真实门店/产品事实、样图或表现验证",
+    "surface": {
+      "page_id": "cover",
+      "platform": "brand_campaign",
+      "output": "cover",
+      "reader_takeaway": "工作桌可以服务有秩序且自在的生活空间"
+    },
+    "context": {
+      "subject_mode": "fictional_concept",
+      "identity_reference_id": null,
+      "verified_facts": [],
+      "fictional_setting": "小满桌：外观可原创设计的虚构折叠桌品牌",
+      "must_not_imply": [
+        "真实在售型号",
+        "未经给出的承重/材质/售价/销量"
+      ]
+    },
+    "execution": {
+      "route": "native_image",
+      "capability_verified": false,
+      "requires_external_key": false
+    },
+    "copy": {
+      "voice": "克制、有品牌感，可用有力度的宋体；不强制俏皮口语",
+      "text_delivery": "separate_layout",
+      "locked_strings": {
+        "C01": "重新定义自在办公"
+      },
+      "units": [
+        {
+          "id": "C01",
+          "role": "brand_claim",
+          "text": "重新定义自在办公"
+        }
+      ]
+    },
+    "references": [],
+    "reference_limitations": "这是可编辑计划示例，不是假装完成参考检索；实际制作按任务补已看过的参考或明确缺口",
+    "design": {
+      "asset_topology": "continuous_scene",
+      "variables": {
+        "focal_subject": "桌体与折叠结构在真实感空间中的关系",
+        "composition": "三分之二侧视，桌体大比例，左上安静墙面",
+        "lighting": "暖黄侧光，有明暗过渡和真实接触阴影",
+        "materials": "木纹与金属连接件具有不同反射",
+        "typography": "中文展示字体按品牌与授权选，不以宋体判AI味",
+        "color_roles": "暖木/深绿来自环境，文字对比由实际背景决定",
+        "density": "主画面承担情境，少量文字承担承诺，不把所有正文塞封面"
+      }
+    },
+    "assets": [
+      {
+        "id": "hero",
+        "expected_visual": "一张结构可信、有生活空间关系的折叠工作桌",
+        "relation_reason": "桌体与生活空间表达自在办公，画面不需要把品牌主张改成口语",
+        "prompt": "虚构家具品牌的商业主视觉。薄边浅木色折叠工作桌位于有人生活过的明亮书房，桌腿、连接件与铰接结构遵守物理连接。桌上只有笔记本、合上的书和笔。窗侧光在桌面形成柔和长影，木纹尺度细而自然，金属接头有克制高光。相机三分之二侧视，桌体和折叠结构是主角；左上连续浅暖墙面低细节，无器物或高对比纹路。",
+        "reference_ids": [],
+        "preserve": [
+          "页面主题与准确文案由各自图层负责"
+        ],
+        "change": [],
+        "actual_path": null,
+        "version": null
+      }
+    ],
+    "layers": [
+      {
+        "id": "scene",
+        "kind": "raster",
+        "asset_id": "hero",
+        "z": 0
+      },
+      {
+        "id": "headline",
+        "kind": "live_text",
+        "text_id": "C01",
+        "z": 2
+      }
+    ],
+    "review": {
+      "status": "not_reviewed",
+      "pixels_inspected": false,
+      "actual_files": [],
+      "user_feedback": "not_received",
+      "performance_evidence": null
+    }
+  }
+}
