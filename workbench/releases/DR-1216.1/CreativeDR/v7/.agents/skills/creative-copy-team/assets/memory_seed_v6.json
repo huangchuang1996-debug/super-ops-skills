@@ -1,0 +1,117 @@
+{
+  "global_preferences": [
+    {
+      "id": "PREF-COPY-001",
+      "scope": "team:copy",
+      "type": "explicit",
+      "statement": "保留品牌主张、广告表达和概念高度；不默认将品牌文案改成生活化、拟人或俏皮口号。",
+      "source": "user explicitly corrected the rewrite direction on 2026-12-07",
+      "confidence": 1.0,
+      "status": "active"
+    },
+    {
+      "id": "PREF-WORK-001",
+      "scope": "workflow",
+      "type": "explicit",
+      "statement": "减少重复操作；尽量一次性整理完整交接包，沿用已授权能力。",
+      "source": "user explicitly requested single-folder downloadable handoff and fewer repeated operations",
+      "confidence": 1.0,
+      "status": "active"
+    },
+    {
+      "id": "PREF-NOKEY-006",
+      "scope": "global",
+      "type": "explicit",
+      "statement": "不申请或填写第三方API Key、Token、Secret、license key，不另购API额度；优先原生能力、普通登录/OAuth、已有订阅和本地工具。",
+      "source": "用户本对话明确排除需要接入API和第三方key的路线",
+      "confidence": 1,
+      "status": "active",
+      "slot": "tools.no_self_managed_keys"
+    },
+    {
+      "id": "PREF-REF-006",
+      "scope": "global",
+      "type": "explicit",
+      "statement": "制作前检索并实际查看相关优秀参考，将参考、提示词、图像、文案、排版和审查协同；少量有目标验证，减少无判断反复抽卡。",
+      "source": "用户本对话要求参考优先、专业技能协作和减少抽卡",
+      "confidence": 1,
+      "status": "active",
+      "slot": "production.reference_first"
+    },
+    {
+      "id": "PREF-DEPTH-006",
+      "scope": "global",
+      "type": "explicit",
+      "statement": "小红书、抖音、短视频和社媒需要深挖原始资料、读实际实现和分析限制，再形成具体工作流，不停留在名称列表。",
+      "source": "用户2026-12-07要求深挖、深读、深度分析",
+      "confidence": 1,
+      "status": "active",
+      "slot": "research.depth"
+    },
+    {
+      "id": "PREF-VISUAL-006",
+      "scope": "global",
+      "type": "explicit",
+      "statement": "商业视觉须有具体美术依据、真实材质光影、构图层次与可读文字；不把空色块、占位画面或千篇一律模板当最终优秀作品。",
+      "source": "用户本对话明确不满大色块、缺乏美感的生图与视频",
+      "confidence": 1,
+      "status": "active",
+      "slot": "visual.quality"
+    },
+    {
+      "id": "PREF-RELEVANCE-061",
+      "scope": "global",
+      "type": "explicit",
+      "statement": "图片、图文与笔记必须围绕同一内容任务协同；不能把无关或只与行业泛泛相关的图片当作可用配图。先核对图文关系，再评价美术与交付。",
+      "source": "用户2026-12-08连续指出杯子图与聚餐准备笔记没有关系，并要求继续优化到可用。",
+      "confidence": 1,
+      "status": "active",
+      "slot": "visual.editorial_relevance"
+    },
+    {
+      "id": "PREF-XHS-COVER-062",
+      "scope": "workflow:social-carousel",
+      "type": "explicit",
+      "statement": "小红书封面要充分研究相关平台内容，重视封面点击吸引力和原生观感；当前家庭聚餐封面的一眼AI味不符合要求。",
+      "source": "用户2026-12-08本轮原话：你这个小红书的封面就一眼 ai 味、也不适合小红书高爆款点击封面、你去调研好",
+      "confidence": 1,
+      "status": "active",
+      "slot": "cover.platform_research"
+    }
+  ],
+  "project_locks": [
+    {
+      "id": "LOCK-XMZ-001",
+      "scope": "project:小满桌-虚构文案练习",
+      "type": "explicit",
+      "statement": "海报标题逐字锁定为“重新定义自在办公”。",
+      "source": "user explicitly selected this headline on 2026-12-07",
+      "confidence": 1.0,
+      "status": "active",
+      "do_not_generalize": true
+    }
+  ],
+  "rejected_directions": [
+    {
+      "id": "REJ-XMZ-001",
+      "scope": "project:小满桌-虚构文案练习",
+      "statement": "“下班了，桌子也能收工。”作为该主标题的替代版本。",
+      "reason": "user explicitly rejected this change in brand tone",
+      "status": "active",
+      "do_not_generalize": true
+    },
+    {
+      "id": "REJ-XHS-FAMILY-062",
+      "scope": "project:family-dining-v61",
+      "type": "explicit",
+      "statement": "家庭聚餐V6.1封面01_cover.png已被用户明确否决，不作为已认可成品、视觉正例或成功配方。",
+      "reason": "用户2026-12-08本轮原话：你这个小红书的封面就一眼 ai 味、也不适合小红书高爆款点击封面、你去调研好",
+      "source": "本轮用户明确反馈；对应文件SHA256 a1d8923e566717ff63891cbdd56a79dae0d47708a06bc70d8f55ad032523eb8e",
+      "confidence": 1,
+      "status": "active",
+      "slot": "cover.rejected_version",
+      "do_not_generalize": true
+    }
+  ],
+  "inferred_candidates": []
+}

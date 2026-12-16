@@ -1,0 +1,169 @@
+{
+  "as_of": "2026-12-07",
+  "components": [
+    {
+      "id": "native-search",
+      "name": "宿主原生网页搜索",
+      "type": "native_tool",
+      "source_url": null,
+      "no_key_route": "使用当前宿主提供的检索工具，不接独立搜索API",
+      "prerequisites": [
+        "当前任务可调用搜索；结果页能实际打开"
+      ],
+      "excluded_routes": [
+        "Brave/Exa/Serper/Parallel自管Key分支"
+      ],
+      "status": "tool_schema_available_target_runtime_unverified",
+      "verified_at": "2026-12-07"
+    },
+    {
+      "id": "local-analysis",
+      "name": "Python / SQLite 数据分析",
+      "type": "local_runtime",
+      "source_url": null,
+      "no_key_route": "本地读取JSONL/CSV、计算和存储；模型解释使用当前宿主",
+      "prerequisites": [
+        "目标任务可执行Python",
+        "合法可读的数据文件"
+      ],
+      "excluded_routes": [
+        "远程模型/数据库Key"
+      ],
+      "status": "available_in_current_executor_target_unverified",
+      "verified_at": "2026-12-07"
+    },
+    {
+      "id": "marketing-product-context",
+      "name": "Marketing Skills / product-marketing",
+      "type": "agent_skill",
+      "source_url": "https://github.com/coreyhaines31/marketingskills/blob/main/skills/product-marketing/SKILL.md",
+      "no_key_route": "使用当前宿主维护受众、产品事实、定位与品牌语气",
+      "prerequisites": [
+        "读取实际安装版本",
+        "用户已有资料或可验证公开材料"
+      ],
+      "excluded_routes": [
+        "付费外部集成",
+        "重复询问已有上下文",
+        "自动推广/广告写操作"
+      ],
+      "status": "docs_verified_not_installed",
+      "verified_at": "2026-12-07",
+      "skill_path": "skills/product-marketing/SKILL.md"
+    },
+    {
+      "id": "marketing-customer-research",
+      "name": "Marketing Skills / customer-research",
+      "type": "agent_skill",
+      "source_url": "https://github.com/coreyhaines31/marketingskills/blob/main/skills/customer-research/SKILL.md",
+      "no_key_route": "分析用户已给资料和已授权公开内容；由宿主归纳需求",
+      "prerequisites": [
+        "真实评论/访谈/问卷等证据",
+        "逐条来源定位"
+      ],
+      "excluded_routes": [
+        "未经授权联系受访者",
+        "付费数据平台Key分支",
+        "把模型推测当访谈结果"
+      ],
+      "status": "docs_verified_not_installed",
+      "verified_at": "2026-12-07",
+      "skill_path": "skills/customer-research/SKILL.md"
+    },
+    {
+      "id": "marketing-content-strategy",
+      "name": "Marketing Skills / content-strategy",
+      "type": "agent_skill",
+      "source_url": "https://github.com/coreyhaines31/marketingskills/blob/main/skills/content-strategy/SKILL.md",
+      "no_key_route": "以已验证用户需求和品牌资料决定内容结构与优先级",
+      "prerequisites": [
+        "事实简报",
+        "证据和可制作资源"
+      ],
+      "excluded_routes": [
+        "凭空填写搜索量/转化率",
+        "外部SEO或模型Key"
+      ],
+      "status": "docs_verified_not_installed",
+      "verified_at": "2026-12-07",
+      "skill_path": "skills/content-strategy/SKILL.md"
+    },
+    {
+      "id": "marketing-copywriting",
+      "name": "Marketing Skills / copywriting",
+      "type": "agent_skill",
+      "source_url": "https://github.com/coreyhaines31/marketingskills/blob/main/skills/copywriting/SKILL.md",
+      "no_key_route": "现有宿主起草页面型主文案、标题、CTA",
+      "prerequisites": [
+        "明确页面目的",
+        "可支持的产品事实"
+      ],
+      "excluded_routes": [
+        "未经支持的结果承诺",
+        "把页面文案模板机械套在所有社媒格式"
+      ],
+      "status": "docs_verified_not_installed",
+      "verified_at": "2026-12-07",
+      "skill_path": "skills/copywriting/SKILL.md"
+    },
+    {
+      "id": "marketing-social",
+      "name": "Marketing Skills / social",
+      "type": "agent_skill",
+      "source_url": "https://github.com/coreyhaines31/marketingskills/blob/main/skills/social/SKILL.md",
+      "no_key_route": "当前宿主做平台内容改编；中文平台读对应参考",
+      "prerequisites": [
+        "事实主稿",
+        "平台和格式",
+        "实际当前规则需要核验"
+      ],
+      "excluded_routes": [
+        "整库发布/广告集成自动启用",
+        "API发布",
+        "未经用户授权发帖"
+      ],
+      "status": "docs_verified_not_installed",
+      "verified_at": "2026-12-07",
+      "skill_path": "skills/social/SKILL.md",
+      "reference_path": "skills/social/references/chinese-platforms.md"
+    },
+    {
+      "id": "marketing-copy-editing",
+      "name": "Marketing Skills / copy-editing",
+      "type": "agent_skill",
+      "source_url": "https://github.com/coreyhaines31/marketingskills/blob/main/skills/copy-editing/SKILL.md",
+      "no_key_route": "现有宿主分项修订清晰度、声音、证据和表达",
+      "prerequisites": [
+        "完整实际稿件",
+        "事实台账",
+        "语气约束"
+      ],
+      "excluded_routes": [
+        "为润色改动数字/主体/确定程度",
+        "机械为每句重写"
+      ],
+      "status": "docs_verified_not_installed",
+      "verified_at": "2026-12-07",
+      "skill_path": "skills/copy-editing/SKILL.md"
+    },
+    {
+      "id": "humanizer-zh",
+      "name": "Humanizer-zh",
+      "type": "agent_skill",
+      "source_url": "https://github.com/op7418/Humanizer-zh/blob/main/SKILL.md",
+      "no_key_route": "现有宿主执行中文保真编辑，移除冗余和生硬套话",
+      "prerequisites": [
+        "可读文本",
+        "明确要保留的事实和作者声音"
+      ],
+      "excluded_routes": [
+        "AI检测绕过保证",
+        "编造亲历或身份",
+        "将编辑指导当生成引擎"
+      ],
+      "status": "docs_verified_not_installed",
+      "verified_at": "2026-12-07",
+      "skill_path": "SKILL.md"
+    }
+  ]
+}

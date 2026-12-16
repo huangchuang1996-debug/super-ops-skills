@@ -1,0 +1,22 @@
+{
+  "schema_version": "6.1",
+  "template_note": "Instantiate this template as content/pages.json, extending the existing page plan instead of creating a second plan. Bind asset_ids to unique ids in the existing local assets/asset_registry.json {assets:[{id,...}]}; keep other registry fields. A typography page may explicitly use asset_ids=[]. Fill this from the actual task; the default is not deliverable. Historical/general 6.1 template. For new Xiaohongshu cover work use cover_contract.template.json and cover_review.template.json (6.2).",
+  "topic": "",
+  "content_mode": "general_guide",
+  "locked_copy": [],
+  "pages": [
+    {
+      "id": "p01",
+      "purpose": "",
+      "reader_takeaway": "",
+      "headline": "",
+      "body": "",
+      "visual_role": "context",
+      "expected_visual": "",
+      "relation_reason": "",
+      "must_not_imply": [],
+      "asset_ids": [],
+      "final_file": "exports/01.png"
+    }
+  ]
+}

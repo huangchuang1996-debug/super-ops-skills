@@ -1,0 +1,13 @@
+interface:
+  display_name: 文案与内容策略专家团
+  short_description: 品牌声音、观点与事实分工、精确文案锁定和图文共同创作，按语境精修
+  default_prompt: 使用 $creative-copy-team，保留我认可的品牌表达与声音，结合素材确定观点、文案角色和画面交接，完成成稿并只修具体问题。
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

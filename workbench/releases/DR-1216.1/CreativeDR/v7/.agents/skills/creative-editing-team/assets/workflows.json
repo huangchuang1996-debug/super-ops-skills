@@ -1,0 +1,1548 @@
+{
+  "schema_version": 4,
+  "workflows": [
+    {
+      "id": "ai-film",
+      "title": "AI电影与广告片",
+      "purpose": "从需求和创意到专业分镜、参考资产、白模、镜头生成、剪辑和成片。",
+      "route": "优先现有原生图像能力；视频选择已连接插件，或有普通OAuth的官方服务；复杂空间用Blender/即梦导演台；本地控制模型仅在运行环境确实满足时使用。",
+      "deliverables": [
+        "制作简报",
+        "剧本与导演阐述",
+        "角色/场景/风格设定",
+        "镜头表",
+        "独立分镜帧",
+        "白模工程与动态预演",
+        "逐镜头提示词和引用矩阵",
+        "生成镜头",
+        "剪辑工程",
+        "母版/平台版",
+        "审片与返工记录"
+      ],
+      "stages": [
+        {
+          "id": "brief",
+          "owner": "制片/总导演",
+          "action": "定义目标、受众、叙事承诺、长度、画幅、版本、预算和实际执行环境。",
+          "inputs": [
+            "需求",
+            "用户资产"
+          ],
+          "outputs": [
+            "brief.json",
+            "capability_snapshot.json"
+          ],
+          "check": "已有授权继续执行；明确哪些产物要生成、哪些只是策划。",
+          "repair": "缺少品牌身份等必要资产则补资产；不为非关键风格细节阻塞。"
+        },
+        {
+          "id": "research",
+          "owner": "参考研究员",
+          "action": "检索影视、摄影、广告、平台案例；实际看参考并按构图/光线/节奏标用途。",
+          "inputs": [
+            "brief.json"
+          ],
+          "outputs": [
+            "research/reference_board.md",
+            "research/sources.json"
+          ],
+          "check": "只引用实际看到的内容；作者公开提示词与重构词分开。",
+          "repair": "替换低相关参考，保留证据时间；不扩成无边界搜索。"
+        },
+        {
+          "id": "script",
+          "owner": "编剧+导演",
+          "action": "确定一句话创意、段落节拍、画面能兑现的台词与声音，锁定叙事版本。",
+          "inputs": [
+            "brief.json",
+            "research/reference_board.md"
+          ],
+          "outputs": [
+            "bible/treatment.md",
+            "bible/script.md",
+            "bible/beats.csv"
+          ],
+          "check": "每一段有叙事目的，动作和对话能在给定时长表达。",
+          "repair": "先修脚本和节奏，再返工画面；不让提示词补造剧情。"
+        },
+        {
+          "id": "bible",
+          "owner": "美术+连续性监督",
+          "action": "建立角色、妆造、道具、场景、光线、色彩与跨镜头状态规则。",
+          "inputs": [
+            "bible/script.md"
+          ],
+          "outputs": [
+            "bible/characters.json",
+            "bible/scenes.json",
+            "bible/style.md",
+            "bible/continuity.json"
+          ],
+          "check": "同一ID指同一资产；角色设定变化有版本；状态随剧情推进。",
+          "repair": "修错的设定或引用，标记依赖镜头失效；保留无关镜头。"
+        },
+        {
+          "id": "shots",
+          "owner": "导演+摄影指导",
+          "action": "把节拍变成shot_id，确定景别、机位、轴线、视线、动作起止、镜头衔接和声音。",
+          "inputs": [
+            "bible/beats.csv",
+            "bible/continuity.json"
+          ],
+          "outputs": [
+            "shots/shot_list.csv",
+            "shots/shots.json"
+          ],
+          "check": "镜头有目的、动作预算可行；一镜到底与剪切方案明确。",
+          "repair": "拆长动作、简化同时动作，补连接镜头或调整景别。"
+        },
+        {
+          "id": "design-assets",
+          "owner": "角色/场景设计",
+          "action": "使用原生生图生成或整理角色/场景/产品参考；选定身份锚点并登记。",
+          "inputs": [
+            "bible/characters.json",
+            "bible/scenes.json",
+            "bible/style.md"
+          ],
+          "outputs": [
+            "assets/asset_registry.json",
+            "assets/characters/",
+            "assets/scenes/",
+            "assets/products/"
+          ],
+          "check": "实际查看、身份及比例一致；参考角色多视图不冒充精确3D几何。",
+          "repair": "局部修资产；先替换源资产，再明确哪些镜头需更新。"
+        },
+        {
+          "id": "storyboard",
+          "owner": "分镜师",
+          "action": "逐镜头先做低成本粗分镜，验证景别、叙事信息和接点；提供整组故事板供节奏阅读。复杂运镜先通过白模，再定稿摄影级关键帧。",
+          "inputs": [
+            "shots/shots.json",
+            "assets/asset_registry.json"
+          ],
+          "outputs": [
+            "storyboard/contact_sheet.png",
+            "storyboard/SH###/frame.png"
+          ],
+          "check": "故事板整页与独立镜头帧分开；不得把九宫格直接当单镜头首帧。",
+          "repair": "改单镜头构图并更新接点，不整组重抽。"
+        },
+        {
+          "id": "previs",
+          "owner": "白模/预演师+摄影指导",
+          "action": "对空间、多人站位或运镜重要的段落建3D灰模，做相机/角色运动与低成本animatic。",
+          "inputs": [
+            "shots/shots.json",
+            "storyboard/SH###/frame.png"
+          ],
+          "outputs": [
+            "previs/scene.blend",
+            "previs/camera_tracks.json",
+            "previs/animatic.mp4",
+            "previs/controls/"
+          ],
+          "check": "统一单位、坐标、时间基准；真的移动相机或明确为静帧预演；深度等控制只输出给能消费它的适配器。",
+          "repair": "先修站位、相机与动作，再生成昂贵镜头。简单静态镜头可说明原因后跳过3D白模。"
+        },
+        {
+          "id": "prompt-package",
+          "owner": "提示词导演/模型适配+美术",
+          "action": "依据已验收预演与身份锚点定稿单镜摄影关键帧，再将镜头契约编译为所选工具支持的首尾帧/多参考/控制视频/纯首帧请求。",
+          "inputs": [
+            "shots/shots.json",
+            "assets/asset_registry.json",
+            "previs/animatic.mp4"
+          ],
+          "outputs": [
+            "storyboard/SH###/approved_keyframe.png",
+            "prompts/SH###.md",
+            "prompts/reference_matrix.csv",
+            "runs/generation_plan.json"
+          ],
+          "check": "内容提示词与真实接口参数分开；不虚构seed、负向词、尾帧、depth支持；画面初态与首帧一致。",
+          "repair": "改适配器或明确控制降级；不得偷偷丢掉关键控制资产。"
+        },
+        {
+          "id": "pilot",
+          "owner": "导演+生成执行",
+          "action": "选择最能暴露身份、运动和空间风险的一个短镜头试跑，验证后再批量。",
+          "inputs": [
+            "runs/generation_plan.json"
+          ],
+          "outputs": [
+            "runs/pilot.json",
+            "renders/pilot/",
+            "reviews/pilot.md"
+          ],
+          "check": "按实际结果核身份、运动、技术参数；报价/计费遵循宿主工具；不反复要求已授权内容确认。",
+          "repair": "定位失败属于设定、控制、提示、模型还是后期；只改对应层。"
+        },
+        {
+          "id": "generate",
+          "owner": "镜头执行",
+          "action": "按shot_id与run_id生成独立镜头，保存任务绑定、输入版本和成功资产；独立镜头可有界并发。",
+          "inputs": [
+            "reviews/pilot.md",
+            "runs/generation_plan.json"
+          ],
+          "outputs": [
+            "renders/SH###/take_##.mp4",
+            "runs/job_ledger.json"
+          ],
+          "check": "每镜头预算和重试上限明确；超时查原任务，不重复扣费提交。",
+          "repair": "只重做失败镜头/片段；成功镜头先保留。"
+        },
+        {
+          "id": "edit",
+          "owner": "剪辑师+声音",
+          "action": "组接镜头，完成旁白/对白、音乐、音效、字幕、调色和平台节奏。",
+          "inputs": [
+            "renders/",
+            "bible/script.md"
+          ],
+          "outputs": [
+            "edit/project/",
+            "edit/timeline.json",
+            "edit/captions.srt",
+            "edit/mix.wav",
+            "exports/review.mp4"
+          ],
+          "check": "声音与画面有意图；台词字幕逐字检查；时间线使用实际媒体时长。",
+          "repair": "按时间码改剪辑/字幕/声音；无需生成模型时不重生镜头。"
+        },
+        {
+          "id": "qc",
+          "owner": "独立审片+技术验收",
+          "action": "看实际成片并检查连续性、表演、物理/几何、闪烁、黑帧、音画同步、字幕、画幅与导出。",
+          "inputs": [
+            "exports/review.mp4",
+            "brief.json"
+          ],
+          "outputs": [
+            "reviews/qc.json",
+            "reviews/change_log.md"
+          ],
+          "check": "视觉审查与ffprobe检查分开记录，不能以命令成功代替看成片。",
+          "repair": "给出时间码、缺陷类别、最小改动和保留项；回到对应阶段。"
+        },
+        {
+          "id": "deliver",
+          "owner": "制片/归档",
+          "action": "导出母版和所需平台版，交付可编辑工程、资产映射、来源与实际未满足项。",
+          "inputs": [
+            "reviews/qc.json",
+            "edit/project/"
+          ],
+          "outputs": [
+            "exports/master.mp4",
+            "exports/platform/",
+            "delivery_manifest.json"
+          ],
+          "check": "真实文件可打开，版本和尺寸有记录；发布仅在具体授权下执行。",
+          "repair": "只重导出有问题版本；保留已验收母版。"
+        }
+      ]
+    },
+    {
+      "id": "narrative-series",
+      "title": "短剧、漫剧与系列内容",
+      "purpose": "复用角色、场景与连续性状态，按集和场景推进；继承AI电影的镜头制作流程。",
+      "route": "编剧/导演技能提供方法，图像与视频交给真实可用引擎；普通网页可采用即梦短剧工作室，免Key CLI未验证时不承诺自动化。",
+      "deliverables": [
+        "系列设定",
+        "季/集大纲",
+        "人物弧线",
+        "分集剧本",
+        "妆造与道具状态表",
+        "分场镜头包",
+        "分集成片"
+      ],
+      "stages": [
+        {
+          "id": "series",
+          "owner": "总编剧",
+          "action": "定义世界观、主线、人物目标、冲突和每集推进。",
+          "inputs": [
+            "创意/IP",
+            "事实/改编范围"
+          ],
+          "outputs": [
+            "bible/series.md",
+            "bible/characters.json",
+            "episodes/outline.csv"
+          ],
+          "check": "区分用户提供设定和新增创意；每集承接有明确变化。",
+          "repair": "修人物动机或集结构，不靠剪辑补逻辑。"
+        },
+        {
+          "id": "episode",
+          "owner": "编剧+导演",
+          "action": "按集拆场，形成对白、行动、情绪和场景需求。",
+          "inputs": [
+            "episodes/outline.csv"
+          ],
+          "outputs": [
+            "episodes/EP###/script.md",
+            "episodes/EP###/scene_list.csv"
+          ],
+          "check": "台词可表演，动作可视化，集末悬念与本集信息相容。",
+          "repair": "改剧本后标记受影响分场。"
+        },
+        {
+          "id": "continuity",
+          "owner": "场记/美术",
+          "action": "给服装、伤痕、道具归属、时间地点和人物位置建立状态ID。",
+          "inputs": [
+            "bible/characters.json",
+            "episodes/EP###/script.md"
+          ],
+          "outputs": [
+            "bible/continuity.json",
+            "assets/asset_registry.json"
+          ],
+          "check": "同角色不同妆造是明确状态，不用文字描述临时猜身份。",
+          "repair": "只替换对应状态资产；禁止全剧无目的重做。"
+        },
+        {
+          "id": "scene-package",
+          "owner": "分镜导演",
+          "action": "为每场产出镜头表、空间图、参考输入矩阵和接点；武戏/群戏先做白模排演。",
+          "inputs": [
+            "episodes/EP###/script.md",
+            "bible/continuity.json"
+          ],
+          "outputs": [
+            "episodes/EP###/shots.json",
+            "episodes/EP###/handoffs.csv"
+          ],
+          "check": "SH/CLIP ID稳定；起止站位、持物和运动方向能接续。",
+          "repair": "拆复杂动作，修轴线和场面调度。"
+        },
+        {
+          "id": "production",
+          "owner": "电影工作流执行",
+          "action": "对每场调用ai-film的资产、分镜、预演、适配、试镜、生成和后期阶段。",
+          "inputs": [
+            "episodes/EP###/shots.json"
+          ],
+          "outputs": [
+            "episodes/EP###/renders/",
+            "episodes/EP###/edit/"
+          ],
+          "check": "跨集共享bible版本；可复用素材不重复生成。",
+          "repair": "按集/场/镜头定位修复，避免改一处全剧失效。"
+        },
+        {
+          "id": "review",
+          "owner": "剧作+连续性审片",
+          "action": "同时审本集叙事和前后集连续性，输出母版/平台版。",
+          "inputs": [
+            "episodes/EP###/edit/",
+            "bible/continuity.json"
+          ],
+          "outputs": [
+            "exports/EP###.mp4",
+            "reviews/EP###.json"
+          ],
+          "check": "人物弧线、道具状态、声音和字幕通过实际审查。",
+          "repair": "内容问题回剧本，镜头问题回镜头，交付问题只重导出。"
+        }
+      ]
+    },
+    {
+      "id": "image-design",
+      "title": "图片、海报与品牌视觉",
+      "purpose": "从真实参考与精确文案到主视觉、编辑和尺寸适配。",
+      "route": "宿主原生imagegen；用户要求可编辑排版时另用现有画布/本地布局。",
+      "deliverables": [
+        "参考板",
+        "冻结文案",
+        "视觉简报",
+        "主图",
+        "按需可编辑稿",
+        "尺寸适配与验收"
+      ],
+      "stages": [
+        {
+          "id": "brief",
+          "owner": "美术总监",
+          "action": "确定用途、受众动作、比例、精确文字和身份资产。",
+          "inputs": [
+            "需求",
+            "品牌/产品资产"
+          ],
+          "outputs": [
+            "brief.json",
+            "copy/final.txt"
+          ],
+          "check": "真实产品细节与文案事实有来源。",
+          "repair": "补必要身份图，非关键风格可合理默认。"
+        },
+        {
+          "id": "references",
+          "owner": "研究员",
+          "action": "找并实际查看构图/光线/版式参考，给每张参考指定作用。",
+          "inputs": [
+            "brief.json"
+          ],
+          "outputs": [
+            "research/reference_board.md"
+          ],
+          "check": "原提示词和重构提示词分开，互相冲突的风格不混用。",
+          "repair": "保留3—5张互补参考，删低相关项。"
+        },
+        {
+          "id": "art-direction",
+          "owner": "文案+美术+版式",
+          "action": "冻结单一方向、文字层级、构图、色调和可读性要求。",
+          "inputs": [
+            "research/reference_board.md",
+            "copy/final.txt"
+          ],
+          "outputs": [
+            "design/art_direction.md",
+            "prompts/image.md"
+          ],
+          "check": "文字空间充足；界面任务才加UI专家。",
+          "repair": "先改构图和文字密度，避免靠反复生图碰运气。"
+        },
+        {
+          "id": "produce",
+          "owner": "图像执行",
+          "action": "使用真实可用的原生生成/编辑；系列图复用相同身份和风格锚点。",
+          "inputs": [
+            "prompts/image.md",
+            "用户参考图"
+          ],
+          "outputs": [
+            "renders/main.png",
+            "runs/generation_log.json"
+          ],
+          "check": "默认单图1次主生成+最多1次定向编辑；系列按图分配预算。",
+          "repair": "局部纠错并保留已成功区域。"
+        },
+        {
+          "id": "layout",
+          "owner": "排版设计",
+          "action": "需要精确多页/可编辑稿时按要求排版并输出。",
+          "inputs": [
+            "renders/main.png",
+            "copy/final.txt"
+          ],
+          "outputs": [
+            "design/editable/",
+            "exports/"
+          ],
+          "check": "图像创建与可编辑稿分清；不擅自用代码拼图替代生图请求。",
+          "repair": "修改文字或布局文件，避免无关重生主图。"
+        },
+        {
+          "id": "review",
+          "owner": "独立美术审稿",
+          "action": "看原图和手机缩略图，检查文字、身份、结构、对比与尺寸。",
+          "inputs": [
+            "exports/",
+            "brief.json"
+          ],
+          "outputs": [
+            "reviews/qc.json",
+            "delivery_manifest.json"
+          ],
+          "check": "未实际看图不声称验收；真实尺寸以文件为准。",
+          "repair": "列具体位置和修改项，达到预算边界后如实交付限制。"
+        }
+      ]
+    },
+    {
+      "id": "social-carousel",
+      "title": "小红书图文与多页卡片",
+      "purpose": "从平台研究、选题和分页结构到封面/内页、文案与发布后复盘。",
+      "route": "无Key研究源+宿主写作+原生生图；精确卡片可选归藏/article2media/已有Canva等。",
+      "deliverables": [
+        "选题证据",
+        "标题/正文",
+        "分页脚本",
+        "封面/内页",
+        "发布包",
+        "指标回流表"
+      ],
+      "stages": [
+        {
+          "id": "topic",
+          "owner": "社媒研究+编辑",
+          "action": "读取对标内容和评论，形成受众问题、内容角度与可验证假设。",
+          "inputs": [
+            "主题",
+            "授权来源"
+          ],
+          "outputs": [
+            "research/posts.csv",
+            "content/topic_brief.md"
+          ],
+          "check": "指标口径和缺失值明确，不用一条爆款概括平台规律。",
+          "repair": "扩大相关样本或降低结论强度。"
+        },
+        {
+          "id": "pages",
+          "owner": "编辑+文案",
+          "action": "冻结标题、封面承诺、每页一个重点、正文与收尾行动。",
+          "inputs": [
+            "content/topic_brief.md"
+          ],
+          "outputs": [
+            "content/pages.json",
+            "copy/caption.md"
+          ],
+          "check": "封面承诺在内页兑现；不编造亲测、价格或购买体验。",
+          "repair": "改结构或精简文字。"
+        },
+        {
+          "id": "design-system",
+          "owner": "美术+版式",
+          "action": "统一比例、字阶、留白、配色、页码和图文关系。",
+          "inputs": [
+            "content/pages.json"
+          ],
+          "outputs": [
+            "design/card_system.json",
+            "research/reference_board.md"
+          ],
+          "check": "模板适配内容；真实平台遮挡需核界面，不宣称通用固定安全区。",
+          "repair": "调整模板而非逐页随机排版。"
+        },
+        {
+          "id": "assets",
+          "owner": "图像执行",
+          "action": "根据各页需要生成/整理真实插图、产品图和视觉资产。",
+          "inputs": [
+            "content/pages.json",
+            "design/card_system.json"
+          ],
+          "outputs": [
+            "assets/asset_registry.json",
+            "renders/pages/"
+          ],
+          "check": "保持身份和风格；每图独立budget，不统一无限重抽。",
+          "repair": "替换单页资产。"
+        },
+        {
+          "id": "compose",
+          "owner": "排版执行",
+          "action": "完成封面和内页并导出顺序明确的图组。",
+          "inputs": [
+            "renders/pages/",
+            "copy/caption.md"
+          ],
+          "outputs": [
+            "exports/01_cover.png",
+            "exports/02_page.png",
+            "design/editable/"
+          ],
+          "check": "逐页检查正文、顺序、裁切和手机可读性。",
+          "repair": "修改对应页或母版规则。"
+        },
+        {
+          "id": "publish-pack",
+          "owner": "运营+审稿",
+          "action": "交付标题正文、图组、来源与发布建议；实际发布须有授权。",
+          "inputs": [
+            "exports/",
+            "copy/caption.md"
+          ],
+          "outputs": [
+            "delivery_manifest.json",
+            "metrics/template.csv"
+          ],
+          "check": "区分交付待发包与已发布记录；发布后记录内容ID。",
+          "repair": "修包而不重复发帖。"
+        },
+        {
+          "id": "review",
+          "owner": "分析员",
+          "action": "用同口径后续快照复盘标题、封面和内容假设。",
+          "inputs": [
+            "metrics/observations.csv"
+          ],
+          "outputs": [
+            "metrics/review.md"
+          ],
+          "check": "浏览/曝光/收藏分开；无因果实验不承诺改版带来增长。",
+          "repair": "下一轮只选择主要变量试验。"
+        }
+      ]
+    },
+    {
+      "id": "ui-product",
+      "title": "UI、产品界面与交互原型",
+      "purpose": "需求研究→信息架构→线框→设计系统→高保真→交互实现→验收。",
+      "route": "原生研究+现有Codex；按需官方Figma/Canva/Penpot/OpenPencil；本地浏览器验证。",
+      "deliverables": [
+        "用户任务",
+        "信息架构",
+        "关键流程",
+        "线框",
+        "设计规范",
+        "高保真原型/实现",
+        "交互与响应式验收"
+      ],
+      "stages": [
+        {
+          "id": "research",
+          "owner": "产品研究员",
+          "action": "明确用户任务、内容、关键场景，研究真实参考流程。",
+          "inputs": [
+            "产品简报",
+            "用户资料"
+          ],
+          "outputs": [
+            "research/tasks.md",
+            "research/patterns.md"
+          ],
+          "check": "不把猜测当用户访谈；参考产品不是直接复制目标。",
+          "repair": "补缺失任务或数据结构。"
+        },
+        {
+          "id": "architecture",
+          "owner": "UX设计师",
+          "action": "建立页面/状态/导航与关键任务流程。",
+          "inputs": [
+            "research/tasks.md"
+          ],
+          "outputs": [
+            "design/flows.json",
+            "design/information_architecture.md"
+          ],
+          "check": "覆盖成功、空、加载、错误和权限状态。",
+          "repair": "先修流程，不靠装饰补交互缺口。"
+        },
+        {
+          "id": "wireframe",
+          "owner": "交互设计",
+          "action": "生成低保真线框并走通关键任务。",
+          "inputs": [
+            "design/flows.json"
+          ],
+          "outputs": [
+            "design/wireframes/",
+            "reviews/usability.md"
+          ],
+          "check": "关键操作可找到、路径可完成、真实内容能容纳。",
+          "repair": "返工信息层级或导航。"
+        },
+        {
+          "id": "system",
+          "owner": "视觉设计",
+          "action": "锁定tokens、字体层级、间距、组件与动效原则。",
+          "inputs": [
+            "design/wireframes/",
+            "research/patterns.md"
+          ],
+          "outputs": [
+            "design/DESIGN.md",
+            "design/tokens.json"
+          ],
+          "check": "UI/UX规则与品牌兼容，避免多套审美指令冲突。",
+          "repair": "改共享规范并标记影响组件。"
+        },
+        {
+          "id": "build",
+          "owner": "UI/前端执行",
+          "action": "制作可编辑画布或实现组件、交互和响应式。",
+          "inputs": [
+            "design/tokens.json",
+            "design/flows.json"
+          ],
+          "outputs": [
+            "design/editable/",
+            "app/"
+          ],
+          "check": "只承诺实际交付的画布/代码；需要图片资产时使用原生生成。",
+          "repair": "修组件或状态，不整站重写。"
+        },
+        {
+          "id": "qa",
+          "owner": "独立设计+交互审查",
+          "action": "在实际目标视口走流程，检查可读性、对比、键盘/焦点、溢出与状态。",
+          "inputs": [
+            "app/",
+            "design/editable/"
+          ],
+          "outputs": [
+            "reviews/visual_qa.md",
+            "reviews/interaction_qa.md"
+          ],
+          "check": "截图审美和实际交互测试分开；未运行的设备标未验证。",
+          "repair": "定位页面/组件/视口修复。"
+        },
+        {
+          "id": "handoff",
+          "owner": "设计负责人",
+          "action": "交付规范、可编辑稿/源码、资产和待实现项。",
+          "inputs": [
+            "reviews/",
+            "design/",
+            "app/"
+          ],
+          "outputs": [
+            "delivery_manifest.json"
+          ],
+          "check": "链接/文件真实可达，不宣称未部署网站已上线。",
+          "repair": "补缺文件或修导出。"
+        }
+      ]
+    },
+    {
+      "id": "footage-edit",
+      "title": "实拍、口播与Vlog剪辑",
+      "purpose": "素材清点→转写→纸面剪辑→粗剪→精剪→声音字幕→成片。",
+      "route": "现有CapCut/ChatCut/Resolve或本地FFmpeg；本地ASR；不用外部转写Key。",
+      "deliverables": [
+        "素材索引",
+        "逐字稿",
+        "选择单",
+        "粗剪/精剪",
+        "字幕音轨",
+        "工程与成片"
+      ],
+      "stages": [
+        {
+          "id": "ingest",
+          "owner": "素材管理员",
+          "action": "探测时长、帧率、方向、音轨并做内容索引。",
+          "inputs": [
+            "用户视频/音频"
+          ],
+          "outputs": [
+            "media/index.csv",
+            "media/probe.json"
+          ],
+          "check": "只记录实际可访问素材；竖横屏和可变帧率明确。",
+          "repair": "修链接、转为可编辑中间格式或说明缺素材。"
+        },
+        {
+          "id": "transcribe",
+          "owner": "转写/助理剪辑",
+          "action": "从真实音轨转写、对齐并核专名。",
+          "inputs": [
+            "media/index.csv"
+          ],
+          "outputs": [
+            "transcript/segments.json",
+            "transcript/subtitles.srt"
+          ],
+          "check": "没有音轨/字幕不能虚构说话内容；说话人分离需可用无Key路线。",
+          "repair": "人工核关键片段或用本地ASR重跑问题区间。"
+        },
+        {
+          "id": "paper-edit",
+          "owner": "编导",
+          "action": "按主题、hook、论证/过程和收尾选择原始时间码。",
+          "inputs": [
+            "transcript/segments.json",
+            "brief.json"
+          ],
+          "outputs": [
+            "edit/selects.csv",
+            "edit/paper_edit.md"
+          ],
+          "check": "保留说话原意与因果；素材不足时调整叙事。",
+          "repair": "修选择单而非随机快剪。"
+        },
+        {
+          "id": "rough-cut",
+          "owner": "剪辑师",
+          "action": "按选择单组接，去无意义停顿，布置B-roll。",
+          "inputs": [
+            "edit/selects.csv"
+          ],
+          "outputs": [
+            "edit/rough.mp4",
+            "edit/project/"
+          ],
+          "check": "先审内容和节奏；保留原素材与可回溯时间码。",
+          "repair": "按段落修改选择和顺序。"
+        },
+        {
+          "id": "finish",
+          "owner": "精剪/声音/字幕",
+          "action": "处理动作接点、字幕、音效、音乐、响度与必要图形。",
+          "inputs": [
+            "edit/rough.mp4",
+            "transcript/subtitles.srt"
+          ],
+          "outputs": [
+            "exports/review.mp4",
+            "edit/captions.srt",
+            "edit/audio/"
+          ],
+          "check": "真实音画同步，字幕逐字；不编造未授权声音身份。",
+          "repair": "按时间码/轨道修。"
+        },
+        {
+          "id": "delivery",
+          "owner": "审片/制片",
+          "action": "实际播放与技术检查后导出所需版本。",
+          "inputs": [
+            "exports/review.mp4"
+          ],
+          "outputs": [
+            "exports/master.mp4",
+            "edit/project/",
+            "reviews/qc.json"
+          ],
+          "check": "片长、比例、画面、声音和字幕符合brief。",
+          "repair": "只返工对应层，成功素材和时间线保留。"
+        }
+      ]
+    },
+    {
+      "id": "motion-explainer",
+      "title": "产品演示、动效与知识讲解",
+      "purpose": "脚本→版式/风格帧→时间预演→代码动画→配音字幕→多尺寸成片。",
+      "route": "Remotion或HyperFrames择一主运行时，原生生成补资产，本地FFmpeg合成。",
+      "deliverables": [
+        "脚本",
+        "镜头/版式表",
+        "风格帧",
+        "animatic",
+        "工程",
+        "配音字幕",
+        "成片"
+      ],
+      "stages": [
+        {
+          "id": "script",
+          "owner": "内容编导",
+          "action": "确定讲解逻辑、每段信息量和画面任务。",
+          "inputs": [
+            "需求",
+            "产品/知识材料"
+          ],
+          "outputs": [
+            "bible/script.md",
+            "shots/shots.json"
+          ],
+          "check": "事实有依据，画面不超过可阅读的信息密度。",
+          "repair": "拆解复杂概念或压缩脚本。"
+        },
+        {
+          "id": "style",
+          "owner": "视觉/动效设计",
+          "action": "制定字体、颜色、组件、运动节奏和转场语言。",
+          "inputs": [
+            "bible/script.md"
+          ],
+          "outputs": [
+            "design/styleframes/",
+            "design/motion_rules.json"
+          ],
+          "check": "参考有用途；不为特效牺牲信息表达。",
+          "repair": "先修静态版式和层级。"
+        },
+        {
+          "id": "animatic",
+          "owner": "动效导演",
+          "action": "按真实旁白或临时节奏拼接风格帧预演。",
+          "inputs": [
+            "design/styleframes/",
+            "bible/script.md"
+          ],
+          "outputs": [
+            "previs/animatic.mp4",
+            "edit/timeline.json"
+          ],
+          "check": "清楚标静帧或动态图；确认停留时间可读。",
+          "repair": "改镜头时长与信息量。"
+        },
+        {
+          "id": "animate",
+          "owner": "代码动画执行",
+          "action": "实现可寻址时间、组件与媒体，锁定一个运行时。",
+          "inputs": [
+            "edit/timeline.json",
+            "design/motion_rules.json"
+          ],
+          "outputs": [
+            "app/",
+            "renders/preview.mp4"
+          ],
+          "check": "不要把CSS实时循环误当可定位时间的确定性渲染。",
+          "repair": "修单个场景/组件，复用已通过素材。"
+        },
+        {
+          "id": "audio-captions",
+          "owner": "声音/字幕",
+          "action": "加入可用配音、音乐和字幕并校同步。",
+          "inputs": [
+            "renders/preview.mp4",
+            "bible/script.md"
+          ],
+          "outputs": [
+            "exports/review.mp4",
+            "edit/captions.srt"
+          ],
+          "check": "素材来源与可用性真实，音量不遮盖旁白。",
+          "repair": "修音轨与字幕时间码。"
+        },
+        {
+          "id": "qa",
+          "owner": "审稿",
+          "action": "检查事实、可读性、时间、动画和实际导出。",
+          "inputs": [
+            "exports/review.mp4",
+            "app/"
+          ],
+          "outputs": [
+            "exports/master.mp4",
+            "reviews/qc.json"
+          ],
+          "check": "看成片，核分辨率/时长；不同画幅重新排版后检查。",
+          "repair": "只改失败场景或画幅。"
+        }
+      ]
+    },
+    {
+      "id": "copy-directing",
+      "title": "文案、脚本与导演策划",
+      "purpose": "研究→角度→结构→文案→分镜/拍摄交接→事实与语气审稿。",
+      "route": "现有宿主写作能力、Humanizer/marketing等方法按需；不依赖外部模型Key。",
+      "deliverables": [
+        "事实表",
+        "角度选择",
+        "标题正文/口播",
+        "导演阐述",
+        "分镜与素材需求",
+        "审稿版"
+      ],
+      "stages": [
+        {
+          "id": "research",
+          "owner": "研究员",
+          "action": "整理主题事实、受众问题、案例和禁用说法。",
+          "inputs": [
+            "简报",
+            "来源"
+          ],
+          "outputs": [
+            "research/fact_sheet.md",
+            "research/audience_questions.md"
+          ],
+          "check": "事实、用户陈述与创作假设分开。",
+          "repair": "补源或删除无证据承诺。"
+        },
+        {
+          "id": "angle",
+          "owner": "策略/编导",
+          "action": "选择一条内容角度与观众行动。",
+          "inputs": [
+            "research/"
+          ],
+          "outputs": [
+            "content/angle.md",
+            "content/outline.md"
+          ],
+          "check": "角度与平台/目标相符；避免几套冲突定位混合。",
+          "repair": "重新聚焦论点或人物目标。"
+        },
+        {
+          "id": "draft",
+          "owner": "文案/编剧",
+          "action": "写标题、正文、旁白、对白或广告句，保留作者语气。",
+          "inputs": [
+            "content/outline.md"
+          ],
+          "outputs": [
+            "copy/draft.md"
+          ],
+          "check": "文字长度能匹配时长/版式，画面能兑现承诺。",
+          "repair": "删套话、压信息、保持事实。"
+        },
+        {
+          "id": "director",
+          "owner": "导演",
+          "action": "把文字变成可拍/可生成的镜头、动作、声音与资产需求。",
+          "inputs": [
+            "copy/draft.md"
+          ],
+          "outputs": [
+            "shots/shots.json",
+            "content/production_notes.md"
+          ],
+          "check": "“高级/震撼”转成可执行镜头描述；不假称已有素材。",
+          "repair": "改镜头或列必要补拍。"
+        },
+        {
+          "id": "review",
+          "owner": "事实编辑+语气编辑",
+          "action": "逐句查事实、逻辑、重复、敏感身份和表达；锁定交接版本。",
+          "inputs": [
+            "copy/draft.md",
+            "research/fact_sheet.md"
+          ],
+          "outputs": [
+            "copy/final.md",
+            "reviews/editorial.md"
+          ],
+          "check": "不承诺通过AI检测；交接给图文/AI电影/实拍工作流。",
+          "repair": "仅返修存在问题的段落并更新依赖。"
+        }
+      ]
+    },
+    {
+      "id": "social-research",
+      "title": "社媒采集、竞品与内容分析",
+      "purpose": "明确问题→采集原始证据→清洗→同口径分析→编辑洞察。",
+      "route": "last30days+一个已验证的正常登录/公开读取层；本地CSV/SQLite；现有宿主分析。",
+      "deliverables": [
+        "来源清单",
+        "原始快照",
+        "清洗表",
+        "评论主题",
+        "对标拆解",
+        "选题简报"
+      ],
+      "stages": [
+        {
+          "id": "scope",
+          "owner": "研究负责人",
+          "action": "定义主题、平台、时间窗、账号/关键词与要回答的问题。",
+          "inputs": [
+            "用户目标"
+          ],
+          "outputs": [
+            "research/scope.json",
+            "research/watchlist.csv"
+          ],
+          "check": "所需字段真实可得；不承诺全平台全历史。",
+          "repair": "缩范围或改可观察问题。"
+        },
+        {
+          "id": "collect",
+          "owner": "采集员",
+          "action": "正常访问公开/已授权数据，保存原URL、ID、发布时间、观察时间与原始值。",
+          "inputs": [
+            "research/watchlist.csv"
+          ],
+          "outputs": [
+            "data/raw/",
+            "data/observations.csv"
+          ],
+          "check": "未知为null，保持原始精度，账号累计获赞不当帖级点赞。",
+          "repair": "记录失败/缺失原因，允许人工导出接入。"
+        },
+        {
+          "id": "normalize",
+          "owner": "数据整理",
+          "action": "去重、统一时区、区分浏览/曝光/互动/排名和数据来源。",
+          "inputs": [
+            "data/raw/"
+          ],
+          "outputs": [
+            "data/normalized.csv",
+            "data/quality_report.md"
+          ],
+          "check": "不覆盖旧快照，不混合不同口径。",
+          "repair": "修映射或隔离不可比数据。"
+        },
+        {
+          "id": "analyze",
+          "owner": "分析员",
+          "action": "按内容年龄/主题/形式/账号规模匹配比较，阅读评论后归纳。",
+          "inputs": [
+            "data/normalized.csv"
+          ],
+          "outputs": [
+            "analysis/findings.md",
+            "analysis/content_patterns.csv"
+          ],
+          "check": "单快照不称趋势，相关不称因果，未经阅读不从数字反推内容。",
+          "repair": "降结论强度或补可比样本。"
+        },
+        {
+          "id": "editorial",
+          "owner": "编辑/策略",
+          "action": "把证据转成可测试的选题、封面、脚本假设。",
+          "inputs": [
+            "analysis/findings.md"
+          ],
+          "outputs": [
+            "content/topic_briefs/"
+          ],
+          "check": "每条建议有依据、差异化、可执行制作与验证指标。",
+          "repair": "修假设，交接图文/文案/视频工作流。"
+        }
+      ]
+    },
+    {
+      "id": "trend-feedback",
+      "title": "热点跟踪、发布回流与复盘",
+      "purpose": "监测主题→多次快照→去重与变化→内容建议→发布版本回流→复盘。",
+      "route": "公共热榜/RSS/无Key页面变化+真实部署调度；本人后台导出或官方OAuth。",
+      "deliverables": [
+        "监测配置",
+        "持续快照",
+        "事件合并表",
+        "热点简报",
+        "发布版本映射",
+        "实验与复盘记录"
+      ],
+      "stages": [
+        {
+          "id": "monitor-plan",
+          "owner": "研究/运营",
+          "action": "定义主题、平台、账号、频率、交付位置和触发条件。",
+          "inputs": [
+            "目标",
+            "已有授权"
+          ],
+          "outputs": [
+            "monitor/config.json",
+            "monitor/sources.json"
+          ],
+          "check": "具体计划与真实运行状态分开；不凭Skill存在声称已监测。",
+          "repair": "缺时间/目的地时先出可审阅计划，不虚构后台任务。"
+        },
+        {
+          "id": "schedule",
+          "owner": "调度负责人",
+          "action": "仅在具体定时任务已被要求时配置可用自动化/dot或本地常驻任务，并验返回状态。",
+          "inputs": [
+            "monitor/config.json"
+          ],
+          "outputs": [
+            "monitor/scheduler_receipt.json"
+          ],
+          "check": "数据源持续可达；本地电脑关闭不能承诺云端照常抓。",
+          "repair": "修部署/来源或报告准确阻塞，不用另买API掩盖缺口。"
+        },
+        {
+          "id": "snapshot",
+          "owner": "采集/整理",
+          "action": "按时间附加快照，记录首次/最近出现、榜位、互动分项和抓取质量。",
+          "inputs": [
+            "monitor/sources.json"
+          ],
+          "outputs": [
+            "data/observations.csv",
+            "data/events.json"
+          ],
+          "check": "同一事件跨站去重保留源；数值不跨平台直接求和排名。",
+          "repair": "修去重或采样口径。"
+        },
+        {
+          "id": "signals",
+          "owner": "分析+编辑",
+          "action": "区分新出现、连续在榜、回流和区间增量；提出时效内容建议。",
+          "inputs": [
+            "data/observations.csv"
+          ],
+          "outputs": [
+            "reports/digest.md",
+            "content/topic_briefs/"
+          ],
+          "check": "至少两个同口径快照才算区间变化；声明不确定性。",
+          "repair": "补样本或只报告当前状态。"
+        },
+        {
+          "id": "feedback",
+          "owner": "运营+分析",
+          "action": "把实际发布的版本ID与24/48/72小时等用户选定快照关联。",
+          "inputs": [
+            "publish/records.json",
+            "data/observations.csv"
+          ],
+          "outputs": [
+            "metrics/performance.csv",
+            "metrics/review.md"
+          ],
+          "check": "未发布不造content_id；竞品公开数与本人后台数据分开。",
+          "repair": "修版本对应或重新采样。"
+        },
+        {
+          "id": "iterate",
+          "owner": "总导演",
+          "action": "根据证据更新下一轮角度、模板与制作假设。",
+          "inputs": [
+            "metrics/review.md"
+          ],
+          "outputs": [
+            "content/next_experiment.md",
+            "bible/version_log.md"
+          ],
+          "check": "一次选择主要变量；不把一篇涨跌当普遍规律。",
+          "repair": "保留原版，明确变更影响范围。"
+        }
+      ]
+    },
+    {
+      "id": "image-replica",
+      "title": "图片彻底拆解、素材替换与复刻",
+      "purpose": "拆解参考的可观察结构，用用户素材替换指定对象，明确并检查保留范围。",
+      "route": "原生图像编辑优先；独立可编辑版式按实际请求使用。严格保真要求逐项核验，生成式编辑不保证未改像素。",
+      "deliverables": [
+        "原图拆解",
+        "用户素材映射",
+        "锁定合同",
+        "模型适配提示词",
+        "代表图",
+        "真实成图",
+        "差异检查",
+        "可复用交付"
+      ],
+      "stages": [
+        {
+          "id": "brief",
+          "owner": "美术/制片",
+          "action": "整理参考与目标，保留原始文件，定义替换范围。",
+          "inputs": [
+            "需求",
+            "用户素材"
+          ],
+          "outputs": [
+            "brief.json",
+            "analysis/source_manifest.json"
+          ],
+          "check": "参考真实可读、素材身份清楚。",
+          "repair": "补缺素材，不虚构身份。",
+          "optional": false
+        },
+        {
+          "id": "breakdown",
+          "owner": "视觉拆解",
+          "action": "看原图并分解对象、构图、光线、材质和文字。",
+          "inputs": [
+            "analysis/source_manifest.json"
+          ],
+          "outputs": [
+            "analysis/image_breakdown.json",
+            "analysis/reference_evidence.md"
+          ],
+          "check": "观察与推断分开。",
+          "repair": "回看对应区域。",
+          "optional": false
+        },
+        {
+          "id": "mapping",
+          "owner": "素材编辑",
+          "action": "查看并映射用户素材。",
+          "inputs": [
+            "analysis/image_breakdown.json"
+          ],
+          "outputs": [
+            "assets/replacement_map.json"
+          ],
+          "check": "每槽有语义与适配依据。",
+          "repair": "只补不匹配素材。",
+          "optional": false
+        },
+        {
+          "id": "lock",
+          "owner": "美术/技术",
+          "action": "确定保留区与允许改动，保存基线。",
+          "inputs": [
+            "assets/replacement_map.json"
+          ],
+          "outputs": [
+            "replica/lock_contract.json",
+            "replica/baseline_state.json"
+          ],
+          "check": "无范围冲突且hash已记录。",
+          "repair": "修范围或路线。",
+          "optional": false
+        },
+        {
+          "id": "adapt",
+          "owner": "提示词/美术",
+          "action": "选择相关商用参考和实际控制。",
+          "inputs": [
+            "replica/lock_contract.json"
+          ],
+          "outputs": [
+            "prompts/replica_image.md",
+            "runs/replica_plan.json"
+          ],
+          "check": "具体光线材质，真实工具控制。",
+          "repair": "调整适配而不堆关键词。",
+          "optional": false
+        },
+        {
+          "id": "pilot",
+          "owner": "图像执行",
+          "action": "做一张代表性替换并审看。",
+          "inputs": [
+            "runs/replica_plan.json"
+          ],
+          "outputs": [
+            "renders/pilot/",
+            "reviews/replica_pilot.json"
+          ],
+          "check": "实际看过替换和保留区域。",
+          "repair": "一次定向修复或报告控制缺口。",
+          "optional": false
+        },
+        {
+          "id": "produce",
+          "owner": "图像执行",
+          "action": "按验收方向生产需要的版本。",
+          "inputs": [
+            "reviews/replica_pilot.json"
+          ],
+          "outputs": [
+            "renders/replica/",
+            "replica/candidate_state.json",
+            "runs/replica_jobs.json"
+          ],
+          "check": "真实成果与版本可追溯。",
+          "repair": "保留成功版本。",
+          "optional": false
+        },
+        {
+          "id": "compare",
+          "owner": "独立视觉审查",
+          "action": "对齐比较主体、文字和未改区。",
+          "inputs": [
+            "renders/replica/",
+            "replica/lock_contract.json"
+          ],
+          "outputs": [
+            "reviews/replica_review.json"
+          ],
+          "check": "工程字段和视觉检查分别记录。",
+          "repair": "给位置、缺陷与最小修复。",
+          "optional": false
+        },
+        {
+          "id": "repair",
+          "owner": "对应制作模块",
+          "action": "仅修已定位缺陷，无缺陷时记录跳过原因。",
+          "inputs": [
+            "reviews/replica_review.json"
+          ],
+          "outputs": [
+            "reviews/repair_log.json"
+          ],
+          "check": "没有扩大修改范围。",
+          "repair": "重新审查受影响区域。",
+          "optional": true
+        },
+        {
+          "id": "deliver",
+          "owner": "制片",
+          "action": "交付图像、按需编辑源和实际未满足项。",
+          "inputs": [
+            "reviews/replica_review.json"
+          ],
+          "outputs": [
+            "exports/",
+            "delivery_manifest.json"
+          ],
+          "check": "文件真实可打开。",
+          "repair": "只重导出错误版本。",
+          "optional": false
+        }
+      ]
+    },
+    {
+      "id": "video-replica",
+      "title": "短视频拆镜、素材理解替换与锁定复刻",
+      "purpose": "保留参考的指定结构、时序与声音，用用户素材替换目标槽位或镜头内元素。",
+      "route": "已有可编辑工程换槽优先；压平成片按追踪合成或重建条件处理，生成式路线如实限定保真。",
+      "deliverables": [
+        "真实原片探测",
+        "镜头/字幕/声音拆解",
+        "素材映射",
+        "锁定合同",
+        "试镜",
+        "替换工程",
+        "成片",
+        "真实差异报告"
+      ],
+      "stages": [
+        {
+          "id": "brief",
+          "owner": "制片/后期",
+          "action": "定义替换与保留项，读取原始文件。",
+          "inputs": [
+            "需求",
+            "原片",
+            "用户素材"
+          ],
+          "outputs": [
+            "brief.json",
+            "analysis/source_manifest.json"
+          ],
+          "check": "不覆盖原始资产。",
+          "repair": "补必要参考。",
+          "optional": false
+        },
+        {
+          "id": "probe",
+          "owner": "技术/拆镜",
+          "action": "读取真实元数据PTS、候选切点与帧证据。",
+          "inputs": [
+            "analysis/source_manifest.json"
+          ],
+          "outputs": [
+            "analysis/media_probe.json",
+            "analysis/shotlist.csv"
+          ],
+          "check": "保留timebase并复核边界。",
+          "repair": "修VFR/变速处理。",
+          "optional": false
+        },
+        {
+          "id": "timing",
+          "owner": "剪辑/字幕/声音",
+          "action": "拆字幕、转场、节拍与原音。",
+          "inputs": [
+            "analysis/shotlist.csv"
+          ],
+          "outputs": [
+            "analysis/audio_text_timing.json",
+            "replica/baseline_state.json"
+          ],
+          "check": "转写来自真实音轨。",
+          "repair": "重查对应片段。",
+          "optional": false
+        },
+        {
+          "id": "mapping",
+          "owner": "素材编辑",
+          "action": "按镜头目的筛用户素材和可用入出点。",
+          "inputs": [
+            "analysis/shotlist.csv"
+          ],
+          "outputs": [
+            "assets/replacement_map.json",
+            "analysis/material_gaps.md"
+          ],
+          "check": "硬约束和语义适配有依据。",
+          "repair": "补匹配素材而非改变锁定时长。",
+          "optional": false
+        },
+        {
+          "id": "lock-route",
+          "owner": "技术/导演",
+          "action": "确定可行路线和逐项允许修改路径。",
+          "inputs": [
+            "replica/baseline_state.json",
+            "assets/replacement_map.json"
+          ],
+          "outputs": [
+            "replica/lock_contract.json",
+            "runs/replica_plan.json"
+          ],
+          "check": "生成式编辑不冒充严格像素保留。",
+          "repair": "调整实现或如实列控制缺口。",
+          "optional": false
+        },
+        {
+          "id": "pilot",
+          "owner": "执行/审片",
+          "action": "试跑一个风险代表镜头。",
+          "inputs": [
+            "runs/replica_plan.json"
+          ],
+          "outputs": [
+            "renders/pilot/",
+            "reviews/replica_pilot.json"
+          ],
+          "check": "看实际镜头而不是提示词。",
+          "repair": "先修控制与素材。",
+          "optional": false
+        },
+        {
+          "id": "swap",
+          "owner": "镜头/剪辑执行",
+          "action": "复用基线时间线，替换已允许对象。",
+          "inputs": [
+            "reviews/replica_pilot.json"
+          ],
+          "outputs": [
+            "edit/replica_project/",
+            "replica/candidate_state.json",
+            "runs/replica_jobs.json"
+          ],
+          "check": "剪辑点/轨道/原音策略保持。",
+          "repair": "只改失败槽位。",
+          "optional": false
+        },
+        {
+          "id": "conform",
+          "owner": "剪辑/声音",
+          "action": "在原时间基准还原字幕和混音并出审片。",
+          "inputs": [
+            "edit/replica_project/"
+          ],
+          "outputs": [
+            "exports/replica_review.mp4"
+          ],
+          "check": "真实时长与字幕/音乐落点核对。",
+          "repair": "修实际偏移。",
+          "optional": false
+        },
+        {
+          "id": "state-compare",
+          "owner": "工程审查",
+          "action": "用replica_guard比对允许改动与锁定字段。",
+          "inputs": [
+            "replica/candidate_state.json",
+            "replica/lock_contract.json"
+          ],
+          "outputs": [
+            "reviews/lock_diff.json"
+          ],
+          "check": "只有允许字段改变，基线hash匹配。",
+          "repair": "撤回范围外改动。",
+          "optional": false
+        },
+        {
+          "id": "media-review",
+          "owner": "独立实片审查",
+          "action": "检查前中后镜并播放全片，核技术参数。",
+          "inputs": [
+            "exports/replica_review.mp4"
+          ],
+          "outputs": [
+            "reviews/replica_review.json"
+          ],
+          "check": "视觉、声音、时序有真实证据。",
+          "repair": "按时间码定位。",
+          "optional": false
+        },
+        {
+          "id": "repair",
+          "owner": "对应制作模块",
+          "action": "最小修复后重查受影响边界，无缺陷可说明跳过。",
+          "inputs": [
+            "reviews/replica_review.json"
+          ],
+          "outputs": [
+            "reviews/repair_log.json"
+          ],
+          "check": "无关镜头保留。",
+          "repair": "回到对应模块。",
+          "optional": true
+        },
+        {
+          "id": "deliver",
+          "owner": "制片/归档",
+          "action": "交付真实母版、工程、映射和保留限制。",
+          "inputs": [
+            "reviews/replica_review.json"
+          ],
+          "outputs": [
+            "exports/master.mp4",
+            "delivery_manifest.json",
+            "replica/reuse_guide.md"
+          ],
+          "check": "工程与素材引用可追溯。",
+          "repair": "修交付缺失。",
+          "optional": false
+        }
+      ]
+    }
+  ]
+}

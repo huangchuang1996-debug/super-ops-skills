@@ -1,0 +1,71 @@
+{
+  "schema_version": "1.0",
+  "usage": "Copy shot_template into shots/shots.json shots[] only when a real shot is planned. Assign stable SH001 or EP001_SH001 IDs; never rename accepted shots or reuse retired IDs. Nulls are unverified, not completed work.",
+  "shot_template": {
+    "shot_id": null,
+    "scene_id": null,
+    "source_beat": null,
+    "version": "v1",
+    "status": "planned",
+    "purpose": null,
+    "start_state": null,
+    "action": null,
+    "end_state": null,
+    "camera": {
+      "shot_size": null,
+      "position": null,
+      "look_at": null,
+      "focal_length_mm": null,
+      "sensor_width_mm": null,
+      "movement": null
+    },
+    "timing": {
+      "frames": null,
+      "fps": null,
+      "duration_seconds": null,
+      "frame_rate_rational": null,
+      "source_time_base": null,
+      "start_pts_exact": null,
+      "end_pts_exact": null
+    },
+    "dialogue": [],
+    "sound": null,
+    "continuity_in": null,
+    "continuity_out": null,
+    "edit_boundary": null,
+    "references": [],
+    "required_controls": [],
+    "artifact_ids": [],
+    "inspection": null,
+    "source_observation": {
+      "source_sha256": null,
+      "source_in_frame": null,
+      "source_out_frame": null,
+      "pts_basis": null,
+      "inspected_frames": [],
+      "inspection_evidence": [],
+      "coverage_gaps": []
+    },
+    "change_scope": {
+      "keep": [],
+      "replace": [],
+      "rebuild": [],
+      "route": null,
+      "untouched_pixels_guaranteed": false
+    }
+  },
+  "reference_template": {
+    "asset_id": null,
+    "role": null,
+    "preserve": [],
+    "do_not_inherit": []
+  },
+  "notes": [
+    "first_frame must reference an inspected and accepted single shot_frame asset, never a storyboard_sheet.",
+    "A prompt's camera wording is an intention; only list camera_trajectory as a claimed control when the actual interface supports it.",
+    "Reference roles identity/scene/style/composition describe purpose; control roles must also be supported by the chosen capability.",
+    "For CFR, frame count / exact rational fps gives duration. For VFR use measured source PTS and observed last-frame duration, not rounded average fps. Frame ranges are half-open.",
+    "Visual/media understanding requires actual inspection evidence. Populated fields alone do not establish observation.",
+    "Keep/replace/rebuild are separate. Generated reconstruction cannot guarantee untouched pixels; verify actual locked regions on aligned decoded frames."
+  ]
+}

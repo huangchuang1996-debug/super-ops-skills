@@ -1,0 +1,26 @@
+{
+  "schema_version": "1.0",
+  "project_id": null,
+  "title": null,
+  "workflow_id": null,
+  "created_at": null,
+  "production_version": "v1",
+  "required_capabilities": ["host_agent"],
+  "retired_shot_ids": [],
+  "fps": {"project": null, "previs": null, "generation": null, "output": null},
+  "stages": [],
+  "pilot": {"status": "planned", "shot_id": null, "representative_reason": null, "capability_id": null, "input_version": null, "artifact_ids": [], "inspection": null},
+  "record_examples": {
+    "note": "Examples describe fields only; init does not register them as actual records. Replace nulls with observed facts, never credentials. check --stage checks prerequisites; only --stage generate checks generation requests/controls/pilot. Whole-project check requires accepted or validly skipped stages. Accepted means executor inspection, not mandatory user approval.",
+    "optional_stages": "Record optional=true and a concrete skip_reason before setting status=skipped. Explicit user requirements use required_by_brief=true; previs cannot be skipped when brief.require_whitebox=true. The agent must set this flag from an explicit user request for whitebox. Do not skip required deliverables.",
+    "capability": {"id": null, "name": null, "status": "unknown", "access": null, "verified": false, "verification": {"checked_at": null, "evidence": null}, "supports": []},
+    "asset": {"id": null, "kind": null, "version": "v1", "status": "planned", "path": null, "resource_uri": null, "resource_check": {"exists": false, "verified_at": null, "evidence": null}, "inspected": false, "inspection": null, "dependencies": [], "timing": null},
+    "inspection": {"reviewer": null, "checked_at": null, "result": "unknown", "evidence": null},
+    "request": {"request_id": null, "stage_id": null, "mode": "single", "shot_id": null, "capability_id": null, "input_version": "v1", "requested_controls": [], "claimed_controls": [], "additional_reference_inputs": [], "timing": null},
+    "reference_transport": "Shot reference roles describe purpose, not automatic model inputs. List asset IDs actually supplied in addition to the first frame in request.additional_reference_inputs; this requires capability.supports to include multi_reference. No complete provider schema is inferred from prompt wording.",
+    "timing": {"frames": null, "fps": null, "duration_seconds": null, "observed": false},
+    "allowed_access": ["native", "no_key_local", "subscription_login", "oauth_only"],
+    "control_names": ["first_frame", "end_frame", "depth", "normals", "pose", "mask", "camera_trajectory", "motion_video", "multi_reference"],
+    "batch": "Only an explicit request mode=batch invokes the pilot gate. Use shot_ids for a batch, preserve request_id for retries. Pilot capability_id and input_version must match the request."
+  }
+}
