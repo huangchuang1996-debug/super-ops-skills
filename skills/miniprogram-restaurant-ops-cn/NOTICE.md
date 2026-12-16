@@ -1,0 +1,2 @@
+# NOTICE
+自建（方法蒸馏，非原文复制）：yigerende/hotpot-mini-program docs/PRODUCT_PRD.md（MIT，全文 122 行实读，火锅店一体化经营+营销裂变 PRD，只取点餐/会员/合伙人裂变/自动营销方法，不取代码与配置）+ TencentCloudBase/skills miniprogram-development/references/seo-search-optimization.md（MIT，Copyright (c) 2025 Tencent CloudBase，全文 71 行实读，搜一搜收录结构）+ 公开网页 webs8.cn《青岛小程序订阅消息怎么用》（订阅消息机制要点，须以微信公众平台当期官方文档核对）。纯 Markdown，无脚本、无 API、无账号、无付费。原文一切金额/天数/张数（如 68 元、12 元、10 元、30 天、15 天）均为作者示例产品配置，须由门店自定；合伙人裂变只做一级推荐奖励、奖励与实际消费核销挂钩，合规先行。只出方案与规则设计，不写代码、不调微信 API、不代发消息、不代配置后台、不代运营。平台规则以官方当期为准。门店数据只作参考。

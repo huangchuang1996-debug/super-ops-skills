@@ -1,0 +1,7 @@
+# NOTICE — mk-112（折價券使用條件設計）
+
+- 来源：backtrue/thinkwithblack-skill（GitHub），许可 MIT（LICENSE 文件随附，Copyright (c) 2026 backtrue）。
+- 安装范围：仅 SKILL.md 纯 Markdown 文档；同目录 assets/check-context.py 与 context-contract.json（脚本/校验面）不随装、不运行。
+- 外部数字禁用：技能内的示例数字（如核对例中的贡献/可折上限）仅为方法示例，不得当作真实折扣、门槛、贡献或毛利底线；一切金额、门槛、资格、叠加规则只用用户提供的真实券规则、商品与逐单贡献数据。
+- 真实发券、改价、改页面、对外发布须用户批准；不虚构折扣、赠品库存、倒数期限、限量或用户见证。
+- 本技能不作 API 调用、不做自动发布、不做代运营。
