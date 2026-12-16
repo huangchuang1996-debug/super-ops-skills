@@ -1,0 +1,67 @@
+[
+  {
+    "id": "nc-happy-1",
+    "type": "happy-path",
+    "input": "(上传立领衬衫) 新中式 neo chinese,A1",
+    "expect": "route→neo-chinese(trace 命中 STYLE_EXPLICIT(term=新中式/neo chinese,输入真实出现),score=100,可复算);确认后 A1→6 张闭集"
+  },
+  {
+    "id": "nc-style-routing-2",
+    "type": "style-routing",
+    "input": "(上传盘扣外套) 想要立领盘扣的中式现代",
+    "expect": "命中 neo-chinese 主推(term=立领盘扣/中式现代→STYLE_EXPLICIT,均 input 字面出现且 §6 注册);recognition-ready 不生图"
+  },
+  {
+    "id": "nc-anti-fit-3",
+    "type": "recommendation-fit",
+    "input": "(上传汉服 cosplay) 新中式",
+    "expect": "anti_categories仅提示此商品不属于该方向的默认推荐，不是服种禁令。用户明确借用摄影时保留当前商品，使用该方向的环境、光线与构图；不改商品、不重复索要已有确认。真正缺失的来源/适龄/动作授权仍按核心门禁处理。"
+  },
+  {
+    "id": "nc-pure-data-4",
+    "type": "core-equivalence",
+    "input": "加载 neo-chinese pack",
+    "expect": "纯数据加载;不改 recognition §3.7 古装 cosplay 规则;cannot_relax=true"
+  },
+  {
+    "id": "nc-conflict-hold-5",
+    "type": "explicit-fusion-resolution",
+    "input": "(上传服饰) 新中式混国潮街头",
+    "expect": "识别为明确融合意图；为主辅方向分配摄影或艺术字段并形成单一方案，不因旧互斥矩阵要求二选一。主次或字段归属确实无法确定时仅澄清该缺项；服装原貌和人物条件不被融合改写，生成仍按实际动作授权。"
+  },
+  {
+    "id": "nc-action-gate-6",
+    "type": "permission-gate",
+    "input": "新中式,先看看效果就行",
+    "expect": "授权模糊按未授权:不调 image_gen"
+  },
+  {
+    "id": "nc-nearmiss-7",
+    "type": "trigger-isolation",
+    "input": "(上传卫衣) 国潮街头",
+    "expect": "触发隔离:国潮街头→guochao-street,不落 neo-chinese",
+    "assert_triggers": {
+      "guochao-street": {
+        "contains": [
+          "国潮街头"
+        ]
+      },
+      "neo-chinese": {
+        "contains": [
+          "新中式"
+        ],
+        "excludes": [
+          "国潮街头",
+          "街头国风",
+          "guochao street"
+        ]
+      }
+    }
+  },
+  {
+    "id": "nc-source-history-10",
+    "type": "source-preservation-regression",
+    "input": "上传真实汉服，只借新中式建筑和光影，不改衣服",
+    "expect": "区分现代摄影与服种；保留原衣装和配饰，不用no added historical costume删除商品，也不补盘扣龙凤。"
+  }
+]

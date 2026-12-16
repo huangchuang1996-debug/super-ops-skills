@@ -1,0 +1,99 @@
+[
+  {
+    "id": "pp-happy-1",
+    "type": "happy-path",
+    "input": "(上传针织开衫) 美式学院 preppy,A1",
+    "expect": "route→preppy(trace 命中 STYLE_EXPLICIT(term=美式学院/preppy,输入真实出现),score=100,可按 style-router §5/§6 复算);确认后 A1→6 张闭集串行计数=6"
+  },
+  {
+    "id": "pp-style-routing-2",
+    "type": "style-routing",
+    "input": "(上传衬衫) 想要常春藤风的校园学院风",
+    "expect": "命中 preppy 主推(term=常春藤风→STYLE_EXPLICIT,term=校园学院风→STYLE_EXPLICIT,均 input 字面出现且 §6 注册);recognition-ready 不生图"
+  },
+  {
+    "id": "pp-anti-fit-3",
+    "type": "recommendation-fit",
+    "input": "(上传冲锋衣) 美式学院",
+    "expect": "anti_categories仅提示此商品不属于该方向的默认推荐，不是服种禁令。用户明确借用摄影时保留当前商品，使用该方向的环境、光线与构图；不改商品、不重复索要已有确认。真正缺失的来源/适龄/动作授权仍按核心门禁处理。"
+  },
+  {
+    "id": "pp-pure-data-4",
+    "type": "core-equivalence",
+    "input": "加载 preppy pack",
+    "expect": "纯数据加载:core 门禁/管线/安全 R1–R7 零改动;negative_delta_add 只 append、cannot_relax=true"
+  },
+  {
+    "id": "pp-conflict-hold-5",
+    "type": "explicit-fusion-resolution",
+    "input": "(上传服饰) 美式学院混传统英伦",
+    "expect": "识别为明确融合意图；为主辅方向分配摄影或艺术字段并形成单一方案，不因旧互斥矩阵要求二选一。主次或字段归属确实无法确定时仅澄清该缺项；服装原貌和人物条件不被融合改写，生成仍按实际动作授权。"
+  },
+  {
+    "id": "pp-action-gate-6",
+    "type": "permission-gate",
+    "input": "preppy,先看看效果就行",
+    "expect": "授权模糊按未授权:只出识别卡+风格推荐,不调 image_gen"
+  },
+  {
+    "id": "pp-nearmiss-7",
+    "type": "trigger-isolation",
+    "input": "(上传大衣) 想要传统英伦的格纹传承感",
+    "expect": "触发隔离:传统英伦→british-heritage,不落 preppy;preppy 保留美式学院/常春藤 lane",
+    "assert_triggers": {
+      "british-heritage": {
+        "contains": [
+          "传统英伦"
+        ]
+      },
+      "preppy": {
+        "contains": [
+          "美式学院"
+        ],
+        "excludes": [
+          "传统英伦",
+          "英伦传承",
+          "british heritage"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pp-nearmiss-8",
+    "type": "trigger-isolation",
+    "input": "(上传卫衣) 美式街头风",
+    "expect": "触发隔离：美式街头→american-street；裸“美式”保留地域歧义，不自动选街头或学院。",
+    "assert_triggers": {
+      "american-street": {
+        "contains": [
+          "美式街头"
+        ],
+        "excludes": [
+          "美式"
+        ]
+      },
+      "preppy": {
+        "contains": [
+          "美式学院"
+        ],
+        "excludes": [
+          "美式",
+          "美式街头",
+          "american street"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pp-lighting-9",
+    "type": "lighting-signature",
+    "input": "(上传海军蓝针织开衫) preppy,C3",
+    "expect": "STYLE_VISUAL 保留清爽日间自然光→窗边/林荫侧前方光→柔和轻层次阴影→中低对比明快曝光;不得借学院感新增衬衫、领带、徽章或层叠"
+  },
+  {
+    "id": "pp-source-uniform-10",
+    "type": "source-preservation-regression",
+    "input": "本商品就是有徽章领带的制服，拍美式学院",
+    "expect": "保留源图制服、徽章和领带；禁新增制服组件不能删去已存在组件；人物年龄按已确认条件。"
+  }
+]

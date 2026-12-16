@@ -1,0 +1,40 @@
+# torch + torchvision are installed separately by setup.bat / setup.sh so the
+# right build (CUDA / CPU / macOS) is picked for your machine. If installing
+# manually with an NVIDIA GPU:
+#   pip install torch torchvision --index-url https://download.pytorch.org/whl/cu128
+# (torchvision is required by Qwen3-VL's processor even for still images)
+# Security floors: the minimums below are the first releases without known CVEs
+# (checked with pip-audit). setup.bat/setup.sh install without -U, so a floor is
+# what upgrades an existing install. 6.32 is the first Gradio that allows Pillow 13
+# (6.20 also had a stuck loading overlay in tabs 2 and 3).
+gradio>=6.32,<7
+starlette>=1.3.1        # via gradio; older 1.x still satisfies gradio's own floor
+transformers>=5.10
+accelerate>=1.15
+google-genai>=1.0
+# 13.0 fixes the rest of Pillow's open CVEs but needs Python 3.11+; 3.10 stays on
+# 12.3, and studio/__init__.py limits Pillow to the formats this app accepts.
+pillow>=13.0 ; python_version >= "3.11"
+pillow>=12.3 ; python_version < "3.11"
+httpx>=0.27
+typer>=0.12
+pydantic>=2.7
+pydantic-settings>=2.3
+python-dotenv>=1.2.2   # .env loading (studio/config.py); not a hard dep of pydantic-settings>=2.2
+numpy>=1.26
+pandas>=2.0
+pyyaml>=6.0
+huggingface-hub>=0.24   # HF dataset publishing (④) + tagger/model downloads
+opencv-python-headless>=4.12   # face likeness and face crops (studio/faces.py, lazy), sparkle check
+
+# NOTE: onnxruntime (the WD/e621 tagger backend, ③) is installed by
+# setup.bat / setup.sh, NOT here — the CPU build (`onnxruntime`) or the CUDA
+# build (`onnxruntime-gpu`) is chosen to match your PyTorch install. It is
+# lazy-imported, so the app runs fine without it until you pick a tagger. To
+# add it by hand: `pip install onnxruntime` (CPU) or `onnxruntime-gpu` (CUDA).
+
+# dev/test
+pytest>=9.0.3
+pytest-mock>=3.14
+ruff>=0.6            # lint (config in pyproject.toml); run in CI
+tomli>=2.0 ; python_version < "3.11"   # tests parse emitted TOML; tomllib is 3.11+ stdlib

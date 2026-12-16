@@ -1,0 +1,37 @@
+{
+  "name": "lookset",
+  "version": "0.1.0-beta.4.dev",
+  "description": "Lookset — AI Fashion Studio for real garment and coordinated-outfit photos",
+  "author": {
+    "name": "DENGGUI",
+    "url": "https://github.com/denggui-ai"
+  },
+  "homepage": "https://denggui-ai.github.io/threadtruth-studio/",
+  "repository": "https://github.com/denggui-ai/lookset",
+  "license": "Apache-2.0",
+  "keywords": [
+    "fashion",
+    "portrait",
+    "ecommerce",
+    "source-faithful",
+    "image-generation"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Lookset",
+    "shortDescription": "AI Fashion Studio for real garment photos",
+    "longDescription": "Create source-faithful garment imagery for product display, styled editorials and artistic campaigns. Choose among 36 visual entries, compare directions or specify a primary and supporting style. Plan poses from the actual garment, purpose and available views. Review a labeled nine-panel direction preview before nine independent images with first-image model review; explicit six-image and classic-six choices remain available. Explicit single-image and prompt-only requests remain available. Visual validation is scoped to documented cases.",
+    "developerName": "DENGGUI",
+    "category": "Creative",
+    "capabilities": [
+      "single-garment fidelity",
+      "coordinated-outfit fidelity",
+      "36-entry visual planning",
+      "commercial QA"
+    ],
+    "websiteURL": "https://denggui-ai.github.io/threadtruth-studio/",
+    "defaultPrompt": [
+      "Use $lookset to inspect my garment and person references and help me prepare a shoot plan. Do not generate images yet."
+    ]
+  }
+}
