@@ -1,0 +1,34 @@
+{
+export = 0;
+glyphname = horncomb;
+layers = (
+{
+anchors = (
+{
+name = _topright;
+pos = (242,635);
+}
+);
+layerId = m01;
+shapes = (
+{
+closed = 1;
+nodes = (
+(337,580,o),
+(374,649,o),
+(378,741,c),
+(300,741,l),
+(299,708,o),
+(291,635,o),
+(245,635,cs),
+(223,635,l),
+(223,580,l),
+(261,580,ls)
+);
+}
+);
+width = 600;
+}
+);
+unicode = 795;
+}

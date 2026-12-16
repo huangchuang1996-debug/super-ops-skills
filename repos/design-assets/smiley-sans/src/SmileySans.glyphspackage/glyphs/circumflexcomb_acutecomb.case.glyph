@@ -1,0 +1,44 @@
+{
+export = 0;
+glyphname = circumflexcomb_acutecomb.case;
+layers = (
+{
+anchors = (
+{
+name = _top;
+pos = (189,778);
+},
+{
+name = top;
+pos = (218,914);
+}
+);
+layerId = m01;
+shapes = (
+{
+closed = 1;
+nodes = (
+(24,832,l),
+(114,832,l),
+(256,953,l),
+(176,953,l),
+(273,832,l),
+(353,832,l),
+(265,975,l),
+(169,975,l)
+);
+},
+{
+closed = 1;
+nodes = (
+(325,926,l),
+(415,926,l),
+(576,1069,l),
+(460,1069,l)
+);
+}
+);
+width = 600;
+}
+);
+}

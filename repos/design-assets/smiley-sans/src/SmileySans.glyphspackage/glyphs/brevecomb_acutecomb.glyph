@@ -1,0 +1,20 @@
+{
+export = 0;
+glyphname = brevecomb_acutecomb;
+layers = (
+{
+layerId = m01;
+shapes = (
+{
+pos = (51,0);
+ref = brevecomb;
+},
+{
+pos = (120,144);
+ref = acutecomb;
+}
+);
+width = 600;
+}
+);
+}

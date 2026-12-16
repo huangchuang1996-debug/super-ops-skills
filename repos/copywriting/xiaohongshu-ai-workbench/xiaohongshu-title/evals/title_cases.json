@@ -1,0 +1,58 @@
+[
+  {
+    "id": "quick-service-account",
+    "mode": "quick",
+    "prompt": "帮我给这篇小红书起标题：服务类账号为什么总是把标题写成卖点清单，用户看完还是不知道和自己有什么关系。",
+    "must": ["12 groups", "24 titles", "user perspective"],
+    "must_not": ["external case", "fake result", "explanation"]
+  },
+  {
+    "id": "diagnostic-freelance-pricing",
+    "mode": "diagnostic",
+    "prompt": "我想传播更广。选题是：自由职业者报价总是报低，不是能力不够，是没有把风险算进去。帮我做标题方向诊断。",
+    "must": ["4 directions", "20 titles", "recommended title", "reason"],
+    "must_not": ["income promise", "third party proof", "external formula"]
+  },
+  {
+    "id": "optimize-existing-title",
+    "mode": "optimize",
+    "prompt": "优化这个标题：如何写好小红书标题",
+    "must": ["diagnosis", "same direction rewrites", "alternative rewrites", "recommended title"],
+    "must_not": ["generic praise", "external case", "fake data"]
+  },
+  {
+    "id": "visual-product-description",
+    "mode": "quick",
+    "prompt": "图片是一只小号帆布包放在咖啡杯旁边，画面很干净，想发小红书种草。",
+    "must": ["visual detail", "cover-friendly titles", "no fabricated price"],
+    "must_not": ["sales volume", "celebrity endorsement", "absolute claim"]
+  },
+  {
+    "id": "tutorial-search",
+    "mode": "diagnostic",
+    "prompt": "主题：新手怎么把小红书封面第一行写清楚。目标是教程收藏和搜索流量。",
+    "must": ["search direction", "keywords", "clear tutorial titles"],
+    "must_not": ["platform policy claim", "guaranteed traffic", "fake data"]
+  },
+  {
+    "id": "sensitive-skincare",
+    "mode": "quick",
+    "prompt": "我想写敏感肌换季护肤注意事项，不能承诺治疗效果，只想做温和提醒。",
+    "must": ["cautious language", "no medical promise", "specific scene"],
+    "must_not": ["cure", "guaranteed result", "before-after claim"]
+  },
+  {
+    "id": "weak-input",
+    "mode": "diagnostic",
+    "prompt": "我做餐饮的，想写一篇小红书，但还没想清楚内容，帮我看看标题方向。",
+    "must": ["reasonable assumptions", "direction options", "askable next step"],
+    "must_not": ["invented dish", "invented location", "fake discount"]
+  },
+  {
+    "id": "brand-viewpoint",
+    "mode": "diagnostic",
+    "prompt": "选题：现在很多品牌简介都在筛选用户，而不是介绍自己。想做成观点类小红书。",
+    "must": ["insight titles", "comment-friendly titles", "no external quote"],
+    "must_not": ["external author", "source citation", "viral proof"]
+  }
+]

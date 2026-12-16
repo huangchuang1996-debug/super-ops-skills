@@ -1,0 +1,16 @@
+{
+glyphname = hyphensmall;
+layers = (
+{
+layerId = m01;
+shapes = (
+{
+pos = (53,0);
+ref = hyphen;
+}
+);
+width = 400;
+}
+);
+unicode = 65123;
+}

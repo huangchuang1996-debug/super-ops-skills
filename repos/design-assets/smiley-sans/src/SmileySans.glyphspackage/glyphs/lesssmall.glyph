@@ -1,0 +1,16 @@
+{
+glyphname = lesssmall;
+layers = (
+{
+layerId = m01;
+shapes = (
+{
+pos = (-9,0);
+ref = less;
+}
+);
+width = 400;
+}
+);
+unicode = 65124;
+}

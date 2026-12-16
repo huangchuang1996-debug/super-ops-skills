@@ -1,0 +1,15 @@
+{
+glyphname = plusminus.number;
+layers = (
+{
+layerId = m01;
+shapes = (
+{
+pos = (0,80);
+ref = plusminus;
+}
+);
+width = 512;
+}
+);
+}

@@ -1,0 +1,7 @@
+interface:
+  display_name: "AI工作台 · 主页体检"
+  short_description: "《小红书运营手册 · AI工作台》主页诊断和简介改写"
+  default_prompt: "Use $xiaohongshu-profile from 《小红书运营手册 · AI工作台》 to audit this Xiaohongshu profile and rewrite the bio."
+
+policy:
+  allow_implicit_invocation: true

@@ -1,0 +1,16 @@
+{
+glyphname = asterisksmall;
+layers = (
+{
+layerId = m01;
+shapes = (
+{
+pos = (-39,0);
+ref = asterisk;
+}
+);
+width = 400;
+}
+);
+unicode = 65121;
+}

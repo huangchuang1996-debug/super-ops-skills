@@ -1,0 +1,163 @@
+name: Publish Releases
+on:
+  push:
+    branches:
+      - master
+
+jobs:
+  sanity-check:
+    name: Pre-publish checks
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v6
+      - name: Use Node.js
+        uses: actions/setup-node@v6
+        with:
+          node-version-file: .node-version
+          cache: npm
+          cache-dependency-path: '**/package-lock.json'
+      - name: Install dependencies
+        run: npm ci --no-audit --no-fund
+      - name: Run linters
+        run: node --run lint
+      - name: Build Node.js package
+        run: node --run build
+      - name: Run tests
+        run: node --run test
+  npm:
+    name: NPM Package
+    needs: sanity-check
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      id-token: write # for OIDC authentication
+    outputs:
+      version: ${{ steps.get-version.outputs.version }}
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v6
+      - name: Use Node.js
+        uses: actions/setup-node@v6
+        with:
+          node-version-file: .node-version
+          cache: npm
+          cache-dependency-path: '**/package-lock.json'
+      - id: get-version
+        uses: ./.github/actions/get-version
+      - name: Install dependencies
+        run: npm ci --no-audit --no-fund
+      - name: Reformat to regular markdown
+        run: node scripts/release/reformat-markdown.js
+      - name: Update SDK Typescript definitions
+        run: node scripts/release/update-sdk-ts-defs.js
+      - name: Minify icons data file
+        run: node scripts/release/minify-icons-data.js
+      - name: Build Node.js package
+        run: node --run build
+      - name: Deploy to NPM
+        run: npm publish
+  github:
+    name: GitHub release
+    needs: sanity-check
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/create-github-app-token@v3
+        id: app-token
+        with:
+          client-id: ${{ secrets.BOT_CLIENT_ID }}
+          private-key: ${{ secrets.BOT_PRIVATE_KEY }}
+      - name: Checkout
+        uses: actions/checkout@v6
+      - name: Get commit message (for release title and body)
+        id: commit
+        uses: kceb/git-message-action@v3
+      - id: get-version
+        uses: ./.github/actions/get-version
+      - name: Reformat to regular markdown
+        run: node scripts/release/reformat-markdown.js
+      - name: Configure GIT credentials
+        run: |
+          git config user.name "simple-icons[bot]"
+          git config user.email "simple-icons[bot]@users.noreply.github.com"
+      # Commit that will only be included in the tag
+      - name: Commit CDN theme image links removal
+        run: |
+          git add README.md
+          git commit -m 'Replace README CDN theme image links'
+      - name: Create and push git tag
+        run: |
+          set -e
+          tag="${{ steps.get-version.outputs.version }}"
+          git tag -a "${tag}" -m "$GIT_MESSAGE"
+          git push origin "${tag}"
+        env:
+          GIT_MESSAGE: ${{ steps.commit.outputs.git-message }}
+      - name: Create release
+        uses: softprops/action-gh-release@v3
+        env:
+          GITHUB_TOKEN: ${{ steps.app-token.outputs.token }}
+        with:
+          tag_name: ${{ steps.get-version.outputs.version }}
+          name: ${{ steps.commit.outputs.title }}
+          body: ${{ steps.commit.outputs.body }}
+      - name: Send release to Discord
+        run: node scripts/release/discord-release-message.js "${{ steps.get-version.outputs.version }}"
+        env:
+          DISCORD_RELEASES_ROLE_ID: ${{ secrets.DISCORD_RELEASES_ROLE_ID }}
+          DISCORD_RELEASES_WEBHOOK_URL: ${{ secrets.DISCORD_RELEASES_WEBHOOK_URL }}
+        continue-on-error: true
+  check-npm:
+    name: Check npm availability
+    needs: [npm, github]
+    # The environment's wait timer delays this check while npm scans the release.
+    environment: npm-availability
+    runs-on: ubuntu-latest
+    permissions: {}
+    steps:
+      - name: Verify the latest npm version
+        env:
+          EXPECTED_VERSION: ${{ needs.npm.outputs.version }}
+        run: |
+          latest=$(npm view simple-icons@latest version --prefer-online --registry=https://registry.npmjs.org)
+          if [ "$latest" != "$EXPECTED_VERSION" ]; then
+            echo "::error::Expected simple-icons@$EXPECTED_VERSION, but npm latest is $latest."
+            exit 1
+          fi
+  downstream:
+    name: Trigger ${{ matrix.repository }}
+    needs: check-npm
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    strategy:
+      fail-fast: false
+      matrix:
+        repository:
+          [simple-icons-font, simple-icons-website-rs, simpleicons.org]
+    steps:
+      - uses: actions/create-github-app-token@v3
+        id: app-token
+        with:
+          client-id: ${{ secrets.BOT_CLIENT_ID }}
+          private-key: ${{ secrets.BOT_PRIVATE_KEY }}
+          repositories: ${{ matrix.repository }}
+      - name: Dispatch the receiver's default branch
+        env:
+          GH_TOKEN: ${{ steps.app-token.outputs.token }}
+          GH_REPO: simple-icons/${{ matrix.repository }}
+        run: gh workflow run auto-release.yml
+  cdn:
+    name: Trigger simple-icons-cdn
+    needs: check-npm
+    runs-on: ubuntu-latest
+    permissions: {}
+    steps:
+      - name: Dispatch the CDN release workflow
+        env:
+          GH_TOKEN: ${{ secrets.SIMPLE_ICONS_CDN_AUTO_RELEASE_TOKEN }}
+        run: gh workflow run auto-release.yml --repo LitoMore/simple-icons-cdn --ref main

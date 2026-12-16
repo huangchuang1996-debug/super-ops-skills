@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" xmlns:dc="http://purl.org/dc/elements/1.1/">
+  <channel>
+  <title>CoolHue - Sketch Plugin</title>
+<link>https://raw.githubusercontent.com/webkul/coolhue/master/appcast.xml</link>
+<description>Coolest Gradient Hues and Swatches</description>
+<language>en</language>
+    <item>
+      <title>Version 2.0.3</title>
+      <enclosure url="https://github.com/webkul/coolhue/releases/download/v2.0.3/CoolHue.sketchplugin.zip" sparkle:version="2.0.3"/>
+    </item>
+    <item>
+      <title>Version 2.0.4</title>
+      <enclosure url="https://github.com/webkul/coolhue/releases/download/v2.0.4/CoolHue.sketchplugin.zip" sparkle:version="2.0.4"/>
+    </item>
+    <item>
+      <title>Version 2.0.5</title>
+      <enclosure url="https://github.com/webkul/coolhue/releases/download/v2.0.5/CoolHue.sketchplugin.zip" sparkle:version="2.0.5"/>
+    </item>
+    <item>
+      <title>Version 2.0.6</title>
+      <enclosure url="https://github.com/webkul/coolhue/releases/download/v2.0.6/CoolHue.sketchplugin.zip" sparkle:version="2.0.6"/>
+    </item>
+    <item>
+      <title>Version 2.0.7</title>
+      <enclosure url="https://github.com/webkul/coolhue/releases/download/v2.0.7/CoolHue.sketchplugin.zip" sparkle:version="2.0.7"/>
+    </item>
+  </channel>
+</rss>

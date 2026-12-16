@@ -1,0 +1,26 @@
+{
+export = 0;
+glyphname = brevecomb_hookabovecomb;
+layers = (
+{
+anchors = (
+{
+name = _top;
+pos = (348,580);
+}
+);
+layerId = m01;
+shapes = (
+{
+pos = (66,-7);
+ref = brevecomb;
+},
+{
+pos = (70,137);
+ref = hookabovecomb;
+}
+);
+width = 600;
+}
+);
+}

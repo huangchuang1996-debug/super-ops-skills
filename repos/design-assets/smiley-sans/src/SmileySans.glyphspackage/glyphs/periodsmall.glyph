@@ -1,0 +1,16 @@
+{
+glyphname = periodsmall;
+layers = (
+{
+layerId = m01;
+shapes = (
+{
+pos = (117,0);
+ref = period;
+}
+);
+width = 400;
+}
+);
+unicode = 65106;
+}

@@ -1,0 +1,28 @@
+name: Remove Outdated Labels
+
+on:
+  issues:
+    types:
+      - closed
+
+permissions:
+  issues: write
+
+jobs:
+  remove-closed-issue-labels:
+    name: Remove closed issue labels
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/create-github-app-token@v3
+        id: app-token
+        with:
+          client-id: ${{ secrets.BOT_CLIENT_ID }}
+          private-key: ${{ secrets.BOT_PRIVATE_KEY }}
+      - uses: mondeja/remove-labels-gh-action@v2
+        with:
+          token: ${{ steps.app-token.outputs.token }}
+          labels: |
+            in discussion
+            pending
+            assessing
+            permission in review

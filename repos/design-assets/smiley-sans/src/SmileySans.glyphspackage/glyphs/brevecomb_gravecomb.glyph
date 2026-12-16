@@ -1,0 +1,20 @@
+{
+export = 0;
+glyphname = brevecomb_gravecomb;
+layers = (
+{
+layerId = m01;
+shapes = (
+{
+pos = (74,0);
+ref = brevecomb;
+},
+{
+pos = (34,144);
+ref = gravecomb;
+}
+);
+width = 600;
+}
+);
+}

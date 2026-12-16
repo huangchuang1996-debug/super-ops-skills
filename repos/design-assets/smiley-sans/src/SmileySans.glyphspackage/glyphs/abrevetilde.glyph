@@ -1,0 +1,23 @@
+{
+glyphname = abrevetilde;
+kernLeft = o;
+kernRight = n;
+layers = (
+{
+layerId = m01;
+shapes = (
+{
+alignment = -1;
+ref = a;
+},
+{
+alignment = -1;
+pos = (-52,0);
+ref = brevecomb_tildecomb;
+}
+);
+width = 455;
+}
+);
+unicode = 7861;
+}

@@ -1,0 +1,20 @@
+[
+  {
+    "id": "freelance-pricing-tool-plan",
+    "prompt": "用 xiaohongshu-topic-planner 给「才华报价计算器」做 7 天选题计划。目标用户是接项目不知道怎么报价的自由职业者。产品免费，希望用户体验、收藏、反馈和转发。",
+    "must": ["7-day plan", "attract trust conversion topics", "free tool goal"],
+    "must_not": ["paid purchase language", "fake user data", "guaranteed traffic"]
+  },
+  {
+    "id": "service-account-14-days",
+    "prompt": "账号定位：品牌表达诊断。目标用户：有产品但小红书讲不清楚的创始人。服务客单价 3999。请做 14 天选题计划。",
+    "must": ["14-day calendar", "trust-building topics", "screening topics"],
+    "must_not": ["invent testimonials", "promise conversion", "external benchmark"]
+  },
+  {
+    "id": "weak-input-plan",
+    "prompt": "我做咨询服务，想开始发小红书，但素材不多。帮我先做选题方向。",
+    "must": ["reasonable assumptions", "askable next step", "topic categories"],
+    "must_not": ["invent exact industry", "fake price", "full campaign certainty"]
+  }
+]

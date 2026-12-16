@@ -1,0 +1,7 @@
+interface:
+  display_name: "AI工作台 · 标题生成"
+  short_description: "《小红书运营手册 · AI工作台》标题生成、诊断和优化"
+  default_prompt: "Use $xiaohongshu-title from 《小红书运营手册 · AI工作台》 to generate stronger Xiaohongshu title options for this draft."
+
+policy:
+  allow_implicit_invocation: true

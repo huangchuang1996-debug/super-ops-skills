@@ -1,0 +1,31 @@
+{
+glyphname = divide;
+layers = (
+{
+layerId = m01;
+shapes = (
+{
+closed = 1;
+nodes = (
+(40,246,l),
+(421,246,l),
+(431,321,l),
+(50,321,l)
+);
+},
+{
+pos = (128,0);
+ref = period;
+scale = (0.8638,0.8638);
+},
+{
+pos = (188,464);
+ref = period;
+scale = (0.8638,0.8638);
+}
+);
+width = 477;
+}
+);
+unicode = 247;
+}

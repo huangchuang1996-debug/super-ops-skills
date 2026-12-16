@@ -1,0 +1,16 @@
+{
+glyphname = parenleftsmall;
+layers = (
+{
+layerId = m01;
+shapes = (
+{
+pos = (-12,70);
+ref = parenleft;
+}
+);
+width = 400;
+}
+);
+unicode = 65113;
+}

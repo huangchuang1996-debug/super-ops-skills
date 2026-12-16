@@ -1,0 +1,21 @@
+{
+glyphname = Wacute;
+kernLeft = V;
+kernRight = V;
+layers = (
+{
+layerId = m01;
+shapes = (
+{
+ref = W;
+},
+{
+pos = (199,0);
+ref = acutecomb.case;
+}
+);
+width = 703;
+}
+);
+unicode = 7810;
+}

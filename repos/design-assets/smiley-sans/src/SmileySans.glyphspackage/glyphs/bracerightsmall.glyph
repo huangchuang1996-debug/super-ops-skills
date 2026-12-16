@@ -1,0 +1,16 @@
+{
+glyphname = bracerightsmall;
+layers = (
+{
+layerId = m01;
+shapes = (
+{
+pos = (55,72);
+ref = braceright;
+}
+);
+width = 400;
+}
+);
+unicode = 65116;
+}

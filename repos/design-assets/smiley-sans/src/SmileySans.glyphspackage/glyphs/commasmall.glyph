@@ -1,0 +1,16 @@
+{
+glyphname = commasmall;
+layers = (
+{
+layerId = m01;
+shapes = (
+{
+pos = (135,0);
+ref = comma;
+}
+);
+width = 400;
+}
+);
+unicode = 65104;
+}

@@ -1,0 +1,21 @@
+{
+glyphname = edotbelow;
+kernLeft = o;
+kernRight = e;
+layers = (
+{
+layerId = m01;
+shapes = (
+{
+ref = e;
+},
+{
+pos = (-123,0);
+ref = dotbelowcomb;
+}
+);
+width = 449;
+}
+);
+unicode = 7865;
+}

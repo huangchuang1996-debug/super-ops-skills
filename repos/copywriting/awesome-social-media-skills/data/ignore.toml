@@ -1,0 +1,1685 @@
+# 看过但不收的项目，写明原因。discover.py 不会再把它们列为候选。
+
+# ───────── 通用营销合集 ─────────
+
+[[ignored]]
+repo = "demo112/yunqu-ai-skills"
+reason = "15 个 skill 大多管开发、运维和代码审查，和自媒体有关的只有 2 个"
+
+[[ignored]]
+repo = "coreyhaines31/marketingskills"
+reason = "通用营销合集，自媒体不是重点；SEO 和 GEO 部分收在 awesome-seo-geo-skills"
+
+[[ignored]]
+repo = "aaron-he-zhu/aaron-marketing-skills"
+reason = "通用营销合集，自媒体不是重点；SEO 和 GEO 部分收在 awesome-seo-geo-skills"
+
+[[ignored]]
+repo = "kostja94/marketing-skills"
+reason = "通用营销合集，自媒体不是重点；SEO 和 GEO 部分收在 awesome-seo-geo-skills"
+
+[[ignored]]
+repo = "nowork-studio/notfair-plugin"
+reason = "通用营销合集，自媒体不是重点；SEO 和 GEO 部分收在 awesome-seo-geo-skills"
+
+[[ignored]]
+repo = "OpenClaudia/openclaudia-skills"
+reason = "通用营销合集，自媒体部分不突出"
+
+[[ignored]]
+repo = "ericosiu/ai-marketing-skills"
+reason = "通用营销合集，自媒体部分不突出"
+
+[[ignored]]
+repo = "indranilbanerjee/digital-marketing-pro"
+reason = "通用营销合集，自媒体部分不突出"
+
+[[ignored]]
+repo = "BrianRWagner/ai-marketing-claude-code-skills"
+reason = "通用营销合集，自媒体部分不突出"
+
+[[ignored]]
+repo = "Yuzzyuk/marketing-os"
+reason = "通用营销合集，自媒体部分不突出"
+
+[[ignored]]
+repo = "unifapi-agent/agents"
+reason = "通用营销合集，自媒体部分不突出"
+
+[[ignored]]
+repo = "gooseworks-ai/goose-skills"
+reason = "通用增长和获客合集，自媒体部分不突出"
+
+[[ignored]]
+repo = "rampstackco/claude-skills"
+reason = "建站全流程合集，自媒体部分不突出"
+
+[[ignored]]
+repo = "momozi1996/awesome-ai-persona-skills"
+reason = "100+ 人格蒸馏合集，名人、作家、导演为主，自媒体大V 只是七块里的一块"
+
+# ───────── 副本和重复 ─────────
+
+[[ignored]]
+repo = "rehatRobot/omnipost"
+reason = "已收录的 dreammis/social-auto-upload 二开，主推 Web 管理台；附带的 skill 作者写明没跟着维护"
+
+[[ignored]]
+repo = "avi691/linkedin-agent-skill"
+reason = "Jakeschincariol/linkedin-agent-skill 的副本，没有新增内容"
+
+[[ignored]]
+repo = "jeniok/skills"
+reason = "和已收录的 skillify-sh/skills 内容相同"
+
+[[ignored]]
+repo = "socai-io/socai"
+reason = "仓库里的 skill 是项目自己的开发和发布流程；给用户用的是已收录的 socai-io/jev-social"
+
+# ───────── 刷量和引流 ─────────
+
+[[ignored]]
+repo = "Yht20927/xiaohongshu-cli"
+reason = "批量自动评论，靠模拟真人行为和随机延迟躲平台限流"
+
+[[ignored]]
+repo = "oh-ashen-one/reddit-growth-skill"
+reason = "在 Reddit 养号、模拟真人互动来引流"
+
+[[ignored]]
+repo = "mguozhen/social-bot"
+reason = "为一款产品在 Reddit 和 X 自动回复引流"
+
+# ───────── 说明不全 ─────────
+
+[[ignored]]
+repo = "VickyHan924/Self-media-Script"
+reason = "没有 README，说不清怎么装和用"
+
+# ───────── 装不进 agent ─────────
+
+[[ignored]]
+repo = "cwjcw/xhs_douyin_content"
+reason = "抓抖音、小红书创作者中心数据的 Python 爬虫，没有 SKILL.md、MCP 或命令行接口，装不进 agent"
+
+# ───────── 安装包和小应用 ─────────
+
+[[ignored]]
+repo = "spider-ios/autox-release"
+reason = "只放 Windows exe 和 Mac dmg 安装包，没有源码，另附 cookie-helper.zip"
+
+[[ignored]]
+repo = "AiyaFun/beacon"
+reason = "桌面应用，发 exe 和 dmg 安装包，未到平台收录门槛（≥1k★）"
+
+[[ignored]]
+repo = "claude-world/notebooklm-skill"
+reason = "通用的 NotebookLM 研究和问答工具，不专做自媒体"
+
+[[ignored]]
+repo = "twtdata/x-trends-history-skill"
+reason = "README 只有标题，没写做什么、怎么装（11-13 看过，11-16 PR #12 复看仍是这样）；补上后可以重新提"
+
+# ───────── 11-16 候选 issue ─────────
+
+# 下载、解析和看视频的工具
+
+[[ignored]]
+repo = "1zzzzzlll/douyim"
+reason = "抖音 App 的 LSPosed 模块（纯净播放、无水印下载），不管运营，也没有 agent 接口"
+
+[[ignored]]
+repo = "81199000/DouDuo"
+reason = "第三方抖音客户端，给看的人用，没有 agent 接口"
+
+[[ignored]]
+repo = "aasejacobsen56168/fastdown"
+reason = "下载、去水印或解析视频的工具，不管运营，也没有 agent 接口"
+
+[[ignored]]
+repo = "Almighty-ap/DouyinEX"
+reason = "抖音直播间增强油猴脚本，给看直播的人用，没有 agent 接口"
+
+[[ignored]]
+repo = "bear0328/videodock-compose"
+reason = "下载、去水印或解析视频的工具，不管运营，也没有 agent 接口"
+
+[[ignored]]
+repo = "CharlesPikachu/videodl"
+reason = "下载、去水印或解析视频的工具，不管运营，也没有 agent 接口"
+
+[[ignored]]
+repo = "chen-zeong/DTV"
+reason = "直播聚合观看客户端，不管运营，也没有 agent 接口"
+
+[[ignored]]
+repo = "cyrus07424/tiktok4j"
+reason = "TikTok 的 Java 客户端库，没有 SKILL.md 或 MCP，装不进 agent"
+
+[[ignored]]
+repo = "daniei-chen/Little-Whale"
+reason = "下载、去水印或解析视频的工具，不管运营，也没有 agent 接口"
+
+[[ignored]]
+repo = "Hannah2227/douyin-favorite-MyLike"
+reason = "导出抖音收藏和喜欢的工具，给看的人用，没有 agent 接口"
+
+[[ignored]]
+repo = "Hannah2227/mylike-mobile"
+reason = "导出抖音收藏和喜欢的手机工具，给看的人用，没有 agent 接口"
+
+[[ignored]]
+repo = "hanzhcn/laohan-skills"
+reason = "装视频号下载工具时把自带根证书加进系统信任（抓包），并附带没有源码的 exe 和 Mac 程序"
+
+[[ignored]]
+repo = "hey-yx/allparse"
+reason = "下载、去水印或解析视频的工具，不管运营，也没有 agent 接口"
+
+[[ignored]]
+repo = "hiyufan/shizhen"
+reason = "下载、去水印或解析视频的工具，不管运营，也没有 agent 接口"
+
+[[ignored]]
+repo = "hostinger-bot/btch-downloader"
+reason = "下载、去水印或解析视频的工具，不管运营，也没有 agent 接口"
+
+[[ignored]]
+repo = "hzwym8912-code/dsh-everything-down"
+reason = "全网视频下载插件，不服务账号运营"
+
+[[ignored]]
+repo = "Janusilver/multiplatform-downloader"
+reason = "下载、去水印或解析视频的工具，不管运营，也没有 agent 接口"
+
+[[ignored]]
+repo = "jhihhe/Doula-Douyin-LSPosed"
+reason = "抖音 App 的 LSPosed 改造模块，不管运营，也没有 agent 接口"
+
+[[ignored]]
+repo = "JoeanAmier/TikTokDownloader"
+reason = "下载、去水印或解析视频的工具，不管运营，也没有 agent 接口"
+
+[[ignored]]
+repo = "JoeanAmier/XHS-Downloader"
+reason = "下载、去水印或解析视频的工具，不管运营，也没有 agent 接口"
+
+[[ignored]]
+repo = "kamiertop/videodown"
+reason = "下载、去水印或解析视频的工具，不管运营，也没有 agent 接口"
+
+[[ignored]]
+repo = "liaoningxhr/DownX"
+reason = "下载、去水印或解析视频的工具，不管运营，也没有 agent 接口"
+
+[[ignored]]
+repo = "lifei6671/video-downloader"
+reason = "下载、去水印或解析视频的工具，不管运营，也没有 agent 接口"
+
+[[ignored]]
+repo = "luzacao/doubao-watermark-free-parse-20260901"
+reason = "去水印解析接口的推广页，没有 agent 接口"
+
+[[ignored]]
+repo = "NEORUAA/XHS_Downloader_Android"
+reason = "下载、去水印或解析视频的工具，不管运营，也没有 agent 接口"
+
+[[ignored]]
+repo = "putyy/res-downloader"
+reason = "下载、去水印或解析视频的工具，不管运营，也没有 agent 接口"
+
+[[ignored]]
+repo = "Shirolin/X-Puzzle-Kit"
+reason = "给 X 切四宫格和拼长图的网页和浏览器工具，没有 skill 或 MCP"
+
+[[ignored]]
+repo = "suyajun002/Music"
+reason = "把抖音、YouTube 链接存成 iPhone 离线媒体的 App，不管运营，也没有 agent 接口"
+
+[[ignored]]
+repo = "ucmao/media-parser"
+reason = "下载、去水印或解析视频的工具，不管运营，也没有 agent 接口"
+
+[[ignored]]
+repo = "vern33/video-download-skill"
+reason = "只做视频下载的 skill，不服务账号运营"
+
+[[ignored]]
+repo = "wu529778790/parse.shenzjd.com"
+reason = "下载、去水印或解析视频的工具，不管运营，也没有 agent 接口"
+
+[[ignored]]
+repo = "wujunwei928/parse-video"
+reason = "下载、去水印或解析视频的工具，不管运营，也没有 agent 接口"
+
+[[ignored]]
+repo = "wuxutian2-bot/douyin-downloader"
+reason = "只做抖音视频下载的 skill，不服务账号运营"
+
+[[ignored]]
+repo = "XLNC-L/douyin-clean"
+reason = "下载、去水印或解析视频的工具，不管运营，也没有 agent 接口"
+
+[[ignored]]
+repo = "Xposed-Modules-Repo/com.zz.douyin"
+reason = "抖音 App 的 Xposed 模块（纯净播放、去水印），不管运营，也没有 agent 接口"
+
+[[ignored]]
+repo = "z-mio/ParseHub"
+reason = "下载、去水印或解析视频的工具，不管运营，也没有 agent 接口"
+
+[[ignored]]
+repo = "zhangtt08/multi-platform-video-downloader"
+reason = "下载、去水印或解析视频的工具，不管运营，也没有 agent 接口"
+
+[[ignored]]
+repo = "ZhangYukwiver/DouyinDataReview"
+reason = "抖音观看历史、收藏导出和刷视频的桌面工作台，没有 agent 接口"
+
+[[ignored]]
+repo = "zhaohuaxs/DyLike"
+reason = "安卓弹幕播放器，不管运营，也没有 agent 接口"
+
+[[ignored]]
+repo = "zhzLuke96/douyin-dl-user-js"
+reason = "下载、去水印或解析视频的工具，不管运营，也没有 agent 接口"
+
+[[ignored]]
+repo = "xingmihai/short-video-parser"
+reason = "下载、去水印或解析视频的工具，不管运营，也没有 agent 接口"
+
+[[ignored]]
+repo = "help660vip/Yunzai-video-plugin"
+reason = "Yunzai 机器人的链接和视频解析插件，不管运营，也没有 agent 接口"
+
+[[ignored]]
+repo = "thintsing/MelodyMine"
+reason = "多平台音乐下载和打标签工具，虽带 skill，但不管账号运营"
+
+[[ignored]]
+repo = "0xFANGO/fetchy"
+reason = "下载、去水印或解析视频的工具，不管运营，也没有 agent 接口"
+
+[[ignored]]
+repo = "huzhenchen66-cloud/VideoDownloader"
+reason = "下载、去水印或解析视频的工具，不管运营，也没有 agent 接口"
+
+[[ignored]]
+repo = "SomnusWei/DownloadTooler"
+reason = "下载、去水印或解析视频的工具，不管运营，也没有 agent 接口"
+
+[[ignored]]
+repo = "tianxing-ovo/AutoSlide"
+reason = "安卓自动滑屏工具，刷视频和测试用，不管运营，也没有 agent 接口"
+
+# 平台数据接口和爬虫
+
+[[ignored]]
+repo = "azeemkafridi/bulkpublish-api"
+reason = "BulkPublish 的 SDK 和接口仓库；agent 用法已收录 bulkpublish/bulkpublish-ai-toolkit"
+
+[[ignored]]
+repo = "getoneapi/douyin-api"
+reason = "平台数据的接口、SDK 或爬虫，没有 SKILL.md 或 MCP，装不进 agent"
+
+[[ignored]]
+repo = "getoneapi/OneAPI"
+reason = "平台数据的接口、SDK 或爬虫，没有 SKILL.md 或 MCP，装不进 agent"
+
+[[ignored]]
+repo = "GWQLike/DouYin-Comments-Tool"
+reason = "抓抖音评论的桌面工具，没有 agent 接口"
+
+[[ignored]]
+repo = "justoneapi-labs/douyin-api"
+reason = "平台数据的接口、SDK 或爬虫，没有 SKILL.md 或 MCP，装不进 agent"
+
+[[ignored]]
+repo = "justoneapi-labs/xiaohongshu-api"
+reason = "平台数据的接口、SDK 或爬虫，没有 SKILL.md 或 MCP，装不进 agent"
+
+[[ignored]]
+repo = "luckfexuanxuan-code/galaxy-xiaohongshu-api"
+reason = "平台数据的接口、SDK 或爬虫，没有 SKILL.md 或 MCP，装不进 agent"
+
+[[ignored]]
+repo = "luckfexuanxuan-code/xhs-data-engineering"
+reason = "平台数据的接口、SDK 或爬虫，没有 SKILL.md 或 MCP，装不进 agent"
+
+[[ignored]]
+repo = "lufy90/SimpleSpider"
+reason = "平台数据的接口、SDK 或爬虫，没有 SKILL.md 或 MCP，装不进 agent"
+
+[[ignored]]
+repo = "mashukui/xhs_one_spider"
+reason = "平台数据的接口、SDK 或爬虫，没有 SKILL.md 或 MCP，装不进 agent"
+
+[[ignored]]
+repo = "redfox-data/redfox-python-sdk"
+reason = "红狐数据的 Python SDK；agent 用法已收录 redfox-data/redfox-community-dsh 和 liangdabiao/redfox_api_skill"
+
+[[ignored]]
+repo = "yansongda/pay"
+reason = "支付 SDK，和自媒体无关"
+
+[[ignored]]
+repo = "bububa/oceanengine"
+reason = "巨量引擎营销 API 的 Go SDK，广告投放用，没有 SKILL.md 或 MCP"
+
+[[ignored]]
+repo = "Aswellle/WeMediaCrawler"
+reason = "MediaCrawler 的改界面分支，没有 SKILL.md 或 MCP，装不进 agent"
+
+[[ignored]]
+repo = "Decodo/sdk-ts"
+reason = "平台数据的接口、SDK 或爬虫，没有 SKILL.md 或 MCP，装不进 agent"
+
+# 直播工具
+
+[[ignored]]
+repo = "abdusalam1/avatar-arena"
+reason = "直播间互动游戏，不服务账号运营"
+
+[[ignored]]
+repo = "cyber-xiaoya/cyber-xiaoya-danmaku"
+reason = "直播录制、弹幕或直播中控工具，没有 agent 接口"
+
+[[ignored]]
+repo = "DLDLDL13579/douyin-fudai-agent"
+reason = "多账号自动抢抖音直播间福袋，不服务账号运营"
+
+[[ignored]]
+repo = "gityuanbao/big-fat-fish-live-room"
+reason = "直播录制、弹幕或直播中控工具，没有 agent 接口"
+
+[[ignored]]
+repo = "hotdogarea/boleme_living_controller"
+reason = "直播录制、弹幕或直播中控工具，没有 agent 接口"
+
+[[ignored]]
+repo = "hua0512/rust-srec"
+reason = "直播录制、弹幕或直播中控工具，没有 agent 接口"
+
+[[ignored]]
+repo = "ihmily/streamget"
+reason = "直播录制、弹幕或直播中控工具，没有 agent 接口"
+
+[[ignored]]
+repo = "Ivan494/douyin-live-recorder"
+reason = "直播录制、弹幕或直播中控工具，没有 agent 接口"
+
+[[ignored]]
+repo = "moying123abc/douyin-live-gmv-export"
+reason = "从巨量百应导出直播成交数据做日报的脚本，没有 agent 接口"
+
+[[ignored]]
+repo = "qiutongxue/oba-live-tool"
+reason = "直播录制、弹幕或直播中控工具，没有 agent 接口"
+
+[[ignored]]
+repo = "scx567888/live-room-watcher"
+reason = "直播录制、弹幕或直播中控工具，没有 agent 接口"
+
+[[ignored]]
+repo = "Vz7797/LiveTap"
+reason = "直播录制、弹幕或直播中控工具，没有 agent 接口"
+
+[[ignored]]
+repo = "YGR1996/utlived-app"
+reason = "直播录制、弹幕或直播中控工具，没有 agent 接口"
+
+[[ignored]]
+repo = "Yht20927/douyin-living"
+reason = "直播录制、弹幕或直播中控工具，没有 agent 接口"
+
+[[ignored]]
+repo = "ymstar/dyhub"
+reason = "直播录制、弹幕或直播中控工具，没有 agent 接口"
+
+[[ignored]]
+repo = "jiabenguiyin/DMRStudio"
+reason = "直播录制、弹幕或直播中控工具，没有 agent 接口"
+
+# 刷量和引流
+
+[[ignored]]
+repo = "54514382/xhs_search_comment_tool"
+reason = "按关键词批量在小红书评论引流，归刷量和引流"
+
+[[ignored]]
+repo = "Ada-wong183/xiaohongshu-ai-life-mcp"
+reason = "小红书闲逛养号，模拟真人鼠标轨迹和随机停顿躲风控"
+
+[[ignored]]
+repo = "DeekeScript/ad-deeke"
+reason = "批量自动互动或获客，靠模拟真人躲平台限制，归刷量和引流"
+
+[[ignored]]
+repo = "HRuiCcc/dy-xuhuohua"
+reason = "多账号定时给抖音好友发消息续火花，归刷量"
+
+[[ignored]]
+repo = "imaiwork/IMAI.WORK-AI-Phone"
+reason = "手机群控自动养号和私信获客，归刷量和引流"
+
+[[ignored]]
+repo = "matthewdonsemail-lab/log"
+reason = "多账号私信和互动 CLI，按真人节奏操作，Facebook 账号经本国代理每天养号（warm-up），归刷量和引流"
+
+[[ignored]]
+repo = "smm-gg/smm-panel-api"
+reason = "买粉买赞（SMM 面板）的接口，归刷量和引流"
+
+[[ignored]]
+repo = "somiibo/social-media-bot"
+reason = "多平台自动关注、点赞、评论机器人，归刷量和引流"
+
+[[ignored]]
+repo = "Xixiaier/Dk"
+reason = "批量自动互动或获客，靠模拟真人躲平台限制，归刷量和引流"
+
+[[ignored]]
+repo = "Yht20927/douyin-cli"
+reason = "自动评论和发布，靠模拟浏览、随机延迟和参数随机化躲风控，同已忽略的 xiaohongshu-cli"
+
+[[ignored]]
+repo = "yy-MAX-HUB/dy_comment_monitor"
+reason = "评论区筛人后自动私信获客，归刷量和引流"
+
+# 视频转笔记和读者工具
+
+[[ignored]]
+repo = "AeternaLabsHQ/pullmd"
+reason = "网页转 Markdown 的通用工具，不服务自媒体运营"
+
+[[ignored]]
+repo = "asdhabdua/bilibili-video-notes-skill"
+reason = "把视频转成笔记或知识库，是给看的人用的，不服务账号运营"
+
+[[ignored]]
+repo = "bibigod/douyin-to-text"
+reason = "把视频转成笔记或知识库，是给看的人用的，不服务账号运营"
+
+[[ignored]]
+repo = "Chopper888/xxsj-fs-ob"
+reason = "把视频转成笔记或知识库，是给看的人用的，不服务账号运营"
+
+[[ignored]]
+repo = "didilili/MagicMD"
+reason = "网页和视频转 Markdown 的通用工具，不服务账号运营"
+
+[[ignored]]
+repo = "evillollive/Analyze-Video-Skill"
+reason = "把视频转成笔记或知识库，是给看的人用的，不服务账号运营"
+
+[[ignored]]
+repo = "huggon1/postrove"
+reason = "读者用的搜索和收藏应用，不服务账号运营"
+
+[[ignored]]
+repo = "JimmyLv/bibigpt-skill"
+reason = "把视频转成笔记或知识库，是给看的人用的，不服务账号运营"
+
+[[ignored]]
+repo = "kar2phi/video-lens"
+reason = "把视频转成笔记或知识库，是给看的人用的，不服务账号运营"
+
+[[ignored]]
+repo = "like-attract/video-to-note"
+reason = "把视频转成笔记或知识库，是给看的人用的，不服务账号运营"
+
+[[ignored]]
+repo = "llm-xiaoye/cc-connect-dy-author"
+reason = "把视频转成笔记或知识库，是给看的人用的，不服务账号运营"
+
+[[ignored]]
+repo = "llm-xiaoye/cc-connect-obsidian-knowledge-import"
+reason = "把视频转成笔记或知识库，是给看的人用的，不服务账号运营"
+
+[[ignored]]
+repo = "llm-xiaoye/douyin-to-obsidian"
+reason = "把视频转成笔记或知识库，是给看的人用的，不服务账号运营"
+
+[[ignored]]
+repo = "lucky-Luor/bilibili-douyin-notes"
+reason = "把视频转成笔记或知识库，是给看的人用的，不服务账号运营"
+
+[[ignored]]
+repo = "mu-zi-lee/Tangentry"
+reason = "把视频转成笔记或知识库，是给看的人用的，不服务账号运营"
+
+[[ignored]]
+repo = "qianzhu18/Muku"
+reason = "把视频转成笔记或知识库，是给看的人用的，不服务账号运营"
+
+[[ignored]]
+repo = "rowanlin-dev/video-notes-pipeline"
+reason = "把视频转成笔记或知识库，是给看的人用的，不服务账号运营"
+
+[[ignored]]
+repo = "spaceage64/claude-defuddle"
+reason = "网页转 Markdown 的通用工具，不服务账号运营"
+
+[[ignored]]
+repo = "splexuan/video-transcript-workbench"
+reason = "把视频转成笔记或知识库，是给看的人用的，不服务账号运营"
+
+[[ignored]]
+repo = "suonian/vidknot"
+reason = "把视频转成笔记或知识库，是给看的人用的，不服务账号运营"
+
+[[ignored]]
+repo = "tars1230/douyin-favorites-to-knowledge"
+reason = "把视频转成笔记或知识库，是给看的人用的，不服务账号运营"
+
+[[ignored]]
+repo = "tmwgsicp/ForgeRSS"
+reason = "RSS 订阅工具，给读者用，不服务账号运营"
+
+[[ignored]]
+repo = "treylom/knowledge-manager"
+reason = "把视频转成笔记或知识库，是给看的人用的，不服务账号运营"
+
+[[ignored]]
+repo = "whiteguo233/OpenBiliClaw"
+reason = "给观众用的 B 站内容发现 agent，不服务账号运营"
+
+[[ignored]]
+repo = "xiaohui5206/let-ai-read-video"
+reason = "把视频转成笔记或知识库，是给看的人用的，不服务账号运营"
+
+[[ignored]]
+repo = "ybh-ybh/know-where"
+reason = "把视频转成笔记或知识库，是给看的人用的，不服务账号运营"
+
+[[ignored]]
+repo = "ysyecust/lecture-to-notes"
+reason = "把视频转成笔记或知识库，是给看的人用的，不服务账号运营"
+
+[[ignored]]
+repo = "yuanshengbo8-sketch/douyin-fav-study"
+reason = "把视频转成笔记或知识库，是给看的人用的，不服务账号运营"
+
+[[ignored]]
+repo = "YutaiGu/briefing"
+reason = "追踪新视频出简报，给看的人用，不服务账号运营"
+
+[[ignored]]
+repo = "teng-lin/weread-omni"
+reason = "微信读书的命令行、SDK 和 skill，是读者工具，不服务账号运营"
+
+[[ignored]]
+repo = "Lum1104/video-to-skill"
+reason = "把视频或课程变成学习用的 skill，是给学的人用的，不服务账号运营"
+
+[[ignored]]
+repo = "Gemi-Team/video-to-skill"
+reason = "把视频变成 skill 的学习工具，不服务账号运营"
+
+[[ignored]]
+repo = "skepty2333/Douyin-full-stack-summarizer"
+reason = "把视频转成笔记或知识库，是给看的人用的，不服务账号运营"
+
+[[ignored]]
+repo = "sanjin587/info-collector"
+reason = "把视频转成笔记或知识库，是给看的人用的，不服务账号运营"
+
+[[ignored]]
+repo = "PerpperQAQ/video-transcript"
+reason = "把视频转成笔记或知识库，是给看的人用的，不服务账号运营"
+
+[[ignored]]
+repo = "zeke/transcription-skill"
+reason = "通用的音视频转文字工具，不服务账号运营"
+
+[[ignored]]
+repo = "0xSero/research-skills"
+reason = "调研机构、频道或人物并存进知识库，转写翻译 YouTube 字幕，不服务账号运营"
+
+[[ignored]]
+repo = "qwer3021/douyin-Michael-DaMaiGe-skill"
+reason = "把视频转成笔记或知识库，是给看的人用的，不服务账号运营"
+
+[[ignored]]
+repo = "AntaresGG/BiliBiliVideoParser"
+reason = "把视频转成笔记或知识库，是给看的人用的，不服务账号运营"
+
+[[ignored]]
+repo = "marwanm7moud/watch-video"
+reason = "让 agent 看视频的通用 MCP，不服务账号运营"
+
+[[ignored]]
+repo = "seyeeL/web-extract"
+reason = "把网页存成 Markdown 或 HTML 的存档工具，不服务账号运营"
+
+[[ignored]]
+repo = "Ericxiang2025/notes-to-obsidian"
+reason = "把各平台笔记和录音整理进 Obsidian 的知识库工具，不服务账号运营"
+
+# 应用和网页工具（没有 agent 接口或未到 1k★）
+
+[[ignored]]
+repo = "abozaralizadeh/aismm"
+reason = "应用，没有可单独装进 agent 的 skill 或 MCP，未到平台收录门槛（≥1k★）"
+
+[[ignored]]
+repo = "achun1107/video-kit"
+reason = "命令行工具，没有 SKILL.md 或 MCP"
+
+[[ignored]]
+repo = "BankerInterface/youtube-seo-optimizer"
+reason = "6 个文件的桌面脚本，没有 agent 接口"
+
+[[ignored]]
+repo = "canardu1/shorts-studio"
+reason = "应用，没有可单独装进 agent 的 skill 或 MCP，未到平台收录门槛（≥1k★）"
+
+[[ignored]]
+repo = "cbsshekhawat18-lab/social-stats-social-media-manager"
+reason = "应用，没有可单独装进 agent 的 skill 或 MCP，未到平台收录门槛（≥1k★）"
+
+[[ignored]]
+repo = "chenwr727/AI-Short-Video-Engine"
+reason = "应用，没有可单独装进 agent 的 skill 或 MCP，未到平台收录门槛（≥1k★）"
+
+[[ignored]]
+repo = "damingishere-coder/Ai-Clip-Workflow"
+reason = "应用，没有可单独装进 agent 的 skill 或 MCP，未到平台收录门槛（≥1k★）"
+
+[[ignored]]
+repo = "DayMoonDevelopment/post-for-me"
+reason = "应用未到平台收录门槛（≥1k★），仓库里的 skill 是给开发者改代码用的"
+
+[[ignored]]
+repo = "developeryj1992/ai-trend-studio"
+reason = "应用，没有可单独装进 agent 的 skill 或 MCP，未到平台收录门槛（≥1k★）"
+
+[[ignored]]
+repo = "fxyadela/write-then-publish"
+reason = "网页排版工具，没有 skill 或 MCP，未到平台收录门槛（≥1k★）"
+
+[[ignored]]
+repo = "garycaogan/content-workbench"
+reason = "应用，没有可单独装进 agent 的 skill 或 MCP，未到平台收录门槛（≥1k★）"
+
+[[ignored]]
+repo = "gengirish/social-media-agency"
+reason = "应用，没有可单独装进 agent 的 skill 或 MCP，未到平台收录门槛（≥1k★）"
+
+[[ignored]]
+repo = "imdangro/poster-app"
+reason = "应用，没有可单独装进 agent 的 skill 或 MCP，未到平台收录门槛（≥1k★）"
+
+[[ignored]]
+repo = "jnanesh432-create/SocialSync-AI"
+reason = "应用，没有可单独装进 agent 的 skill 或 MCP，未到平台收录门槛（≥1k★）"
+
+[[ignored]]
+repo = "kebenxiaoming/matrix"
+reason = "短视频矩阵分发的 Python 脚本，没有 skill 或 MCP，未到平台收录门槛（≥1k★）"
+
+[[ignored]]
+repo = "khemssharma/community-bots"
+reason = "社媒和招聘网站的零散自动化脚本，没有 agent 接口"
+
+[[ignored]]
+repo = "Laihiujin/Prism"
+reason = "应用，没有可单独装进 agent 的 skill 或 MCP，未到平台收录门槛（≥1k★）"
+
+[[ignored]]
+repo = "ourcx/autowriting"
+reason = "网页系统，没有 skill，未到平台收录门槛（≥1k★）"
+
+[[ignored]]
+repo = "Peng2505/xhs-daily-agent"
+reason = "应用，没有可单独装进 agent 的 skill 或 MCP，未到平台收录门槛（≥1k★）"
+
+[[ignored]]
+repo = "postmill-ai/postmill-app"
+reason = "应用未到平台收录门槛（≥1k★），仓库里的 skill 是给开发者改代码用的"
+
+[[ignored]]
+repo = "Shahrukhalid/stark-ai"
+reason = "应用，没有可单独装进 agent 的 skill 或 MCP，未到平台收录门槛（≥1k★）"
+
+[[ignored]]
+repo = "tswawa/WeChatOAStudio"
+reason = "应用，没有可单独装进 agent 的 skill 或 MCP，未到平台收录门槛（≥1k★）"
+
+[[ignored]]
+repo = "vannvan/agent-playground"
+reason = "应用，没有可单独装进 agent 的 skill 或 MCP，未到平台收录门槛（≥1k★）"
+
+[[ignored]]
+repo = "wendaoai/wendao-content-workbench"
+reason = "应用，没有可单独装进 agent 的 skill 或 MCP，未到平台收录门槛（≥1k★）"
+
+[[ignored]]
+repo = "wensenlab/xhs-content-checker"
+reason = "小红书内容检测网页工具，没有 agent 接口"
+
+[[ignored]]
+repo = "whut09/MultiPublish"
+reason = "应用，没有可单独装进 agent 的 skill 或 MCP，未到平台收录门槛（≥1k★）"
+
+[[ignored]]
+repo = "yan9651688/yituo-hub-studio"
+reason = "网页排版工具，没有 skill 或 MCP"
+
+[[ignored]]
+repo = "yangjingwen2008-lang/xiaohongshu-emotion-writer"
+reason = "应用，没有可单独装进 agent 的 skill 或 MCP，未到平台收录门槛（≥1k★）"
+
+[[ignored]]
+repo = "YusufSizmaz/social-agent-ai"
+reason = "应用，没有可单独装进 agent 的 skill 或 MCP，未到平台收录门槛（≥1k★）"
+
+[[ignored]]
+repo = "ziguishian/MxPage"
+reason = "电商详情页和商品图生成应用，没有 skill 或 MCP，未到 1k★"
+
+[[ignored]]
+repo = "garycaogan/gary-content-workbench"
+reason = "应用，没有可单独装进 agent 的 skill 或 MCP，未到平台收录门槛（≥1k★）"
+
+[[ignored]]
+repo = "CzzzzzzJ/mdldm-maitian-publisher"
+reason = "麦田工作台的浏览器扩展，替你填各平台发布表单；本身没有 skill 或 MCP"
+
+[[ignored]]
+repo = "farzanmrz/oparax"
+reason = "给新闻记者的社媒自动化网页应用，仓库里的 skill 是开发它用的，未到 1k★"
+
+[[ignored]]
+repo = "monarcpro/social-agents-lab"
+reason = "Cloudflare 多 agent 工作坊的示例应用，不是可装的工具"
+
+[[ignored]]
+repo = "Ootto-AI/claude-figma-stack"
+reason = "一套搭法说明加评论自动私信脚本，没有 skill 或 MCP"
+
+[[ignored]]
+repo = "Garden12138/garden-flow"
+reason = "桌面写作应用，skill 内置在应用里不能单独装，未到 1k★"
+
+[[ignored]]
+repo = "lin-or-feng/personax"
+reason = "应用，没有可单独装进 agent 的 skill 或 MCP，未到平台收录门槛（≥1k★）"
+
+[[ignored]]
+repo = "murilobellatini/smart-poster"
+reason = "应用，没有可单独装进 agent 的 skill 或 MCP，未到平台收录门槛（≥1k★）"
+
+[[ignored]]
+repo = "buildproven/postrail"
+reason = "应用，没有可单独装进 agent 的 skill 或 MCP，未到平台收录门槛（≥1k★）"
+
+[[ignored]]
+repo = "stukenov/postpilot"
+reason = "命令行排期发帖工具，没有 SKILL.md 或 MCP，未到 1k★"
+
+[[ignored]]
+repo = "Alice-P197/blackcat-studio"
+reason = "公众号 Markdown 排版网页，没有 agent 接口，未到 1k★"
+
+# 写死、副本、说明不全
+
+[[ignored]]
+repo = "Echoetteai/rpocket-social-content-automation"
+reason = "仓库只有 initial.html 和 CONTRIBUTING.md，没有可用内容"
+
+[[ignored]]
+repo = "Eugenevdm01/social-media-agent-export"
+reason = "为一家公司（Funnel Junkies）打包的社媒和广告 agent，别人用不了"
+
+[[ignored]]
+repo = "harshith-vaddiparthy/content-toolkit"
+reason = "个人工作目录：两个 LinkedIn 发帖流程绑在作者自己的工具上，另有别人 humanizer 的英译"
+
+[[ignored]]
+repo = "kingselyjoe/wewrite-dsh"
+reason = "已收录的 imraywang/wewrite 的 DeepSeek Harness 移植版：许可证署名、包名和功能相同，README 没写出处"
+
+[[ignored]]
+repo = "kumudranjan6127-debug/servio-social"
+reason = "为一家公司（Servio）写死的社媒自动化，别人用不了"
+
+[[ignored]]
+repo = "Noblearashaman/tiktok-rpocket-skill"
+reason = "仓库只有 initial.html 和 CONTRIBUTING.md，没有可用内容"
+
+[[ignored]]
+repo = "PaxOrcnode/Cineloop-resp"
+reason = "仓库只有 initial.html 和 CONTRIBUTING.md，没有可用内容"
+
+[[ignored]]
+repo = "Sablefairyzar11818/youlikehits-automation-youtube-rpocket"
+reason = "仓库只有 initial.html 和 CONTRIBUTING.md，没有可用内容"
+
+[[ignored]]
+repo = "ScarfaceAI/CY-CharmYee"
+reason = "主要是个人知识库，不是可装的 skill"
+
+[[ignored]]
+repo = "thegreatola/content-creator-skills"
+reason = "几个人设文件从沙盒路径原样传上来，说明不全"
+
+[[ignored]]
+repo = "uinaqx/BiliBili_1hour"
+reason = "主要是作者自己的 34 个课程视频工程，skill 只做编程课视频"
+
+[[ignored]]
+repo = "xhqing/social-agent"
+reason = "作者给自己账号矩阵和微信群「AI 实战派」写的运营 agent，人设、群规和账号都写死，别人用不了"
+
+[[ignored]]
+repo = "zhangkunlv-ship-it/xuehui-shortvideo-skill"
+reason = "仓库已删除或无法访问（11-16）"
+
+[[ignored]]
+repo = "TrollisUnderworld/TickTock-rpocket-Automation"
+reason = "仓库只有 initial.html 和 CONTRIBUTING.md，没有可用内容"
+
+[[ignored]]
+repo = "Abdelmathin/abdelmathin"
+reason = "个人主页仓库，没有工具"
+
+[[ignored]]
+repo = "mengxing123456789/code-animation-341-styles"
+reason = "搬运 B 站 UP 主的代码动画提示词库，没有 skill，也不专做自媒体"
+
+# 不专做自媒体运营
+
+[[ignored]]
+repo = "iart-ai/motion-skills"
+reason = "通用动态图形 skill，不专做自媒体；同作者的 youtube-video-skills 和 b-roll-skills 已收录"
+
+[[ignored]]
+repo = "0GiS0/0gis0"
+reason = "个人 GitHub 主页仓库，没有可用的 skill"
+
+[[ignored]]
+repo = "2104178150-ai/megaphone"
+reason = "推广开源项目发布，不管账号运营"
+
+[[ignored]]
+repo = "A-cat-with-carrots/OnlyShot"
+reason = "短剧制作，归 awesome-short-drama-skills"
+
+[[ignored]]
+repo = "adkit/ads-skills"
+reason = "通用营销或广告投放，不专做自媒体运营"
+
+[[ignored]]
+repo = "adrianpunk/Punk-REDSkill-Forge"
+reason = "把 skill 打包成 REDSkill 格式的工具，不服务账号运营"
+
+[[ignored]]
+repo = "AgriciDaniel/claude-ads"
+reason = "通用营销或广告投放，不专做自媒体运营"
+
+[[ignored]]
+repo = "AI-Hub-Admin/Craftsman-Agent"
+reason = "设计素材商店的 agent，不专做自媒体"
+
+[[ignored]]
+repo = "AI-Marketing-OS-LTD/cmo-so-skills"
+reason = "通用营销或广告投放，不专做自媒体运营"
+
+[[ignored]]
+repo = "aliciajia399-ops/skillbook"
+reason = "skill 发现网站，不是 skill"
+
+[[ignored]]
+repo = "Amirabbasjadidi/Amirabbas-Profile"
+reason = "个人 GitHub 主页仓库，没有可用的 skill"
+
+[[ignored]]
+repo = "apify/apify-mcp-server"
+reason = "通用网页抓取 MCP，不专做自媒体"
+
+[[ignored]]
+repo = "arn0ld87/agora"
+reason = "社交网络模拟，不服务账号运营"
+
+[[ignored]]
+repo = "aronhy/marketing-skill-hub"
+reason = "通用营销或广告投放，不专做自媒体运营"
+
+[[ignored]]
+repo = "ArsenOria/tau-job-research-skills"
+reason = "求职工具，和自媒体无关"
+
+[[ignored]]
+repo = "artemchuikin/youtube-skills"
+reason = "通用的 YouTube 字幕和搜索读取，不专做运营"
+
+[[ignored]]
+repo = "Avarce/codex-skills-cn"
+reason = "skill 资源清单，不是 skill"
+
+[[ignored]]
+repo = "Azurboy/Daily_Digest_for_OpenClaw"
+reason = "每日资讯摘要，不服务账号运营"
+
+[[ignored]]
+repo = "Battam1111/omniseek"
+reason = "通用研究工具，查论文、B 站和知乎，不专做自媒体"
+
+[[ignored]]
+repo = "beatra-ai/ai-media-generator-skill"
+reason = "通用生图生视频 skill，不专做自媒体"
+
+[[ignored]]
+repo = "beatra-ai/ai-poster-maker-skill"
+reason = "通用海报生成 skill，不专做自媒体"
+
+[[ignored]]
+repo = "beatra-ai/beatra-skills"
+reason = "Beatra 的总仓库；和自媒体有关的小红书文案、小红书封面、公众号封面已分别收录"
+
+[[ignored]]
+repo = "beizheguangdexiangrikui/SunflowerFlow"
+reason = "聊天机器人或客服工具，不服务内容运营"
+
+[[ignored]]
+repo = "beyondtahir/beyondartist"
+reason = "通用设计 skill，不专做自媒体"
+
+[[ignored]]
+repo = "borghei/Claude-Skills"
+reason = "通用 skill 合集，和自媒体有关的很少"
+
+[[ignored]]
+repo = "Britneycode/dsh-fish-soul"
+reason = "聊天机器人或客服工具，不服务内容运营"
+
+[[ignored]]
+repo = "cazi-cc/douyin-ip"
+reason = "抖音 IP 属地的代理分流规则，不服务内容运营"
+
+[[ignored]]
+repo = "chenyuxiaojin/vibevideo"
+reason = "做视频的过程记录文档，不是可装的 skill"
+
+[[ignored]]
+repo = "ciberjohn/Hermes-Skills"
+reason = "通用 skill 合集，和自媒体有关的很少"
+
+[[ignored]]
+repo = "cmj-hub/gtm-operator-skills"
+reason = "B2B 获客和销售流程，不专做自媒体运营"
+
+[[ignored]]
+repo = "conorbronsdon/ai-tools-for-creators"
+reason = "创作者 AI 工具的资源清单，不是 skill"
+
+[[ignored]]
+repo = "crevideo/crevideo-reach"
+reason = "电商带货达人建联，不专做自媒体"
+
+[[ignored]]
+repo = "demandsense-labs/linkedin-ads-skills"
+reason = "LinkedIn 广告投放，不专做自媒体运营"
+
+[[ignored]]
+repo = "denizsafak/abogen"
+reason = "电子书转有声书，不服务自媒体运营"
+
+[[ignored]]
+repo = "ducdg88/ducpt-skills"
+reason = "一人公司通用 skill，不专做自媒体"
+
+[[ignored]]
+repo = "edithmwaki-sudo/Propandab12-creative-hub"
+reason = "作品集网页模板，和自媒体无关"
+
+[[ignored]]
+repo = "everyinfra/everyinfra-agent-plugins"
+reason = "付费通用网页数据接口，覆盖 106 个平台并代解验证码，不专做自媒体"
+
+[[ignored]]
+repo = "frankzch/ai-news-skill"
+reason = "AI 新闻汇总，不服务账号运营"
+
+[[ignored]]
+repo = "galiprandi/job-seeker"
+reason = "求职工具，和自媒体无关"
+
+[[ignored]]
+repo = "GameFrameX/com.gameframex.unity.network"
+reason = "Unity 网络库，和自媒体无关"
+
+[[ignored]]
+repo = "Goloom-App/goloom"
+reason = "只做联邦宇宙（Mastodon、Bluesky、Friendica），不在本清单的平台范围"
+
+[[ignored]]
+repo = "GowthamvelP/job-search-bot"
+reason = "求职工具，和自媒体无关"
+
+[[ignored]]
+repo = "Gracker/gracker-writing"
+reason = "技术文章写作，社媒稿是附带的"
+
+[[ignored]]
+repo = "GTalksTech/netops-skills"
+reason = "网络运维，和自媒体无关"
+
+[[ignored]]
+repo = "GuidoPenta/the-candidates-guide-to-the-galaxy"
+reason = "求职工具，和自媒体无关"
+
+[[ignored]]
+repo = "huangguojia/GoodJob"
+reason = "外贸客户管理，和自媒体无关"
+
+[[ignored]]
+repo = "hyperfx-ai/marketing-skills"
+reason = "通用营销或广告投放，不专做自媒体运营"
+
+[[ignored]]
+repo = "idiotLeoLYJ/Daliu-Awesome-Skills"
+reason = "通用 skill 合集，和自媒体有关的很少"
+
+[[ignored]]
+repo = "ikenxuan/karin-plugin-kkk"
+reason = "聊天机器人插件，在群里解析视频链接，不服务账号运营"
+
+[[ignored]]
+repo = "jackey670/dsh-douyin-whale"
+reason = "个人陪伴型抖音 agent（DeepSeek Harness 插件），刷视频聊天用，不服务账号运营"
+
+[[ignored]]
+repo = "joaoguirunas/team-os"
+reason = "通用 skill 合集，和自媒体有关的很少"
+
+[[ignored]]
+repo = "JohnWayneeee/cleantv"
+reason = "电视去广告工具，和自媒体无关"
+
+[[ignored]]
+repo = "kdcadmin/dsh_douyin_tools"
+reason = "个人陪伴型抖音 agent（DeepSeek Harness 插件），刷视频聊天用，不服务账号运营"
+
+[[ignored]]
+repo = "KenKaiii/pocket-agent-cli"
+reason = "通用 agent 命令行，社媒只是其中一部分"
+
+[[ignored]]
+repo = "Kihara777/NixKits"
+reason = "通用 skill 合集，和自媒体有关的很少"
+
+[[ignored]]
+repo = "kostja94/social-cards-skills"
+reason = "给网站生成 OG 分享卡片，不服务账号运营"
+
+[[ignored]]
+repo = "liangdabiao/fastmoss-rpa-skills"
+reason = "TikTok 电商选品数据 RPA，不专做自媒体"
+
+[[ignored]]
+repo = "lixiaoxiao9888-create/short-drama-factory"
+reason = "短剧制作，归 awesome-short-drama-skills"
+
+[[ignored]]
+repo = "ljubomirj/lovework-public"
+reason = "求职工具，和自媒体无关"
+
+[[ignored]]
+repo = "LockyBee/dsh-douyin-agent"
+reason = "个人陪伴型抖音 agent（DeepSeek Harness 插件），刷视频聊天用，不服务账号运营"
+
+[[ignored]]
+repo = "mage-space/skills"
+reason = "通用生图生视频平台的 skill，不专做自媒体"
+
+[[ignored]]
+repo = "Mahanaicoach/google-maps-scraper-kit"
+reason = "抓 Google 地图商家线索，和自媒体无关"
+
+[[ignored]]
+repo = "Mahashwetha/Job-search-email-system-claude"
+reason = "求职工具，和自媒体无关"
+
+[[ignored]]
+repo = "matteotitta/genesys-skills"
+reason = "通用营销或广告投放，不专做自媒体运营"
+
+[[ignored]]
+repo = "mattvideoproductions/MVP-Prompts"
+reason = "YouTube 频道配套的 AI 生图生视频提示词，不专做自媒体运营"
+
+[[ignored]]
+repo = "mdjunayet10/mdjunayet10"
+reason = "个人 GitHub 主页仓库，没有可用的 skill"
+
+[[ignored]]
+repo = "merlinyan05/mj-universe-wiki"
+reason = "漫威二创人物设定集，是资料库不是 skill"
+
+[[ignored]]
+repo = "mykemueller1-ctrl/grok-bot-restaurant-scout"
+reason = "餐厅社交电商的侦察 bot 配置，不专做自媒体"
+
+[[ignored]]
+repo = "nagi-studio/skills"
+reason = "AI 学习课程配套的 skill，不服务自媒体运营"
+
+[[ignored]]
+repo = "neromtoobad/creator-skills"
+reason = "大多是收来的通用 skill（Office、钱包、做 App），不专做自媒体"
+
+[[ignored]]
+repo = "nexscope-ai/eCommerce-Skills"
+reason = "电商运营 skill，不专做自媒体"
+
+[[ignored]]
+repo = "next-token-tv/next-token-skill"
+reason = "播客内容检索，不服务账号运营"
+
+[[ignored]]
+repo = "NocodeMrLi/mini-program-engineering-skill-suite"
+reason = "小程序开发，和自媒体无关"
+
+[[ignored]]
+repo = "OKHP3/skillz"
+reason = "通用 skill 合集，和自媒体有关的很少"
+
+[[ignored]]
+repo = "Omniorganization/omni-desk-ai"
+reason = "聊天机器人或客服工具，不服务内容运营"
+
+[[ignored]]
+repo = "overtrue/socialite"
+reason = "社交账号 OAuth 登录库，和自媒体运营无关"
+
+[[ignored]]
+repo = "Panway/PandaNote"
+reason = "Markdown 笔记应用，和自媒体无关"
+
+[[ignored]]
+repo = "Pluviobyte/saas-growth-agents"
+reason = "SaaS 产品的 SEO 和增长，不专做自媒体"
+
+[[ignored]]
+repo = "PoetCoderJun/linkedin-apply-for-agents"
+reason = "LinkedIn 自动投简历，和自媒体无关"
+
+[[ignored]]
+repo = "pycodebr/pycode-skills"
+reason = "工作室的 skill 合集，只有 Instagram 轮播一个和社媒有关"
+
+[[ignored]]
+repo = "qwqess121/ecommerce-ai-skills"
+reason = "电商运营 skill，不专做自媒体"
+
+[[ignored]]
+repo = "Remotivated/job-hunt-skills"
+reason = "求职工具，和自媒体无关"
+
+[[ignored]]
+repo = "rogerwu188/qingshan-short-drama-production-line"
+reason = "短剧制作，归 awesome-short-drama-skills"
+
+[[ignored]]
+repo = "rohanaiml25-max/squirrel-stash"
+reason = "个人视频存档工具，不服务账号运营"
+
+[[ignored]]
+repo = "sami2919/SignalForce"
+reason = "B2B 销售线索挖掘，不专做自媒体运营"
+
+[[ignored]]
+repo = "sanqi-cd/Sanqi-Skills"
+reason = "个人 skill 合集，5 个里只有 1 个做小红书"
+
+[[ignored]]
+repo = "scavio-ai/skills"
+reason = "通用网页数据接口的 skill，78 个平台含 Google、Amazon，不专做自媒体"
+
+[[ignored]]
+repo = "shutiancheng/short-form-searcher"
+reason = "按产品搜爆款带货和广告视频，偏电商广告，不专做自媒体运营"
+
+[[ignored]]
+repo = "soia-team/soia-open-skills"
+reason = "通用 skill 合集，和自媒体有关的很少"
+
+[[ignored]]
+repo = "squerne/open-career-skills"
+reason = "求职工具，和自媒体无关"
+
+[[ignored]]
+repo = "starrybodies/reword"
+reason = "通用改写口吻的工具，不专做自媒体"
+
+[[ignored]]
+repo = "sternmeisterde-ui/creative-system-public"
+reason = "通用营销或广告投放，不专做自媒体运营"
+
+[[ignored]]
+repo = "SuperJayLiu/AI-for-Economics-and-Finance-Research"
+reason = "经济金融研究，和自媒体无关"
+
+[[ignored]]
+repo = "SyphoDev-yt/roblox-ai-skills"
+reason = "Roblox 游戏开发，和自媒体无关"
+
+[[ignored]]
+repo = "tangchunwu/IdeaScan"
+reason = "产品创意验证，不专做自媒体"
+
+[[ignored]]
+repo = "TeamBreakerr/douyin-chat-export"
+reason = "导出抖音私信聊天记录，不服务内容运营"
+
+[[ignored]]
+repo = "thethclup/ReplyRoyal"
+reason = "回复小游戏，不是运营工具"
+
+[[ignored]]
+repo = "tubeagentkit/youtube-transcript-hermes-plugin"
+reason = "通用的 YouTube 字幕读取插件，不专做运营"
+
+[[ignored]]
+repo = "Ub207/vault-sync"
+reason = "企业运营 agent，不专做自媒体"
+
+[[ignored]]
+repo = "VenkataAnilKumar/SELPH"
+reason = "个人数字分身，不服务账号运营"
+
+[[ignored]]
+repo = "Vets-Who-Code/ai-era-job-kit"
+reason = "求职工具，和自媒体无关"
+
+[[ignored]]
+repo = "vibecodingproductled/v0-to-v1"
+reason = "产品经理 skill，不专做自媒体"
+
+[[ignored]]
+repo = "Vidhitam-chakole/Skill-Gap-AI"
+reason = "求职工具，和自媒体无关"
+
+[[ignored]]
+repo = "WBoxian/Rednote-Qilin-Search-Rec-System"
+reason = "小红书搜索推荐算法研究，不服务账号运营"
+
+[[ignored]]
+repo = "WU079/dsh-douyin-subagent"
+reason = "个人陪伴型抖音 agent（DeepSeek Harness 插件），刷视频聊天用，不服务账号运营"
+
+[[ignored]]
+repo = "wuchubuzai2018/expert-skills-hub"
+reason = "通用 skill 合集，和自媒体有关的很少"
+
+[[ignored]]
+repo = "yasircs4/interactive-tutorial-video"
+reason = "录屏交互教程，不专做自媒体"
+
+[[ignored]]
+repo = "YinkaiYu/topology-gomoku"
+reason = "五子棋游戏，和自媒体无关"
+
+[[ignored]]
+repo = "ylw1997/touchFish"
+reason = "摸鱼看内容的编辑器插件，和自媒体运营无关"
+
+[[ignored]]
+repo = "YSocialTwin/YSocial"
+reason = "社交网络模拟研究平台，不服务账号运营"
+
+[[ignored]]
+repo = "ythx-101/live-panel-skill"
+reason = "画架构图和流程面板的 skill，不服务自媒体"
+
+[[ignored]]
+repo = "ythx-101/paper-reader"
+reason = "读论文的 skill，和自媒体无关"
+
+[[ignored]]
+repo = "zhaoolee/notes"
+reason = "笔记应用，和自媒体无关"
+
+[[ignored]]
+repo = "zzmy1917-svg/cheap-vpn-airport"
+reason = "VPN 机场推广，不是自媒体工具"
+
+[[ignored]]
+repo = "sleepyquq/xiangsu-mcp"
+reason = "抖音像塑（小游戏编辑器）的 MCP，做游戏用，不服务内容运营"
+
+[[ignored]]
+repo = "EdoMarto/linkedin-salary-estimator"
+reason = "求职工具，和自媒体无关"
+
+[[ignored]]
+repo = "liufeng1976/douyin-taobao-cs"
+reason = "电商客服消息接入，不服务内容运营"
+
+[[ignored]]
+repo = "ronitgupta43-ops/country-skills"
+reason = "各国税务、加密货币和求职计算器，和自媒体无关"
+
+[[ignored]]
+repo = "indranilbanerjee/neels-plugins"
+reason = "通用营销或广告投放，不专做自媒体运营"
+
+[[ignored]]
+repo = "Paraschamoli/RivalRadar"
+reason = "本地商家竞品分析，不专做自媒体运营"
+
+[[ignored]]
+repo = "bereach-ai/linkedin-prospecting-skills"
+reason = "LinkedIn 销售拓客和冷邮件，不专做自媒体运营"
+
+[[ignored]]
+repo = "Growth-Today/claude-skills"
+reason = "B2B 销售、CRM 和投放的技能合集，不专做自媒体运营"
+
+[[ignored]]
+repo = "VaJoy/douyin-minigame-helper"
+reason = "抖音小游戏开发文档，和自媒体无关"
+
+[[ignored]]
+repo = "milad-ahmd/agent-skills"
+reason = "通用 skill 合集，和自媒体有关的很少"
+
+[[ignored]]
+repo = "adwaith620/ML-PROJECT-LINKEDIN"
+reason = "简历筛选工具，和自媒体无关"
+
+[[ignored]]
+repo = "200iqlabs/shared-skills"
+reason = "通用 skill 合集，和自媒体有关的很少"
+
+[[ignored]]
+repo = "SOsintOps/Wukong"
+reason = "中文互联网 OSINT 调查工作站，和自媒体无关"
+
+[[ignored]]
+repo = "ChuluuMGL/yueyu-skill"
+reason = "代运营公司介绍自家服务的只读 MCP，是广告，不是工具"
+
+[[ignored]]
+repo = "quqxui/context-aware-humanizer"
+reason = "通用润色和去 AI 味，偏学术写作，不专做自媒体"
+
+# ───────── 11-23 候选 issue 和外人提交 ─────────
+
+[[ignored]]
+repo = "rocosen/flashdata-mcp"
+reason = "FlashData 早期的个人仓库，官方改在 flashdatadev/flashdata-mcp 维护，已收录那个"
+
+[[ignored]]
+repo = "alchaincyf/huashu-design"
+reason = "通用设计 skill（网页、App 原型、PPT、动画），小红书图文只是其中一项，不专做自媒体"
+
+[[ignored]]
+repo = "zenstory-ai/novel-to-game"
+reason = "小说改游戏的 skill，和自媒体无关"
+
+[[ignored]]
+repo = "jayjd/HuYaTv"
+reason = "聚合直播看片的 App，不管运营，也没有 agent 接口"
+
+[[ignored]]
+repo = "chainbase-labs/Agentkey"
+reason = "通用的联网数据插件（网页、社媒、链上数据），不专做自媒体运营"
+
+[[ignored]]
+repo = "fudiwei/DotNetCore.SKIT.FlurlHttpClient.ByteDance"
+reason = "C# 版字节跳动开放平台 SDK，给开发者用的，不是 skill"
+
+[[ignored]]
+repo = "kawsaradnan7956/youlikehits-youtube-automation"
+reason = "YouLikeHits 互刷任务的自动化，属于刷量"
+
+[[ignored]]
+repo = "dacnay816y62-hub/fantasy-dongfang-jianyuehaibao"
+reason = "通用的东方文化海报设计 skill，不专做自媒体"
+
+[[ignored]]
+repo = "chen-zeong/dtv_mobile"
+reason = "第三方直播看片客户端，不管运营，也没有 agent 接口"
+
+[[ignored]]
+repo = "xixihhhh/ai-short-drama-skill"
+reason = "AI 短剧制作 skill，属于 awesome-short-drama-skills 的范围，不在本清单"
+
+[[ignored]]
+repo = "GullAdapter71/DaVinci-Resolve-Studio-Setup"
+reason = "号称完整版的付费软件安装包，疑似破解或恶意软件"
+
+[[ignored]]
+repo = "wxkingstar/SpecFusion"
+reason = "搜中国开放平台 API 文档的开发工具，和自媒体运营无关"
+
+[[ignored]]
+repo = "qualixar/brief2mp4"
+reason = "通用的动画和解说视频生成 skill，不专做自媒体"
+
+[[ignored]]
+repo = "mashukui/douyin_one_spider"
+reason = "抖音采集的桌面 GUI 工具，没有 SKILL.md 或 MCP，装不进 agent"
+
+[[ignored]]
+repo = "gdSHAY/douyin-wm-downloader"
+reason = "下载、去水印或解析视频的工具，不管运营，也没有 agent 接口"
+
+[[ignored]]
+repo = "AoleiC/ai-mock-trade"
+reason = "A 股研究和模拟交易，和自媒体运营无关"
+
+[[ignored]]
+repo = "Raunaksplanet/Bug-Bounty-GitBook"
+reason = "漏洞赏金学习资料，和自媒体无关"
+
+[[ignored]]
+repo = "FukangZ/bilibili-subtitles"
+reason = "把 B 站长视频字幕整理成可读文稿，是给看视频的人用的，不服务账号运营"
+
+[[ignored]]
+repo = "ExecutiveShears/Streamlabs-Enhancer"
+reason = "号称完整版的付费软件安装包，疑似破解或恶意软件"
+
+[[ignored]]
+repo = "shapesaboteurdynamo/Apowersoft-Recorder-2026"
+reason = "号称完整版的付费软件安装包，疑似破解或恶意软件"
+
+[[ignored]]
+repo = "VictorActivistSay/Flashback-2026"
+reason = "号称完整版的付费软件安装包，疑似破解或恶意软件"
+
+[[ignored]]
+repo = "ManufacturingCleaver/Action-Recorder-2026"
+reason = "号称完整版的付费软件安装包，疑似破解或恶意软件"
+
+[[ignored]]
+repo = "Damuagateway/Photodirector-2026"
+reason = "号称完整版的付费软件安装包，疑似破解或恶意软件"
+
+[[ignored]]
+repo = "xCodeWraith/XCodeWraith-Edition"
+reason = "商品链接生成短视频脚本的应用，没有 SKILL.md 或 MCP，不到 1k 星"
+
+[[ignored]]
+repo = "ppppiii/tricast-danmaku"
+reason = "合并几家直播弹幕的浏览器扩展，不管运营，也没有 agent 接口"
+
+[[ignored]]
+repo = "ZombieIllusionist/Auto-Subtitle-Splitter-for-CapCut"
+reason = "号称完整版的付费软件安装包，疑似破解或恶意软件"
+
+[[ignored]]
+repo = "streetstationoversee/Dxtory-Full-Setup"
+reason = "号称完整版的付费软件安装包，疑似破解或恶意软件"
+
+[[ignored]]
+repo = "handsomeng/LJHskill"
+reason = "内容电商品牌的增长工具箱：开品选品、千川投放和直播复盘，自媒体账号运营不是重点"
+
+[[ignored]]
+repo = "idavidxiong/ai-xiezuo-skills"
+reason = "写作经验文章和提示词的汇总，没有成型的 skill 或提示词文件"
+
+[[ignored]]
+repo = "iamajmeena/pro-motion-editor-skill"
+reason = "通用的动态图形和宣传片 skill，不专做自媒体"
+
+[[ignored]]
+repo = "AlexanderAbramovPav/youtube-advisor"
+reason = "把 YouTube 频道做成问答顾问，是给看视频的人用的，不服务账号运营"
+
+[[ignored]]
+repo = "1475505/Miliastra-image-editor-webui"
+reason = "游戏界面素材编辑器，和自媒体无关"
+
+[[ignored]]
+repo = "simple-post/core"
+reason = "完整的排期应用（附带 skill 和 MCP），不到 1k 星"
+
+[[ignored]]
+repo = "mashukui/pgy_spider"
+reason = "蒲公英达人采集的桌面 GUI 工具，没有 SKILL.md 或 MCP，装不进 agent"
+
+[[ignored]]
+repo = "urzeye/xiaohongshu-redink"
+reason = "小红书图文生成的网页应用，没有 SKILL.md 或 MCP，不到 1k 星"
+
+[[ignored]]
+repo = "chatfuel-lab/wizard"
+reason = "搭 Chatfuel 机器人应用的脚手架，不管内容运营"
+
+[[ignored]]
+repo = "BlueOcean223/easydownload-skill"
+reason = "只做视频下载的 skill，不服务账号运营"
+
+[[ignored]]
+repo = "xx0x0/video-transcript-bot"
+reason = "视频转文字的 Telegram 机器人，没有 agent 接口"
+
+[[ignored]]
+repo = "xyzOvO/LiveNotify"
+reason = "开播提醒 App，不管运营，也没有 agent 接口"
+
+[[ignored]]
+repo = "M-Julius/brand-kickstart"
+reason = "起品牌名、查各处账号名有没有被占、画 logo，做的是品牌起步，不是自媒体运营"
+
+[[ignored]]
+repo = "fadii-99/job-apply-skill"
+reason = "求职工具，和自媒体无关"
+
+[[ignored]]
+repo = "ChihiroT77/Hermes-crawler"
+reason = "打包了看不到内容的 MediaCrawler 压缩包和 .bat 安装脚本，还带一个读 Edge 登录 cookie 的扩展"
+
+[[ignored]]
+repo = "oinzc/flame-contractor"
+reason = "定时给抖音好友发消息续火花，不管内容运营"
+
+[[ignored]]
+repo = "mokevnin/smm-bible"
+reason = "俄文的 SMM 教程，不是 skill"
+
+[[ignored]]
+repo = "xiaohuajia2005/dsh-douyin-skill"
+reason = "在抖音网页版替你看视频、回私信的拟人代理，不服务内容运营"
+
+[[ignored]]
+repo = "alanl1234/douyin-matrices-cli"
+reason = "已收录的 Youhai020616/douyin 的分支，加了多账号编排"
+
+[[ignored]]
+repo = "SENN-AI/CY-CharmYee"
+reason = "个人知识库和决策助手，自媒体分析只是其中一小块"
+
+[[ignored]]
+repo = "Geekhyt/dsh-markdown-studio"
+reason = "DeepSeek Harness 的 Markdown 排版插件（图形界面），仓库里的 SKILL.md 是开发用的，不是给用户装的 skill"
+
+[[ignored]]
+repo = "lovstudio/media-crawler-skill"
+reason = "只做视频下载的 skill，不服务账号运营"
+
+[[ignored]]
+repo = "peal-social/peal"
+reason = "还没正式发布的团队排期应用（附带 skill 和 MCP），不到 1k 星"
+
+[[ignored]]
+repo = "DuongBaoNgocAI/youtube-machine"
+reason = "skill 正文放在作者的服务器上，要注册账号登录才能用，仓库里只有框架"
+
+[[ignored]]
+repo = "rsohyun/feed-me-knowledge"
+reason = "把 YouTube 视频总结进 Notion，是给看视频的人用的，不服务账号运营"
+
+[[ignored]]
+repo = "0x-zeze/gta6-clipper"
+reason = "改自已收录的 op7418/Youtube-clipper-skill，作者自用，加了 GTA VI 直播切片"
+
+[[ignored]]
+repo = "obrunoamr/super-tutor"
+reason = "用 YouTube 视频排学习路线，和自媒体运营无关"
+
+[[ignored]]
+repo = "alfaris/full-production-studio"
+reason = "77 个 skill 里大多是从别的仓库搬来的（逐条标了出处），自己写的 16 个专做阿拉伯语"
+
+[[ignored]]
+repo = "OskarCosimo/My-Social-Manager"
+reason = "自部署的社媒管理平台，不到 1k 星"
+
+[[ignored]]
+repo = "nvasion/automarketer"
+reason = "社媒营销自动化平台，没有 SKILL.md 或 MCP，不到 1k 星"
+
+[[ignored]]
+repo = "luckfexuanxuan-code/galaxyapi"
+reason = "数据采集服务的介绍仓库，没有 SKILL.md 或 MCP，装不进 agent"
+
+[[ignored]]
+repo = "heng35040-hub/video-downloader"
+reason = "下载、去水印或解析视频的工具，不管运营，也没有 agent 接口"
+
+[[ignored]]
+repo = "webkubor/chat-mood-gen"
+reason = "仿微信、小红书聊天截图的生成器，不管运营，也没有 agent 接口"
+
+[[ignored]]
+repo = "Star-wsc/ccnew-vdl"
+reason = "下载、去水印或解析视频的工具，不管运营，也没有 agent 接口"
+
+[[ignored]]
+repo = "wohuishuo/xingluo"
+reason = "下载、去水印或解析视频的工具，不管运营，也没有 agent 接口"
+
+[[ignored]]
+repo = "Tom-wc/FanPost"
+reason = "自媒体多平台一键发布的桌面应用，没有 SKILL.md 或 MCP，不到 1k 星"
+
+[[ignored]]
+repo = "qvinh8726/VietSub-Studio"
+reason = "抖音视频字幕识别和翻译的桌面流程，没有 SKILL.md 或 MCP"
+
+[[ignored]]
+repo = "tianqishi1/marketing-skills-cn"
+reason = "国内营销合集：28 个里大部分是投放、电商和 SEO，自媒体内容只占小红书、抖音、公众号写作等几个"
+
+[[ignored]]
+repo = "yuanl0116/wechat-article-reader"
+reason = "下载公众号文章给自己读，是给读者用的，不服务账号运营"
+
+[[ignored]]
+repo = "voyager67/LinkedIn-Skills-360"
+reason = "LinkedIn 全流程工具包，大部分是求职、招聘和销售，发内容只占一小块"
+
+[[ignored]]
+repo = "Ekos-Labs/ekos-leads"
+reason = "找潜在客户、用 LinkedIn 做销售外联，是销售获客，不是自媒体运营"
+
+[[ignored]]
+repo = "sdawhk/douyinfeiyu"
+reason = "QQ 群聊天机器人工程，抖音只是附带的分享功能，不服务账号运营"

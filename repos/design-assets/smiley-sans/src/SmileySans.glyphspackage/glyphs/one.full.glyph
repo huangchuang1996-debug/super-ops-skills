@@ -1,0 +1,17 @@
+{
+glyphname = one.full;
+layers = (
+{
+layerId = m01;
+shapes = (
+{
+alignment = -1;
+pos = (282,0);
+ref = one;
+}
+);
+width = 800;
+}
+);
+unicode = 65297;
+}

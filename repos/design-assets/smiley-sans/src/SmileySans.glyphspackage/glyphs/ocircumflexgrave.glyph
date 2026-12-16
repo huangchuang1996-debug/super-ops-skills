@@ -1,0 +1,23 @@
+{
+glyphname = ocircumflexgrave;
+kernLeft = o;
+kernRight = o;
+layers = (
+{
+layerId = m01;
+shapes = (
+{
+alignment = -1;
+ref = o;
+},
+{
+alignment = -1;
+pos = (-21,0);
+ref = circumflexcomb_gravecomb;
+}
+);
+width = 460;
+}
+);
+unicode = 7891;
+}

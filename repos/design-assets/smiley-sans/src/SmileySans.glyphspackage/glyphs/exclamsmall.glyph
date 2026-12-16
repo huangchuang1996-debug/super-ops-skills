@@ -1,0 +1,16 @@
+{
+glyphname = exclamsmall;
+layers = (
+{
+layerId = m01;
+shapes = (
+{
+pos = (37,0);
+ref = exclam;
+}
+);
+width = 400;
+}
+);
+unicode = 65111;
+}

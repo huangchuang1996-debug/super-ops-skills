@@ -1,0 +1,7 @@
+interface:
+  display_name: "AI工作台 · 选题策划"
+  short_description: "《小红书运营手册 · AI工作台》选题池和系列规划"
+  default_prompt: "Use $xiaohongshu-topic-planner from 《小红书运营手册 · AI工作台》 to create a Xiaohongshu topic plan for this account."
+
+policy:
+  allow_implicit_invocation: true

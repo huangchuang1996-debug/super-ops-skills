@@ -1,0 +1,31 @@
+{
+export = 0;
+glyphname = caroncomb.case;
+layers = (
+{
+anchors = (
+{
+name = _top;
+pos = (267,778);
+}
+);
+layerId = m01;
+shapes = (
+{
+closed = 1;
+nodes = (
+(465,985,l),
+(375,985,l),
+(233,864,l),
+(313,864,l),
+(216,985,l),
+(136,985,l),
+(224,842,l),
+(320,842,l)
+);
+}
+);
+width = 600;
+}
+);
+}

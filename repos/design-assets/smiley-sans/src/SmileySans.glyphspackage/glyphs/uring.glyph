@@ -1,0 +1,20 @@
+{
+glyphname = uring;
+kernLeft = n;
+layers = (
+{
+layerId = m01;
+shapes = (
+{
+ref = u;
+},
+{
+pos = (-35,0);
+ref = ringcomb;
+}
+);
+width = 415;
+}
+);
+unicode = 367;
+}

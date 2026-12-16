@@ -1,0 +1,16 @@
+{
+glyphname = semicolonsmall;
+layers = (
+{
+layerId = m01;
+shapes = (
+{
+pos = (123,0);
+ref = semicolon;
+}
+);
+width = 400;
+}
+);
+unicode = 65108;
+}

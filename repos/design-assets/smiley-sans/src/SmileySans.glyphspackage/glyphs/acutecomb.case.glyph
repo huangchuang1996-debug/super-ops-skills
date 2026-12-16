@@ -1,0 +1,27 @@
+{
+export = 0;
+glyphname = acutecomb.case;
+layers = (
+{
+anchors = (
+{
+name = _top;
+pos = (231,778);
+}
+);
+layerId = m01;
+shapes = (
+{
+closed = 1;
+nodes = (
+(175,853,l),
+(265,853,l),
+(426,996,l),
+(310,996,l)
+);
+}
+);
+width = 600;
+}
+);
+}

@@ -1,0 +1,23 @@
+{
+glyphname = ocircumflextilde;
+kernLeft = o;
+kernRight = o;
+layers = (
+{
+layerId = m01;
+shapes = (
+{
+alignment = -1;
+ref = o;
+},
+{
+alignment = -1;
+pos = (-52,-14);
+ref = circumflexcomb_tildecomb;
+}
+);
+width = 460;
+}
+);
+unicode = 7895;
+}

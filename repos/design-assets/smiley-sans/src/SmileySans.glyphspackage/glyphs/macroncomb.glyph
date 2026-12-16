@@ -1,0 +1,28 @@
+{
+export = 0;
+glyphname = macroncomb;
+layers = (
+{
+anchors = (
+{
+name = _top;
+pos = (290,580);
+}
+);
+layerId = m01;
+shapes = (
+{
+closed = 1;
+nodes = (
+(163,667,l),
+(427,667,l),
+(438,743,l),
+(174,743,l)
+);
+}
+);
+width = 600;
+}
+);
+unicode = 772;
+}
