@@ -1,0 +1,4 @@
+{"id": "CASE-F01", "kind": "失败案例", "scope": "anonymous", "status": "confirmed", "title": "单人舞定妆第二版才认可成片漏动作", "terms": "单人舞 定妆 成片 漏动作 近景后退 交叉举臂 绕头 捂嘴", "adopted_fields": {"定妆": "第二版才被认可", "成片": "305帧30fps原声一致", "漏动作": ["近景后退", "约2秒交叉举臂", "绕头", "捂嘴"], "结论": "视频未获认可，缺动作必须退回"}, "revocable": true}
+{"id": "CASE-F02", "kind": "失败案例", "scope": "anonymous", "status": "confirmed", "title": "双人舞白模帧数错误", "terms": "双人舞 白模 帧数 525 527 25fps 锁脸", "adopted_fields": {"原帧数": 525, "应为": "527帧25fps", "结论": "修复后不可当作锁脸通过"}, "revocable": true}
+{"id": "CASE-S01", "kind": "成功案例", "scope": "anonymous", "status": "confirmed", "title": "手工剪纸拼贴色板与双人横移参数", "terms": "手工剪纸 拼贴 色板111 双人横移 CAM36 焦距 横坐标", "adopted_fields": {"色板": "111", "运镜": "CAM36双人横移", "焦距": "35mm", "x": "-2.2到2.2"}, "revocable": true}
+{"id": "CASE-R01", "kind": "拒绝版", "scope": "anonymous", "status": "rejected", "title": "拒绝旧稿不复用", "terms": "旧稿 拒绝版", "adopted_fields": {"结论": "拒绝版不复用"}, "revocable": true}

@@ -1,0 +1,1 @@
+{"id": "REV-01", "kind": "审片返修", "scope": "anonymous", "status": "confirmed", "title": "时间码审片与局部返修", "terms": "时间码 审片 局部返修 缺动作 退回 只改一句 保留其余", "adopted_fields": {"审片": "按时间码逐项核动作", "返修": "只改指定段，保留其余", "缺动作": "必须退回，不假通过"}, "revocable": true}

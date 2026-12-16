@@ -1,0 +1,2 @@
+{"id": "MT-01", "kind": "模型实测", "scope": "anonymous", "status": "candidate", "title": "新工具仅候选缺证据不排名", "terms": "新工具 候选 模型实测 排名 证据", "adopted_fields": {"规则": "新工具只候选，失败隔离，缺证据不排名"}, "revocable": true}
+{"id": "MT-02", "kind": "模型实测", "scope": "anonymous", "status": "isolated", "title": "失败工具隔离", "terms": "失败 隔离 工具", "adopted_fields": {"规则": "失败隔离，不进日常取用"}, "revocable": true}

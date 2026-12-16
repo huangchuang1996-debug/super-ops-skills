@@ -1,0 +1,1 @@
+{"id": "ENT-01", "kind": "实体资产", "scope": "anonymous", "status": "confirmed", "title": "实体资源导入约定占位", "terms": "实体资产 导入 约定", "adopted_fields": {"约定": "实体包稍后送达，导入时按id/kind/来源/限制登记，项目隔离"}, "revocable": true}
