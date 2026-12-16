@@ -1,0 +1,5 @@
+interface:
+  display_name: "网页与产品演示视频"
+  short_description: "使用Codex原生操作捕获的真实截图或真实录屏制作产品演示、光标提示、跟随缩放与说明片，保留实际操作和截图合成的区别。"
+policy:
+  allow_implicit_invocation: true

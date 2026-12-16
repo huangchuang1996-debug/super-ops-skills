@@ -1,0 +1,9 @@
+{
+  "kind": "local-authored",
+  "version": "2026.11.01.3",
+  "scope": "Business and platform stage routing; structured planner does not execute or grant permissions",
+  "runtime": {
+    "hyperframes": "0.8.226"
+  },
+  "portable_bundle_version": "2026.11.01.3"
+}

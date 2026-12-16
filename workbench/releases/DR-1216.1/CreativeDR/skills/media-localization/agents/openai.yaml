@@ -1,0 +1,5 @@
+interface:
+  display_name: "多语字幕与本地配音"
+  short_description: "处理本地转写、句段/实验性token时间戳、多语字幕、系统本地TTS与已提供音轨的时长对齐和合成；云端处理须依据当前授权。"
+policy:
+  allow_implicit_invocation: true

@@ -1,0 +1,14 @@
+{
+ "in_frame":["vessel","lid","handle"],"fps":24,"frames":48,"width":640,"height":360,
+ "colors":{"ivory":[0.88,0.84,0.74],"clay":[0.57,0.61,0.63],"slate":[0.1,0.17,0.19],"accent":[0.12,0.42,0.44]},
+ "camera":{"lens_mm":49,"keys":[[1,-1.24,-2.25,1.48,0,0,0.72],[24,0,-2.56,1.61,0,0,0.74],[48,1.16,-2.28,1.53,0,0,0.73]]},
+ "objects":[
+ {"name":"ground","shape":"box","color":"clay","dimensions":[40,40,0.10],"keys":[[1,0,0,-0.05]]},
+ {"name":"plinth","shape":"cylinder","color":"slate","dimensions":[1.1,1.1,0.34],"bevel":0.02,"keys":[[1,0,0,0.17]]},
+ {"name":"ring","shape":"cylinder","color":"clay","dimensions":[0.82,0.82,0.04],"bevel":0.01,"keys":[[1,0,0,0.36]]},
+ {"name":"vessel","shape":"cylinder","color":"ivory","dimensions":[0.32,0.32,0.44],"bevel":0.025,"keys":[[1,0,0,0.6]]},
+ {"name":"lid","shape":"cylinder","color":"accent","dimensions":[0.33,0.33,0.065],"bevel":0.012,"keys":[[1,0,0,0.8525],[9,0,0,0.8525],[25,0,0,1.046],[36,0,0,1.046],[46,0,0,0.8525],[48,0,0,0.8525]]},
+ {"name":"handle","shape":"sphere","color":"slate","parent":"lid","dimensions":[0.092,0.092,0.083],"keys":[[1,0,0,0.056]]},
+ {"name":"depth cue","shape":"sphere","color":"ivory","dimensions":[0.12,0.12,0.12],"keys":[[1,0.30,-0.16,0.44]]}
+ ]
+}

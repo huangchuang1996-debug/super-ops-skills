@@ -1,0 +1,5 @@
+interface:
+  display_name: "情报与公开评论研究"
+  short_description: "处理热点、RSS/Atom、竞对与评论研究；支持配置来源增量采集及CSV/JSON评论去重，平台搜索和分页使用当前Codex原生工具或获准官方接口。"
+policy:
+  allow_implicit_invocation: true

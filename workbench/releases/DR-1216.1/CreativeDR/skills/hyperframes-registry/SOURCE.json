@@ -1,0 +1,11 @@
+{
+  "repo": "heygen-com/hyperframes",
+  "ref": "8c22ddba0fda22c3ec6faa83f4686249804d299d",
+  "path": "skills/hyperframes-registry",
+  "source_url": "https://github.com/heygen-com/hyperframes/tree/8c22ddba0fda22c3ec6faa83f4686249804d299d/skills/hyperframes-registry",
+  "adapted_at": "2026-11-01",
+  "upstream_skill_sha256": "0ac5bb49dd7aed66e0d61248eca94e8c9f1a95b482c8004fb0113f724fffe6cd",
+  "adaptation": "Codex原生执行、任务范围、客户隔离与本地后端适配；上游技术资料保留。",
+  "local_runtime": "hyperframes@0.8.226",
+  "portable_bundle_version": "2026.11.01.3"
+}

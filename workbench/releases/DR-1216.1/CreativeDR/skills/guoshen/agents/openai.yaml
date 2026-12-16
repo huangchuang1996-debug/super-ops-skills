@@ -1,0 +1,6 @@
+interface:
+  display_name: "guoshen"
+  short_description: "对已提供的视频按指定平台提取语音、字幕、画面文字并做风险预检；保留识别失败、抽样覆盖和规则来源缺口，不保证过审。"
+  default_prompt: "用 $guoshen 完成当前任务的对应阶段，并核查实际产物与未覆盖项。"
+policy:
+  allow_implicit_invocation: true

@@ -1,0 +1,6 @@
+interface:
+  display_name: "GPT-Image2 Style Library"
+  short_description: "Auto-select image styles and prompt templates"
+  default_prompt: "Use $gpt-image-2-style-library to create a production-ready image prompt."
+policy:
+  allow_implicit_invocation: true

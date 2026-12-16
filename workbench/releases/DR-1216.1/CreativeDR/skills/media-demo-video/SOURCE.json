@@ -1,0 +1,10 @@
+{
+  "kind": "local-authored",
+  "version": "2026.11.01.3",
+  "license": "MIT for locally authored code and instructions",
+  "dependencies": [
+    "media-ops-router"
+  ],
+  "scope": "portable media workflow; local tests and external account acceptance separate",
+  "portable_bundle_version": "2026.11.01.3"
+}

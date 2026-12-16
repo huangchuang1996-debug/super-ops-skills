@@ -1,0 +1,6 @@
+interface:
+  display_name: "hyperframes-registry"
+  short_description: "在已选定的HyperFrames动效工程内按需查找并使用官方组件；不负责平台发布、客户内容策划或账号操作。"
+  default_prompt: "用 $hyperframes-registry 完成当前任务的对应阶段，并核查实际产物与未覆盖项。"
+policy:
+  allow_implicit_invocation: true

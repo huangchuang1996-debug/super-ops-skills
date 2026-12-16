@@ -1,0 +1,19 @@
+{
+  "schema_version": "1.0",
+  "client_id": null,
+  "account_ref": null,
+  "platform": null,
+  "form": null,
+  "requested_stage": null,
+  "content_id": null,
+  "version": null,
+  "facts": [],
+  "assets": [],
+  "outputs": [],
+  "state": "draft",
+  "execution_scope": null,
+  "platform_receipt": null,
+  "readback_evidence": [],
+  "metrics": [],
+  "blockers": []
+}

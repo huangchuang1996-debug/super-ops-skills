@@ -1,0 +1,10 @@
+{
+  "repo": "huangbai-AI/guoshen",
+  "ref": "f0761f9f745f4be285c21e89e0acee112497ddab",
+  "path": ".",
+  "source_url": "https://github.com/huangbai-AI/guoshen/tree/f0761f9f745f4be285c21e89e0acee112497ddab",
+  "adapted_at": "2026-11-01",
+  "upstream_skill_sha256": "860bc5ed65af8d9ca647b35c059d494f4fe78b86a395b2ba760d3699eaaea987",
+  "adaptation": "Codex原生执行、任务范围、客户隔离与本地后端适配；上游技术资料保留。",
+  "portable_bundle_version": "2026.11.01.3"
+}
