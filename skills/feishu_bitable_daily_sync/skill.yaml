@@ -1,0 +1,22 @@
+name: feishu_bitable_daily_sync
+title: Feishu Bitable Daily Sync
+description: Check the five stores Feishu Bitable sync still runs, force refresh the current month and rebuild the retrieval library before any data answer, and state the frozen cutoff when the sync has stopped.
+category: Work and knowledge
+include_in_prompt: false
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - ~/workspace/feishu-mcp/stores/force_refresh_fix_DRAFT.md
+  - ~/workspace/feishu-mcp/stores/daily_sync.sh
+  - ~/workspace/feishu-mcp/stores/sync_log.md
+  - feishu-five-store-daily-sync
+  measurement:
+    proxy_metric_id: objective_success_rate
+    success_criterion: Over the next 14 days every daily sync lands current-month trend records, the stores.db record count never drops after a sync, the retrieval library is rebuilt on each run, and no data answer is served from a stale retrieval library.
+    window_days: 14
+  needs_review: false
+  rationale: The live daily sync script still skips tables marked done, so the scheduled job starting 2026-11-25 would report success while new current-month records never land. The fix exists only as an unapplied draft patch verified in a sandbox, and the live daily_sync.sh comment confirms extraction skips completed tables. The full sync was interrupted by a VM restart and resumed from its breakpoint, with retrieval.db still on the 2026-11-22 build, so answering from it would serve stale figures. No existing skill covers this method, the custom Feishu doc covers connection only, and the reference-video skill is inside its measurement window and is left untouched. The repeated-handoff deterministic candidates call for a trigger cadence change, which is policy outside skill docs, so they were rejected.
+  review_after: 2026-12-08T04:07:29.117740+00:00
+  reviewed_at: 2026-11-24T04:07:29.117740+00:00
+  run_id: sirun_7a19ad7d59904fb095634b05ba683339

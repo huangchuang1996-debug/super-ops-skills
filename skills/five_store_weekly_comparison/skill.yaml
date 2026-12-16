@@ -1,0 +1,23 @@
+name: five_store_weekly_comparison
+title: Five Store Weekly Comparison
+description: Compare the five stores week over week from the Feishu library and give operational advice from the full picture, with net amounts and missing-day adjustments, when the user asks how the stores performed or what to do next.
+category: Business
+include_in_prompt: false
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - message:assistant-msg-d5f54ad1-f2c7-9ae3-da54-6a5851e9543
+  - message:assistant-msg-f272c890-4375-3582-29b9-8184f39cf570
+  - message:assistant-msg-0beaa251-dbe0-4f6e-b01c-6a65460da978
+  - message:e078e490-4240-40ae-9e28-dee40b7bf893
+  - message:assistant-msg-168c6b29-6aa8-bbfb-e472-84490184ffff
+  measurement:
+    proxy_metric_id: objective_success_rate
+    success_criterion: Over the next 14 days, weekly reports re-add daily rows for every total, never use a summary row total, never state a single platform total as an all platform total, and deliver as Feishu tables and documents with charts unless slides are explicitly asked for, with no repeat user correction for a wrong total or for the report form.
+    window_days: 14
+  needs_review: false
+  rationale: 'On 2026-12-01 the Suhanghui weekly report produced wrong totals twice in one day, both caught only by re-adding daily rows before sending: the Douyin weekly total missed Nov 29, and a November cumulative taken from an incomplete summary row overstated the covered days. The current skill has no re-add rule, no ban on summary row totals, no ban on stating a single platform total as an all platform total, and no default report form, and on 2026-12-02 the user corrected the form from slides to tables and documents with charts. Adding a mandatory re-add verification section and the Feishu tables default directly addresses the repeated failure.'
+  review_after: 2026-12-16T04:04:49.522203+00:00
+  reviewed_at: 2026-12-02T04:04:49.522203+00:00
+  run_id: sirun_f2f49c86b1e6402aa8551a600bed675d

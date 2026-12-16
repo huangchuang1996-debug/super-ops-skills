@@ -1,0 +1,10 @@
+NOTICE — fatigue-frequency-manager
+来源仓：aaron-he-zhu/aaron-marketing-skills（/tmp/blocked-release/B11/aaron-marketing-skills/ad/scale/fatigue-frequency-manager），许可：Apache License 2.0（见 LICENSE）
+安装：2026-12-11 被拦仓全部放行批次 B11（队列 L72）
+
+使用约束（与五店运营营销本体一致）：
+- 外部数字禁用：文档内频次/CTR/CVR 衰减阈值、预算等外部数字一律不得作为五店自身指标；只用用户导出的门店数据（抖音来客/美团/点评/小红书导出）。
+- 禁 API/MCP/抓取/自动发布：文档中提及的 Keyed API、MCP、爬虫、监测 API 均为上游可选面，本安装已剔除、不接入；只用用户手动导出与粘贴；不自动改价、改页面、改预算、启停投放，真实改动须经用户批准。
+- 境外平台总体不平移：Google/Meta/LinkedIn 境外投放总体不平移本地推/推广通/聚光/磁力/千川。
+- 门店数据只做参考，决策前须交叉核验。
+
