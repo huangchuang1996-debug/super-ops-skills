@@ -1,0 +1,34 @@
+[
+  {
+    "path": "scripts/search_catalog.py",
+    "sha256": "4f0cd54a052d5209439d12c46bfd717848e146b0aeca97cd72c9fbeada8196be"
+  },
+  {
+    "path": "scripts/cm16_build_index.py",
+    "sha256": "3c3bf4362ccbacb2c70265d9a6af51924ffaa402abc33badfec51512c5ac9371"
+  },
+  {
+    "path": "cm16/index.jsonl",
+    "sha256": "ae2a4588fe035125d53fd3bd75b1b2e9c1a091133aae320a57f90f7720c392ee"
+  },
+  {
+    "path": "cm16/records/cases.jsonl",
+    "sha256": "571073d514e1cc3840c1f1011c57b740579b6fe9268855202d2af8cbc7dd10da"
+  },
+  {
+    "path": "cm16/records/entity_assets.jsonl",
+    "sha256": "7757bb8e395c6b04ec310edfbb392a611f831ba57f09b3bf6f15f847090bc98d"
+  },
+  {
+    "path": "cm16/records/model_tests.jsonl",
+    "sha256": "077d1e2b2d1f274966caf9f387421a5d7f7acb19167a3cc77c2737bca2c323dc"
+  },
+  {
+    "path": "cm16/records/preferences.jsonl",
+    "sha256": "cdd9280ab08e6e35a104194d12d790024a8616348fc5a8137bf208a950495549"
+  },
+  {
+    "path": "cm16/records/review_repairs.jsonl",
+    "sha256": "9c052ecb57d48c3ff236290280a3b9e60a6cff26358662fbf095297590bd1185"
+  }
+]
