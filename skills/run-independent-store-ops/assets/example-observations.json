@@ -1,0 +1,41 @@
+{
+  "store": "example-store.test",
+  "period": "daily",
+  "generated_at": "2026-08-01T09:00:00+08:00",
+  "currency": "USD",
+  "observations": [
+    {
+      "id": "sales-order-anomalies",
+      "status": "ok",
+      "summary": "最近完整数据日的订单、支付、取消与退款已核对，未发现异常",
+      "observed_value": "12 paid orders; 0 cancellations; 0 refunds",
+      "source": "Example order export",
+      "observed_at": "2026-08-01T08:30:00+08:00"
+    },
+    {
+      "id": "paid-media-overspend",
+      "status": "alert",
+      "summary": "广告花费达到日预算的 92%，当前尚无已验证购买",
+      "observed_value": "Spend USD 184 / daily budget USD 200; verified purchases 0",
+      "source": "Example campaign export + order export",
+      "observed_at": "2026-08-01T09:00:00+08:00",
+      "recommended_action": "复核转化回传、搜索词和落地页；调整预算前提交审批",
+      "owner": "投放负责人",
+      "approval_required": true,
+      "approval_action": "如确认持续无有效购买，再审批暂停或降低对应活动预算"
+    },
+    {
+      "id": "inventory-sync",
+      "status": "unknown",
+      "summary": "只有前台有货状态，无法验证多仓库存同步",
+      "missing_evidence": [
+        "available",
+        "on_hand",
+        "updated_at"
+      ],
+      "evidence_source": "库存平台或 3PL 导出",
+      "next_action": "导出当前多仓库存数量与最近同步时间",
+      "owner": "供应链负责人"
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+# NOTICE — review-my-script（口播稿新鲜眼审稿）
+
+- 来源：kyle-chalmers/script-to-screen 之 skills/review-my-script（GitHub），许可 MIT（LICENSE 文件随附，Copyright (c) 2026 Kyle Chalmers）。
+- 安装范围：仅 SKILL.md 纯 Markdown 文档；同仓其余技能（plan-my-video、write-my-script 除外）未随装。
+- 方法红线：只审稿、不改稿；审稿人须是未参与写稿的新会话（Muse 子代理或新开对话），写稿人自己不审自己写的稿；报告最多 7 条发现，按是否属实、是否合使命、是否像本人说话三类排；老板逐条定夺，改稿回写稿会话。
+- 本技能不作 API 调用、不做自动发布、不做代运营。

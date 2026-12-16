@@ -1,0 +1,11 @@
+id,minimum_current_evidence,preferred_sources,missing_evidence_action
+sales-order-anomalies,"订单日期；金额；支付状态；取消时间；退款金额","Shopify Orders；支付平台","补充最近完整数据日的订单、取消与退款明细"
+abandoned-checkout-flow,"弃购创建时间；最后更新时间；金额；挽回流程触发与发送状态","Shopify Abandoned Checkouts；CRM 自动化","导出当前弃购与挽回发送记录"
+customer-complaints,"工单创建时间；状态；优先级；退款或投诉状态","客服平台；退款后台；邮箱","导出未关闭工单、退款申请与投诉清单"
+risk-compliance-notices,"通知时间；平台；风险类型；严重度；处理状态","Shopify；Google Ads；支付机构；物流平台","导出或读取当前风险与合规通知"
+storefront-critical-path,"首页、商品页、购物车、结账入口的当前浏览器复测结果","真实浏览器；站点监控","在不提交订单的前提下复测完整购买链路"
+inventory-sync,"商品或变体；库存位置标识；available；on_hand；updated_at；同步状态","Shopify InventoryLevel；仓库或 3PL","导出多仓库存数量与最近同步时间"
+paid-media-overspend,"日期；campaign_id；活动状态；日预算；花费；点击；主要转化；转化价值；转化动作","Google Ads campaign 级查询；Shopify Orders","补充 campaign 级预算与转化动作数据；不得仅依赖 ad_group 查询"
+payments-logistics,"支付状态；履约创建时间；承运商；物流事件状态与时间；预计送达；实际送达","Shopify Fulfillment events；承运商；3PL","补充承运商扫描和预计/实际送达时间"
+promotion-stacking,"折扣类型；开始/结束时间；叠加规则；适用商品；使用记录；结账验证","Shopify Discounts；带商品的只读结账复测","导出折扣规则并复测实际结账价格"
+reviews-reputation,"评论创建时间；评分；发布状态；回复状态","Shopify 评论应用；第三方评论平台","导出当前新增评论与低分评论"
