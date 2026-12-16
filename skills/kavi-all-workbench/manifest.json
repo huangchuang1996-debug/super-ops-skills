@@ -1,0 +1,158 @@
+{
+  "name": "kavi-all-workbench",
+  "version": "KAW-2026-12-14+CM16.1",
+  "snapshot": "2026-12-16",
+  "excluded": [
+    "codex-workbench",
+    "kavi-all-workbench (self, in catalog counts)"
+  ],
+  "counts": {
+    "catalog_total": 8960,
+    "installed_skills": 1668,
+    "custom": 1611,
+    "system": 57,
+    "verified": 21,
+    "chains": 26,
+    "teams": 12,
+    "activation": {
+      "A-直接启用": 21,
+      "B-读后启用": 1649,
+      "C-核后启用": 1163,
+      "D-候选线索": 6115,
+      "E-隔离/外部/授权": 12
+    }
+  },
+  "files": [
+    {
+      "path": "README.md",
+      "bytes": 2618,
+      "sha256": "11809a64b264a60b470a2d3da4b93c17f5b7229994fa1d92410830d20d09813b"
+    },
+    {
+      "path": "SKILL.md",
+      "bytes": 7645,
+      "sha256": "318ceca738781f726a83b3e5881ab928c8277a6dbe9a00173ba5d89c9ee04de0"
+    },
+    {
+      "path": "verify.txt",
+      "bytes": 55,
+      "sha256": "88223b1ce4d415eb6d9d10396265a6154cfb6804dc986901b83d0be79dcb22b7"
+    },
+    {
+      "path": "workflows.md",
+      "bytes": 6522,
+      "sha256": "65465a5f0c6e1d2881e21785b2a13541c0ee10dc1c980c6e8218a0f6b672f00c"
+    },
+    {
+      "path": "routing/copy-social.md",
+      "bytes": 1294,
+      "sha256": "6155609698f8b249de772a9b9721480a813ff4898f775f327203635d6e0664da"
+    },
+    {
+      "path": "routing/creative-media.md",
+      "bytes": 4219,
+      "sha256": "2c6c56f5019d9da5796321fbc6da78ec64ce6dab6a1cc0c0b55f111bf2f85617"
+    },
+    {
+      "path": "routing/data-office.md",
+      "bytes": 1652,
+      "sha256": "4f5a01151fa946f3814985ff37ffa29309da773e2aa779f215bea8efc21910b6"
+    },
+    {
+      "path": "routing/design-engineering.md",
+      "bytes": 1712,
+      "sha256": "8f90d3374a29029d03752e7260645a9483c4af720790d10a814726e73db44457"
+    },
+    {
+      "path": "routing/marketing-store.md",
+      "bytes": 2379,
+      "sha256": "53256efc37dc255dfd5c947faf5d275339d2477526f42fb861ab7132ebcad0e8"
+    },
+    {
+      "path": "routing/research-persona.md",
+      "bytes": 2226,
+      "sha256": "05d55098a83dcec9afbfbd129d199df73e63e19bcdf17a5cf2770b51c0fd846f"
+    },
+    {
+      "path": "routing/selection.md",
+      "bytes": 2512,
+      "sha256": "ed143c065f5d8fabc73779a52e55abfd6ccbef8bdaa0d6cc2048c66b2e4b5ce4"
+    },
+    {
+      "path": "routing/status-gates.md",
+      "bytes": 2485,
+      "sha256": "c9f76a13389e44ea6400ee02c06a089d040f688624cf7f8f85f7f67b09c8784b"
+    },
+    {
+      "path": "catalog/all-catalog.tsv",
+      "bytes": 5391186,
+      "sha256": "e0155507e51132fac3406ee3e5d274af2db519c8b47e07587f553ef0968f514e"
+    },
+    {
+      "path": "catalog/focus-90.md",
+      "bytes": 72647,
+      "sha256": "6b1fa7adab2c6786da03bf4915d66782068028781caee8f3019d4e2532cae74c"
+    },
+    {
+      "path": "catalog/installed.tsv",
+      "bytes": 663417,
+      "sha256": "d59150cc05320470dfed36ad016edec45095b89eab8f4566262c8148f7e5cb4d"
+    },
+    {
+      "path": "catalog/routing-catalog.tsv",
+      "bytes": 4248969,
+      "sha256": "32799be99ad6d75b79e624ad16c03410001705cd69e176fcd12784e6fb02c7b6"
+    },
+    {
+      "path": "catalog/stats.json",
+      "bytes": 157,
+      "sha256": "523db4dc27f54236821328e38c034a71e5f6e4628d138cbcc20f1b6d983e0621"
+    },
+    {
+      "path": "catalog/stats.md",
+      "bytes": 4043,
+      "sha256": "8814646cfcde073dbfeaac5ff74f9438fb51d1a102def63eed2368d50b0cff2c"
+    },
+    {
+      "path": "catalog/team-dossiers.md",
+      "bytes": 3952,
+      "sha256": "6f70951b2fe40ec5e806c23e78ac30d0c164565fff9767d3724c35e01aef4f72"
+    },
+    {
+      "path": "chains/chains.jsonl",
+      "bytes": 12366,
+      "sha256": "e27fc7ee619cc546265866c9a82531a7b27ce65bde90118cc2608c3a942f889f"
+    },
+    {
+      "path": "teams/teams.json",
+      "bytes": 5917,
+      "sha256": "0463b77fcc2229b20e98912b464a7422bdabdf328298bd114d4bce68def4c5e5"
+    },
+    {
+      "path": "teams/teams.md",
+      "bytes": 4885,
+      "sha256": "a0d784a6cc983e60192b46787e543db49e22b9517c4301eeb51af807977aa257"
+    },
+    {
+      "path": "scripts/build_routing.py",
+      "bytes": 10754,
+      "sha256": "8c8a6e0bae4082319160671858549cf8989f6569ccf318a96b427611b57756f5"
+    },
+    {
+      "path": "scripts/rebuild_index.py",
+      "bytes": 4548,
+      "sha256": "077dedcf82ddf07eac0381485df503ea4b2dec261a4b4a36531cede9701a53bd"
+    },
+    {
+      "path": "scripts/search_catalog.py",
+      "bytes": 4501,
+      "sha256": "b2d0bb89a44a46799e1c81ab61fbe4dcd05bcba9f1dda50406e0bf3605b452e7"
+    }
+  ],
+  "cm16": {
+    "package": "CM16.1",
+    "sha256": "a8f85db5f6b901acbd9cd927363e2acdf22c3cef70762bc0ec7d8d5c0522ae48",
+    "baseline_ok": "124/124",
+    "namespace": "cm16/ + codex-workbench/cm16/"
+  }
+}

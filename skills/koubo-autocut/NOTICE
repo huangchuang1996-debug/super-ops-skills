@@ -1,0 +1,5 @@
+来源：siliconhiker/koubo-autocut（MIT © 2026 siliconhiker）。
+内容：SKILL.md + references/pitfalls.md（英语口播词级剪辑：本地 Parakeet 转写→人工写 edit.json→脚本算剪切点/字幕/BGM/渲染；竖屏字幕安全区、VFR→CFR 等实操坑）+ scripts/ 下 7 个脚本（common.py、transcribe.py、plan.py、check.py、bgm.py、mix.py、render.py，全部 SHA 校验通过）。
+逐审（2026-12-12 轮次 round-2026-12-12-0509-github，7 个脚本逐行读完）：仅标准库 + numpy（transcribe/check 另需 sherpa-onnx）；subprocess 只调用户本机 ffmpeg/ffprobe，参数固定；无网络、无凭据读取、无回传。唯一例外：transcribe.py 首次运行时从 GitHub release 下载约 480MB Parakeet 模型到 ~/.cache/koubo-autocut（文档已明示，用户首次使用时触发）；tarfile.extractall 未加 filter，来源为官方 sherpa-onnx 发布包，风险低但记备。
+限制：首次使用需 uv + ffmpeg + 约 480MB 模型下载；assets/fonts/NotoSansSC-Bold.ttf（10.5MB 二进制）未随装（连接器只取文本），只有 OFL.txt 随装——渲染时可用 render.py --fontsdir 指向本地字体目录，或用系统已装字体。
+安装：2026-12-12 轮次 round-2026-12-12-0309-github（文档）；脚本补装于 round-2026-12-12-0509-github，python3 -m py_compile 通过。

@@ -1,0 +1,11 @@
+name	canonical_path	chain	role	note
+douyin-downloader	workspace/custom-skills/douyin-downloader/SKILL.md	media-replica	补位	原片摄入：用户提供链接且有权时解析下载供复刻/拆解；不作抖音已通证明，不默认启用
+cine-motion-workbench	workspace/custom-skills/cine-motion-workbench/SKILL.md	cine-motion-preview	主用	routing 目录缺登记，链 steps 已含；CM16 补登记关联
+messaging	/opt/muse/skills/messaging/SKILL.md		别名canonical	系统入口，与自定义 messaging 同名不同路径，引用须带路径
+messaging	workspace/custom-skills/messaging/SKILL.md		别名canonical	自定义入口，与系统 messaging 同名不同路径，引用须带路径
+creator-outreach	workspace/custom-skills/creator-outreach/SKILL.md		别名canonical	与 creator-side-outreach 同 name，canonical 以目录区分
+creator-outreach	workspace/custom-skills/creator-side-outreach/SKILL.md		别名canonical	name 同为 creator-outreach，目录为 creator-side-outreach
+live-stream-clip-editor	workspace/custom-skills/live-stream-clip-editor/SKILL.md	footage-edit	别名canonical	与 livestream-clip-editor 仅连字符差异，不合并
+livestream-clip-editor	workspace/custom-skills/livestream-clip-editor/SKILL.md	footage-edit	别名canonical	与 live-stream-clip-editor 仅连字符差异，不合并
+task-management	/opt/muse/skills/task-management/SKILL.md	engineering	多命中裁决	routing 两行：id7841已安装/engineering 优先于 id5034仅检索/media-replica
+form-design	/opt/muse/skills/form-design/SKILL.md	poster-image	多命中裁决	routing 两行同链，id7001已安装优先于 id2004仅检索
