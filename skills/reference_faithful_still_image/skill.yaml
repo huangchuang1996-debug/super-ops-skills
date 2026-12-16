@@ -1,0 +1,31 @@
+name: reference_faithful_still_image
+title: Reference-Faithful Still Image
+description: Redesign a supplied photo keeping environment, people and dish unchanged, or build a character view set and outfit swaps as single images with library admission only after the user confirms face consistency.
+category: Media
+include_in_prompt: false
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - message:d3b16841-5f96-4414-bef3-e37ddc7f39db
+  - message:7612ebc1-6d40-4fc4-8237-03063cf3f0cc
+  - message:fd4ec208-027f-4a11-8df6-4bc6cd853dbf
+  - message:65d98da5-be78-4d62-9058-a8246fbeac90
+  - message:8a6751e4-f9fd-4413-bdb0-37ef5ab42d8a
+  - message:e954f930-e986-491a-ae19-8d6e026877e7
+  - message:b426d96f-1bef-4bde-b5e3-531a1595454f
+  - message:e69789c3-9720-4840-a093-d5009ed0ccc0
+  - message:ed523a71-95ca-495b-bd44-0006fe71d4b7
+  - message:a1328985-4f3a-4181-b22d-5b41066910e0
+  - message:66fc1c5e-b5b5-44cd-abc6-db68a99d2961
+  - message:1a025597-2ef0-41ce-a102-9091a5bd2c60
+  - message:1c8bcfda-be68-4e44-a8ef-af2d2f760fae
+  measurement:
+    proxy_metric_id: objective_success_rate
+    success_criterion: Over the next 14 days, still redesigns keep the supplied environment, people and dish unchanged with no banned wording and match the locked format, character view sets are generated one single image per view at the locked resolution with the exact count and framing, no outfit or expression variant enters the asset library or serves as an identity reference before the user confirms face consistency, blocked or altered garments are reported instead of silently changed, and no repeat user correction is needed for a multi-panel sheet, a drifted library entry or a self-certified face match.
+    window_days: 14
+  rationale: 'On 2026-11-30 the user sent 14 photos for a Jiangnan soft decoration redesign, then corrected the work twice in one afternoon, once to remove 1925 and Republic era Changsha wording (message:fd4ec208-027f-4a11-8df6-4bc6cd853dbf) and once to stop changing the actual environment and use soft decoration effects only (message:65d98da5-be78-4d62-9058-a8246fbeac90). The same day a five style Napoleon cake batch was split by the four image per message limit, the fifth style was deferred, a vertical remake was needed to fix pale side margins that were not full bleed, and the user repeated a request for the fifth 9:16 image after it was already delivered (message:e69789c3-9720-4840-a093-d5009ed0ccc0). Skill search found no still image skill that locks banned wording, an unchanged environment, and a batch split plan: image and ai_image_prompting cover generation and prompting, and layman_prompt_library covers poster text and consistency without those constraints. On 2026-12-15 a 24 view character set was generated three times as a multi-panel sheet that cropped full-body views and once produced 20 panels, until the user ordered single images at 2K and later corrected a multi-image preview again. The same evening an outfit swap was silently lengthened and restyled after a generation block, and a further swap whose face had drifted had to be kept out of the asset library by user correction. The skill covered neither single-image view generation nor candidate-versus-library admission, and its sample-first rule had no full-production mode for the user order to keep producing without batch questions.'
+  review_after: 2026-12-30T00:00:00+00:00
+  reviewed_at: 2026-12-16T00:00:00+00:00
+  needs_review: false
+  run_id: sirun_fda331c4e1f04cc4afc16623067b44eb

@@ -1,0 +1,2 @@
+# NOTICE
+方法来源 igennova/reelfx（MIT，Copyright (c) 2026 reelfx contributors；LICENSE blob SHA d6098ae1791d29dc3e9f3e26dd1b11a5281e450b，已校验）。本技能为中文方法蒸馏：只学剪辑决策法与 24 种动效的视觉语言，未复制原文；原版 24 篇 SKILL.md 未装入本库（均为绑定 reelfx 命令行程序的薄指令桩，且该程序需 macOS Apple Silicon + 本地工具链）。核查记录：README.md 20982 字节 SHA 638f4e09…、AGENTS.md 4560 字节 SHA 67e8f6d7…、24 篇 SKILL.md（1005–7645 字节）SHA 全部校验通过；ai_editor.py 与 brain.py 已读，确认 Anthropic Key 只用于可选的 Claude 选片功能，核心渲染无 API。GSAP 为“Standard No Charge”许可（免费含商用，非 OSI 开源），渲染时外部加载、不随附。本技能不含可执行程序，无 API、无账号、无付费。

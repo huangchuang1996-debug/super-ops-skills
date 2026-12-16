@@ -1,0 +1,31 @@
+name: reference_faithful_short_video
+title: Reference-Faithful Short Video
+description: Make a short video or GIF that matches a reference, copy exact motion by pose extraction, and for a named character confirm a first-frame anchor from approved library views before generating, with the original audio carried over.
+category: Media
+include_in_prompt: false
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - message:assistant-msg-380f2fb9-06bd-48e6-9e63-19bb9d116df6
+  - message:assistant-msg-1ff1fedd-aaef-4882-82cf-692c8b6c1c32
+  - message:assistant-msg-ef178408-3042-4276-9ad6-95d90b2e48bb
+  - message:assistant-msg-8c38d09b-8258-4837-a53e-b34aab918a17
+  - message:73ed2fde-e831-4be2-a80d-0b567f5e1222
+  - message:c2057d19-35e2-4bf9-bb26-05a467881b55
+  - message:70d38f31-0da8-4b9f-afa9-bc7404e310bc
+  - message:c476eadb-484b-4c9f-8b02-a0c858135316
+  - message:85553b14-6545-4a81-a11d-29f6b6106933
+  - message:5c0e1985-57ac-47a8-b704-9d24dc53a5f8
+  - message:1a025597-2ef0-41ce-a102-9091a5bd2c60
+  - message:d125a2a0-1f0b-4386-850d-398e0642fb62
+  - message:c2b9d147-e6bf-47d0-a030-e4d5dde1b818
+  measurement:
+    proxy_metric_id: objective_success_rate
+    success_criterion: Over the next 14 days, named-character replicas start from a first-frame anchor built only from original or user-approved library views and confirmed by the user for face and outfit before any video generation, exact motion copies still use pose extraction with exact decoded frame counts, bone length and foot lock figures measured from final coordinates, and packages with hashes and a tested rerun command, delivered replicas carry the original audio or a pre-generation warning, and no repeat user correction is needed for a drifted identity reference, a self-certified face match or generator music presented as the original.
+    window_days: 14
+  needs_review: false
+  rationale: 'On 2026-12-01 the ONE HIT direct 10 second film lost LOOK 05, spelled the final title ONF HIT, carried conflicting look labels in the same frames, and let the opening run about 3 seconds before LOOK 01 appeared. The same day retrieval found no prompt can force a locked face and named four working locks: a clean neutral portrait as image input every shot, a verbatim character description pasted unchanged, wardrobe and hairstyle locked separately per segment, and segmented generation with text added afterwards. The skill then contained none of those locks, so a multi-look brief followed as written would repeat the same failure. On 2026-12-14 a generated white model dance was rejected as wholly wrong in motion, and the pose extraction route that replaced it needed repeated user corrections for a two frame shortfall, identity swaps and merged detections, a copied facing angle, and a shin length error after foot locking, none of which the skill covered before the 2026-12-15 edit. On 2026-12-15 the user set replica gates in the morning, then in the evening a night dance replica lost face consistency and a second replica was rejected as completely different in person, motion and music. The assistant admitted it had used an outfit-swap set the user had just judged face-inconsistent and ordered kept out of the library as the identity reference, had claimed the person matched, had relied on a text timeline, and had left generator music in place. The redo order was anchor first with user confirmation before video, and the next anchor still changed the outfit because it was described in text without an outfit reference image. The skill had portrait and verbatim-description locks but no provenance check, no anchor confirmation gate and no original-audio check.'
+  review_after: 2026-12-30T00:00:00+00:00
+  reviewed_at: 2026-12-16T00:00:00+00:00
+  run_id: sirun_f2f49c86b1e6402aa8551a600bed675d

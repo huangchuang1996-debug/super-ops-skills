@@ -1,0 +1,7 @@
+# NOTICE
+
+Source: runxhq/runx, skills/redact-pii, Apache-2.0 (see LICENSE; upstream NOTICE: runx, Copyright 2026 nilstate). Installed 2026-12-11, cross-parallel line 1jo (customer-service round 13).
+
+Local modifications: run.yaml, tests, evals, fixtures and packets not copied; the runx host runtime (minimum_runx, data.digest/data.compare tools, local run/continuation records) is NOT installed or required — work manually from user-supplied content only: semantic review first, exact-quote selections, then deterministic replacement. redact-pii.mjs is pure local JavaScript with no imports, no network, no environment or credential access; it was reviewed, not run, and may only be run locally on user-supplied text with approval. No API key, account, payment or sending/publishing is permitted by this skill.
+
+Boundaries: a ready verdict is a treatment under the selected policy, never a guarantee of complete anonymity. The residual scanner covers email, US-SSN-shaped, payment-card (Luhn) and generic phone-digit patterns; it does not prove absence of Chinese names, addresses, ID-card numbers, quasi-identifiers or sensitive inferences — those rely on semantic review, and ambiguity means needs_review/blocked with no text released. Never include matched quotes in a released report; keep source and detection proposals private. Store data is reference only; empty means unknown, never zero. Real sending, exporting, publishing, complaint/appeal submission or customer contact requires explicit approval, one item at a time. Never collect credentials.
