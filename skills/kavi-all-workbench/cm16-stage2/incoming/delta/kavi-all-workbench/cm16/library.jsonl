@@ -1,0 +1,1110 @@
+{"id":"U01","group":"外部原库","name":"POSE & CHARACTER Atlas｜AI 角色三合一参考库","terms":"白模 姿势编号 深度图 服装 虚构人像 人物白模 姿势库 白模库 角色参考 深度图 姿势编号 白模／姿势／服装／人像 姿态、遮挡、构图与空间关系；不是可驱动人物的骨骼资产或连续动作 DOT-05 角色三合一 角色库 姿态参考 三维白模 静态白模 深度参考"}
+{"id":"U02","group":"外部原库","name":"Blender Studio Human Base Meshes","terms":"人体网格 CC0 真人比例 拓扑 Blender 人体白模 人体底模 三维人体底模 人体灰模基础网格，非特定人物资产 人体底模／中性拓扑 人体基础模型 人体网格 三维白模"}
+{"id":"U03","group":"外部原库","name":"MakeHuman 官方 base.obj","terms":"base.obj MakeHuman 真人比例 OBJ 人物白模 三维人体底模 Blender 基底不兼容时的通用人体拓扑备选 人体基础拓扑 人体基础网格"}
+{"id":"U04","group":"外部原库","name":"Google MediaPipe canonical_face_model.obj","terms":"MediaPipe canonical_face_model.obj 脸部拓扑 landmarks 人脸网格 面部拓扑／关键点 无身份的规范人脸拓扑及关键点拟合；不含用户脸部资产 面部拓扑／关键点 人脸白模 人脸拓扑"}
+{"id":"U05","group":"外部原库","name":"Qwen21 姿势工作流／VNCCS 白模索引（仅目录）","terms":"仅待核原始记录"}
+{"id":"U06","group":"外部原库","name":"Creative_Expert_Team_V2_All_In_One(1).zip／Creative_Expert_Teams_V3_All_In_One(1).zip","terms":"film-graybox-v2 camera_samples camera_tracks 分镜 骨骼 分层预演 四镜头白模 预演 灰模 四镜头白模／骨骼、机位方法 检索四镜头白模、机位矩阵、每镜提示词与验收方法；只索引方法，不交资产 四镜头白模包"}
+{"id":"U07","group":"外部原库","name":"Creative_Expert_Teams_V6_Complete_Social_Memory(1).zip","terms":"Commercial Sources Commercial Prompts 广告案例 影视 摄影 提示词卡 案例库 提示词库 商业案例库／原创提示词库 打开既有参考和提示词目录后，按镜头、材质、构图、受众或用途检索"}
+{"id":"U08","group":"外部原库","name":"《Dot视频工作室_44个开源项目核对.md》与《Dot云端制片工作流_v1.md》","terms":"44项能力路由 剪辑拆片 音效 人物 开源核对 工具路由／非素材库 查可选工具、历史实测与待测，避免把工具目录当素材授权"}
+{"id":"U09","group":"外部原库","name":"Wan2.2 Animate 官方现成流程","terms":"Wan2.2 Animate 原视频动作参考 表情 姿态序列 动作驱动／人物视频工具 给 Codex 查动作与相机参考到底从哪里进模型；不是人体、动作片库 DOT-07"}
+{"id":"A01","group":"外部整理","name":"Atlas 白模与深度原站","terms":"pose depth 轮廓 镜头视角 白模／深度 同一 ID 对照白模与深度"}
+{"id":"A02","group":"外部整理","name":"Atlas 写实和动漫服装原站","terms":"写实服饰 动漫服饰 服装轮廓 图像／服装 查轮廓、材质和造型对照"}
+{"id":"A03","group":"外部整理","name":"Shisei 中国历代服饰","terms":"Shisei 朝代 服饰 历史造型 图像／历史服饰 按时代和视角查造型 历代服饰 历代服饰库"}
+{"id":"A04","group":"外部整理","name":"CharaDB 动漫角色服饰（来源及许可）","terms":"CharaDB 角色服装 标签 图像／动漫服装 角色服装与标签研究，不转图库 二次元服饰／标签"}
+{"id":"A05","group":"外部整理","name":"Atlas 虚构 AI 人像原站","terms":"portrait 虚构人像 构图 造型 图像／虚构人像 研究正脸、构图和造型氛围，不替换指定真人"}
+{"id":"A06","group":"外部整理","name":"Ballet PoseStudio／MIU 主姿势库","terms":"Ballet 舞蹈 VNCCS MIUProject 骨骼 骨骼／动作姿态 查舞蹈姿势和社区骨骼格式 舞蹈骨骼／社区姿势格式 芭蕾 舞蹈白模"}
+{"id":"A07","group":"外部整理","name":"V6 云端声音链","terms":"Piper 混音 原声 审听 声线 声音／本地工具 查如何配音、混音、测试响度；不是现成音效素材许可"}
+{"id":"A08","group":"外部整理","name":"七条美食公开参考片拆解（仅目录级）","terms":"美食短视频 餐饮广告 图序 运镜 实拍 美食案例 餐饮案例 视频案例／餐饮镜头 仅检索餐饮镜头类型和分析方法；不传视频、逐帧资料或项目资料"}
+{"id":"A09","group":"外部整理","name":"V2/V3 四镜头预演衍生索引","terms":"SH010–SH040 相机轨 景别 镜头时码 参考绑定 动作／运镜／灰模方法 按镜头 ID 查摄像机轨、时码和提示词拆法"}
+{"id":"A10","group":"外部整理","name":"创作专家团 V7 历史参考索引","terms":"V7 70 个商业来源 48 张卡 版本核对 版本线索 V7 线索；本次可打开的 V6 为逐项索引基线"}
+{"id":"G01","group":"历史缺口","name":"独立可商用音效／配乐素材库","terms":"仅待核原始记录"}
+{"id":"V6-S-IMG-S-001","group":"案例来源","name":"YouMind · Awesome Nano Banana Pro Prompts","terms":"商业摄影 商品营销 人物参考 场景构图 IMG-S-001 V6 商业来源／prompt_image_library 优先检索 product-marketing、ecommerce-main-image、photography、food-drink、a"}
+{"id":"V6-S-IMG-S-002","group":"案例来源","name":"YouMind · Awesome Seedream 4.5","terms":"海报 商业版式 餐饮与场景 多语言图像 IMG-S-002 V6 商业来源／prompt_image_library 海报如何交代主视觉、文本区域和信息层级；图文、风格与用途的对应关系"}
+{"id":"V6-S-IMG-S-003","group":"案例来源","name":"YouMind · Awesome GPT Image 2","terms":"图像编辑 人物与服装 商业插画 排版示意 IMG-S-003 V6 商业来源／prompt_image_library 带身份参考、服装参考和场景约束的描述方式；局部编辑与新图创作的任务边界"}
+{"id":"V6-S-IMG-S-004","group":"案例来源","name":"jamez-bondos · Awesome GPT-4o Images","terms":"变体设计 参考图改造 微缩与物件 中文案例 IMG-S-004 V6 商业来源／prompt_image_library 需要上传参考图时如何说明输入条件；同一构图如何迁移到不同对象"}
+{"id":"V6-S-IMG-S-005","group":"案例来源","name":"ImgEdify · Awesome GPT4o Image Prompts","terms":"物件材质 产品概念 透明容器 卡片与小型场景 IMG-S-005 V6 商业来源／prompt_image_library 同类物体的硬度、透光性、表面处理如何产生不同视觉效果；主体尺度与镜头视点的对应"}
+{"id":"V6-S-IMG-S-006","group":"案例来源","name":"Black Forest Labs · Official Skills（只读图像方法）","terms":"提示词结构 照明 文字 模型差异 IMG-S-006 V6 商业来源／official_prompt_reference 光线和主体优先于空泛质量词；将准确文字用明确内容和位置来描述"}
+{"id":"V6-S-IMG-S-007","group":"案例来源","name":"Google · Gemini/Nano Banana 图像生成与编辑官方指南","terms":"参考图角色 多轮编辑 局部修改 人物一致性 IMG-S-007 V6 商业来源／official_control_guide 每张输入图只分配清晰角色：身份、结构、构图、材料或光线；局部变化必须与原图透视和照明融合"}
+{"id":"V6-S-IMG-S-008","group":"案例来源","name":"Google · Nano Banana Pro 七条提示技巧","terms":"艺术指导 品牌应用 图像组合 画幅适配 IMG-S-008 V6 商业来源／official_prompt_showcase 把主体、动作、地点、构图、媒介和编辑要求写清；一张参考管姿态，一张参考管视觉语言等角色拆分"}
+{"id":"V6-S-IMG-S-009","group":"案例来源","name":"Black Forest Labs · FLUX.2 Pro/Max 提示指南","terms":"摄影与镜头 多图参考 色彩归属 版面 IMG-S-009 V6 商业来源／official_control_guide 重要主体和动作写在前面；将色值关联到具体物体而非整张图"}
+{"id":"V6-S-IMG-S-010","group":"案例来源","name":"Black Forest Labs · Kontext 图像编辑示例","terms":"最小改动 文本替换 标注定位 连续编辑 IMG-S-010 V6 商业来源／official_control_guide 用目标对象及旧值/新值定位局部修改；把本轮可变部分与保留部分写成两张清单"}
+{"id":"V6-S-IMG-S-011","group":"案例来源","name":"OpenAI · Image prompting 官方指南","terms":"商业真实感 参考图编辑 产品抠图 草图转成图 IMG-S-011 V6 商业来源／official_prompt_showcase 明确用途、实物细节、镜头和光线关系；保留几何、标签和身份的局部编辑约束"}
+{"id":"V6-S-IMG-S-012","group":"案例来源","name":"OpenAI · Image generation 能力与输出格式","terms":"透明背景 掩码与标注 输出规格 版本适配 IMG-S-012 V6 商业来源／official_capability_reference 尺寸、格式、背景和真实 alpha 的验收；掩码/标注与原图尺寸、方位关系"}
+{"id":"V6-S-IMG-S-013","group":"案例来源","name":"ByteDance Seed · Seedream 4.5 官方展示","terms":"材料替换 阴影联动 图像保真 海报排版 IMG-S-013 V6 商业来源／official_prompt_showcase 材质变化应同步改变反射/折射；被替换物体与投影的因果联系"}
+{"id":"V6-S-IMG-S-014","group":"案例来源","name":"Google Cloud · Imagen 提示与图像属性指南","terms":"摄影语言 镜头距离 材质描述 对照实验 IMG-S-014 V6 商业来源／official_control_guide 用同一主体只改一个视觉变量来选方向；机位与景别负责叙事，不靠相机品牌堆砌"}
+{"id":"V6-S-IMG-S-015","group":"案例来源","name":"Adobe Firefly · 构图参考与风格参考","terms":"构图参考 参考强度 风格参考分离 IMG-S-015 V6 商业来源／official_control_guide 构图参考只控制结构，风格参考只控制视觉语言；把主体身份与构图/风格解耦"}
+{"id":"V6-S-IMG-S-016","group":"案例来源","name":"Pentagram · 项目与品牌艺术指导档案","terms":"品牌体系 海报层级 摄影艺术指导 跨触点一致性 IMG-S-016 V6 商业来源／commercial_art_reference 品牌识别如何贯穿主视觉、字体与应用场景；一张图的主次关系和具体传播目的"}
+{"id":"V6-S-IMG-S-017","group":"案例来源","name":"Pentawards · 官方包装获奖档案","terms":"包装材料 品类识别 工艺展示 套系设计 IMG-S-017 V6 商业来源／commercial_art_reference 同品类不同材料、开合方式和视觉识别策略；包装正面信息层级及系列变体规则"}
+{"id":"V6-S-IMG-S-018","group":"案例来源","name":"Wonnacott · 饮品与静物商业摄影","terms":"玻璃 液体 瓶罐 高光与凝露 IMG-S-018 V6 商业来源／commercial_art_reference 瓶身轮廓如何用亮暗边界显示；液体、玻璃、金属标签呈现不同高光"}
+{"id":"V6-S-IMG-S-019","group":"案例来源","name":"Type Directors Club · 字体与传达设计获奖案例","terms":"字体层级 海报 编辑设计 文字与空间 IMG-S-019 V6 商业来源／commercial_art_reference 文字层级和信息出现顺序；字体与场景透视/构图的关系"}
+{"id":"V6-S-IMG-S-020","group":"案例来源","name":"Beth Galton · 食物、植物与静物作品","terms":"餐饮 切面 真实纹理 概念静物 IMG-S-020 美食摄影 食物摄影 V6 商业来源／commercial_art_reference 食物切面、干湿表面、熟度如何形成可信质感；道具与食物之间的色彩/尺度关系"}
+{"id":"V6-S-IMG-S-021","group":"案例来源","name":"Poly Haven · CC0 材质与 HDRI 参考","terms":"表面粗糙度 真实纹理 HDRI 物理材质 IMG-S-021 V6 商业来源／material_lighting_reference 将材质观察分为颜色、粗糙度、法线/微表面和尺度；比较同一材料受不同环境光照时的高光范围"}
+{"id":"V6-S-IMG-S-022","group":"案例来源","name":"Norm Architects · 空间、材料与自然光","terms":"室内空间 木石织物 自然光 细部构造 IMG-S-022 V6 商业来源／commercial_art_reference 大面积墙面仍如何通过侧光、接缝和材质变化建立深度；空间转折、开口和人的使用尺度"}
+{"id":"V6-S-V01","group":"案例来源","name":"OpenFilm video-remake：原技能与测量器","terms":"flattened_video_reverse_engineering V01 V6 商业来源／开源技能与本地分析脚本 参考成片→时间/镜头/字幕/声音证据→按用户主题重映射→分层重建→对照的步骤；复用recipe、分层字幕/文字、实际素材优先和缺失素材的"}
+{"id":"V6-S-V02","group":"案例来源","name":"HyperFrames 开源工程与确定性渲染","terms":"editable_template_engineering V02 V6 商业来源／HTML视频工程/渲染框架 素材槽位、时间轴、可寻址动画、局部工程改动；固定字体/依赖/随机种子/分辨率的渲染清单 TOOLS-28 HyperFrames DOT-28"}
+{"id":"V6-S-V03","group":"案例来源","name":"HyperFrames Studio 功能/付费边界","terms":"conditional_cloud_workflow V03 V6 商业来源／官方产品功能与访问说明 本地框架与Studio订阅分流；可编辑成片转换/复刻产品能力的条件标注"}
+{"id":"V6-S-V04","group":"案例来源","name":"Remotion 参数化视频","terms":"editable_template_engineering V04 V6 商业来源／React视频工程官方文档 每个素材槽位的schema与允许修改字段；文字/图片/视频/音频输入和尺寸适配"}
+{"id":"V6-S-V05","group":"案例来源","name":"Remotion Prompt Showcase","terms":"code_video_prompt_examples V05 V6 商业来源／官方托管的社区提示词/成片展示 商业动效需求的完整表达方式；产品演示、地图、图表、CTA的任务粒度"}
+{"id":"V6-S-V06","group":"案例来源","name":"PySceneDetect","terms":"shot_detection V06 V6 商业来源／本地镜头边界检测/导出工具 硬切/渐变候选边界；每镜起止、代表帧、CSV/OTIO接口"}
+{"id":"V6-S-V07","group":"案例来源","name":"OpenTimelineIO","terms":"editorial_interchange V07 V6 商业来源／剪辑时间线数据模型与交换格式 镜头时间清单和媒体引用；有理数时间/入出点/track结构"}
+{"id":"V6-S-V08","group":"案例来源","name":"ffprobe 官方文档","terms":"timebase_and_media_inventory V08 V6 商业来源／本地媒体元数据/逐帧时间探针 原始time_base、avg_frame_rate、r_frame_rate、PTS与每帧持续时间；音频采样率、声道、start_ti"}
+{"id":"V6-S-V09","group":"案例来源","name":"FFmpeg Filters：合成、时间与质量检查","terms":"local_compositing_and_qc V09 V6 商业来源／本地视频处理/比较工具 保留原底片并把替换区域合成回去；按帧截取、同步、音轨与响度检查"}
+{"id":"V6-S-V10","group":"案例来源","name":"Blender Plane Track Deform / 平面追踪","terms":"tracked_masked_compositing V10 V6 商业来源／官方追踪与合成手册 屏幕、牌面、包装正面的透视替换；前景遮挡/运动模糊/反光合成检查"}
+{"id":"V6-S-V11","group":"案例来源","name":"Runway Camera Terms, Prompts & Examples","terms":"model_prompt_and_camera_grammar V11 V6 商业来源／官方镜头词汇+提示词+生成样片 pan/truck/dolly/zoom/arc等动作的语义边界；一个镜头的主体运动与摄影机运动分别描述"}
+{"id":"V6-S-V12","group":"案例来源","name":"Runway Aleph 2.0 / Edit Studio","terms":"generative_approximate_editing V12 V6 商业来源／官方视频生成式编辑指南 先选能清楚表现目标的关键帧，再将修改传播到视频；一次写清一个变换目标，额外运动另设"}
+{"id":"V6-S-V13","group":"案例来源","name":"Google Veo 官方视频提示词指南","terms":"model_prompt_and_camera_grammar V13 V6 商业来源／官方多要素镜头提示词指南 有意图的镜头语句结构；视觉与运动分开建字段"}
+{"id":"V6-S-V14","group":"案例来源","name":"Google Veo reference subject images","terms":"reference_conditioned_generation V14 V6 商业来源／官方参考素材能力说明 身份参考与风格/首尾帧参考分型；同一商品不同角度的参考包"}
+{"id":"V6-S-V15","group":"案例来源","name":"Kling VIDEO O1 官方多模态编辑指南","terms":"generative_approximate_editing V15 V6 商业来源／官方参考视频/元素/编辑指南 明确@视频/@图片/@元素承担哪个约束；把替换与动作/相机参考分开"}
+{"id":"V6-S-V16","group":"案例来源","name":"Kling Motion Control 官方指南","terms":"motion_reference_transfer V16 V6 商业来源／官方动作参考控制指南 动作与相机是不同约束来源；半身/全身、朝向、活动空间的素材匹配"}
+{"id":"V6-S-V17","group":"案例来源","name":"Krea Academy / Video & Nodes / OAuth MCP","terms":"reference_conditioned_workflow V17 V6 商业来源／官方工作流学院与模型聚合入口 按镜头类型选择模式与模型；引用素材的ID化编排"}
+{"id":"V6-S-V18","group":"案例来源","name":"FLORA Academy / Guides / MCP","terms":"reference_conditioned_workflow V18 V6 商业来源／官方模型指南与可复用视觉流程 参考锚点→批准静帧→镜头→版本对比的流程；提示词/模型/参考节点的来源链"}
+{"id":"V6-S-V19","group":"案例来源","name":"ShotDeck","terms":"cinematic_reference_library V19 V6 商业来源／电影/广告/MV画面与片段参考库 镜头距离、机位、光比、色板、布景的参考字段；经用户选择的参考来源和时间位置"}
+{"id":"V6-S-V20","group":"案例来源","name":"SHOT.CAFE","terms":"cinematic_reference_library V20 V6 商业来源／电影/广告静帧检索参考库 构图与布光分型；画幅/空间层次/配色"}
+{"id":"V6-S-V21","group":"案例来源","name":"FILMGRAB","terms":"cinematic_reference_library V21 V6 商业来源／按影片整理的电影静帧库 一部影片的色彩/布景/构图连续性；同一导演或摄影的视觉参照"}
+{"id":"V6-S-V22","group":"案例来源","name":"Eyecandy Visual Technique Library","terms":"motion_and_edit_reference_library V22 运镜案例 转场案例 镜头案例 甩镜 匹配剪辑 V6 商业来源／视觉技法/GIF/拆解参考库 镜头技法→观看效果→执行手段的映射；转场与动作匹配的时机 摄影手法 转场库"}
+{"id":"V6-S-V23","group":"案例来源","name":"Frame Set","terms":"commercial_reference_library V23 广告构图 镜头参考 V6 商业来源／商业片/MV/电影静帧与动作参考 商业镜头句子→视觉参考的映射；reference treatment的整理字段"}
+{"id":"V6-S-V24","group":"案例来源","name":"Beatra viral-video-remake-skill","terms":"conditional_candidate_not_strict_replication_core V24 V6 商业来源／原仓库短视频拆解/结构重写技能 hook/body/CTA结构表与画面/旁白分栏；用户实物素材优先与真实卖点证据"}
+{"id":"V6-S-CD-01","group":"案例来源","name":"Humanizer-zh（op7418 原仓库）","terms":"中文编辑与事实保真 CD-01 V6 商业来源／execution_skill 按句诊断空泛表达、翻译腔、重复与模板结构；修改边界与无需修改的反例"}
+{"id":"V6-S-CD-02","group":"案例来源","name":"MarketingSkills（Corey Haines 原仓库）","terms":"营销文案与转化策略 CD-02 V6 商业来源／execution_skill 受众、页面目的、单一主要行动与购买顾虑；功能—利益—证据对应"}
+{"id":"V6-S-CD-03","group":"案例来源","name":"数英 DIGITALING 项目库与每周精选","terms":"中国广告与品牌案例 CD-03 V6 商业来源／case_library 标题如何抓住受众的日常矛盾；一句核心创意如何在平面、影片和社交延展"}
+{"id":"V6-S-CD-04","group":"案例来源","name":"广告门案例库","terms":"中文广告策划与整合营销 CD-04 V6 商业来源／case_library 投放行业与渠道对应的创意强度；广告语与视觉锚点的关系"}
+{"id":"V6-S-CD-05","group":"案例来源","name":"梅花网营销作品库","terms":"中国营销作品与商业设计 CD-05 V6 商业来源／case_library 真实商业物料的文案长度与画面分工；同一创意跨平面、包装、视频的系统性"}
+{"id":"V6-S-CD-06","group":"案例来源","name":"D&AD Awards Archive","terms":"获奖广告、文案与设计工艺 CD-06 V6 商业来源／case_library 文案与视觉如何只服务一个核心想法；字体、摄影、剪辑等 craft 的具体决策"}
+{"id":"V6-S-CD-07","group":"案例来源","name":"The One Show Awards Archive","terms":"广告创意与品牌声音奖项档案 CD-07 V6 商业来源／case_library 品牌声音在真实项目中的一致性；文案、画面与媒介机制的配合"}
+{"id":"V6-S-CD-08","group":"案例来源","name":"Ads of the World · Professional","terms":"全球专业广告案例 CD-08 V6 商业来源／case_library 视觉隐喻如何落到产品功能；同一品类的不同国家与媒介表达"}
+{"id":"V6-S-CD-09","group":"案例来源","name":"LIONS · The Work","terms":"Cannes Lions 案例与创意解析 CD-09 V6 商业来源／case_library 复杂创意的背景、执行和结果如何串联；case film 的问题—行动—证据结构"}
+{"id":"V6-S-CD-11","group":"案例来源","name":"Behance · Branding / Graphic Design","terms":"品牌展示与专业设计作品集 CD-11 V6 商业来源／design_reference 全案展示中的排版、字体组合和摄影 art direction；系列模板的统一与变化"}
+{"id":"V6-S-CD-12","group":"案例来源","name":"Landbook","terms":"网站首屏、页面与模块参考 CD-12 V6 商业来源／design_reference 首屏信息顺序、标题长度、证据摆放；hero/pricing/testimonial 等模块的职责"}
+{"id":"V6-S-CD-13","group":"案例来源","name":"Mobbin","terms":"真实产品界面、流程与微文案 CD-13 V6 商业来源／design_reference 完整用户流程中的页面职责；错误态、空态、权限、订阅取消等微文案"}
+{"id":"V6-S-CD-14","group":"案例来源","name":"Material Design 3 · Typography","terms":"界面文字层级与设计 token CD-14 V6 商业来源／style_guide 按用途命名字体样式，不随手堆字号；层级与字体大小、行高、字重的联动"}
+{"id":"V6-S-CD-15","group":"案例来源","name":"Apple Human Interface Guidelines · Typography","terms":"可读性、动态字号与平台排版 CD-15 V6 商业来源／style_guide 字号由平台、观看距离和内容重要性决定；放大字号后保持信息优先级"}
+{"id":"V6-S-CD-16","group":"案例来源","name":"IBM Carbon · Typography","terms":"产品与品牌编辑排版 CD-16 V6 商业来源／style_guide 任务型页面与营销编辑页面的不同排版密度；固定与响应式标题体系"}
+{"id":"V6-S-CD-17","group":"案例来源","name":"W3C《中文排版需求》CLReq","terms":"中文排版技术参考（工作草案） CD-17 V6 商业来源／style_guide 标点避头尾和不可分符号处理；中西文、数字、单位混排"}
+{"id":"V6-S-CD-18","group":"案例来源","name":"W3C WCAG 2.2 · Contrast (Minimum)","terms":"文字与背景对比度 CD-18 V6 商业来源／style_guide 用对比度核验替代主观的‘浅灰高级感’；文字叠图时检查实际背景区域"}
+{"id":"V6-S-CD-19","group":"案例来源","name":"Google Design · Choosing Web Fonts / Google Fonts","terms":"字体选型与多语言适配 CD-19 V6 商业来源／style_guide 根据长短文本、显示尺寸、语言覆盖和项目周期选字体；先确定正文字体，再考虑展示字体"}
+{"id":"V6-S-CD-20","group":"案例来源","name":"Mailchimp Content Style Guide","terms":"品牌声音、情境语气与渠道写作 CD-20 V6 商业来源／style_guide 用受众当前任务和情绪决定语气；幽默服务清晰，不能强行制造俏皮"}
+{"id":"V6-S-CD-21","group":"案例来源","name":"Microsoft Writing Style Guide","terms":"清晰、具体的产品与商务写作 CD-21 V6 商业来源／style_guide 把产品抽象能力改成用户能做的事；先说重点，再给决定所需细节"}
+{"id":"V6-S-CD-22","group":"案例来源","name":"GOV.UK Content and Publishing Guidance","terms":"以用户任务组织内容 CD-22 V6 商业来源／style_guide 从用户要完成的任务确定内容；按问题和行动排序，减少背景铺垫"}
+{"id":"V6-S-CD-23","group":"案例来源","name":"Nielsen Norman Group · Writing for the Web","terms":"网页可扫读与客观写作研究 CD-23 V6 商业来源／research_reference 用任务完成和理解评价内容；标题、段落和链接帮助扫读"}
+{"id":"V6-S-CD-24","group":"案例来源","name":"Adobe Source Han Sans · 思源黑体","terms":"中文商业排版字体资源 CD-24 V6 商业来源／font_resource 中文覆盖、地区字形和真实字重；在可控字体环境中做文本后排版"}
+{"id":"V6-S-CD-25","group":"案例来源","name":"Awwwards Websites / Collections（备用链接）","terms":"网站视觉与交互参考 CD-25 V6 商业来源／design_reference 恢复可访问后，记录真实案例的构图、动效节奏和移动适配；跟随案例链接查看品牌原站，区分展示页与可用产品"}
+{"id":"V6-P-IMG-01","group":"提示卡","name":"有动作与生活细节的品牌纪实摄影","terms":"摄影 品牌叙事 真实细节 IMG-01 V6-S-IMG-S-007 V6-S-IMG-S-011 V6-S-IMG-S-014 V6 原创提示词卡目录"}
+{"id":"V6-P-IMG-02","group":"提示卡","name":"保留商品真实结构的电商主视觉","terms":"产品 商品结构 品牌资产 IMG-02 V6-S-IMG-S-001 V6-S-IMG-S-011 V6-S-IMG-S-012 V6-S-IMG-S-016 V6 原创提示词卡目录"}
+{"id":"V6-P-IMG-03","group":"提示卡","name":"透明玻璃与液体的质感广告","terms":"产品 透明物 玻璃 饮品 IMG-03 V6-S-IMG-S-005 V6-S-IMG-S-013 V6-S-IMG-S-018 V6-S-IMG-S-021 V6 原创提示词卡目录"}
+{"id":"V6-P-IMG-04","group":"提示卡","name":"拉丝金属与精密接缝的微距产品图","terms":"产品 金属 微距 IMG-04 V6-S-IMG-S-009 V6-S-IMG-S-011 V6-S-IMG-S-014 V6-S-IMG-S-021 V6 原创提示词卡目录"}
+{"id":"V6-P-IMG-05","group":"提示卡","name":"可触摸的织物与软商品静物","terms":"产品 织物 服饰 材质 IMG-05 V6-S-IMG-S-003 V6-S-IMG-S-007 V6-S-IMG-S-021 V6 原创提示词卡目录"}
+{"id":"V6-P-IMG-06","group":"提示卡","name":"刚上桌的热食与餐饮情境","terms":"餐饮 摄影 食物质感 IMG-06 V6-S-IMG-S-001 V6-S-IMG-S-014 V6-S-IMG-S-020 V6 原创提示词卡目录 上菜 热菜 蒸汽 热气"}
+{"id":"V6-P-IMG-07","group":"提示卡","name":"保持人物身份的自然商业肖像","terms":"人物 摄影 身份一致性 IMG-07 V6-S-IMG-S-003 V6-S-IMG-S-007 V6-S-IMG-S-011 V6 原创提示词卡目录"}
+{"id":"V6-P-IMG-08","group":"提示卡","name":"有构造尺度与自然光的商业空间","terms":"空间 建筑室内 材质 IMG-08 V6-S-IMG-S-007 V6-S-IMG-S-014 V6-S-IMG-S-015 V6-S-IMG-S-021 V6-S-IMG-S-022 V6 原创提示词卡目录"}
+{"id":"V6-P-IMG-09","group":"提示卡","name":"用一个实物隐喻完成品牌静物","terms":"静物 广告概念 构图 IMG-09 V6-S-IMG-S-004 V6-S-IMG-S-005 V6-S-IMG-S-016 V6-S-IMG-S-020 V6 原创提示词卡目录"}
+{"id":"V6-P-IMG-10","group":"提示卡","name":"局部换材质并联动光影的精修","terms":"图像编辑 材质替换 局部保留 IMG-10 V6-S-IMG-S-007 V6-S-IMG-S-010 V6-S-IMG-S-011 V6-S-IMG-S-012 V6-S-IMG-S-013 V6 原创提示词卡目录"}
+{"id":"V6-P-IMG-11","group":"提示卡","name":"四张同品牌系列的视觉一致性","terms":"系列一致性 产品 商业内容 IMG-11 V6-S-IMG-S-001 V6-S-IMG-S-003 V6-S-IMG-S-007 V6-S-IMG-S-008 V6-S-IMG-S-016 V6 原创提示词卡目录"}
+{"id":"V6-P-IMG-12","group":"提示卡","name":"摄影主视觉与真正可编辑的商业海报","terms":"海报 可编辑版式 图文系统 IMG-12 V6-S-IMG-S-002 V6-S-IMG-S-008 V6-S-IMG-S-011 V6-S-IMG-S-012 V6-S-IMG-S-016 V6-S-IMG-S-019 V6 原创提示词卡目录"}
+{"id":"V6-P-VID-01","group":"提示卡","name":"从真实成片提取逐镜证据与复刻规格","terms":"reference_breakdown VID-01 V6-S-V01 V6-S-V06 V6-S-V07 V6-S-V08 V6-S-V09 V6 原创提示词卡目录"}
+{"id":"V6-P-VID-02","group":"提示卡","name":"把用户素材按叙事功能替换参考片元素","terms":"semantic_asset_mapping VID-02 V6-S-V01 V6-S-V04 V6-S-V14 V6-S-V17 V6-S-V18 V6 原创提示词卡目录"}
+{"id":"V6-P-VID-03","group":"提示卡","name":"可编辑模板保时长换槽","terms":"editable_template_swap VID-03 V6-S-V02 V6-S-V03 V6-S-V04 V6-S-V07 V6-S-V09 V6 原创提示词卡目录"}
+{"id":"V6-P-VID-04","group":"提示卡","name":"屏幕或包装平面的跟踪遮罩替换","terms":"tracked_local_composite VID-04 V6-S-V08 V6-S-V09 V6-S-V10 V6 原创提示词卡目录"}
+{"id":"V6-P-VID-05","group":"提示卡","name":"受控生成式局部替换及外围回贴","terms":"generative_approximate_edit VID-05 V6-S-V12 V6-S-V15 V6-S-V17 V6-S-V18 V6-S-V09 V6 原创提示词卡目录"}
+{"id":"V6-P-VID-06","group":"提示卡","name":"消费电子产品英雄镜头","terms":"commercial_hero_shot VID-06 V6-S-V11 V6-S-V13 V6-S-V14 V6-S-V02 V6-S-V04 V6 原创提示词卡目录"}
+{"id":"V6-P-VID-07","group":"提示卡","name":"香水/皮革/金属材质微距","terms":"commercial_material_macro VID-07 V6-S-V11 V6-S-V13 V6-S-V14 V6-S-V19 V6-S-V20 V6 原创提示词卡目录"}
+{"id":"V6-P-VID-08","group":"提示卡","name":"运动服饰动作与摄影机分别控制","terms":"commercial_motion_transfer VID-08 V6-S-V16 V6-S-V11 V6-S-V08 V6-S-V09 V6 原创提示词卡目录 人物表演 动作分离"}
+{"id":"V6-P-VID-09","group":"提示卡","name":"饮品两镜动作接续与剪辑接口","terms":"commercial_two_shot_continuity VID-09 V6-S-V11 V6-S-V13 V6-S-V15 V6-S-V07 V6-S-V08 V6 原创提示词卡目录 饮品接续 饮品转场 倒茶"}
+{"id":"V6-P-VID-10","group":"提示卡","name":"品牌片导演台与白模预演","terms":"director_previsualization VID-10 V6-S-V02 V6-S-V04 V6-S-V05 V6-S-V19 V6-S-V20 V6-S-V21 V6-S-V22 V6-S-V23 V6 原创提示词卡目录"}
+{"id":"V6-P-VID-11","group":"提示卡","name":"字幕、音乐与音效严格时间锁定","terms":"caption_audio_lock VID-11 V6-S-V01 V6-S-V08 V6-S-V09 V6-S-V04 V6 原创提示词卡目录"}
+{"id":"V6-P-VID-12","group":"提示卡","name":"复刻成片的全片回归与商业交付审片","terms":"final_regression_review VID-12 V6-S-V01 V6-S-V06 V6-S-V07 V6-S-V08 V6-S-V09 V6-S-V10 V6 原创提示词卡目录"}
+{"id":"V6-P-COPY-01","group":"提示卡","name":"把资料变成可写作的品牌事实卡","terms":"事实简报 COPY-01 V6-S-CD-01 V6-S-CD-02 V6-S-CD-22 V6 原创提示词卡目录"}
+{"id":"V6-P-COPY-02","group":"提示卡","name":"从产品功能写到受众的具体利益","terms":"受众价值 COPY-02 V6-S-CD-02 V6-S-CD-03 V6-S-CD-05 V6-S-CD-21 V6 原创提示词卡目录"}
+{"id":"V6-P-COPY-03","group":"提示卡","name":"保留品牌主张的标题与分层副标题","terms":"产品标题 COPY-03 V6-S-CD-02 V6-S-CD-04 V6-S-CD-06 V6 原创提示词卡目录"}
+{"id":"V6-P-COPY-04","group":"提示卡","name":"从首屏到行动的中文落地页","terms":"落地页文案 COPY-04 V6-S-CD-02 V6-S-CD-12 V6-S-CD-21 V6-S-CD-22 V6-S-CD-23 V6 原创提示词卡目录"}
+{"id":"V6-P-COPY-05","group":"提示卡","name":"有细节、无伪体验的小红书正文","terms":"小红书内容 COPY-05 V6-S-CD-01 V6-S-CD-03 V6-S-CD-05 V6-S-CD-20 V6 原创提示词卡目录"}
+{"id":"V6-P-COPY-06","group":"提示卡","name":"匹配品牌调性的口播与旁白","terms":"口播与品牌短片 COPY-06 V6-S-CD-03 V6-S-CD-05 V6-S-CD-06 V6-S-CD-08 V6-S-CD-01 V6 原创提示词卡目录"}
+{"id":"V6-P-COPY-07","group":"提示卡","name":"同一事实在不同平台自然改编","terms":"平台改编 COPY-07 V6-S-CD-01 V6-S-CD-02 V6-S-CD-20 V6-S-CD-21 V6 原创提示词卡目录"}
+{"id":"V6-P-COPY-08","group":"提示卡","name":"帮助用户完成动作的界面微文案","terms":"微文案 COPY-08 V6-S-CD-13 V6-S-CD-15 V6-S-CD-21 V6-S-CD-22 V6 原创提示词卡目录"}
+{"id":"V6-P-COPY-09","group":"提示卡","name":"保留品牌调性的中文精修","terms":"中文编辑 COPY-09 V6-S-CD-01 V6-S-CD-02 V6-S-CD-21 V6 原创提示词卡目录"}
+{"id":"V6-P-COPY-10","group":"提示卡","name":"保留本人或品牌声音的局部改稿","terms":"文风保留 COPY-10 V6-S-CD-01 V6-S-CD-02 V6-S-CD-20 V6 原创提示词卡目录"}
+{"id":"V6-P-COPY-11","group":"提示卡","name":"发布前逐项核对事实与承诺强度","terms":"事实回归 COPY-11 V6-S-CD-01 V6-S-CD-02 V6-S-CD-21 V6 原创提示词卡目录"}
+{"id":"V6-P-COPY-12","group":"提示卡","name":"把文案排成可读的成品并诊断无意义大色块","terms":"版式与可读性 COPY-12 V6-S-IMG-S-016 V6-S-CD-14 V6-S-CD-15 V6-S-CD-16 V6-S-CD-17 V6-S-CD-18 V6-S-CD-19 V6-S-CD-24 V6 原创提示词卡目录"}
+{"id":"V6-P-OPS-01","group":"提示卡","name":"从参考建立一页美术方向","terms":"art_direction OPS-01 V6 原创提示词卡目录"}
+{"id":"V6-P-OPS-02","group":"提示卡","name":"把提示词适配到实际工具","terms":"model_adapter OPS-02 V6 原创提示词卡目录"}
+{"id":"V6-P-OPS-03","group":"提示卡","name":"图片差异审稿与局部修复","terms":"visual_review OPS-03 V6 原创提示词卡目录"}
+{"id":"V6-P-OPS-04","group":"提示卡","name":"素材不足时的制作路线","terms":"asset_gap OPS-04 V6 原创提示词卡目录"}
+{"id":"V6-P-OPS-05","group":"提示卡","name":"小红书每页阅读任务与视觉节奏","terms":"carousel OPS-05 V6 原创提示词卡目录"}
+{"id":"V6-P-OPS-06","group":"提示卡","name":"真实UI与商业落地页设计","terms":"ui_design OPS-06 V6 原创提示词卡目录"}
+{"id":"V6-P-OPS-07","group":"提示卡","name":"字体层级与阅读距离检查","terms":"typography OPS-07 V6 原创提示词卡目录"}
+{"id":"V6-P-OPS-08","group":"提示卡","name":"社媒高表现案例的可比分析","terms":"social_evidence OPS-08 V6 原创提示词卡目录"}
+{"id":"V6-P-OPS-09","group":"提示卡","name":"产品图文短视频跨团共用简报","terms":"cross_team OPS-09 V6 原创提示词卡目录"}
+{"id":"V6-P-OPS-10","group":"提示卡","name":"生成前消除矛盾与无效修饰词","terms":"prompt_edit OPS-10 V6 原创提示词卡目录"}
+{"id":"V6-P-OPS-11","group":"提示卡","name":"复刻素材槽位理解与匹配","terms":"replica_mapping OPS-11 V6 原创提示词卡目录"}
+{"id":"V6-P-OPS-12","group":"提示卡","name":"商业产物交付前证据审查","terms":"delivery_review OPS-12 V6 原创提示词卡目录"}
+{"id":"TOOLS-08","group":"工具线索","name":"LTX-Video","terms":"LTX-Video 人物、姿势和视频生成 工具／人物、姿势和视频生成 旧版 LTXV 视频生成仓库。若目标是按秒局部重拍和延长，另对照 LTX-2 Retake 和 LTX-Desktop Extend 的 DOT-08"}
+{"id":"TOOLS-09","group":"工具线索","name":"LivePortrait","terms":"LivePortrait 人物、姿势和视频生成 工具／人物、姿势和视频生成 支持用驱动视频迁移脸、头、眼和嘴的动作，适合近景或头像。B 片只把它当表情专项测试，商用需替换默认受限的 InsightFace 检测模 DOT-09"}
+{"id":"TOOLS-10","group":"工具线索","name":"MuseTalk","terms":"MuseTalk 人物、姿势和视频生成 工具／人物、姿势和视频生成 输入现有画面和音频重做口型，适合重配台词和多语种。模型输出主要处理面部区域，设备和依赖权重需核。 DOT-10"}
+{"id":"TOOLS-11","group":"工具线索","name":"SadTalker","terms":"SadTalker 人物、姿势和视频生成 工具／人物、姿势和视频生成 静态照片加语音得到数字人口播。适合作为老方案对照，B 片需要的全身、遮挡和机位变化交给动作驱动模型。 DOT-11"}
+{"id":"TOOLS-12","group":"工具线索","name":"MCP for Blender","terms":"MCP for Blender 人物、姿势和视频生成 工具／人物、姿势和视频生成 控制本机 Blender 场景、相机、材质和渲染，适合交互返修。真人重建精度依赖输入模型和拟合方法，现有后台 Blender 仍可负责渲 DOT-12"}
+{"id":"TOOLS-13","group":"工具线索","name":"Fish Speech","terms":"Fish Speech 配音、音乐与音效 工具／配音、音乐与音效 表现力配音候选。当前代码和模型需分开评估，S2-Pro 官方推荐 24 GB GPU 内存，商用先核版本。 DOT-13"}
+{"id":"TOOLS-14","group":"工具线索","name":"CosyVoice","terms":"CosyVoice 配音、音乐与音效 工具／配音、音乐与音效 中文配音和多语种候选。可先对比正式口播、店名、价格数字的读法，目标容器先测速度。 DOT-14"}
+{"id":"TOOLS-15","group":"工具线索","name":"Kokoro","terms":"Kokoro 配音、音乐与音效 工具／配音、音乐与音效 82M TTS，适合作为轻量配音候选，先用普通话样句验证发音。保留现有已有授权音色。 DOT-15"}
+{"id":"TOOLS-16","group":"工具线索","name":"ACE-Step","terms":"ACE-Step 配音、音乐与音效 工具／配音、音乐与音效 本地生成音乐，适合独立原创配乐。此链接是初代，1.5 是单独仓库，设备、权重和推理时间另验。 DOT-16"}
+{"id":"TOOLS-17","group":"工具线索","name":"MMAudio","terms":"MMAudio 配音、音乐与音效 工具／配音、音乐与音效 根据视频或文字生成与画面同步的环境声和动作声，适合脚步、撞击、风声等补音。 DOT-17"}
+{"id":"TOOLS-18","group":"工具线索","name":"Demucs","terms":"Demucs 配音、音乐与音效 工具／配音、音乐与音效 人声、伴奏等音轨分离。原仓库已归档，适合先复用固定版本短样或选经审查的维护分支。 DOT-18"}
+{"id":"TOOLS-22","group":"工具线索","name":"PySceneDetect","terms":"PySceneDetect 字幕、剪辑、修复与出片 工具／字幕、剪辑、修复与出片 实测工具负责切点和转场。已有短样验证，可与 Rea 的报告结构结合。 DOT-22"}
+{"id":"TOOLS-24","group":"工具线索","name":"FFmpeg","terms":"FFmpeg 字幕、剪辑、修复与出片 工具／字幕、剪辑、修复与出片 合成、裁切、音轨复用、转码、字幕烧录和交付验收。Dot 已实际用于原音保护、合成和返修。 DOT-24"}
+{"id":"TOOLS-31","group":"工具线索","name":"Three.js","terms":"Three.js 程序化动效、视觉素材和设计 工具／程序化动效、视觉素材和设计 网页端 3D 镜头、交互预览和程序化动画。用于可视化走位、资产展示或片头。 DOT-31"}
+{"id":"TOOLS-34","group":"工具线索","name":"PixelFX","terms":"PixelFX 程序化动效、视觉素材和设计 工具／程序化动效、视觉素材和设计 244 种代码像素效果，可导出精灵表或在片头叠加。像素素材的字体另有条款。 DOT-34"}
+{"id":"TOOLS-36","group":"工具线索","name":"Awesome Opus 5.5 Videos","terms":"Awesome Opus 5.5 Videos 程序化动效、视觉素材和设计 工具／程序化动效、视觉素材和设计 成片与提示词案例库，适合内部做灵感索引和镜头语言拆解。案例中的原始内容权限另看。 DOT-36"}
+{"id":"DOT-01","group":"工具线索","name":"Rea-Video","terms":"用 FFmpeg/Python 取镜头、关键帧和音频证据，产出 `VIDEO.md`、结构化结果和复刻计划。先用离线阶段，D"}
+{"id":"DOT-02","group":"工具线索","name":"OpenMontage","terms":"项目主流程、工具调度和成片验收可参考。零 API Key 有离线制作能力，高阶图像/视频按各提供方接入。本机已有运行入口，D"}
+{"id":"DOT-03","group":"工具线索","name":"AI Video Studio","terms":"桌面口播剪辑参考。研究字幕跟词、批量模板和风格反推，可编辑和渲染。AI 编排依赖登录 Claude Code。"}
+{"id":"DOT-04","group":"工具线索","name":"Short-Video-Factory","terms":"适合参考素材驱动的带货混剪、字幕、文案和配音。桌面批量界面和模型服务按实际部署验证。"}
+{"id":"DOT-06","group":"工具线索","name":"ComfyUI","terms":"生图和视频推理的节点运行器。可组合身份、姿势、深度、预览和批次，具体模型与设备单独验。"}
+{"id":"DOT-19","group":"工具线索","name":"faster-whisper","terms":"CPU INT8 转写可复用，短样已验证过一次。负责字幕初稿和语音时间戳。"}
+{"id":"DOT-20","group":"工具线索","name":"WhisperX","terms":"词级对齐、多说话人需求再用。说话人分离功能的权重有额外的模型访问条件。"}
+{"id":"DOT-21","group":"工具线索","name":"pysubs2","terms":"批量改字幕样式、位移时间轴、转换 SRT/ASS。轻量纯处理，适合在 CPU 流程补齐字幕模板。"}
+{"id":"DOT-23","group":"工具线索","name":"auto-editor","terms":"按声音或规则做粗剪，适合口播初剪和停顿处理。精剪由脚本、编辑规则或人工审片决定。"}
+{"id":"DOT-25","group":"工具线索","name":"Real-ESRGAN","terms":"放大低分辨率素材和修复画质，对关键脸部单独做前后对照。"}
+{"id":"DOT-26","group":"工具线索","name":"RIFE","terms":"补中间帧和慢动作。在遮挡、眨眼和嘴型切换处单独验收。"}
+{"id":"DOT-27","group":"工具线索","name":"rembg","terms":"通用静态人物、商品抠图入口，适合封面和叠加层。动态抠像还需跨帧处理。"}
+{"id":"DOT-29","group":"工具线索","name":"Remotion","terms":"React 组件化视频，适合复杂数据动画、字幕模板和批量变体。规模和合作模式先按官方 FAQ 核对。"}
+{"id":"DOT-30","group":"工具线索","name":"Remotion Skills","terms":"字幕、渲染、素材编排和工程规范参考。只在实际选用 Remotion 的项目采用相应技能。"}
+{"id":"DOT-32","group":"工具线索","name":"GSAP","terms":"控制文字、图层、转场与节奏的动画时间轴。可配 HyperFrames 时间线。"}
+{"id":"DOT-33","group":"工具线索","name":"EffectCraft","terms":"Rust 动效与合成、CLI 无界面渲染、Lottie 读写。优先做一个无头字幕动效或透明素材样例，作者标为 Alpha。"}
+{"id":"DOT-35","group":"工具线索","name":"Lemo-Opuscar","terms":"99 套代码电影风格参考。参考镜头、色彩、材质、音画设计和工程结构，选少量改造成品牌模板。"}
+{"id":"DOT-37","group":"工具线索","name":"papercraft","terms":"纸艺、折叠、展开和立体手工风格。适合特定品牌讲解或活动短片。"}
+{"id":"DOT-38","group":"工具线索","name":"anidoodle","terms":"用代码做手绘插画、涂鸦、循环和短片，适合补画面质感。"}
+{"id":"DOT-39","group":"工具线索","name":"MG Styles 15","terms":"15 种有演示、提示词和源代码的 MG 风格。适合抽取节奏、构图和动画规则。"}
+{"id":"DOT-40","group":"工具线索","name":"Excalidraw","terms":"白板画分镜、镜头走位、拍摄流程和时序审阅。"}
+{"id":"DOT-41","group":"工具线索","name":"Lottie Web","terms":"网页端播放既有 Lottie JSON 动画，适合小动效和预览资源。"}
+{"id":"DOT-42","group":"工具线索","name":"unslop","terms":"专注网页和应用的视觉审美整理。可用于工作台界面。"}
+{"id":"DOT-43","group":"工具线索","name":"Hallmark","terms":"交互界面、排版和视觉审校技能，适合品牌设计与工作台 UI。"}
+{"id":"DOT-44","group":"工具线索","name":"Open Design","terms":"本地优先的多种设计产物工作台。可观察协作、画布和设计审查思路，先保留现有 Dot 项目入口。"}
+{"id":"charadb-O001","group":"服装","name":"藏青水手服｜制服与校园风","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O002","group":"服装","name":"白色夏季水手服｜制服与校园风","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O003","group":"服装","name":"黑色水手服｜制服与校园风","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O004","group":"服装","name":"藏青西装配红蝴蝶结｜制服与校园风","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O005","group":"服装","name":"灰色西装配领带｜制服与校园风","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O006","group":"服装","name":"米色短西装制服｜制服与校园风","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O007","group":"服装","name":"针织开衫制服｜制服与校园风","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O008","group":"服装","name":"背心制服｜制服与校园风","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O009","group":"服装","name":"短袖衬衫夏季制服｜制服与校园风","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O010","group":"服装","name":"蝴蝶结夏季制服｜制服与校园风","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O011","group":"服装","name":"体操服配运动三角短裤｜制服与校园风","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O012","group":"服装","name":"体操服配五分裤｜制服与校园风","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O014","group":"服装","name":"成套运动服｜制服与校园风","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O015","group":"服装","name":"运动外套配制服裙｜制服与校园风","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O016","group":"服装","name":"背带连衣裙｜制服与校园风","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O017","group":"服装","name":"吊带半身裙｜制服与校园风","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O018","group":"服装","name":"背书包校园风制服｜制服与校园风","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O019","group":"服装","name":"冬季制服配大衣｜制服与校园风","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O020","group":"服装","name":"制服配围巾｜制服与校园风","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O021","group":"服装","name":"制服配毛衣｜制服与校园风","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O022","group":"服装","name":"制服配过膝袜｜制服与校园风","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O023","group":"服装","name":"制服配堆堆袜｜制服与校园风","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O024","group":"服装","name":"制服配连帽外套｜制服与校园风","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O025","group":"服装","name":"制服配家政围裙｜制服与校园风","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O026","group":"服装","name":"制服配白大褂｜制服与校园风","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O027","group":"服装","name":"私立学院长裙制服｜制服与校园风","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O028","group":"服装","name":"中式改良制服｜制服与校园风","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O029","group":"服装","name":"军事风制服｜制服与校园风","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O030","group":"服装","name":"偶像风制服｜制服与校园风","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O031","group":"服装","name":"立领学生制服｜制服与校园风","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O032","group":"服装","name":"修道院风制服｜制服与校园风","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O033","group":"服装","name":"魔法学院制服｜制服与校园风","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O034","group":"服装","name":"连衣裙式制服｜制服与校园风","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O035","group":"服装","name":"包臀裙制服｜制服与校园风","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O036","group":"服装","name":"短袖水手服配骑行短裤｜制服与校园风","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O037","group":"服装","name":"制服配双肩包｜制服与校园风","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O038","group":"服装","name":"卷袖衬衫制服｜制服与校园风","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O039","group":"服装","name":"衬衫外露制服｜制服与校园风","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O040","group":"服装","name":"制服配眼镜｜制服与校园风","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O041","group":"服装","name":"白T恤配牛仔裤｜春夏休闲","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O042","group":"服装","name":"T恤配短裤｜春夏休闲","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O043","group":"服装","name":"背心配牛仔裤｜春夏休闲","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O044","group":"服装","name":"吊带衫配短裤｜春夏休闲","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O045","group":"服装","name":"无袖夏日连衣裙｜春夏休闲","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O046","group":"服装","name":"碎花连衣裙｜春夏休闲","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O047","group":"服装","name":"条纹衬衫裙｜春夏休闲","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O048","group":"服装","name":"露肩上衣｜春夏休闲","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O049","group":"服装","name":"宽松大T恤｜春夏休闲","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O050","group":"服装","name":"露腹短上衣｜春夏休闲","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O051","group":"服装","name":"珠地衫配半身裙｜春夏休闲","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O052","group":"服装","name":"连帽衫配短裤｜春夏休闲","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O053","group":"服装","name":"条纹T恤配半身裙｜春夏休闲","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O054","group":"服装","name":"牛仔背带裤｜春夏休闲","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O055","group":"服装","name":"牛仔背带裙｜春夏休闲","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O056","group":"服装","name":"层叠连衣裙｜春夏休闲","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O057","group":"服装","name":"长裙配衬衫｜春夏休闲","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O058","group":"服装","name":"及地夏日长裙｜春夏休闲","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O059","group":"服装","name":"宽松长上衣｜春夏休闲","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O060","group":"服装","name":"夹克配T恤｜春夏休闲","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O061","group":"服装","name":"亚麻衬衫｜春夏休闲","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O062","group":"服装","name":"马甲配衬衫｜春夏休闲","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O063","group":"服装","name":"裙裤｜春夏休闲","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O064","group":"服装","name":"阔腿裤｜春夏休闲","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O065","group":"服装","name":"工装裤配背心｜春夏休闲","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O066","group":"服装","name":"宽松街头穿搭｜春夏休闲","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O067","group":"服装","name":"运动街头穿搭｜春夏休闲","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O068","group":"服装","name":"蝴蝶结衬衫少女风｜春夏休闲","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O069","group":"服装","name":"复古波点连衣裙｜春夏休闲","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O071","group":"服装","name":"浴衣风连衣裙｜春夏休闲","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O072","group":"服装","name":"牛仔外套｜春夏休闲","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O073","group":"服装","name":"篮球风球衣｜春夏休闲","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O074","group":"服装","name":"休闲居家服｜春夏休闲","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O075","group":"服装","name":"睡醒宽松T恤｜春夏休闲","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O076","group":"服装","name":"格纹衬衫｜春夏休闲","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O077","group":"服装","name":"短袖成套休闲装｜春夏休闲","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O078","group":"服装","name":"宽大连帽衫｜春夏休闲","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O079","group":"服装","name":"阔腿七分裤｜春夏休闲","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O080","group":"服装","name":"渔夫帽配T恤｜春夏休闲","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O081","group":"服装","name":"针织衫配长裙｜秋冬休闲","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O082","group":"服装","name":"白色针织衫配牛仔裤｜秋冬休闲","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O083","group":"服装","name":"牛角扣大衣｜秋冬休闲","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O084","group":"服装","name":"米色风衣｜秋冬休闲","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O085","group":"服装","name":"切斯特长大衣｜秋冬休闲","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O086","group":"服装","name":"羽绒服｜秋冬休闲","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O087","group":"服装","name":"双排扣短大衣｜秋冬休闲","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O088","group":"服装","name":"针织斗篷｜秋冬休闲","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O089","group":"服装","name":"黑色高领毛衣｜秋冬休闲","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O090","group":"服装","name":"开衫配连衣裙｜秋冬休闲","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O091","group":"服装","name":"毛衣配百褶裙｜秋冬休闲","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O092","group":"服装","name":"针织连衣裙｜秋冬休闲","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O093","group":"服装","name":"麻花针织衫｜秋冬休闲","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O094","group":"服装","name":"摇粒绒外套配牛仔裤｜秋冬休闲","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O095","group":"服装","name":"羊羔绒大衣｜秋冬休闲","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O096","group":"服装","name":"长靴配迷你裙｜秋冬休闲","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O097","group":"服装","name":"围巾配手套｜秋冬休闲","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O098","group":"服装","name":"针织帽｜秋冬休闲","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O099","group":"服装","name":"披肩｜秋冬休闲","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O100","group":"服装","name":"连裤袜配短裤｜秋冬休闲","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O101","group":"服装","name":"皮衣骑士穿搭｜秋冬休闲","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O102","group":"服装","name":"MA-1飞行夹克｜秋冬休闲","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O103","group":"服装","name":"灯芯绒外套｜秋冬休闲","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O104","group":"服装","name":"连衣裙配靴子｜秋冬休闲","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O105","group":"服装","name":"高领衫配背带裙｜秋冬休闲","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O106","group":"服装","name":"格纹大衣｜秋冬休闲","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O107","group":"服装","name":"长款针织开衫｜秋冬休闲","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O108","group":"服装","name":"连帽衫配大衣｜秋冬休闲","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O109","group":"服装","name":"毛衣配眼镜｜秋冬休闲","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O110","group":"服装","name":"长袖宽松针织衫｜秋冬休闲","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O111","group":"服装","name":"露肩针织衫｜秋冬休闲","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O112","group":"服装","name":"打底裤配长上衣｜秋冬休闲","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O113","group":"服装","name":"皮草大衣｜秋冬休闲","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O114","group":"服装","name":"绗缝夹克｜秋冬休闲","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O115","group":"服装","name":"冬季睡衣｜秋冬休闲","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O116","group":"服装","name":"摇粒绒居家服｜秋冬休闲","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O117","group":"服装","name":"暖桌旁针织穿搭｜秋冬休闲","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O118","group":"服装","name":"雪天撑伞大衣｜秋冬休闲","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O119","group":"服装","name":"圣诞毛衣｜秋冬休闲","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O120","group":"服装","name":"情人节围裙配针织衫｜秋冬休闲","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O121","group":"服装","name":"黑色职场套装｜通勤与职场","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O122","group":"服装","name":"灰色西装裤装｜通勤与职场","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O123","group":"服装","name":"衬衫配包臀裙｜通勤与职场","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O124","group":"服装","name":"衬衫配职场马甲｜通勤与职场","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O125","group":"服装","name":"衬衫配蝴蝶领结｜通勤与职场","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O126","group":"服装","name":"开衫通勤穿搭｜通勤与职场","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O127","group":"服装","name":"白色西装裤装｜通勤与职场","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O128","group":"服装","name":"西装外套配连衣裙｜通勤与职场","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O129","group":"服装","name":"前台制服｜通勤与职场","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O130","group":"服装","name":"求职正装｜通勤与职场","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O131","group":"服装","name":"工牌职场新人｜通勤与职场","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O132","group":"服装","name":"眼镜秘书风｜通勤与职场","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O133","group":"服装","name":"衬衫配西裤｜通勤与职场","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O134","group":"服装","name":"优雅长裙｜通勤与职场","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O135","group":"服装","name":"针织衫配通勤裙｜通勤与职场","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O136","group":"服装","name":"夏季短袖职场衬衫｜通勤与职场","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O137","group":"服装","name":"风衣通勤装｜通勤与职场","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O138","group":"服装","name":"成熟休闲风｜通勤与职场","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O139","group":"服装","name":"教师西装｜通勤与职场","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O140","group":"服装","name":"自然亚麻风｜通勤与职场","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O141","group":"服装","name":"西装外套配牛仔裤｜通勤与职场","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O142","group":"服装","name":"公文包职场穿搭｜通勤与职场","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O143","group":"服装","name":"白色医护裤装｜通勤与职场","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O144","group":"服装","name":"新闻主播装｜通勤与职场","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O145","group":"服装","name":"银行职员制服｜通勤与职场","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O146","group":"服装","name":"白色婚纱｜礼服与派对","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O147","group":"服装","name":"鱼尾婚纱｜礼服与派对","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O148","group":"服装","name":"红色晚礼服｜礼服与派对","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O149","group":"服装","name":"黑色晚礼服｜礼服与派对","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O150","group":"服装","name":"鸡尾酒礼服｜礼服与派对","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O151","group":"服装","name":"小黑裙｜礼服与派对","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O152","group":"服装","name":"公主蓬蓬礼服｜礼服与派对","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O153","group":"服装","name":"哥特长礼服｜礼服与派对","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O154","group":"服装","name":"哥特洛丽塔｜礼服与派对","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O155","group":"服装","name":"甜美洛丽塔｜礼服与派对","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O156","group":"服装","name":"古典洛丽塔｜礼服与派对","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O157","group":"服装","name":"红色旗袍｜礼服与派对","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O158","group":"服装","name":"蓝色旗袍｜礼服与派对","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O159","group":"服装","name":"露肩礼服｜礼服与派对","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O160","group":"服装","name":"露背礼服｜礼服与派对","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O161","group":"服装","name":"亮片派对礼服｜礼服与派对","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O162","group":"服装","name":"成人礼振袖和服｜礼服与派对","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O163","group":"服装","name":"毕业典礼袴装｜礼服与派对","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O164","group":"服装","name":"缎面睡裙风礼服｜礼服与派对","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O165","group":"服装","name":"万圣节魔女裙｜礼服与派对","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O166","group":"服装","name":"万圣节小恶魔裙｜礼服与派对","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O167","group":"服装","name":"万圣节吸血鬼装｜礼服与派对","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O168","group":"服装","name":"圣诞老人裙｜礼服与派对","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O169","group":"服装","name":"圣诞驯鹿裙｜礼服与派对","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O173","group":"服装","name":"派对长礼服｜礼服与派对","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O174","group":"服装","name":"偶像舞台装｜礼服与派对","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O175","group":"服装","name":"碎花派对裙｜礼服与派对","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O176","group":"服装","name":"藏青牵牛花浴衣｜和服","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O177","group":"服装","name":"白色金鱼浴衣｜和服","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O178","group":"服装","name":"红色浴衣｜和服","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O179","group":"服装","name":"烟火节浴衣｜和服","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O180","group":"服装","name":"振袖和服｜和服","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O181","group":"服装","name":"访问着和服｜和服","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O182","group":"服装","name":"素色和服｜和服","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O183","group":"服装","name":"巫女服｜和服","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O184","group":"服装","name":"改良巫女服｜和服","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O185","group":"服装","name":"大正风袴装｜和服","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O186","group":"服装","name":"和服配靴子｜和服","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O187","group":"服装","name":"和风女仆装｜和服","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O188","group":"服装","name":"忍者装｜和服","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O189","group":"服装","name":"女忍者装｜和服","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O190","group":"服装","name":"剑道服｜和服","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O191","group":"服装","name":"空手道服｜和服","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O192","group":"服装","name":"弓道服｜和服","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O193","group":"服装","name":"露肩和服｜和服","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O194","group":"服装","name":"短款和服｜和服","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O195","group":"服装","name":"花魁风和服｜和服","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O196","group":"服装","name":"狐耳巫女｜和服","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O197","group":"服装","name":"和服配伞｜和服","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O198","group":"服装","name":"甚平｜和服","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O199","group":"服装","name":"祭典短外套｜和服","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O200","group":"服装","name":"日式新娘礼服｜和服","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O236","group":"服装","name":"网球服｜运动","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O237","group":"服装","name":"啦啦队服｜运动","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O238","group":"服装","name":"排球服｜运动","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O239","group":"服装","name":"篮球服｜运动","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O240","group":"服装","name":"分体田径服｜运动","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O242","group":"服装","name":"瑜伽服｜运动","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O243","group":"服装","name":"健身服｜运动","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O244","group":"服装","name":"足球服｜运动","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O245","group":"服装","name":"棒球服｜运动","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O246","group":"服装","name":"剑道运动服｜运动","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O247","group":"服装","name":"弓道运动服｜运动","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O248","group":"服装","name":"体操紧身衣｜运动","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O249","group":"服装","name":"艺术体操服｜运动","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O250","group":"服装","name":"羽毛球服｜运动","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O251","group":"服装","name":"高尔夫球服｜运动","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O252","group":"服装","name":"骑行服｜运动","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O253","group":"服装","name":"跑步装｜运动","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O254","group":"服装","name":"拳击服｜运动","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O255","group":"服装","name":"滑雪服｜运动","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O256","group":"服装","name":"花样滑冰服｜运动","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O257","group":"服装","name":"马术服｜运动","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O258","group":"服装","name":"空手道运动服｜运动","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O259","group":"服装","name":"长曲棍球服｜运动","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O260","group":"服装","name":"电竞队服｜运动","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O261","group":"服装","name":"经典女仆装｜职业与角色扮演","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O262","group":"服装","name":"迷你女仆装｜职业与角色扮演","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O263","group":"服装","name":"粉色女仆装｜职业与角色扮演","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O264","group":"服装","name":"白色护士服｜职业与角色扮演","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O265","group":"服装","name":"粉色护士服｜职业与角色扮演","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O266","group":"服装","name":"警察制服｜职业与角色扮演","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O267","group":"服装","name":"短裙女警装｜职业与角色扮演","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O268","group":"服装","name":"乘务员制服｜职业与角色扮演","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O269","group":"服装","name":"餐厅服务员装｜职业与角色扮演","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O270","group":"服装","name":"调酒师装｜职业与角色扮演","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O271","group":"服装","name":"厨师服｜职业与角色扮演","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O272","group":"服装","name":"甜点师服｜职业与角色扮演","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O273","group":"服装","name":"医生白大褂｜职业与角色扮演","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O274","group":"服装","name":"眼镜研究员装｜职业与角色扮演","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O275","group":"服装","name":"教师装｜职业与角色扮演","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O276","group":"服装","name":"幼师围裙装｜职业与角色扮演","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O277","group":"服装","name":"图书管理员装｜职业与角色扮演","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O278","group":"服装","name":"铁路职员制服｜职业与角色扮演","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O279","group":"服装","name":"军装｜职业与角色扮演","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O280","group":"服装","name":"海军装｜职业与角色扮演","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O281","group":"服装","name":"飞行员装｜职业与角色扮演","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O282","group":"服装","name":"消防员装｜职业与角色扮演","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O283","group":"服装","name":"农场连体工装｜职业与角色扮演","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O284","group":"服装","name":"维修工装｜职业与角色扮演","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O285","group":"服装","name":"配送员制服｜职业与角色扮演","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O286","group":"服装","name":"便利店店员装｜职业与角色扮演","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O287","group":"服装","name":"咖啡店店员装｜职业与角色扮演","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O288","group":"服装","name":"花店店员装｜职业与角色扮演","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O289","group":"服装","name":"偶像演出服｜职业与角色扮演","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O290","group":"服装","name":"播音员装｜职业与角色扮演","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O291","group":"服装","name":"魔法少女装｜职业与角色扮演","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O292","group":"服装","name":"魔法师装｜职业与角色扮演","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O293","group":"服装","name":"修女服｜职业与角色扮演","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O294","group":"服装","name":"哥特洛丽塔角色装｜职业与角色扮演","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O295","group":"服装","name":"女管家装｜职业与角色扮演","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O296","group":"服装","name":"海盗装｜职业与角色扮演","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O297","group":"服装","name":"西部牛仔女孩装｜职业与角色扮演","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O298","group":"服装","name":"西部枪手装｜职业与角色扮演","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O299","group":"服装","name":"侦探装｜职业与角色扮演","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O300","group":"服装","name":"间谍装｜职业与角色扮演","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O301","group":"服装","name":"赛博朋克装｜职业与角色扮演","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O302","group":"服装","name":"宇航员装｜职业与角色扮演","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O303","group":"服装","name":"赛车女郎装｜职业与角色扮演","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O304","group":"服装","name":"兔女郎咖啡店装｜职业与角色扮演","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O305","group":"服装","name":"猫耳女仆装｜职业与角色扮演","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O306","group":"服装","name":"轻装勇者｜奇幻","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O307","group":"服装","name":"全身板甲骑士｜奇幻","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O308","group":"服装","name":"女骑士装｜奇幻","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O309","group":"服装","name":"圣骑士装｜奇幻","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O310","group":"服装","name":"法师装｜奇幻","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O311","group":"服装","name":"黑魔法师装｜奇幻","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O312","group":"服装","name":"牧师治疗师装｜奇幻","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O313","group":"服装","name":"精灵弓箭手装｜奇幻","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O314","group":"服装","name":"暗精灵装｜奇幻","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O315","group":"服装","name":"盗贼装｜奇幻","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O316","group":"服装","name":"奇幻忍者装｜奇幻","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O317","group":"服装","name":"武士装｜奇幻","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O318","group":"服装","name":"公主装｜奇幻","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O319","group":"服装","name":"女王装｜奇幻","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O320","group":"服装","name":"女魔王装｜奇幻","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O322","group":"服装","name":"天使装｜奇幻","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O323","group":"服装","name":"堕天使装｜奇幻","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O324","group":"服装","name":"龙娘装｜奇幻","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O325","group":"服装","name":"狼兽人装｜奇幻","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O326","group":"服装","name":"猫兽人装｜奇幻","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O327","group":"服装","name":"狐妖装｜奇幻","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O328","group":"服装","name":"美人鱼装｜奇幻","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O329","group":"服装","name":"妖精装｜奇幻","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O330","group":"服装","name":"现代魔女装｜奇幻","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O331","group":"服装","name":"炼金术师装｜奇幻","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O332","group":"服装","name":"初阶冒险者装｜奇幻","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O333","group":"服装","name":"和风剑士装｜奇幻","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O334","group":"服装","name":"女武神装｜奇幻","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O335","group":"服装","name":"巫女战士装｜奇幻","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O336","group":"服装","name":"机甲少女装｜奇幻","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O337","group":"服装","name":"科幻紧身战斗服｜奇幻","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O338","group":"服装","name":"魔法学院长袍｜奇幻","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O339","group":"服装","name":"魔像使装｜奇幻","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O340","group":"服装","name":"吟游诗人装｜奇幻","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O396","group":"服装","name":"粉色长袖睡衣｜居家与睡衣","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O397","group":"服装","name":"波点睡衣｜居家与睡衣","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O398","group":"服装","name":"睡裙风居家服｜居家与睡衣","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O399","group":"服装","name":"成套卫衣卫裤｜居家与睡衣","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O400","group":"服装","name":"居家连帽衫配短裤｜居家与睡衣","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O401","group":"服装","name":"吊带衫配居家短裤｜居家与睡衣","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O402","group":"服装","name":"宽大居家T恤｜居家与睡衣","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O403","group":"服装","name":"居家运动服｜居家与睡衣","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O404","group":"服装","name":"居家连衣裙｜居家与睡衣","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O405","group":"服装","name":"毛绒居家服｜居家与睡衣","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O406","group":"服装","name":"猫咪连体睡衣｜居家与睡衣","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O407","group":"服装","name":"兔子连体睡衣｜居家与睡衣","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O408","group":"服装","name":"浴袍｜居家与睡衣","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O409","group":"服装","name":"睡衣浴衣｜居家与睡衣","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O410","group":"服装","name":"背心配卫裤｜居家与睡衣","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O411","group":"服装","name":"居家针织衫配短裤｜居家与睡衣","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O412","group":"服装","name":"家务围裙｜居家与睡衣","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O413","group":"服装","name":"料理围裙｜居家与睡衣","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O414","group":"服装","name":"洗脸发带居家装｜居家与睡衣","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O415","group":"服装","name":"裹毛毯｜居家与睡衣","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O416","group":"服装","name":"万圣节南瓜装｜节庆与季节","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O417","group":"服装","name":"万圣节猫咪装｜节庆与季节","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O418","group":"服装","name":"万圣节僵尸护士｜节庆与季节","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O419","group":"服装","name":"万圣节木乃伊装｜节庆与季节","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O420","group":"服装","name":"圣诞迷你裙｜节庆与季节","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O421","group":"服装","name":"圣诞精灵装｜节庆与季节","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O422","group":"服装","name":"圣诞毛衣配蛋糕｜节庆与季节","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O423","group":"服装","name":"除夕暖桌居家装｜节庆与季节","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O424","group":"服装","name":"新年盛装和服｜节庆与季节","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O425","group":"服装","name":"新年参拜巫女服｜节庆与季节","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O426","group":"服装","name":"成人礼和服｜节庆与季节","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O427","group":"服装","name":"节分鬼怪装｜节庆与季节","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O428","group":"服装","name":"情人节巧克力围裙｜节庆与季节","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O429","group":"服装","name":"女儿节十二单装｜节庆与季节","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O430","group":"服装","name":"入学典礼西装｜节庆与季节","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O431","group":"服装","name":"毕业袴装｜节庆与季节","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O432","group":"服装","name":"赏樱和服｜节庆与季节","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O433","group":"服装","name":"雨季雨衣｜节庆与季节","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O434","group":"服装","name":"夏日祭浴衣｜节庆与季节","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O437","group":"服装","name":"运动会体操服｜节庆与季节","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O438","group":"服装","name":"文化祭女仆装｜节庆与季节","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O439","group":"服装","name":"赏枫针织披肩装｜节庆与季节","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O440","group":"服装","name":"雪场滑雪装｜节庆与季节","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O441","group":"服装","name":"温泉浴衣｜节庆与季节","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O442","group":"服装","name":"生日礼服配蛋糕｜节庆与季节","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O443","group":"服装","name":"婚宴宾客礼服｜节庆与季节","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O444","group":"服装","name":"祭典外套｜节庆与季节","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O445","group":"服装","name":"七夕浴衣｜节庆与季节","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O446","group":"服装","name":"粉色荷叶边偶像装｜偶像与舞台","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O447","group":"服装","name":"白蓝偶像装｜偶像与舞台","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O448","group":"服装","name":"学院风偶像装｜偶像与舞台","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O449","group":"服装","name":"啦啦队风偶像装｜偶像与舞台","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O450","group":"服装","name":"黑色酷感偶像装｜偶像与舞台","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O451","group":"服装","name":"军装风偶像装｜偶像与舞台","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O452","group":"服装","name":"地下偶像T恤裙装｜偶像与舞台","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O453","group":"服装","name":"吉他手演出服｜偶像与舞台","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O454","group":"服装","name":"鼓手演出服｜偶像与舞台","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O455","group":"服装","name":"哥特乐队装｜偶像与舞台","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O456","group":"服装","name":"歌手长礼服｜偶像与舞台","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O457","group":"服装","name":"街舞服｜偶像与舞台","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O458","group":"服装","name":"芭蕾蓬裙｜偶像与舞台","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O459","group":"服装","name":"舞台啦啦队服｜偶像与舞台","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O460","group":"服装","name":"魔术师装｜偶像与舞台","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O461","group":"服装","name":"黑粉地雷系｜洛丽塔与地雷系","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O462","group":"服装","name":"黑白地雷系｜洛丽塔与地雷系","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O463","group":"服装","name":"粉色量产风｜洛丽塔与地雷系","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O464","group":"服装","name":"浅蓝量产风｜洛丽塔与地雷系","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O465","group":"服装","name":"黑色哥特洛丽塔｜洛丽塔与地雷系","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O466","group":"服装","name":"红色哥特洛丽塔｜洛丽塔与地雷系","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O467","group":"服装","name":"粉色甜美洛丽塔｜洛丽塔与地雷系","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O468","group":"服装","name":"棕色古典洛丽塔｜洛丽塔与地雷系","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O469","group":"服装","name":"朋克装｜洛丽塔与地雷系","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O470","group":"服装","name":"绷带病娇可爱风｜洛丽塔与地雷系","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O471","group":"服装","name":"梦幻可爱风｜洛丽塔与地雷系","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O472","group":"服装","name":"独角兽梦幻装｜洛丽塔与地雷系","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O473","group":"服装","name":"哥特长裙｜洛丽塔与地雷系","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O474","group":"服装","name":"水手洛丽塔｜洛丽塔与地雷系","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O475","group":"服装","name":"中式地雷系｜洛丽塔与地雷系","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O476","group":"服装","name":"贝雷帽亚文化装｜洛丽塔与地雷系","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O477","group":"服装","name":"视觉系装｜洛丽塔与地雷系","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O478","group":"服装","name":"哥特女仆装｜洛丽塔与地雷系","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O479","group":"服装","name":"和风洛丽塔｜洛丽塔与地雷系","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O480","group":"服装","name":"双马尾口罩地雷系｜洛丽塔与地雷系","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O481","group":"服装","name":"黑色军官制服｜军事与科幻","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O482","group":"服装","name":"绿色野战军装｜军事与科幻","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O483","group":"服装","name":"白色海军装｜军事与科幻","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O484","group":"服装","name":"空军飞行员装｜军事与科幻","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O485","group":"服装","name":"特种部队装｜军事与科幻","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O486","group":"服装","name":"白色科幻战斗服｜军事与科幻","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O487","group":"服装","name":"黑色科幻战斗服｜军事与科幻","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O488","group":"服装","name":"宇航服｜军事与科幻","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O489","group":"服装","name":"赛博朋克夹克｜军事与科幻","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O490","group":"服装","name":"轻装机甲少女｜军事与科幻","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O491","group":"服装","name":"仿生人装｜军事与科幻","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O492","group":"服装","name":"机动兵器驾驶服｜军事与科幻","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O493","group":"服装","name":"科幻骑士装｜军事与科幻","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O494","group":"服装","name":"雇佣兵装｜军事与科幻","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"charadb-O495","group":"服装","name":"狙击手伪装服｜军事与科幻","terms":"CharaDB 二次元服装 动漫服装"}
+{"id":"shisei-C001","group":"服装","name":"商 · 上衣下裳·蔽膝（黄褐）","terms":"Shisei 历代服饰 古装 历史服饰"}
+{"id":"shisei-C002","group":"服装","name":"商 · 上衣下裳·蔽膝（赭红）","terms":"Shisei 历代服饰 古装 历史服饰"}
+{"id":"shisei-C003","group":"服装","name":"汉 · 曲裾深衣（赭褐）","terms":"Shisei 历代服饰 古装 历史服饰"}
+{"id":"shisei-C004","group":"服装","name":"汉 · 曲裾深衣（青绿）","terms":"Shisei 历代服饰 古装 历史服饰"}
+{"id":"shisei-C005","group":"服装","name":"汉 · 直裾深衣（玄色）","terms":"Shisei 历代服饰 古装 历史服饰"}
+{"id":"shisei-C006","group":"服装","name":"汉 · 直裾深衣（褐色）","terms":"Shisei 历代服饰 古装 历史服饰"}
+{"id":"shisei-C008","group":"服装","name":"魏晋 · 大袖衫·间色裙（天青·墨蓝）","terms":"Shisei 历代服饰 古装 历史服饰"}
+{"id":"shisei-C009","group":"服装","name":"魏晋 · 杂裾垂髾服（白·墨蓝）","terms":"Shisei 历代服饰 古装 历史服饰"}
+{"id":"shisei-C010","group":"服装","name":"魏晋 · 褒衣博带（月白）","terms":"Shisei 历代服饰 古装 历史服饰"}
+{"id":"shisei-C011","group":"服装","name":"魏晋 · 褒衣博带（苍灰）","terms":"Shisei 历代服饰 古装 历史服饰"}
+{"id":"shisei-C012","group":"服装","name":"唐 · 齐胸襦裙（石榴红）","terms":"Shisei 历代服饰 古装 历史服饰"}
+{"id":"shisei-C013","group":"服装","name":"唐 · 齐胸襦裙（藕荷）","terms":"Shisei 历代服饰 古装 历史服饰"}
+{"id":"shisei-C016","group":"服装","name":"唐 · 圆领袍（赭黄）","terms":"Shisei 历代服饰 古装 历史服饰"}
+{"id":"shisei-C017","group":"服装","name":"唐 · 圆领袍（绯红）","terms":"Shisei 历代服饰 古装 历史服饰"}
+{"id":"shisei-C018","group":"服装","name":"唐 · 大袖衫礼服（金纱·绛红）","terms":"Shisei 历代服饰 古装 历史服饰"}
+{"id":"shisei-C019","group":"服装","name":"唐 · 大袖衫礼服（青纱·月白）","terms":"Shisei 历代服饰 古装 历史服饰"}
+{"id":"shisei-C020","group":"服装","name":"宋 · 褙子·抹胸·宋裤（月白）","terms":"Shisei 历代服饰 古装 历史服饰"}
+{"id":"shisei-C021","group":"服装","name":"宋 · 褙子·抹胸·宋裤（天水碧）","terms":"Shisei 历代服饰 古装 历史服饰"}
+{"id":"shisei-C022","group":"服装","name":"宋 · 交领短衫·百迭裙（檀色）","terms":"Shisei 历代服饰 古装 历史服饰"}
+{"id":"shisei-C023","group":"服装","name":"宋 · 交领短衫·百迭裙（缥青）","terms":"Shisei 历代服饰 古装 历史服饰"}
+{"id":"shisei-C024","group":"服装","name":"宋 · 直裰（茶褐）","terms":"Shisei 历代服饰 古装 历史服饰"}
+{"id":"shisei-C025","group":"服装","name":"宋 · 直裰（鸦青）","terms":"Shisei 历代服饰 古装 历史服饰"}
+{"id":"shisei-C026","group":"服装","name":"宋 · 襕衫（白·皂缘）","terms":"Shisei 历代服饰 古装 历史服饰"}
+{"id":"shisei-C027","group":"服装","name":"宋 · 襕衫（蓝·皂缘）","terms":"Shisei 历代服饰 古装 历史服饰"}
+{"id":"shisei-C028","group":"服装","name":"元 · 质孙服（宝蓝）","terms":"Shisei 历代服饰 古装 历史服饰"}
+{"id":"shisei-C029","group":"服装","name":"元 · 质孙服（驼褐）","terms":"Shisei 历代服饰 古装 历史服饰"}
+{"id":"shisei-C030","group":"服装","name":"明 · 竖领长袄·马面裙（靛蓝·朱红）","terms":"Shisei 历代服饰 古装 历史服饰"}
+{"id":"shisei-C031","group":"服装","name":"明 · 竖领长袄·马面裙（藕粉·松绿）","terms":"Shisei 历代服饰 古装 历史服饰"}
+{"id":"shisei-C032","group":"服装","name":"明 · 交领短袄·马面裙（葱绿·缃黄）","terms":"Shisei 历代服饰 古装 历史服饰"}
+{"id":"shisei-C033","group":"服装","name":"明 · 交领短袄·马面裙（素白·宝蓝）","terms":"Shisei 历代服饰 古装 历史服饰"}
+{"id":"shisei-C034","group":"服装","name":"明 · 比甲·袄裙（石青·月白）","terms":"Shisei 历代服饰 古装 历史服饰"}
+{"id":"shisei-C035","group":"服装","name":"明 · 比甲·袄裙（青莲·桃红）","terms":"Shisei 历代服饰 古装 历史服饰"}
+{"id":"shisei-C036","group":"服装","name":"明 · 道袍（宝蓝）","terms":"Shisei 历代服饰 古装 历史服饰"}
+{"id":"shisei-C037","group":"服装","name":"明 · 道袍（驼色）","terms":"Shisei 历代服饰 古装 历史服饰"}
+{"id":"shisei-C038","group":"服装","name":"明 · 曳撒（大红）","terms":"Shisei 历代服饰 古装 历史服饰"}
+{"id":"shisei-C039","group":"服装","name":"明 · 曳撒（墨绿）","terms":"Shisei 历代服饰 古装 历史服饰"}
+{"id":"shisei-C040","group":"服装","name":"明 · 圆领补服（绯色）","terms":"Shisei 历代服饰 古装 历史服饰"}
+{"id":"shisei-C041","group":"服装","name":"明 · 圆领补服（青色）","terms":"Shisei 历代服饰 古装 历史服饰"}
+{"id":"shisei-C042","group":"服装","name":"明 · 披风（玉色）","terms":"Shisei 历代服饰 古装 历史服饰"}
+{"id":"shisei-C043","group":"服装","name":"明 · 披风（绛紫）","terms":"Shisei 历代服饰 古装 历史服饰"}
+{"id":"shisei-C044","group":"服装","name":"清 · 氅衣（雪青）","terms":"Shisei 历代服饰 古装 历史服饰"}
+{"id":"shisei-C045","group":"服装","name":"清 · 氅衣（桃红）","terms":"Shisei 历代服饰 古装 历史服饰"}
+{"id":"shisei-C046","group":"服装","name":"清 · 长袍马褂（宝蓝·玄）","terms":"Shisei 历代服饰 古装 历史服饰"}
+{"id":"shisei-C047","group":"服装","name":"清 · 长袍马褂（灰·藏青）","terms":"Shisei 历代服饰 古装 历史服饰"}
+{"id":"shisei-C048","group":"服装","name":"清 · 汉女袄裙（粉·玄裙）","terms":"Shisei 历代服饰 古装 历史服饰"}
+{"id":"shisei-C049","group":"服装","name":"清 · 汉女袄裙（湖蓝·红裙）","terms":"Shisei 历代服饰 古装 历史服饰"}
+{"id":"shisei-C050","group":"服装","name":"民国 · 倒大袖旗袍（阴丹士林蓝）","terms":"Shisei 历代服饰 古装 历史服饰"}
+{"id":"shisei-C051","group":"服装","name":"民国 · 倒大袖旗袍（米色碎花）","terms":"Shisei 历代服饰 古装 历史服饰"}
+{"id":"shisei-C052","group":"服装","name":"民国 · 改良旗袍（孔雀蓝）","terms":"Shisei 历代服饰 古装 历史服饰"}
+{"id":"shisei-C053","group":"服装","name":"民国 · 改良旗袍（酒红）","terms":"Shisei 历代服饰 古装 历史服饰"}
+{"id":"shisei-C054","group":"服装","name":"民国 · 长衫（灰布）","terms":"Shisei 历代服饰 古装 历史服饰"}
+{"id":"shisei-C055","group":"服装","name":"民国 · 长衫（藏青）","terms":"Shisei 历代服饰 古装 历史服饰"}
+{"id":"shisei-C056","group":"服装","name":"民国 · 中山装（灰）","terms":"Shisei 历代服饰 古装 历史服饰"}
+{"id":"shisei-C057","group":"服装","name":"民国 · 中山装（藏青）","terms":"Shisei 历代服饰 古装 历史服饰"}
+{"id":"shisei-C058","group":"服装","name":"婚服 · 明制婚服（大红）","terms":"Shisei 历代服饰 古装 历史服饰"}
+{"id":"shisei-C059","group":"服装","name":"婚服 · 唐制婚服（青绿）","terms":"Shisei 历代服饰 古装 历史服饰"}
+{"id":"shisei-C060","group":"服装","name":"婚服 · 明制男婚服（大红）","terms":"Shisei 历代服饰 古装 历史服饰"}
+{"id":"SS-POSE","group":"外部资源","name":"Shisei 姿势白模","terms":"姿势库 坐姿 站姿 双人 姿态 五视角 人体白模"}
+{"id":"SFX-KIT","group":"外部资源","name":"SFX Kit","terms":"音效库 音效素材 转场 拟音 界面 点击 视频剪辑"}
+{"id":"META-SFX","group":"外部资源","name":"Meta Open Sound","terms":"音效库 乐器 采样 钢琴 吉他 游戏交互 钢琴采样"}
+{"id":"FOLEY-LIB","group":"外部资源","name":"Free SFX Library","terms":"音效库 拟音 游戏 环境音 玻璃 脚步"}
+{"id":"SEED-CASE","group":"外部资源","name":"LearnPrompt 分镜案例库","terms":"视频案例库 商业广告 美食特写 运镜 表演 美食分镜库 商业参考"}
+{"id":"ASSET-CC0","group":"外部资源","name":"CC0 Asset Index","terms":"三维 模型材质 场景 游戏 Blender 道具 白模库"}
+{"id":"3D-GLB","group":"外部资源","name":"Open Source 3D Assets","terms":"角色 环境 白模库 道具 GLB"}
+{"id":"GRAB","group":"外部资源","name":"GRAB 抓握交互研究","terms":"端杯 拿杯 握杯 吃喝 手指接触 抓握研究"}
+{"id":"LAFAN","group":"外部资源","name":"LaFAN1 动作研究","terms":"运动捕捉 行走 转身 BVH 转向动作"}
+{"id":"FOOD-VIEW","group":"外部资源","name":"Nutrition5k 菜品多视角数据","terms":"食物 餐盘 俯拍 深度 多视角 真实菜品"}
+{"id":"CITY-I","group":"外部资源","name":"Kenney 工业场景","terms":"厂区 外景 工业建筑 3D 建筑 城市"}
+{"id":"UAL","group":"外部资源","name":"Quaternius 通用动作库","terms":"行走 坐下 跳舞 取物 端盘 动作库 骨骼"}
+{"id":"X-MAP","group":"外部资源","name":"短片制作资源导览","terms":"分镜 动捕 机位 参考镜头 素材库 FilmGrab Frame Set Eyecandy"}
+{"id":"X-MUSIC","group":"外部资源","name":"音频站点导览","terms":"配乐 音乐库 音频网站 免版税 音效库"}
+{"id":"CAM-MAP","group":"外部资源","name":"137 镜头方法索引","terms":"镜头运动 运镜库 白模预演 Seedance"}
+{"id":"SS-P001","group":"姿势","name":"后仰坐・单膝竖起","terms":"坐姿 std 姿势白模 人台 多视角 正面 斜侧 侧面 俯视 仰视"}
+{"id":"SS-P002","group":"姿势","name":"单手支撑・双腿前伸","terms":"坐姿 std 姿势白模 人台 多视角 正面 斜侧 侧面 俯视 仰视"}
+{"id":"SS-P003","group":"姿势","name":"双手后撑・挺胸坐","terms":"坐姿 std 姿势白模 人台 多视角 正面 斜侧 侧面 俯视 仰视"}
+{"id":"SS-P004","group":"姿势","name":"三角坐・双膝左倾","terms":"坐姿 std 姿势白模 人台 多视角 正面 斜侧 侧面 俯视"}
+{"id":"SS-P005","group":"姿势","name":"单膝竖起・手触发","terms":"坐姿 std 姿势白模 人台 多视角 正面 斜侧 侧面 俯视 仰视"}
+{"id":"SS-P006","group":"姿势","name":"双腿斜伸・手扶腰","terms":"坐姿 std 姿势白模 人台 多视角 正面 斜侧 侧面 俯视"}
+{"id":"SS-P007","group":"姿势","name":"双肘撑地俯卧","terms":"坐姿 std 姿势白模 人台 多视角 正面 斜侧 侧面 俯视 仰视"}
+{"id":"SS-P008","group":"姿势","name":"双膝竖起・双手抱头","terms":"坐姿 std 姿势白模 人台 多视角 正面 斜侧 侧面 俯视 仰视"}
+{"id":"SS-P009","group":"姿势","name":"右倾・肘撑坐","terms":"坐姿 std 姿势白模 人台 多视角 正面 侧面 俯视 仰视"}
+{"id":"SS-P010","group":"姿势","name":"手扶脚踝坐","terms":"坐姿 std 姿势白模 人台 多视角 正面 斜侧 侧面 俯视 仰视"}
+{"id":"SS-P011","group":"姿势","name":"双手抱头・挺胸","terms":"坐姿 std 姿势白模 人台 多视角 正面 斜侧 侧面 俯视 仰视"}
+{"id":"SS-P012","group":"姿势","name":"单膝竖起・托腮","terms":"坐姿 std 姿势白模 人台 多视角 正面 斜侧 侧面 俯视"}
+{"id":"SS-P013","group":"姿势","name":"后撑・双腿离地","terms":"坐姿 std 姿势白模 人台 多视角 正面 斜侧 侧面 俯视 仰视"}
+{"id":"SS-P014","group":"姿势","name":"单膝竖起・握脚踝","terms":"坐姿 std 姿势白模 人台 多视角 斜侧 侧面 俯视 仰视"}
+{"id":"SS-P015","group":"姿势","name":"站立・单手叉腰","terms":"站立 std 姿势白模 人台 多视角 正面 斜侧 侧面 仰视"}
+{"id":"SS-P016","group":"姿势","name":"站立・双手撩发","terms":"站立 std 姿势白模 人台 多视角 正面 斜侧 侧面 俯视 仰视"}
+{"id":"SS-P017","group":"姿势","name":"站立・回眸","terms":"站立 std 姿势白模 人台 多视角 正面 斜侧 侧面 俯视"}
+{"id":"SS-P018","group":"姿势","name":"站立・双手叉腰","terms":"站立 std 姿势白模 人台 多视角 正面 斜侧 侧面 俯视 仰视"}
+{"id":"SS-P019","group":"姿势","name":"站立・双臂上伸","terms":"站立 std 姿势白模 人台 多视角 正面 斜侧 侧面"}
+{"id":"SS-P020","group":"姿势","name":"站立・单手扶后脑","terms":"站立 std 姿势白模 人台 多视角 正面 斜侧 侧面 俯视 仰视"}
+{"id":"SS-P021","group":"姿势","name":"站立・手扶颈侧与大腿","terms":"站立 std 姿势白模 人台 多视角 正面 斜侧 侧面 俯视 仰视"}
+{"id":"SS-P022","group":"姿势","name":"站立・双臂后展挺胸","terms":"站立 std 姿势白模 人台 多视角 正面 斜侧 侧面"}
+{"id":"SS-P024","group":"姿势","name":"站立・单腿后抬","terms":"站立 std 姿势白模 人台 多视角 正面 斜侧 侧面 俯视 仰视"}
+{"id":"SS-P025","group":"姿势","name":"站立・双腿分开叉腰","terms":"站立 std 姿势白模 人台 多视角 正面 斜侧 侧面 俯视"}
+{"id":"SS-P026","group":"姿势","name":"站立・单臂上举扭腰","terms":"站立 std 姿势白模 人台 多视角 正面 斜侧 侧面 俯视 仰视"}
+{"id":"SS-P027","group":"姿势","name":"站立・双手扶颈后","terms":"站立 std 姿势白模 人台 多视角 正面 斜侧 侧面 俯视 仰视"}
+{"id":"SS-P029","group":"姿势","name":"站立・长发飘扬","terms":"站立 std 姿势白模 人台 多视角 正面 侧面 俯视 仰视"}
+{"id":"SS-P030","group":"姿势","name":"踮脚站立・双臂V字","terms":"站立 std 姿势白模 人台 多视角 正面 斜侧 侧面"}
+{"id":"SS-P031","group":"姿势","name":"跪立・双手放大腿","terms":"跪姿 std 姿势白模 人台 多视角 斜侧 侧面"}
+{"id":"SS-P032","group":"姿势","name":"跪立・双手抱头","terms":"跪姿 std 姿势白模 人台 多视角 正面 斜侧 侧面 俯视"}
+{"id":"SS-P033","group":"姿势","name":"单膝跪・手放膝上","terms":"跪姿 std 姿势白模 人台 多视角 正面 斜侧 侧面"}
+{"id":"SS-P034","group":"姿势","name":"跪立・上身后仰","terms":"跪姿 std 姿势白模 人台 多视角 斜侧"}
+{"id":"SS-P035","group":"姿势","name":"跪立・双臂上伸","terms":"跪姿 std 姿势白模 人台 多视角 正面 斜侧 侧面"}
+{"id":"SS-P036","group":"姿势","name":"跪立・一手触发一手叉腰","terms":"跪姿 std 姿势白模 人台 多视角 正面 斜侧 侧面 俯视"}
+{"id":"SS-P037","group":"姿势","name":"单膝跪・仰望","terms":"跪姿 std 姿势白模 人台 多视角 正面 斜侧 侧面 俯视"}
+{"id":"SS-P039","group":"姿势","name":"跪立・叉腰后仰","terms":"跪姿 std 姿势白模 人台 多视角 正面 斜侧 侧面 俯视"}
+{"id":"SS-P040","group":"姿势","name":"跪立・扭腰单臂上举","terms":"跪姿 std 姿势白模 人台 多视角 正面 斜侧 侧面"}
+{"id":"SS-P041","group":"姿势","name":"少女坐・双手放大腿","terms":"侧坐・少女坐 std 姿势白模 人台 多视角 正面 斜侧 侧面 俯视"}
+{"id":"SS-P042","group":"姿势","name":"少女坐・双手前撑","terms":"侧坐・少女坐 std 姿势白模 人台 多视角 正面 斜侧 侧面 俯视"}
+{"id":"SS-P043","group":"姿势","name":"少女坐・双手抱头","terms":"侧坐・少女坐 std 姿势白模 人台 多视角 正面 仰视"}
+{"id":"SS-P044","group":"姿势","name":"少女坐・双手后撑","terms":"侧坐・少女坐 std 姿势白模 人台 多视角 正面 斜侧 侧面 仰视"}
+{"id":"SS-P045","group":"姿势","name":"侧坐・双腿右流","terms":"侧坐・少女坐 std 姿势白模 人台 多视角 正面 斜侧 侧面 俯视 仰视"}
+{"id":"SS-P046","group":"姿势","name":"侧坐・手贴脸颊","terms":"侧坐・少女坐 std 姿势白模 人台 多视角 正面 斜侧 侧面 俯视 仰视"}
+{"id":"SS-P047","group":"姿势","name":"侧坐・单臂上伸","terms":"侧坐・少女坐 std 姿势白模 人台 多视角 正面 斜侧 侧面 俯视 仰视"}
+{"id":"SS-P048","group":"姿势","name":"少女坐・手扶颈侧","terms":"侧坐・少女坐 std 姿势白模 人台 多视角 正面 斜侧 侧面 俯视 仰视"}
+{"id":"SS-P049","group":"姿势","name":"仰卧・双臂过头","terms":"躺姿 std 姿势白模 人台 多视角 正面 斜侧 侧面 仰视"}
+{"id":"SS-P050","group":"姿势","name":"侧卧・托腮","terms":"躺姿 std 姿势白模 人台 多视角 正面 斜侧 侧面 俯视"}
+{"id":"SS-P051","group":"姿势","name":"俯卧・双腿上踢","terms":"躺姿 std 姿势白模 人台 多视角 斜侧 俯视 仰视"}
+{"id":"SS-P053","group":"姿势","name":"侧卧・腰部曲线","terms":"躺姿 std 姿势白模 人台 多视角 正面 斜侧 侧面 俯视 仰视"}
+{"id":"SS-P054","group":"姿势","name":"仰卧・双腿竖直上举","terms":"躺姿 std 姿势白模 人台 多视角 正面 斜侧 侧面 俯视 仰视"}
+{"id":"SS-P055","group":"姿势","name":"侧卧・单臂过头","terms":"躺姿 std 姿势白模 人台 多视角 正面 斜侧 侧面 俯视 仰视"}
+{"id":"SS-P056","group":"姿势","name":"俯卧・臂枕","terms":"躺姿 std 姿势白模 人台 多视角 正面 斜侧 侧面 俯视 仰视"}
+{"id":"SS-P058","group":"姿势","name":"深蹲・手放膝上","terms":"蹲姿 std 姿势白模 人台 多视角 正面 斜侧 侧面 俯视 仰视"}
+{"id":"SS-P059","group":"姿势","name":"深蹲・单手撑地","terms":"蹲姿 std 姿势白模 人台 多视角 正面 斜侧 侧面 俯视 仰视"}
+{"id":"SS-P060","group":"姿势","name":"深蹲・托腮","terms":"蹲姿 std 姿势白模 人台 多视角 正面 斜侧 侧面 俯视 仰视"}
+{"id":"SS-P061","group":"姿势","name":"深蹲・手触发","terms":"蹲姿 std 姿势白模 人台 多视角 正面 斜侧 侧面 俯视"}
+{"id":"SS-P062","group":"姿势","name":"深蹲踮脚・双手撑地","terms":"蹲姿 std 姿势白模 人台 多视角 正面 斜侧 侧面 俯视"}
+{"id":"SS-P063","group":"姿势","name":"深蹲・回头","terms":"蹲姿 std 姿势白模 人台 多视角 正面 斜侧 侧面 仰视"}
+{"id":"SS-P064","group":"姿势","name":"前倾・手放膝上","terms":"前倾 std 姿势白模 人台 多视角 正面 斜侧 侧面 俯视 仰视"}
+{"id":"SS-P065","group":"姿势","name":"前倾・手摸小腿","terms":"前倾 std 姿势白模 人台 多视角 正面 斜侧 侧面 俯视 仰视"}
+{"id":"SS-P066","group":"姿势","name":"前倾・单手叉腰仰望","terms":"前倾 std 姿势白模 人台 多视角 正面 斜侧 侧面 俯视 仰视"}
+{"id":"SS-P067","group":"姿势","name":"前倾・手放大腿挺臀","terms":"前倾 std 姿势白模 人台 多视角 正面 斜侧 侧面 俯视 仰视"}
+{"id":"SS-P068","group":"姿势","name":"前倾・双臂垂落","terms":"前倾 std 姿势白模 人台 多视角 正面 斜侧 侧面 仰视"}
+{"id":"SS-P069","group":"姿势","name":"前倾・单腿后抬","terms":"前倾 std 姿势白模 人台 多视角 正面 斜侧 侧面 俯视 仰视"}
+{"id":"SS-P070","group":"姿势","name":"站立后仰反弓","terms":"后仰 std 姿势白模 人台 多视角 侧面 仰视"}
+{"id":"SS-P072","group":"姿势","name":"后仰・双臂上举反弓","terms":"后仰 std 姿势白模 人台 多视角 侧面 仰视"}
+{"id":"SS-P073","group":"姿势","name":"站立扭转・双臂展开","terms":"扭转 std 姿势白模 人台 多视角 正面 斜侧 仰视"}
+{"id":"SS-P074","group":"姿势","name":"跪立扭转・回头","terms":"扭转 std 姿势白模 人台 多视角 正面 斜侧 侧面 俯视"}
+{"id":"SS-P075","group":"姿势","name":"坐姿・上身扭转","terms":"扭转 std 姿势白模 人台 多视角 正面 斜侧 侧面 俯视 仰视"}
+{"id":"SS-S012","group":"姿势","name":"站立侧抬腿（V字）","terms":"站姿 sexy 姿势白模 人台 多视角 正面 斜侧 侧面 俯视 仰视"}
+{"id":"SS-S014","group":"姿势","name":"站立前屈・手触地","terms":"站姿 sexy 姿势白模 人台 多视角 正面 斜侧 侧面 俯视 仰视"}
+{"id":"SS-S030","group":"姿势","name":"抱膝坐・双膝微开","terms":"坐姿 sexy 姿势白模 人台 多视角 正面 斜侧 侧面 俯视 仰视"}
+{"id":"SS-S035","group":"姿势","name":"单膝跪・手扶前腿","terms":"跪姿・爬姿 sexy 姿势白模 人台 多视角 正面 斜侧 侧面 俯视"}
+{"id":"SS-S062","group":"姿势","name":"仰卧双膝抱胸","terms":"躺姿 sexy 姿势白模 人台 多视角 正面 斜侧 侧面 俯视 仰视"}
+{"id":"SS-U001","group":"姿势","name":"胸前双手比心","terms":"可爱系 upper 姿势白模 人台 多视角 正面 斜侧 侧面 俯视 仰视"}
+{"id":"SS-U002","group":"姿势","name":"头顶双臂大爱心","terms":"可爱系 upper 姿势白模 人台 多视角 正面 斜侧 侧面 仰视"}
+{"id":"SS-U003","group":"姿势","name":"脸颊旁手指比心","terms":"可爱系 upper 姿势白模 人台 多视角 正面 斜侧 侧面 俯视 仰视"}
+{"id":"SS-U004","group":"姿势","name":"下巴下双剪刀手","terms":"可爱系 upper 姿势白模 人台 多视角 正面 斜侧 侧面 俯视 仰视"}
+{"id":"SS-U005","group":"姿势","name":"手背剪刀手","terms":"可爱系 upper 姿势白模 人台 多视角 正面 斜侧 侧面 俯视 仰视"}
+{"id":"SS-U006","group":"姿势","name":"拳头贴脸颊卖萌","terms":"可爱系 upper 姿势白模 人台 多视角 正面 斜侧 侧面 俯视 仰视"}
+{"id":"SS-U007","group":"姿势","name":"兔耳朵手势","terms":"可爱系 upper 姿势白模 人台 多视角 正面 斜侧 俯视"}
+{"id":"SS-U008","group":"姿势","name":"招财猫猫爪","terms":"可爱系 upper 姿势白模 人台 多视角 正面 斜侧 侧面 仰视"}
+{"id":"SS-U009","group":"姿势","name":"双手张爪吓人","terms":"可爱系 upper 姿势白模 人台 多视角 正面 斜侧 侧面 仰视"}
+{"id":"SS-U010","group":"姿势","name":"食指竖在唇前（嘘）","terms":"可爱系 upper 姿势白模 人台 多视角 正面 斜侧 侧面 俯视 仰视"}
+{"id":"SS-U011","group":"姿势","name":"歪头手扶头侧","terms":"可爱系 upper 姿势白模 人台 多视角 正面 斜侧 侧面 俯视 仰视"}
+{"id":"SS-U012","group":"姿势","name":"伸手飞吻","terms":"可爱系 upper 姿势白模 人台 多视角 正面 斜侧 侧面 俯视 仰视"}
+{"id":"SS-U013","group":"姿势","name":"双手托下巴花朵手","terms":"可爱系 upper 姿势白模 人台 多视角 正面 斜侧 侧面 俯视 仰视"}
+{"id":"SS-U014","group":"姿势","name":"食指戳脸颊","terms":"可爱系 upper 姿势白模 人台 多视角 正面 斜侧 侧面 俯视"}
+{"id":"SS-U015","group":"姿势","name":"双手捂嘴","terms":"可爱系 upper 姿势白模 人台 多视角 正面 斜侧 侧面 俯视 仰视"}
+{"id":"SS-U016","group":"姿势","name":"双手合十拜托","terms":"可爱系 upper 姿势白模 人台 多视角 正面 斜侧 侧面 俯视 仰视"}
+{"id":"SS-U017","group":"姿势","name":"抱自己害羞","terms":"可爱系 upper 姿势白模 人台 多视角 正面 斜侧 侧面 俯视 仰视"}
+{"id":"SS-U018","group":"姿势","name":"手指取景框","terms":"可爱系 upper 姿势白模 人台 多视角 正面 斜侧 侧面 俯视 仰视"}
+{"id":"SS-U019","group":"姿势","name":"手撩耳边发","terms":"可爱系 upper 姿势白模 人台 多视角 正面 斜侧 侧面 俯视 仰视"}
+{"id":"SS-U020","group":"姿势","name":"双手捧脸颊","terms":"可爱系 upper 姿势白模 人台 多视角 正面 斜侧 侧面 俯视 仰视"}
+{"id":"SS-U021","group":"姿势","name":"敬礼","terms":"可爱系 upper 姿势白模 人台 多视角 正面 斜侧 侧面 仰视"}
+{"id":"SS-U022","group":"姿势","name":"手指镜头","terms":"可爱系 upper 姿势白模 人台 多视角 正面 斜侧 侧面 俯视 仰视"}
+{"id":"SS-U023","group":"姿势","name":"单手遮脸伸懒腰","terms":"可爱系 upper 姿势白模 人台 多视角 正面 斜侧 侧面 俯视 仰视"}
+{"id":"SS-U024","group":"姿势","name":"半心贴脸・单手抚胸","terms":"可爱系 upper 姿势白模 人台 多视角 正面 斜侧 侧面 俯视"}
+{"id":"SS-U025","group":"姿势","name":"指缝偷看","terms":"可爱系 upper 姿势白模 人台 多视角 正面 斜侧 俯视 仰视"}
+{"id":"SS-U035","group":"姿势","name":"双手平放锁骨","terms":"胸线强调系 upper 姿势白模 人台 多视角 正面 斜侧 俯视 仰视"}
+{"id":"SS-U040","group":"姿势","name":"单肘支膝托腮","terms":"胸线强调系 upper 姿势白模 人台 多视角 正面 斜侧 俯视 仰视"}
+{"id":"SS-D001","group":"姿势","name":"面对面抬起一膝","terms":"站立 duo 姿势白模 人台 多视角 正面 斜侧 侧面 俯视 仰视"}
+{"id":"SS-D026","group":"姿势","name":"双臂前伸扶腰","terms":"站立 duo 姿势白模 人台 多视角 斜侧 侧面 俯视 仰视"}
+{"id":"SS-D030","group":"姿势","name":"手撑地缠腿坐","terms":"坐姿 duo 姿势白模 人台 多视角 正面 斜侧 侧面 俯视 仰视"}
+{"id":"SS-D042","group":"姿势","name":"踮脚单脚后踢站立","terms":"站立贴近 duo 姿势白模 人台 多视角 正面 斜侧 侧面 俯视 仰视"}
+{"id":"SS-D043","group":"姿势","name":"耳边低语抚脸","terms":"站立贴近 duo 姿势白模 人台 多视角 正面 斜侧 侧面 俯视 仰视"}
+{"id":"SS-D046","group":"姿势","name":"横抱后仰","terms":"站立贴近 duo 姿势白模 人台 多视角 正面 斜侧 侧面 俯视 仰视"}
+{"id":"CASE-timeline-shot-script","group":"分镜案例","name":"逐秒时间轴分镜脚本","terms":"影视案例 模板 timeline-shot-script"}
+{"id":"CASE-character-reference-lock","group":"分镜案例","name":"参考图身份锁定","terms":"影视案例 模板 character-reference-lock 人物一致性 锁人 多镜身份 人物一致性 角色锁定"}
+{"id":"CASE-storyboard-grid-to-video","group":"分镜案例","name":"分镜网格转视频","terms":"影视案例 模板 storyboard-grid-to-video"}
+{"id":"CASE-handheld-ugc-vlog","group":"分镜案例","name":"手持 UGC vlog","terms":"影视案例 模板 handheld-ugc-vlog"}
+{"id":"CASE-pov-continuous-take","group":"分镜案例","name":"第一人称一镜到底","terms":"影视案例 模板 pov-continuous-take"}
+{"id":"CASE-retro-found-footage","group":"分镜案例","name":"早年 DV 家庭录像","terms":"影视案例 模板 retro-found-footage"}
+{"id":"CASE-pet-animal","group":"分镜案例","name":"宠物动物当主角","terms":"影视案例 模板 pet-animal"}
+{"id":"CASE-ugc-creator-review","group":"分镜案例","name":"UGC 口播测评带货","terms":"影视案例 模板 ugc-creator-review"}
+{"id":"CASE-product-commercial-shotlist","group":"分镜案例","name":"电影级产品广告分镜","terms":"影视案例 模板 product-commercial-shotlist 产品广告 商业广告"}
+{"id":"CASE-process-transformation-montage","group":"分镜案例","name":"流程与变换蒙太奇","terms":"影视案例 模板 process-transformation-montage"}
+{"id":"CASE-fashion-lookbook","group":"分镜案例","name":"时尚 lookbook 与人像写真片","terms":"影视案例 模板 fashion-lookbook"}
+{"id":"CASE-food-asmr","group":"分镜案例","name":"美食特写与吃播 ASMR","terms":"影视案例 模板 food-asmr 美食案例 美食广告 美食特写 餐饮案例 炒菜 声画同步 美食ASMR 美食分镜 餐饮广告 美食特写 甜品广告 餐饮视频 拍菜 食物特写"}
+{"id":"CASE-dialogue-performance-beats","group":"分镜案例","name":"对白与表演节拍","terms":"影视案例 模板 dialogue-performance-beats 眼神 微表情 表演指导"}
+{"id":"CASE-cinematic-narrative-short","group":"分镜案例","name":"电影级叙事短片","terms":"影视案例 模板 cinematic-narrative-short"}
+{"id":"CASE-travel-city-walk","group":"分镜案例","name":"电影感旅行漫游","terms":"影视案例 模板 travel-city-walk"}
+{"id":"CASE-meme-comedy","group":"分镜案例","name":"反转结尾搞笑短片","terms":"影视案例 模板 meme-comedy"}
+{"id":"CASE-horror-suspense","group":"分镜案例","name":"恐怖悬疑短片","terms":"影视案例 模板 horror-suspense"}
+{"id":"CASE-game-ui-livestream","group":"分镜案例","name":"游戏实机录屏与直播叠层","terms":"影视案例 模板 game-ui-livestream"}
+{"id":"CASE-anime-style-lock","group":"分镜案例","name":"动漫与风格化画风固定","terms":"影视案例 模板 anime-style-lock"}
+{"id":"CASE-stop-motion-cadence","group":"分镜案例","name":"定格动画与步进节奏","terms":"影视案例 模板 stop-motion-cadence"}
+{"id":"CASE-3d-cartoon","group":"分镜案例","name":"3D 卡通角色短片","terms":"影视案例 模板 3d-cartoon"}
+{"id":"CASE-combat-choreography","group":"分镜案例","name":"打斗编排","terms":"影视案例 模板 combat-choreography"}
+{"id":"CASE-music-beat-sync-mv","group":"分镜案例","name":"音乐卡点 MV","terms":"影视案例 模板 music-beat-sync-mv"}
+{"id":"CASE-time-freeze-rewind","group":"分镜案例","name":"时间冻结与倒放奇观","terms":"影视案例 模板 time-freeze-rewind"}
+{"id":"CASE-car-vehicle","group":"分镜案例","name":"汽车与载具速度片","terms":"影视案例 模板 car-vehicle"}
+{"id":"CASE-epic-fantasy-scifi","group":"分镜案例","name":"奇幻科幻大场面","terms":"影视案例 模板 epic-fantasy-scifi"}
+{"id":"CASE-sports-extreme","group":"分镜案例","name":"体育与极限运动","terms":"影视案例 模板 sports-extreme"}
+{"id":"SFX-whoosh-fast-hard","group":"音效","name":"快速甩镜 · whoosh-fast-hard","terms":"快速 甩镜 声音 whooshes"}
+{"id":"SFX-whoosh-fast-medium","group":"音效","name":"风切转场 · whoosh-fast-medium","terms":"快速 中等 甩镜 声音 whooshes"}
+{"id":"SFX-whoosh-fast-soft","group":"音效","name":"风切转场 · whoosh-fast-soft","terms":"柔和 快速 甩镜 声音 whooshes"}
+{"id":"SFX-whoosh-medium-hard","group":"音效","name":"风切转场 · whoosh-medium-hard","terms":"中等 甩镜 声音 whooshes"}
+{"id":"SFX-whoosh-medium-medium","group":"音效","name":"风切转场 · whoosh-medium-medium","terms":"中等 甩镜 声音 whooshes"}
+{"id":"SFX-whoosh-medium-soft","group":"音效","name":"风切转场 · whoosh-medium-soft","terms":"柔和 中等 甩镜 声音 whooshes"}
+{"id":"SFX-whoosh-slow-hard","group":"音效","name":"风切转场 · whoosh-slow-hard","terms":"慢速 甩镜 声音 whooshes"}
+{"id":"SFX-whoosh-slow-medium","group":"音效","name":"风切转场 · whoosh-slow-medium","terms":"慢速 中等 甩镜 声音 whooshes"}
+{"id":"SFX-whoosh-slow-soft","group":"音效","name":"风切转场 · whoosh-slow-soft","terms":"柔和 慢速 甩镜 声音 whooshes"}
+{"id":"SFX-swish-hard","group":"音效","name":"甩动 · swish-hard","terms":"声音 swishes-and-zips"}
+{"id":"SFX-swish-medium","group":"音效","name":"甩动 · swish-medium","terms":"中等 声音 swishes-and-zips"}
+{"id":"SFX-swish-soft","group":"音效","name":"甩动 · swish-soft","terms":"柔和 声音 swishes-and-zips"}
+{"id":"SFX-zip-in-hard","group":"音效","name":"甩动 · zip-in-hard","terms":"声音 swishes-and-zips"}
+{"id":"SFX-zip-in-medium","group":"音效","name":"甩动 · zip-in-medium","terms":"中等 声音 swishes-and-zips"}
+{"id":"SFX-zip-in-soft","group":"音效","name":"甩动 · zip-in-soft","terms":"柔和 声音 swishes-and-zips"}
+{"id":"SFX-zip-out-hard","group":"音效","name":"甩动 · zip-out-hard","terms":"声音 swishes-and-zips"}
+{"id":"SFX-zip-out-medium","group":"音效","name":"甩动 · zip-out-medium","terms":"中等 声音 swishes-and-zips"}
+{"id":"SFX-zip-out-soft","group":"音效","name":"甩动 · zip-out-soft","terms":"柔和 声音 swishes-and-zips"}
+{"id":"SFX-swipe-fast-firm","group":"音效","name":"划动 · swipe-fast-firm","terms":"快速 清脆 滑屏 声音 swipes"}
+{"id":"SFX-swipe-fast-soft","group":"音效","name":"划动 · swipe-fast-soft","terms":"柔和 快速 滑屏 声音 swipes"}
+{"id":"SFX-swipe-medium-firm","group":"音效","name":"划动 · swipe-medium-firm","terms":"中等 清脆 滑屏 声音 swipes"}
+{"id":"SFX-swipe-medium-soft","group":"音效","name":"划动 · swipe-medium-soft","terms":"柔和 中等 滑屏 声音 swipes 滑动音效 滑屏音效"}
+{"id":"SFX-swipe-slow-firm","group":"音效","name":"划动 · swipe-slow-firm","terms":"慢速 清脆 滑屏 声音 swipes"}
+{"id":"SFX-swipe-slow-soft","group":"音效","name":"划动 · swipe-slow-soft","terms":"柔和 慢速 滑屏 声音 swipes"}
+{"id":"SFX-reverse-whoosh-long-soft","group":"音效","name":"反向转场 · reverse-whoosh-long-soft","terms":"柔和 甩镜 声音 reverse-whooshes"}
+{"id":"SFX-reverse-whoosh-long-strong","group":"音效","name":"反向转场 · reverse-whoosh-long-strong","terms":"甩镜 声音 reverse-whooshes"}
+{"id":"SFX-reverse-whoosh-medium-soft","group":"音效","name":"反向转场 · reverse-whoosh-medium-soft","terms":"柔和 中等 甩镜 声音 reverse-whooshes"}
+{"id":"SFX-reverse-whoosh-medium-strong","group":"音效","name":"反向转场 · reverse-whoosh-medium-strong","terms":"中等 甩镜 声音 reverse-whooshes"}
+{"id":"SFX-reverse-whoosh-short-soft","group":"音效","name":"反向转场 · reverse-whoosh-short-soft","terms":"柔和 甩镜 声音 reverse-whooshes"}
+{"id":"SFX-reverse-whoosh-short-strong","group":"音效","name":"反向转场 · reverse-whoosh-short-strong","terms":"甩镜 声音 reverse-whooshes"}
+{"id":"SFX-faller-1s-soft","group":"音效","name":"上升下降 · faller-1s-soft","terms":"柔和 声音 risers-and-fallers"}
+{"id":"SFX-faller-1s-strong","group":"音效","name":"上升下降 · faller-1s-strong","terms":"声音 risers-and-fallers"}
+{"id":"SFX-faller-2s-soft","group":"音效","name":"上升下降 · faller-2s-soft","terms":"柔和 声音 risers-and-fallers"}
+{"id":"SFX-faller-2s-strong","group":"音效","name":"上升下降 · faller-2s-strong","terms":"声音 risers-and-fallers"}
+{"id":"SFX-faller-4s-soft","group":"音效","name":"上升下降 · faller-4s-soft","terms":"柔和 声音 risers-and-fallers"}
+{"id":"SFX-faller-4s-strong","group":"音效","name":"上升下降 · faller-4s-strong","terms":"声音 risers-and-fallers"}
+{"id":"SFX-riser-1s-soft","group":"音效","name":"上升下降 · riser-1s-soft","terms":"柔和 声音 risers-and-fallers"}
+{"id":"SFX-riser-1s-strong","group":"音效","name":"上升下降 · riser-1s-strong","terms":"声音 risers-and-fallers"}
+{"id":"SFX-riser-2s-soft","group":"音效","name":"上升下降 · riser-2s-soft","terms":"柔和 声音 risers-and-fallers"}
+{"id":"SFX-riser-2s-strong","group":"音效","name":"上升下降 · riser-2s-strong","terms":"声音 risers-and-fallers"}
+{"id":"SFX-riser-4s-soft","group":"音效","name":"上升下降 · riser-4s-soft","terms":"柔和 声音 risers-and-fallers"}
+{"id":"SFX-riser-4s-strong","group":"音效","name":"上升下降 · riser-4s-strong","terms":"声音 risers-and-fallers"}
+{"id":"SFX-move-bounce","group":"音效","name":"弹性缩放 · move-bounce","terms":"声音 bounce-spin-zoom"}
+{"id":"SFX-move-spin","group":"音效","name":"弹性缩放 · move-spin","terms":"声音 bounce-spin-zoom"}
+{"id":"SFX-move-spring","group":"音效","name":"弹性缩放 · move-spring","terms":"声音 bounce-spin-zoom"}
+{"id":"SFX-move-zoom-in","group":"音效","name":"弹性缩放 · move-zoom-in","terms":"声音 bounce-spin-zoom"}
+{"id":"SFX-move-zoom-out","group":"音效","name":"弹性缩放 · move-zoom-out","terms":"声音 bounce-spin-zoom"}
+{"id":"SFX-impact-deep-firm","group":"音效","name":"撞击 · impact-deep-firm","terms":"清脆 声音 impacts"}
+{"id":"SFX-impact-deep-hard","group":"音效","name":"撞击 · impact-deep-hard","terms":"声音 impacts"}
+{"id":"SFX-impact-deep-soft","group":"音效","name":"撞击 · impact-deep-soft","terms":"柔和 声音 impacts"}
+{"id":"SFX-impact-heavy-firm","group":"音效","name":"撞击 · impact-heavy-firm","terms":"清脆 声音 impacts"}
+{"id":"SFX-impact-heavy-hard","group":"音效","name":"撞击 · impact-heavy-hard","terms":"声音 impacts"}
+{"id":"SFX-impact-heavy-soft","group":"音效","name":"撞击 · impact-heavy-soft","terms":"柔和 声音 impacts"}
+{"id":"SFX-impact-light-firm","group":"音效","name":"撞击 · impact-light-firm","terms":"清脆 声音 impacts"}
+{"id":"SFX-impact-light-hard","group":"音效","name":"撞击 · impact-light-hard","terms":"声音 impacts"}
+{"id":"SFX-impact-light-soft","group":"音效","name":"撞击 · impact-light-soft","terms":"柔和 声音 impacts"}
+{"id":"SFX-impact-medium-firm","group":"音效","name":"撞击 · impact-medium-firm","terms":"中等 清脆 声音 impacts"}
+{"id":"SFX-impact-medium-hard","group":"音效","name":"撞击 · impact-medium-hard","terms":"中等 声音 impacts"}
+{"id":"SFX-impact-medium-soft","group":"音效","name":"撞击 · impact-medium-soft","terms":"柔和 中等 声音 impacts"}
+{"id":"SFX-cinematic-drum-big","group":"音效","name":"电影冲击 · cinematic-drum-big","terms":"声音 cinematic-hits"}
+{"id":"SFX-cinematic-drum-massive","group":"音效","name":"电影冲击 · cinematic-drum-massive","terms":"声音 cinematic-hits"}
+{"id":"SFX-cinematic-metal-big","group":"音效","name":"电影冲击 · cinematic-metal-big","terms":"声音 cinematic-hits"}
+{"id":"SFX-cinematic-metal-massive","group":"音效","name":"电影冲击 · cinematic-metal-massive","terms":"声音 cinematic-hits"}
+{"id":"SFX-cinematic-slam-big","group":"音效","name":"电影冲击 · cinematic-slam-big","terms":"声音 cinematic-hits"}
+{"id":"SFX-cinematic-slam-massive","group":"音效","name":"电影冲击 · cinematic-slam-massive","terms":"声音 cinematic-hits"}
+{"id":"SFX-cinematic-thunder-big","group":"音效","name":"电影冲击 · cinematic-thunder-big","terms":"声音 cinematic-hits"}
+{"id":"SFX-cinematic-thunder-massive","group":"音效","name":"电影冲击 · cinematic-thunder-massive","terms":"声音 cinematic-hits"}
+{"id":"SFX-bass-808-long","group":"音效","name":"低音 · bass-808-long","terms":"声音 booms-and-bass"}
+{"id":"SFX-bass-808-medium","group":"音效","name":"低音 · bass-808-medium","terms":"中等 声音 booms-and-bass"}
+{"id":"SFX-bass-808-short","group":"音效","name":"低音 · bass-808-short","terms":"声音 booms-and-bass"}
+{"id":"SFX-bass-rumble-long","group":"音效","name":"低音 · bass-rumble-long","terms":"声音 booms-and-bass"}
+{"id":"SFX-bass-rumble-medium","group":"音效","name":"低音 · bass-rumble-medium","terms":"中等 声音 booms-and-bass"}
+{"id":"SFX-bass-rumble-short","group":"音效","name":"低音 · bass-rumble-short","terms":"声音 booms-and-bass"}
+{"id":"SFX-bass-sub-drop-long","group":"音效","name":"低音 · bass-sub-drop-long","terms":"声音 booms-and-bass"}
+{"id":"SFX-bass-sub-drop-medium","group":"音效","name":"低音 · bass-sub-drop-medium","terms":"中等 声音 booms-and-bass"}
+{"id":"SFX-bass-sub-drop-short","group":"音效","name":"低音 · bass-sub-drop-short","terms":"声音 booms-and-bass"}
+{"id":"SFX-boom-drop-medium","group":"音效","name":"低音 · boom-drop-medium","terms":"中等 声音 booms-and-bass"}
+{"id":"SFX-boom-drop-soft","group":"音效","name":"低音 · boom-drop-soft","terms":"柔和 声音 booms-and-bass"}
+{"id":"SFX-boom-drop-strong","group":"音效","name":"低音 · boom-drop-strong","terms":"声音 booms-and-bass"}
+{"id":"SFX-boom-hit-medium","group":"音效","name":"低音 · boom-hit-medium","terms":"中等 声音 booms-and-bass"}
+{"id":"SFX-boom-hit-soft","group":"音效","name":"低音 · boom-hit-soft","terms":"柔和 声音 booms-and-bass"}
+{"id":"SFX-boom-hit-strong","group":"音效","name":"低音 · boom-hit-strong","terms":"声音 booms-and-bass"}
+{"id":"SFX-pop-large-bubble","group":"音效","name":"气泡 · pop-large-bubble","terms":"声音 pops"}
+{"id":"SFX-pop-large-in","group":"音效","name":"气泡 · pop-large-in","terms":"声音 pops"}
+{"id":"SFX-pop-large-out","group":"音效","name":"气泡 · pop-large-out","terms":"声音 pops"}
+{"id":"SFX-pop-medium-bubble","group":"音效","name":"气泡 · pop-medium-bubble","terms":"中等 声音 pops"}
+{"id":"SFX-pop-medium-in","group":"音效","name":"气泡 · pop-medium-in","terms":"中等 声音 pops"}
+{"id":"SFX-pop-medium-out","group":"音效","name":"气泡 · pop-medium-out","terms":"中等 声音 pops"}
+{"id":"SFX-pop-small-bubble","group":"音效","name":"气泡 · pop-small-bubble","terms":"声音 pops"}
+{"id":"SFX-pop-small-in","group":"音效","name":"气泡 · pop-small-in","terms":"声音 pops"}
+{"id":"SFX-pop-small-out","group":"音效","name":"气泡 · pop-small-out","terms":"声音 pops"}
+{"id":"SFX-appear-burst","group":"音效","name":"弹出消失 · appear-burst","terms":"声音 appear-and-vanish"}
+{"id":"SFX-appear-dissolve","group":"音效","name":"弹出消失 · appear-dissolve","terms":"声音 appear-and-vanish"}
+{"id":"SFX-appear-flip-quick","group":"音效","name":"弹出消失 · appear-flip-quick","terms":"声音 appear-and-vanish"}
+{"id":"SFX-appear-flip-slow","group":"音效","name":"弹出消失 · appear-flip-slow","terms":"慢速 声音 appear-and-vanish"}
+{"id":"SFX-appear-materialise","group":"音效","name":"弹出消失 · appear-materialise","terms":"声音 appear-and-vanish"}
+{"id":"SFX-appear-poof","group":"音效","name":"弹出消失 · appear-poof","terms":"声音 appear-and-vanish"}
+{"id":"SFX-transform-deflate","group":"音效","name":"变形 · transform-deflate","terms":"声音 shape-changes"}
+{"id":"SFX-transform-empty","group":"音效","name":"变形 · transform-empty","terms":"声音 shape-changes"}
+{"id":"SFX-transform-fill","group":"音效","name":"变形 · transform-fill","terms":"声音 shape-changes"}
+{"id":"SFX-transform-grow","group":"音效","name":"变形 · transform-grow","terms":"声音 shape-changes"}
+{"id":"SFX-transform-inflate","group":"音效","name":"变形 · transform-inflate","terms":"声音 shape-changes"}
+{"id":"SFX-transform-morph","group":"音效","name":"变形 · transform-morph","terms":"声音 shape-changes"}
+{"id":"SFX-transform-shrink","group":"音效","name":"变形 · transform-shrink","terms":"声音 shape-changes"}
+{"id":"SFX-transform-stretch","group":"音效","name":"变形 · transform-stretch","terms":"声音 shape-changes"}
+{"id":"SFX-click-button-firm","group":"音效","name":"界面点击 · click-button-firm","terms":"清脆 声音 interface"}
+{"id":"SFX-click-button-medium","group":"音效","name":"界面点击 · click-button-medium","terms":"中等 声音 interface"}
+{"id":"SFX-click-button-soft","group":"音效","name":"界面点击 · click-button-soft","terms":"柔和 声音 interface"}
+{"id":"SFX-click-clap-firm","group":"音效","name":"界面点击 · click-clap-firm","terms":"清脆 声音 interface"}
+{"id":"SFX-click-clap-medium","group":"音效","name":"界面点击 · click-clap-medium","terms":"中等 声音 interface"}
+{"id":"SFX-click-clap-soft","group":"音效","name":"界面点击 · click-clap-soft","terms":"柔和 声音 interface"}
+{"id":"SFX-click-clip-firm","group":"音效","name":"界面点击 · click-clip-firm","terms":"清脆 声音 interface"}
+{"id":"SFX-click-clip-medium","group":"音效","name":"界面点击 · click-clip-medium","terms":"中等 声音 interface"}
+{"id":"SFX-click-clip-soft","group":"音效","name":"界面点击 · click-clip-soft","terms":"柔和 声音 interface"}
+{"id":"SFX-click-hover-firm","group":"音效","name":"界面点击 · click-hover-firm","terms":"清脆 声音 interface"}
+{"id":"SFX-click-hover-medium","group":"音效","name":"界面点击 · click-hover-medium","terms":"中等 声音 interface"}
+{"id":"SFX-click-hover-soft","group":"音效","name":"界面点击 · click-hover-soft","terms":"柔和 声音 interface"}
+{"id":"SFX-click-latch-firm","group":"音效","name":"界面点击 · click-latch-firm","terms":"清脆 声音 interface"}
+{"id":"SFX-click-latch-medium","group":"音效","name":"界面点击 · click-latch-medium","terms":"中等 声音 interface"}
+{"id":"SFX-click-latch-soft","group":"音效","name":"界面点击 · click-latch-soft","terms":"柔和 声音 interface"}
+{"id":"SFX-click-mouse-firm","group":"音效","name":"界面点击 · click-mouse-firm","terms":"清脆 声音 interface"}
+{"id":"SFX-click-mouse-medium","group":"音效","name":"界面点击 · click-mouse-medium","terms":"中等 声音 interface"}
+{"id":"SFX-click-mouse-soft","group":"音效","name":"界面点击 · click-mouse-soft","terms":"柔和 声音 interface"}
+{"id":"SFX-click-rocker-firm","group":"音效","name":"界面点击 · click-rocker-firm","terms":"清脆 声音 interface"}
+{"id":"SFX-click-rocker-medium","group":"音效","name":"界面点击 · click-rocker-medium","terms":"中等 声音 interface"}
+{"id":"SFX-click-rocker-soft","group":"音效","name":"界面点击 · click-rocker-soft","terms":"柔和 声音 interface"}
+{"id":"SFX-click-snap-firm","group":"音效","name":"界面点击 · click-snap-firm","terms":"清脆 声音 interface"}
+{"id":"SFX-click-snap-medium","group":"音效","name":"界面点击 · click-snap-medium","terms":"中等 声音 interface"}
+{"id":"SFX-click-snap-soft","group":"音效","name":"界面点击 · click-snap-soft","terms":"柔和 声音 interface"}
+{"id":"SFX-click-tap-firm","group":"音效","name":"界面点击 · click-tap-firm","terms":"点按 触屏 清脆 声音 interface"}
+{"id":"SFX-click-tap-medium","group":"音效","name":"界面点击 · click-tap-medium","terms":"点按 触屏 中等 声音 interface"}
+{"id":"SFX-click-tap-soft","group":"音效","name":"轻触点击 · click-tap-soft","terms":"点按 触屏 柔和 声音 interface 点击音效 点击声"}
+{"id":"SFX-click-toggle-firm","group":"音效","name":"界面点击 · click-toggle-firm","terms":"清脆 声音 interface"}
+{"id":"SFX-click-toggle-medium","group":"音效","name":"界面点击 · click-toggle-medium","terms":"中等 声音 interface"}
+{"id":"SFX-click-toggle-off-firm","group":"音效","name":"界面点击 · click-toggle-off-firm","terms":"清脆 声音 interface"}
+{"id":"SFX-click-toggle-off-medium","group":"音效","name":"界面点击 · click-toggle-off-medium","terms":"中等 声音 interface"}
+{"id":"SFX-click-toggle-off-soft","group":"音效","name":"界面点击 · click-toggle-off-soft","terms":"柔和 声音 interface"}
+{"id":"SFX-click-toggle-on-firm","group":"音效","name":"界面点击 · click-toggle-on-firm","terms":"清脆 声音 interface"}
+{"id":"SFX-click-toggle-on-medium","group":"音效","name":"界面点击 · click-toggle-on-medium","terms":"中等 声音 interface"}
+{"id":"SFX-click-toggle-on-soft","group":"音效","name":"界面点击 · click-toggle-on-soft","terms":"柔和 声音 interface"}
+{"id":"SFX-click-toggle-soft","group":"音效","name":"界面点击 · click-toggle-soft","terms":"柔和 声音 interface"}
+{"id":"SFX-keyboard-letter-firm","group":"音效","name":"键盘 · keyboard-letter-firm","terms":"清脆 声音 keyboard"}
+{"id":"SFX-keyboard-letter-medium","group":"音效","name":"键盘 · keyboard-letter-medium","terms":"中等 声音 keyboard"}
+{"id":"SFX-keyboard-letter-soft","group":"音效","name":"键盘 · keyboard-letter-soft","terms":"柔和 声音 keyboard"}
+{"id":"SFX-keyboard-return-firm","group":"音效","name":"键盘 · keyboard-return-firm","terms":"清脆 声音 keyboard"}
+{"id":"SFX-keyboard-return-medium","group":"音效","name":"键盘 · keyboard-return-medium","terms":"中等 声音 keyboard"}
+{"id":"SFX-keyboard-return-soft","group":"音效","name":"键盘 · keyboard-return-soft","terms":"柔和 声音 keyboard"}
+{"id":"SFX-keyboard-space-firm","group":"音效","name":"键盘 · keyboard-space-firm","terms":"清脆 声音 keyboard"}
+{"id":"SFX-keyboard-space-medium","group":"音效","name":"键盘 · keyboard-space-medium","terms":"中等 声音 keyboard"}
+{"id":"SFX-keyboard-space-soft","group":"音效","name":"键盘 · keyboard-space-soft","terms":"柔和 声音 keyboard"}
+{"id":"SFX-keyboard-typing-quick-long","group":"音效","name":"键盘 · keyboard-typing-quick-long","terms":"声音 keyboard"}
+{"id":"SFX-keyboard-typing-quick-medium","group":"音效","name":"键盘 · keyboard-typing-quick-medium","terms":"中等 声音 keyboard"}
+{"id":"SFX-keyboard-typing-quick-short","group":"音效","name":"键盘 · keyboard-typing-quick-short","terms":"声音 keyboard"}
+{"id":"SFX-keyboard-typing-steady-long","group":"音效","name":"键盘 · keyboard-typing-steady-long","terms":"声音 keyboard"}
+{"id":"SFX-keyboard-typing-steady-medium","group":"音效","name":"键盘 · keyboard-typing-steady-medium","terms":"中等 声音 keyboard"}
+{"id":"SFX-keyboard-typing-steady-short","group":"音效","name":"键盘 · keyboard-typing-steady-short","terms":"声音 keyboard"}
+{"id":"SFX-writing-chalk-draw","group":"音效","name":"书写 · writing-chalk-draw","terms":"声音 writing-and-drawing"}
+{"id":"SFX-writing-chalk-tick","group":"音效","name":"书写 · writing-chalk-tick","terms":"声音 writing-and-drawing"}
+{"id":"SFX-writing-chalk-write","group":"音效","name":"书写 · writing-chalk-write","terms":"声音 writing-and-drawing"}
+{"id":"SFX-writing-eraser","group":"音效","name":"书写 · writing-eraser","terms":"声音 writing-and-drawing"}
+{"id":"SFX-writing-highlighter","group":"音效","name":"书写 · writing-highlighter","terms":"声音 writing-and-drawing"}
+{"id":"SFX-writing-marker-draw","group":"音效","name":"书写 · writing-marker-draw","terms":"声音 writing-and-drawing"}
+{"id":"SFX-writing-marker-tick","group":"音效","name":"书写 · writing-marker-tick","terms":"声音 writing-and-drawing"}
+{"id":"SFX-writing-marker-write","group":"音效","name":"书写 · writing-marker-write","terms":"声音 writing-and-drawing"}
+{"id":"SFX-writing-pen-draw","group":"音效","name":"书写 · writing-pen-draw","terms":"声音 writing-and-drawing"}
+{"id":"SFX-writing-pen-tick","group":"音效","name":"书写 · writing-pen-tick","terms":"声音 writing-and-drawing"}
+{"id":"SFX-writing-pen-write","group":"音效","name":"书写 · writing-pen-write","terms":"声音 writing-and-drawing"}
+{"id":"SFX-writing-pencil-draw","group":"音效","name":"书写 · writing-pencil-draw","terms":"声音 writing-and-drawing"}
+{"id":"SFX-writing-pencil-tick","group":"音效","name":"书写 · writing-pencil-tick","terms":"声音 writing-and-drawing"}
+{"id":"SFX-writing-pencil-write","group":"音效","name":"书写 · writing-pencil-write","terms":"声音 writing-and-drawing"}
+{"id":"SFX-writing-scribble","group":"音效","name":"书写 · writing-scribble","terms":"声音 writing-and-drawing"}
+{"id":"SFX-writing-wipe","group":"音效","name":"书写 · writing-wipe","terms":"声音 writing-and-drawing"}
+{"id":"SFX-phone-keypad","group":"音效","name":"手机 · phone-keypad","terms":"声音 phone"}
+{"id":"SFX-phone-ring-classic","group":"音效","name":"手机 · phone-ring-classic","terms":"声音 phone"}
+{"id":"SFX-phone-ring-modern","group":"音效","name":"手机 · phone-ring-modern","terms":"声音 phone"}
+{"id":"SFX-phone-vibrate-hand","group":"音效","name":"手机 · phone-vibrate-hand","terms":"声音 phone"}
+{"id":"SFX-phone-vibrate-table","group":"音效","name":"手机 · phone-vibrate-table","terms":"声音 phone"}
+{"id":"SFX-mechanical-latch-heavy","group":"音效","name":"机械 · mechanical-latch-heavy","terms":"声音 mechanical"}
+{"id":"SFX-mechanical-latch-light","group":"音效","name":"机械 · mechanical-latch-light","terms":"声音 mechanical"}
+{"id":"SFX-mechanical-lock-heavy","group":"音效","name":"机械 · mechanical-lock-heavy","terms":"声音 mechanical"}
+{"id":"SFX-mechanical-lock-light","group":"音效","name":"机械 · mechanical-lock-light","terms":"声音 mechanical"}
+{"id":"SFX-mechanical-ratchet-heavy","group":"音效","name":"机械 · mechanical-ratchet-heavy","terms":"声音 mechanical"}
+{"id":"SFX-mechanical-ratchet-light","group":"音效","name":"机械 · mechanical-ratchet-light","terms":"声音 mechanical"}
+{"id":"SFX-mechanical-shutter-heavy","group":"音效","name":"机械 · mechanical-shutter-heavy","terms":"声音 mechanical"}
+{"id":"SFX-mechanical-shutter-light","group":"音效","name":"机械 · mechanical-shutter-light","terms":"声音 mechanical"}
+{"id":"SFX-mechanical-slider-heavy","group":"音效","name":"机械 · mechanical-slider-heavy","terms":"滑动 声音 mechanical"}
+{"id":"SFX-mechanical-slider-light","group":"音效","name":"机械 · mechanical-slider-light","terms":"滑动 声音 mechanical"}
+{"id":"SFX-mechanical-switch-heavy","group":"音效","name":"机械 · mechanical-switch-heavy","terms":"声音 mechanical"}
+{"id":"SFX-mechanical-switch-light","group":"音效","name":"机械 · mechanical-switch-light","terms":"声音 mechanical"}
+{"id":"SFX-foley-card-slide","group":"音效","name":"拟音 · foley-card-slide","terms":"滑动 卡片 声音 foley"}
+{"id":"SFX-foley-card-touch","group":"音效","name":"拟音 · foley-card-touch","terms":"轻碰 轻触 接触 卡片 声音 foley"}
+{"id":"SFX-foley-fabric-slide","group":"音效","name":"拟音 · foley-fabric-slide","terms":"滑动 布料 声音 foley"}
+{"id":"SFX-foley-fabric-touch","group":"音效","name":"拟音 · foley-fabric-touch","terms":"轻碰 轻触 接触 布料 声音 foley"}
+{"id":"SFX-foley-glass-slide","group":"音效","name":"玻璃杯滑动 · foley-glass-slide","terms":"玻璃 玻璃杯 滑动 声音 foley"}
+{"id":"SFX-foley-glass-touch","group":"音效","name":"玻璃杯轻碰 · foley-glass-touch","terms":"玻璃 玻璃杯 轻碰 轻触 接触 声音 foley 玻璃轻碰 杯子碰桌 杯子落桌 玻璃杯放下 放杯声"}
+{"id":"SFX-foley-paper-slide","group":"音效","name":"拟音 · foley-paper-slide","terms":"滑动 纸张 声音 foley"}
+{"id":"SFX-foley-paper-touch","group":"音效","name":"拟音 · foley-paper-touch","terms":"轻碰 轻触 接触 纸张 声音 foley"}
+{"id":"SFX-foley-plastic-slide","group":"音效","name":"拟音 · foley-plastic-slide","terms":"滑动 塑料 声音 foley"}
+{"id":"SFX-foley-plastic-touch","group":"音效","name":"拟音 · foley-plastic-touch","terms":"轻碰 轻触 接触 塑料 声音 foley"}
+{"id":"SFX-foley-wood-slide","group":"音效","name":"拟音 · foley-wood-slide","terms":"滑动 木头 声音 foley"}
+{"id":"SFX-foley-wood-touch","group":"音效","name":"拟音 · foley-wood-touch","terms":"轻碰 轻触 接触 木头 声音 foley"}
+{"id":"SFX-props-book-close","group":"音效","name":"道具 · props-book-close","terms":"合上 书本 声音 everyday-props"}
+{"id":"SFX-props-box-open","group":"音效","name":"道具 · props-box-open","terms":"打开 声音 everyday-props"}
+{"id":"SFX-props-doorbell","group":"音效","name":"道具 · props-doorbell","terms":"铃声 门铃 声音 everyday-props"}
+{"id":"SFX-props-drip","group":"音效","name":"水滴 · props-drip","terms":"水滴 声音 everyday-props"}
+{"id":"SFX-props-page-turn","group":"音效","name":"翻页 · props-page-turn","terms":"翻页 声音 everyday-props"}
+{"id":"SFX-props-scissors","group":"音效","name":"道具 · props-scissors","terms":"剪刀 声音 everyday-props"}
+{"id":"SFX-props-shop-bell","group":"音效","name":"进店铃声 · props-shop-bell","terms":"门铃 进店 店铃 铃声 声音 everyday-props 进门铃"}
+{"id":"SFX-props-splash","group":"音效","name":"道具 · props-splash","terms":"水花 声音 everyday-props"}
+{"id":"SFX-props-tape","group":"音效","name":"道具 · props-tape","terms":"点按 触屏 声音 everyday-props"}
+{"id":"SFX-props-zip","group":"音效","name":"道具 · props-zip","terms":"声音 everyday-props"}
+{"id":"SFX-notification-alert-clear","group":"音效","name":"通知 · notification-alert-clear","terms":"声音 notifications"}
+{"id":"SFX-notification-alert-soft","group":"音效","name":"通知 · notification-alert-soft","terms":"柔和 声音 notifications"}
+{"id":"SFX-notification-attention-clear","group":"音效","name":"通知 · notification-attention-clear","terms":"声音 notifications"}
+{"id":"SFX-notification-attention-soft","group":"音效","name":"通知 · notification-attention-soft","terms":"柔和 声音 notifications"}
+{"id":"SFX-notification-error-clear","group":"音效","name":"通知 · notification-error-clear","terms":"声音 notifications"}
+{"id":"SFX-notification-error-soft","group":"音效","name":"通知 · notification-error-soft","terms":"柔和 声音 notifications"}
+{"id":"SFX-notification-failure-deflate","group":"音效","name":"通知 · notification-failure-deflate","terms":"声音 notifications"}
+{"id":"SFX-notification-failure-fall","group":"音效","name":"通知 · notification-failure-fall","terms":"声音 notifications"}
+{"id":"SFX-notification-failure-knock","group":"音效","name":"通知 · notification-failure-knock","terms":"声音 notifications"}
+{"id":"SFX-notification-failure-low","group":"音效","name":"通知 · notification-failure-low","terms":"声音 notifications"}
+{"id":"SFX-notification-failure-minor","group":"音效","name":"通知 · notification-failure-minor","terms":"声音 notifications"}
+{"id":"SFX-notification-failure-pluck","group":"音效","name":"通知 · notification-failure-pluck","terms":"声音 notifications"}
+{"id":"SFX-notification-failure-thud","group":"音效","name":"通知 · notification-failure-thud","terms":"声音 notifications"}
+{"id":"SFX-notification-failure-wobble","group":"音效","name":"通知 · notification-failure-wobble","terms":"声音 notifications"}
+{"id":"SFX-notification-message-in-clear","group":"音效","name":"通知 · notification-message-in-clear","terms":"声音 notifications"}
+{"id":"SFX-notification-message-in-soft","group":"音效","name":"通知 · notification-message-in-soft","terms":"柔和 声音 notifications"}
+{"id":"SFX-notification-message-out-clear","group":"音效","name":"通知 · notification-message-out-clear","terms":"声音 notifications"}
+{"id":"SFX-notification-message-out-soft","group":"音效","name":"通知 · notification-message-out-soft","terms":"柔和 声音 notifications"}
+{"id":"SFX-notification-success-bubble","group":"音效","name":"通知 · notification-success-bubble","terms":"声音 notifications"}
+{"id":"SFX-notification-success-chime","group":"音效","name":"通知 · notification-success-chime","terms":"声音 notifications"}
+{"id":"SFX-notification-success-clear","group":"音效","name":"通知 · notification-success-clear","terms":"声音 notifications"}
+{"id":"SFX-notification-success-ding-ding","group":"音效","name":"通知 · notification-success-ding-ding","terms":"声音 notifications"}
+{"id":"SFX-notification-success-fanfare","group":"音效","name":"通知 · notification-success-fanfare","terms":"声音 notifications"}
+{"id":"SFX-notification-success-flourish","group":"音效","name":"通知 · notification-success-flourish","terms":"声音 notifications"}
+{"id":"SFX-notification-success-pluck","group":"音效","name":"通知 · notification-success-pluck","terms":"声音 notifications"}
+{"id":"SFX-notification-success-soft","group":"音效","name":"通知 · notification-success-soft","terms":"柔和 声音 notifications"}
+{"id":"SFX-notification-success-sparkle","group":"音效","name":"通知 · notification-success-sparkle","terms":"声音 notifications"}
+{"id":"SFX-notification-success-warm","group":"音效","name":"通知 · notification-success-warm","terms":"声音 notifications"}
+{"id":"SFX-tone-ding-high","group":"音效","name":"音调 · tone-ding-high","terms":"声音 tones"}
+{"id":"SFX-tone-ding-low","group":"音效","name":"音调 · tone-ding-low","terms":"声音 tones"}
+{"id":"SFX-tone-ding-mid","group":"音效","name":"音调 · tone-ding-mid","terms":"声音 tones"}
+{"id":"SFX-tone-step-1","group":"音效","name":"音调 · tone-step-1","terms":"声音 tones"}
+{"id":"SFX-tone-step-2","group":"音效","name":"音调 · tone-step-2","terms":"声音 tones"}
+{"id":"SFX-tone-step-3","group":"音效","name":"音调 · tone-step-3","terms":"声音 tones"}
+{"id":"SFX-tone-step-4","group":"音效","name":"音调 · tone-step-4","terms":"声音 tones"}
+{"id":"SFX-tone-step-5","group":"音效","name":"音调 · tone-step-5","terms":"声音 tones"}
+{"id":"SFX-shimmer-long-bright","group":"音效","name":"闪亮 · shimmer-long-bright","terms":"闪光 声音 shimmers"}
+{"id":"SFX-shimmer-long-soft","group":"音效","name":"闪亮 · shimmer-long-soft","terms":"柔和 闪光 声音 shimmers"}
+{"id":"SFX-shimmer-long-sparkle","group":"音效","name":"闪亮 · shimmer-long-sparkle","terms":"闪光 声音 shimmers"}
+{"id":"SFX-shimmer-medium-bright","group":"音效","name":"闪亮 · shimmer-medium-bright","terms":"中等 闪光 声音 shimmers"}
+{"id":"SFX-shimmer-medium-soft","group":"音效","name":"闪亮 · shimmer-medium-soft","terms":"柔和 中等 闪光 声音 shimmers"}
+{"id":"SFX-shimmer-medium-sparkle","group":"音效","name":"闪亮 · shimmer-medium-sparkle","terms":"中等 闪光 声音 shimmers"}
+{"id":"SFX-shimmer-short-bright","group":"音效","name":"闪亮 · shimmer-short-bright","terms":"闪光 声音 shimmers"}
+{"id":"SFX-shimmer-short-soft","group":"音效","name":"闪亮 · shimmer-short-soft","terms":"柔和 闪光 声音 shimmers"}
+{"id":"SFX-shimmer-short-sparkle","group":"音效","name":"闪亮 · shimmer-short-sparkle","terms":"闪光 声音 shimmers"}
+{"id":"SFX-sting-airy-long","group":"音效","name":"品牌标志 · sting-airy-long","terms":"声音 logo-stings"}
+{"id":"SFX-sting-airy-short","group":"音效","name":"品牌标志 · sting-airy-short","terms":"声音 logo-stings"}
+{"id":"SFX-sting-bold-long","group":"音效","name":"品牌标志 · sting-bold-long","terms":"声音 logo-stings"}
+{"id":"SFX-sting-bold-short","group":"音效","name":"品牌标志 · sting-bold-short","terms":"声音 logo-stings"}
+{"id":"SFX-sting-bright-long","group":"音效","name":"品牌标志 · sting-bright-long","terms":"声音 logo-stings"}
+{"id":"SFX-sting-bright-short","group":"音效","name":"品牌标志 · sting-bright-short","terms":"声音 logo-stings"}
+{"id":"SFX-sting-minimal-long","group":"音效","name":"品牌标志 · sting-minimal-long","terms":"声音 logo-stings"}
+{"id":"SFX-sting-minimal-short","group":"音效","name":"品牌标志 · sting-minimal-short","terms":"声音 logo-stings"}
+{"id":"SFX-sting-playful-long","group":"音效","name":"品牌标志 · sting-playful-long","terms":"声音 logo-stings"}
+{"id":"SFX-sting-playful-short","group":"音效","name":"品牌标志 · sting-playful-short","terms":"声音 logo-stings"}
+{"id":"SFX-sting-tech-long","group":"音效","name":"品牌标志 · sting-tech-long","terms":"声音 logo-stings"}
+{"id":"SFX-sting-tech-short","group":"音效","name":"品牌标志 · sting-tech-short","terms":"声音 logo-stings"}
+{"id":"SFX-sting-warm-long","group":"音效","name":"品牌标志 · sting-warm-long","terms":"声音 logo-stings"}
+{"id":"SFX-sting-warm-short","group":"音效","name":"品牌标志 · sting-warm-short","terms":"声音 logo-stings"}
+{"id":"SFX-celebration-applause-big","group":"音效","name":"庆祝 · celebration-applause-big","terms":"声音 celebration"}
+{"id":"SFX-celebration-applause-small","group":"音效","name":"庆祝 · celebration-applause-small","terms":"声音 celebration"}
+{"id":"SFX-celebration-confetti","group":"音效","name":"庆祝 · celebration-confetti","terms":"声音 celebration"}
+{"id":"SFX-celebration-fireworks","group":"音效","name":"庆祝 · celebration-fireworks","terms":"声音 celebration"}
+{"id":"SFX-celebration-popper","group":"音效","name":"庆祝 · celebration-popper","terms":"声音 celebration"}
+{"id":"SFX-time-alarm","group":"音效","name":"时钟 · time-alarm","terms":"声音 time"}
+{"id":"SFX-time-clock","group":"音效","name":"时钟 · time-clock","terms":"声音 time"}
+{"id":"SFX-time-clock-fast","group":"音效","name":"时钟 · time-clock-fast","terms":"快速 声音 time"}
+{"id":"SFX-time-countdown","group":"音效","name":"时钟 · time-countdown","terms":"声音 time"}
+{"id":"SFX-time-stopwatch","group":"音效","name":"时钟 · time-stopwatch","terms":"声音 time"}
+{"id":"SFX-time-timer","group":"音效","name":"时钟 · time-timer","terms":"声音 time"}
+{"id":"SFX-money-card-tap","group":"音效","name":"金钱 · money-card-tap","terms":"卡片 点按 触屏 声音 money"}
+{"id":"SFX-money-coin-drop","group":"音效","name":"金钱 · money-coin-drop","terms":"声音 money"}
+{"id":"SFX-money-coin-spin","group":"音效","name":"金钱 · money-coin-spin","terms":"声音 money"}
+{"id":"SFX-money-coin-stack","group":"音效","name":"金钱 · money-coin-stack","terms":"声音 money"}
+{"id":"SFX-money-coins-pour","group":"音效","name":"金钱 · money-coins-pour","terms":"声音 money"}
+{"id":"SFX-money-notes","group":"音效","name":"金钱 · money-notes","terms":"声音 money"}
+{"id":"SFX-money-register","group":"音效","name":"金钱 · money-register","terms":"声音 money"}
+{"id":"SFX-digital-blip-clear","group":"音效","name":"数字 · digital-blip-clear","terms":"声音 digital"}
+{"id":"SFX-digital-blip-subtle","group":"音效","name":"数字 · digital-blip-subtle","terms":"声音 digital"}
+{"id":"SFX-digital-breach","group":"音效","name":"数字 · digital-breach","terms":"声音 digital"}
+{"id":"SFX-digital-corrupt","group":"音效","name":"数字 · digital-corrupt","terms":"声音 digital"}
+{"id":"SFX-digital-decrypt","group":"音效","name":"数字 · digital-decrypt","terms":"声音 digital"}
+{"id":"SFX-digital-denied","group":"音效","name":"数字 · digital-denied","terms":"声音 digital"}
+{"id":"SFX-digital-glitch-clear","group":"音效","name":"数字 · digital-glitch-clear","terms":"声音 digital"}
+{"id":"SFX-digital-glitch-subtle","group":"音效","name":"数字 · digital-glitch-subtle","terms":"声音 digital"}
+{"id":"SFX-digital-hacker","group":"音效","name":"数字 · digital-hacker","terms":"声音 digital"}
+{"id":"SFX-digital-interference","group":"音效","name":"数字 · digital-interference","terms":"声音 digital"}
+{"id":"SFX-digital-power-down","group":"音效","name":"数字 · digital-power-down","terms":"声音 digital"}
+{"id":"SFX-digital-power-up","group":"音效","name":"数字 · digital-power-up","terms":"声音 digital"}
+{"id":"SFX-digital-process-clear","group":"音效","name":"数字 · digital-process-clear","terms":"声音 digital"}
+{"id":"SFX-digital-process-subtle","group":"音效","name":"数字 · digital-process-subtle","terms":"声音 digital"}
+{"id":"SFX-digital-radio","group":"音效","name":"数字 · digital-radio","terms":"声音 digital"}
+{"id":"SFX-digital-scan-clear","group":"音效","name":"数字 · digital-scan-clear","terms":"声音 digital"}
+{"id":"SFX-digital-scan-subtle","group":"音效","name":"数字 · digital-scan-subtle","terms":"声音 digital"}
+{"id":"SFX-digital-scramble","group":"音效","name":"数字 · digital-scramble","terms":"声音 digital"}
+{"id":"SFX-digital-signal-drop","group":"音效","name":"数字 · digital-signal-drop","terms":"声音 digital"}
+{"id":"SFX-digital-static","group":"音效","name":"数字 · digital-static","terms":"声音 digital"}
+{"id":"SFX-data-bar-grow","group":"音效","name":"数据 · data-bar-grow","terms":"声音 data"}
+{"id":"SFX-data-chart-reveal","group":"音效","name":"数据 · data-chart-reveal","terms":"声音 data"}
+{"id":"SFX-data-countup-long","group":"音效","name":"数据 · data-countup-long","terms":"声音 data"}
+{"id":"SFX-data-countup-medium","group":"音效","name":"数据 · data-countup-medium","terms":"中等 声音 data"}
+{"id":"SFX-data-countup-short","group":"音效","name":"数据 · data-countup-short","terms":"声音 data"}
+{"id":"SFX-data-decrease-long","group":"音效","name":"数据 · data-decrease-long","terms":"声音 data"}
+{"id":"SFX-data-decrease-medium","group":"音效","name":"数据 · data-decrease-medium","terms":"中等 声音 data"}
+{"id":"SFX-data-decrease-short","group":"音效","name":"数据 · data-decrease-short","terms":"声音 data"}
+{"id":"SFX-data-number-land","group":"音效","name":"数据 · data-number-land","terms":"声音 data"}
+{"id":"SFX-data-progress-long","group":"音效","name":"数据 · data-progress-long","terms":"声音 data"}
+{"id":"SFX-data-progress-short","group":"音效","name":"数据 · data-progress-short","terms":"声音 data"}
+{"id":"SFX-data-tick","group":"音效","name":"数据 · data-tick","terms":"声音 data"}
+{"id":"RV-01","group":"视频复刻","name":"逐镜替换清单","terms":"GPT-code-video-skills VIDEO.md 反推 换主体"}
+{"id":"RV-02","group":"角色定妆","name":"参考图与描述冲突","terms":"realistic-portrait-video 真人 锁脸"}
+{"id":"RV-02B","group":"表演指导","name":"可见动作时序","terms":"realistic-video-prompts 眼神 重心"}
+{"id":"RV-05","group":"表演指导","name":"微表情动作","terms":"FACS 面部表情 AU6 AU12"}
+{"id":"WEB-06","group":"网页设计","name":"品牌网页动效","terms":"Motionsites-AI 首屏 滚动动效"}
+{"id":"ART-07","group":"平面设计","name":"光学海报","terms":"选择性虚化 水光 折射 颗粒"}
+{"id":"MU-03D","group":"Muse案例","name":"Muse舞蹈案例","terms":"awesome-muse-prompts 舞蹈案例 dance-choreography"}
+{"id":"MU-03S","group":"Muse案例","name":"Muse自拍案例","terms":"awesome-muse-prompts 自拍案例 selfie-vlog-video"}
+{"id":"MU-03P","group":"Muse案例","name":"Muse肖像案例","terms":"awesome-muse-prompts 肖像案例 fashion-closeup-video"}
