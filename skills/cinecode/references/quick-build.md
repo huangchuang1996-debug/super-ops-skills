@@ -1,0 +1,19 @@
+# Quick mode: build detail
+
+Detail for `quick-mode.md` §3 (build: one file). Read it when writing scenes; the main document keeps the passes, the gates and the renderer rule.
+
+## Scene rules
+
+- **Deterministic:** each scene is `{ from, to, draw(g, k, t, S), action, amb }`; `k` local progress 0–1, `t` film time, from the frame index only. Randomness only through `rng(salt)`, `noise1`, `hash1`, called inside `draw`; seeded data built in `lazy()`; nothing carried between frames.
+- **The subject acts:** each scene's `action` names what the subject does; the camera moves with it, never instead of it (`qc.py action`).
+- **Motion that lives** (`motion.md`): one thing leads and the rest answer; cause before effect; entrances ease out, exits ease in; attached parts follow 1–4 frames late; landings sit on the `CUES`. `MOTION` (`at`, `back`, `anticipate`, `spring`, `stagger`, `arc`) for things and words, `EASE` for the camera.
+- **Style serves the subject:** heavy stylisation (grain, halftone, glitch, paint) on backgrounds and secondary layers; the subject keeps a clean silhouette and reads in one second.
+- **One timeline for picture and sound:** every hit, cut and reveal is a `CUES` time (on the `BPM` grid when there is music), used by both `SCENES` and `score()`.
+- **Hook:** scene 1 acts on frame 0 and the camera moves with it (ease-out, so the start is the fastest part).
+- **Named camera and transitions** (`camera-moves.md`): each scene function opens with its camera line as a comment and sets `CAM` (pan, tilt, dolly, zoom, truck, crane, orbit, dollyZoom, pushTo, fpv, handheld, rackFocus, matchFrom); depth from `plane(g, S, cam, z, draw)`; time effects with `retime()`; the incoming scene's `in` picks the transition (cut, smash, match, dissolve, wipe, whip).
+- **Words on screen:** `text()` cards of ≤ 6 words inside the safe area (9:16: top 12 %, bottom 20 % and right 10 % clear), readable on a phone; `label()` lower thirds for names that matter (a place, product, person), checked with `İĞÜŞÖÇ ÉÅ Ñ`.
+- **Finishing, from the card's Doku line:** `FINISH` carries what the card names; `shutter: { deg: 180, samples: 8 }` (6 for ads) on `blur: true` scenes (test one scene with and without first), `weave: 0.6`, `tone: { lift: 0.035, knee: 0.72, contrast: 0.12, split: 0.02 }`.
+- **Sound in the same file, from version 1** (`sound.md` §0; §8 before writing `score()`: the card's genre, progression and groove with the toolkit; §5 before writing the `SFX` table: designed sounds are accents for the moments that carry meaning, a whoosh is a low swell, at most 2 per 30 s, never a sound on every cut; `make.py` counts them): `window.renderAudio()` renders an ambience bed per scene (`amb`), picture-locked effects on the `CUES` (`SFX`: hit, whoosh, riser, tick, foley), one shared space (`ROOM`, `wet()`) and the music (`score()`). One signature sound; a scripted silence before the payoff when it helps; new voices are written in the same style as the starter's.
+- **Real instruments for the tune and the hits:** `python3 tools/samples.py get cellos-pizz darbuka` (CC0, 87 players by family in `samples.py list`; only the named ones are fetched, cached once; past 50 MB for a film the tool stops and the user is asked first), then `INSTRUMENTS` and `sample()` in `score()`; pads, drones and risers stay synthesised. Leads are plucked or low-passed with a soft attack (≤ 2.4 kHz, 40 ms); no raw saw or square leads, nor bright synthetic winds or brass (`qc.py sceneloud` reports the 2–5 kHz share per scene).
+- **Arrangement:** `ARRANGEMENT` lists sections × parts across the film (`spans('pad')`, `beats('kick')`); `checkArrangement()` stops overlaps and gaps. Every section has a reason to change.
+- **Narration in the timeline:** `VO` rows `{ id, at, dur }` with `dur` measured from each WAV; beats are timed around the lines; the score ducks about 10 dB under every line by itself; hits and the signature sit in the gaps.

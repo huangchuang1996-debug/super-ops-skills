@@ -1,0 +1,10 @@
+NOTICE — brand-safety-and-suitability
+来源仓：scumunna/programmatic-skills（skills/brand-safety-and-suitability），许可：MIT License（Copyright 2026 Stephen Umunna，见 LICENSE）
+安装：2026-12-11 被拦仓全部放行批次 B11（队列 L214）
+
+使用约束（与五店运营营销本体一致）：
+- 外部数字禁用：文档内频次/预算/CPM/到达等外部数字与示例金额一律不得作为五店自身指标；只用用户导出的门店数据（抖音来客/美团/点评/小红书导出）。
+- 禁 API/MCP/抓取/自动发布：不调用任何 API、MCP 或厂商连接器；只用用户手动导出与粘贴；不自动改价、改预算、改出价、启停投放，真实改动须经用户批准。
+- 境外 DSP/平台总体不平移：DV360/GARM/IVT 等境外程序化总体不平移本地推/推广通/聚光/磁力/千川；境外法域条文不平移国内个保法。
+- 门店数据只做参考，决策前须交叉核验。
+

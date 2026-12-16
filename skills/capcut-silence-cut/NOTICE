@@ -1,0 +1,4 @@
+方法来源：aisyncclub/capcut-silence-cut-skill（MIT License，Copyright (c) 2026 AISyncClub）。
+本件 SKILL.md 为中文方法蒸馏重写；scripts/capcut_silence_cut.py 为按方法原创编写
+（Python 标准库 + ffmpeg 调用），未复制原仓库代码。
+随附 LICENSE 为上游 MIT 许可原文。

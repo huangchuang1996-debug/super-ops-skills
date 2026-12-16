@@ -1,0 +1,2 @@
+Source: WilliamWJHuang/ab-test-causal-inference-skills (MIT, LICENSE verified 2026-12-11). Markdown + scripts/refutation_tests.py (local only, needs numpy, reviewed not run; no network/credentials/API).
+Local rules: external effect/benchmark numbers banned as five-store parameters; store data is reference only; causal claims need design support, observational gaps stay unknown; real experiments/spend changes need user approval.

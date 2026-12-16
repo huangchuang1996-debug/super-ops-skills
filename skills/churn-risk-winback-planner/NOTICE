@@ -1,0 +1,15 @@
+# NOTICE — churn-risk-winback-planner（清洗安装版）
+
+来源：Insightful-Pipe/email-marketing-skills，MIT License（Copyright (c) 2026 InsightfulPipe），实读。
+原 SKILL.md 313 行已清洗后安装；HOW_TO_USE.md、expected_output.json、sample_input.json 未随装。
+
+剥离面（不装、不用）：
+- InsightfulPipe MCP 及全部连接器面：Shopify / WooCommerce / Magento / BigQuery / Klaviyo / Mailchimp 的 query_contexts、query_data、run_query、get_events、get_flows、get_flow_report、get_coupons、list_automations 等调用与 SQL 块全部删除。
+- 全部 $ 默认金额删除（原 $5 最小 offer、$38/$19/$85 示例金额）；最小 offer 无默认值，由用户以自家货币设定；激励上限=中位客单价×毛利率×让渡份额（默认 50%）为方法参数，保留。
+- 写列表/建群发动作不装：原 "Lists this skill can create"（Klaviyo create_list / add_profiles_to_list、Mailchimp create_segment）整节删除；本件只输出计数与客户 id，列表由用户在自家工具中手工建立。
+
+使用纪律：
+- 输入只走用户导出的订单 CSV（或订阅/账单/用量导出），或店主口述的购买周期；不索要账号、API Key、登录，不接任何平台。
+- 外部数字禁用：流失点/止损点/激励上限/占比一律从用户自家订单或店主口述算出，不引用厂商与教程数字。
+- 真实发券、改价、群发、建名单、联系客人须用户逐项批准；本件不发邮件、不建 flow、不建折扣码、不屏蔽任何人。
+- 门店数据只作参考；模拟仅推演，不作证据。

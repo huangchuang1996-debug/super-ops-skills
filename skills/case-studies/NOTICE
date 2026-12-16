@@ -1,0 +1,8 @@
+# NOTICE — case-studies
+
+- 来源：ericrisco/rsc-harness（skills/case-studies），许可 MIT（LICENSE 随附，Copyright (c) 2026 Eric Risco）。
+- 安装内容：仅纯 Markdown 技能文档（SKILL.md + references/case-study-skeleton.md + references/consent-and-substantiation.md）；未随装 scripts/verify.sh 与 evals，原文第 140 行提及的 verify.sh 结构校验须人工执行。
+- 内容：同意清除 / 指标锚定客户案例 + 可移植证言引语；FTC 证言规则面仅作境外参考，不平移国内，须按国内现行法规与平台规则核对。
+- 纪律：外部数字与外部倍数禁用，只用用户自有导出；引语与指标须经客户同意与真实核验，未经批准原文不发布；真实发布须经用户批准。
+- 与已装 social-proof-audit、testimonial-video 部分重叠；本件为库内首件 case-study 成文件（真窄增量）。
+- 同口择一：本件已装，同批 case-study-builder（L164）、ink-case（L244）、customer-story-builder（L274）、customer-stories（L275）按队列注记择一跳过。
