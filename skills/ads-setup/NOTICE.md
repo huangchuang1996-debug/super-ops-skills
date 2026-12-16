@@ -1,0 +1,4 @@
+# NOTICE
+Source: AgriciDaniel/claude-ads (MIT, Copyright (c) 2026 Daniel Agrici), plugins/paid-ads/skills/ads-setup/SKILL.md verbatim. LICENSE copied from repo root.
+Markdown only. Upstream `claude-ads-core validate setup-profile`, `../ads/references/mcp-integration.md`, and any MCP server / read-adapter configuration are NOT installed — do not run or configure them. Execute by hand: collect the onboarding fields from the user, write the profile and data-lifecycle record as local documents.
+Discipline: record data-source type and secret presence ONLY — never store, echo, log, serialize, or commit credential values, cookies, tokens, customer lists, or raw exports. Refuse remote pipe-to-shell installation. A setup profile authorizes no live write; paid changes need per-action user confirmation. External numbers banned as store parameters; store data reference only.

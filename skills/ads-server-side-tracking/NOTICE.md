@@ -1,0 +1,4 @@
+# NOTICE
+Source: AgriciDaniel/claude-ads (MIT, Copyright (c) 2026 Daniel Agrici), plugins/paid-ads/skills/ads-server-side-tracking/SKILL.md verbatim. LICENSE copied from repo root.
+Markdown only. Upstream `claude-ads-core diagnose` and `../ads/references/conversion-tracking.md` are NOT installed — do not run them. Execute the audit by hand from user-supplied measurement exports, destination diagnostics, and source logs; no account connection, no production tracking changes.
+Discipline: read-only audit. Never retain raw identifiers, credentials, or PII in artifacts; check hashing and data minimization before transmission. Consent state, deduplication, replay handling, retries, and latency are verified from the supplied evidence, never assumed. External numbers banned as store parameters; store data reference only.

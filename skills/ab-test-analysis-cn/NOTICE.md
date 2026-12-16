@@ -1,0 +1,2 @@
+Source: shisuidata/ss-data-skills skills/ab-test-analysis (MIT, LICENSE verified 2026-12-11), renamed ab-test-analysis-cn to avoid clash with phuryn ab-test-analysis. Markdown + local zero-dependency scripts (reviewed, no network/credentials/API, not run at install).
+Local rules: external numbers banned as five-store parameters; store data is reference only; real experiments/traffic/spend need user approval; significance does not equal business value.

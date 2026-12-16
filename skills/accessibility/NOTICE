@@ -1,0 +1,14 @@
+# NOTICE — accessibility
+
+- 来源：addyosmani/web-quality-skills（MIT License，Copyright (c) 2026 Addy Osmani），取 `skills/accessibility/SKILL.md` + `references/A11Y-PATTERNS.md`、`references/WCAG.md` 纯 Markdown 三件 + 仓根 LICENSE。
+- 内容：WCAG 2.2 无障碍审计——对比度现算、alt 文本、键盘操作、焦点指示、目标尺寸、表单/错误/动态内容核查清单。库内此前无 accessibility 件。
+- 已剔除面（安装时改写，非原文照搬）：
+  - Lighthouse / Chrome DevTools MCP 面全部剔除（`lighthouse_audit`、`take_snapshot` 调用及相关段落已改写为人工核查）；
+  - Lighthouse CLI / axe 自动审计命令面剔除；不含任何脚本、自动安装、API 调用。
+  - 指向未安装的兄弟技能 Web Quality Audit 的交叉链接已删。
+- 约束：
+  - 外部数字禁用：WCAG 对比度比值等标准数值为规范本身，可作核查依据；境外案例数字不得直接平移五店物料。
+  - 不含 API / MCP / 自动发布 / 代运营面。
+  - 真实改价、改页面、发布、签约、付款，须经用户批准后方可执行。
+  - 与 design-review / color-palette-builder 部分重叠，无障碍审计为窄口新增。
+- 许可：MIT，见同目录 LICENSE。

@@ -1,0 +1,3 @@
+# NOTICE
+Source: AgriciDaniel/claude-ads (MIT, Copyright (c) 2026 Daniel Agrici). Markdown only; upstream claude-ads-core CLI/scripts and ../ads references (benchmarks.md, additional-platforms.md, ads-meta) not installed, do not run. No account connection, no auto-apply.
+Discipline: falsifiable experiment gate — every proposed test/bet carries a preregistered hypothesis, minimum detectable effect, stopping rule, and support classification (evidence_based / practitioner / contested / folklore). Vendor case studies are vendor-supplied only; reject deterministic ROAS/CPA guarantees. External benchmarks/numbers banned as store parameters; store data reference only. A plan is advisory until it passes the ads-launch/ads-optimize mutation gate with user confirmation.
