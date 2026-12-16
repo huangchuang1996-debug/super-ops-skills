@@ -1,0 +1,656 @@
+{
+  "created": "2026-12-16 15:43 CST",
+  "scope": "pre-CM16.1 merge: kavi-all-workbench (excl cm16-stage2), codex SKILL/workflows, AGENTS.md",
+  "files": [
+    {
+      "path": "kavi-all-workbench/README.md",
+      "bytes": 2618,
+      "sha256": "11809a64b264a60b470a2d3da4b93c17f5b7229994fa1d92410830d20d09813b"
+    },
+    {
+      "path": "kavi-all-workbench/SKILL.md",
+      "bytes": 8792,
+      "sha256": "b06f12b6fd67884086299950729069c09542fc82092b144cdf723958946adc5f"
+    },
+    {
+      "path": "kavi-all-workbench/SKILL.md.bak-20261215-1113",
+      "bytes": 7645,
+      "sha256": "318ceca738781f726a83b3e5881ab928c8277a6dbe9a00173ba5d89c9ee04de0"
+    },
+    {
+      "path": "kavi-all-workbench/SKILL.md.bak-20261215-1115",
+      "bytes": 8024,
+      "sha256": "f54da9c2623a76ea88a51e38437e2b192d04838aee4d6e05b36e6549b591d68f"
+    },
+    {
+      "path": "kavi-all-workbench/SKILL.md.bak-MU1216B-1257",
+      "bytes": 8342,
+      "sha256": "e6b5db34f626bea1b7b64e4c41034eb2e5c6c19746ed7acee74719406a501b6f"
+    },
+    {
+      "path": "kavi-all-workbench/catalog/all-catalog.tsv",
+      "bytes": 5391186,
+      "sha256": "e0155507e51132fac3406ee3e5d274af2db519c8b47e07587f553ef0968f514e"
+    },
+    {
+      "path": "kavi-all-workbench/catalog/focus-90-detail-post-qc-design-marketing.md",
+      "bytes": 18725,
+      "sha256": "5e7c9a31d3a0541ecce43177f8e9f0b3852b6d6e8f59aea96a982397b367a3db"
+    },
+    {
+      "path": "kavi-all-workbench/catalog/focus-90-detail-routing-video-motion.md",
+      "bytes": 16868,
+      "sha256": "8ff3624792c97770e48390667d94c9cb35b583166136a528ca0dd8a7d26133e0"
+    },
+    {
+      "path": "kavi-all-workbench/catalog/focus-90-detail-storyboard-reference-audio-prompts.md",
+      "bytes": 19136,
+      "sha256": "bc70ef3e69458bd57a0aa50fefc7edd967f5810a07a9e7f8e226ff8d0596d18c"
+    },
+    {
+      "path": "kavi-all-workbench/catalog/focus-90.md",
+      "bytes": 18732,
+      "sha256": "dded4dfcafb3b3c2f35d2d416bd4b6a2914ad43136db37e8e1f6f33cad5f4820"
+    },
+    {
+      "path": "kavi-all-workbench/catalog/installed.tsv",
+      "bytes": 662548,
+      "sha256": "6bdb9eea5955e6c63c7980c7a315a69fb57f8910b7e36a8701dce61071723199"
+    },
+    {
+      "path": "kavi-all-workbench/catalog/installed.tsv.bak-MU1216B-1257",
+      "bytes": 662605,
+      "sha256": "5c97f39a1aa944ad43bd8444418882f8c9e8041117261e486f07326308dbb3b0"
+    },
+    {
+      "path": "kavi-all-workbench/catalog/routing-catalog.tsv",
+      "bytes": 4248969,
+      "sha256": "32799be99ad6d75b79e624ad16c03410001705cd69e176fcd12784e6fb02c7b6"
+    },
+    {
+      "path": "kavi-all-workbench/catalog/stats.json",
+      "bytes": 157,
+      "sha256": "45f23b3a504edc25004a875fcad6a28ab8f786664753b60be735684664bbfeaf"
+    },
+    {
+      "path": "kavi-all-workbench/catalog/stats.md",
+      "bytes": 4043,
+      "sha256": "8814646cfcde073dbfeaac5ff74f9438fb51d1a102def63eed2368d50b0cff2c"
+    },
+    {
+      "path": "kavi-all-workbench/catalog/team-dossiers.md",
+      "bytes": 3952,
+      "sha256": "6f70951b2fe40ec5e806c23e78ac30d0c164565fff9767d3724c35e01aef4f72"
+    },
+    {
+      "path": "kavi-all-workbench/chains/chains.jsonl",
+      "bytes": 15690,
+      "sha256": "bdbe96ce406192ce07064f69ffec6ed408b0e87f9023b3daea1cdfcf90e5a803"
+    },
+    {
+      "path": "kavi-all-workbench/chains/chains.jsonl.bak-20261215-1050",
+      "bytes": 12366,
+      "sha256": "e27fc7ee619cc546265866c9a82531a7b27ce65bde90118cc2608c3a942f889f"
+    },
+    {
+      "path": "kavi-all-workbench/chains/chains.jsonl.bak-20261215-1111",
+      "bytes": 12906,
+      "sha256": "fb48913ecb6061ee4e0af2ca9fa598491fe2a636c8d9d14b88b8bed71705434a"
+    },
+    {
+      "path": "kavi-all-workbench/chains/chains.jsonl.bak-20261215-1113",
+      "bytes": 13576,
+      "sha256": "c49da77272e44a66f38f5ae436d92550db7ecb39775c1b0ccdb0f78b66c42b2f"
+    },
+    {
+      "path": "kavi-all-workbench/chains/chains.jsonl.bak-20261215-1115",
+      "bytes": 13609,
+      "sha256": "822ae19657e665b3dbed425172450a2cff18931659887f3560e161e62f83ed16"
+    },
+    {
+      "path": "kavi-all-workbench/chains/chains.jsonl.bak-MU1216-1253",
+      "bytes": 15201,
+      "sha256": "4af481e3de57aab930c3d2aa8141a7e31a8c5a174f49c9c3af44d5ab6014c6dc"
+    },
+    {
+      "path": "kavi-all-workbench/chains/chains.jsonl.bak-MU1216B-1257",
+      "bytes": 15325,
+      "sha256": "fc3d861d27a1a516f52741c12f10286627a9df2c8a2bf0f12e504b0e854e36f9"
+    },
+    {
+      "path": "kavi-all-workbench/chains/chains.jsonl.bak-MU1216C-1259",
+      "bytes": 15410,
+      "sha256": "ef6ab4dc807ac481cd7ca20ae414d7a2f0f9583c8960476e963678e656317822"
+    },
+    {
+      "path": "kavi-all-workbench/chains/chains.jsonl.bak-MU1216D-1304",
+      "bytes": 15633,
+      "sha256": "d49b88f87e28dada69e1dff962b1f1ce3957f0ad9b72678234aa52b76ffc9bbe"
+    },
+    {
+      "path": "kavi-all-workbench/cm16-stage1/CM16-未映射与别名.tsv",
+      "bytes": 1949,
+      "sha256": "80d8dfe64b5276898b948a2041f6101d0307cd69f5a37b8a29e3fb2374aaad31"
+    },
+    {
+      "path": "kavi-all-workbench/cm16-stage1/CM16-第一阶段对账表.tsv",
+      "bytes": 323724,
+      "sha256": "b2070d5d2515a87414d56dfcbbc9e0e68d91a311869bd480e52284f8b2c20dcd"
+    },
+    {
+      "path": "kavi-all-workbench/cm16-stage1/CM16-第一阶段汇总.md",
+      "bytes": 4843,
+      "sha256": "9553079c1cbbeaac0f8ca13381d1e27832b9d40c6d74dc91afdfd8eaa30a0bb6"
+    },
+    {
+      "path": "kavi-all-workbench/cm16-stage1/backup-20261216-1527/BACKUP-MANIFEST.json",
+      "bytes": 10270,
+      "sha256": "2cc0748e254acad7427e5892d607467e2ab712f9a8ca6504780e2828023569db"
+    },
+    {
+      "path": "kavi-all-workbench/cm16-stage1/backup-20261216-1527/README.md",
+      "bytes": 2618,
+      "sha256": "11809a64b264a60b470a2d3da4b93c17f5b7229994fa1d92410830d20d09813b"
+    },
+    {
+      "path": "kavi-all-workbench/cm16-stage1/backup-20261216-1527/SKILL.md",
+      "bytes": 8792,
+      "sha256": "b06f12b6fd67884086299950729069c09542fc82092b144cdf723958946adc5f"
+    },
+    {
+      "path": "kavi-all-workbench/cm16-stage1/backup-20261216-1527/SKILL.md.bak-20261215-1113",
+      "bytes": 7645,
+      "sha256": "318ceca738781f726a83b3e5881ab928c8277a6dbe9a00173ba5d89c9ee04de0"
+    },
+    {
+      "path": "kavi-all-workbench/cm16-stage1/backup-20261216-1527/SKILL.md.bak-20261215-1115",
+      "bytes": 8024,
+      "sha256": "f54da9c2623a76ea88a51e38437e2b192d04838aee4d6e05b36e6549b591d68f"
+    },
+    {
+      "path": "kavi-all-workbench/cm16-stage1/backup-20261216-1527/SKILL.md.bak-MU1216B-1257",
+      "bytes": 8342,
+      "sha256": "e6b5db34f626bea1b7b64e4c41034eb2e5c6c19746ed7acee74719406a501b6f"
+    },
+    {
+      "path": "kavi-all-workbench/cm16-stage1/backup-20261216-1527/catalog/all-catalog.tsv",
+      "bytes": 5391186,
+      "sha256": "e0155507e51132fac3406ee3e5d274af2db519c8b47e07587f553ef0968f514e"
+    },
+    {
+      "path": "kavi-all-workbench/cm16-stage1/backup-20261216-1527/catalog/focus-90-detail-post-qc-design-marketing.md",
+      "bytes": 18725,
+      "sha256": "5e7c9a31d3a0541ecce43177f8e9f0b3852b6d6e8f59aea96a982397b367a3db"
+    },
+    {
+      "path": "kavi-all-workbench/cm16-stage1/backup-20261216-1527/catalog/focus-90-detail-routing-video-motion.md",
+      "bytes": 16868,
+      "sha256": "8ff3624792c97770e48390667d94c9cb35b583166136a528ca0dd8a7d26133e0"
+    },
+    {
+      "path": "kavi-all-workbench/cm16-stage1/backup-20261216-1527/catalog/focus-90-detail-storyboard-reference-audio-prompts.md",
+      "bytes": 19136,
+      "sha256": "bc70ef3e69458bd57a0aa50fefc7edd967f5810a07a9e7f8e226ff8d0596d18c"
+    },
+    {
+      "path": "kavi-all-workbench/cm16-stage1/backup-20261216-1527/catalog/focus-90.md",
+      "bytes": 18732,
+      "sha256": "dded4dfcafb3b3c2f35d2d416bd4b6a2914ad43136db37e8e1f6f33cad5f4820"
+    },
+    {
+      "path": "kavi-all-workbench/cm16-stage1/backup-20261216-1527/catalog/installed.tsv",
+      "bytes": 662548,
+      "sha256": "6bdb9eea5955e6c63c7980c7a315a69fb57f8910b7e36a8701dce61071723199"
+    },
+    {
+      "path": "kavi-all-workbench/cm16-stage1/backup-20261216-1527/catalog/installed.tsv.bak-MU1216B-1257",
+      "bytes": 662605,
+      "sha256": "5c97f39a1aa944ad43bd8444418882f8c9e8041117261e486f07326308dbb3b0"
+    },
+    {
+      "path": "kavi-all-workbench/cm16-stage1/backup-20261216-1527/catalog/routing-catalog.tsv",
+      "bytes": 4248969,
+      "sha256": "32799be99ad6d75b79e624ad16c03410001705cd69e176fcd12784e6fb02c7b6"
+    },
+    {
+      "path": "kavi-all-workbench/cm16-stage1/backup-20261216-1527/catalog/stats.json",
+      "bytes": 157,
+      "sha256": "45f23b3a504edc25004a875fcad6a28ab8f786664753b60be735684664bbfeaf"
+    },
+    {
+      "path": "kavi-all-workbench/cm16-stage1/backup-20261216-1527/catalog/stats.md",
+      "bytes": 4043,
+      "sha256": "8814646cfcde073dbfeaac5ff74f9438fb51d1a102def63eed2368d50b0cff2c"
+    },
+    {
+      "path": "kavi-all-workbench/cm16-stage1/backup-20261216-1527/catalog/team-dossiers.md",
+      "bytes": 3952,
+      "sha256": "6f70951b2fe40ec5e806c23e78ac30d0c164565fff9767d3724c35e01aef4f72"
+    },
+    {
+      "path": "kavi-all-workbench/cm16-stage1/backup-20261216-1527/chains/chains.jsonl",
+      "bytes": 15690,
+      "sha256": "bdbe96ce406192ce07064f69ffec6ed408b0e87f9023b3daea1cdfcf90e5a803"
+    },
+    {
+      "path": "kavi-all-workbench/cm16-stage1/backup-20261216-1527/chains/chains.jsonl.bak-20261215-1050",
+      "bytes": 12366,
+      "sha256": "e27fc7ee619cc546265866c9a82531a7b27ce65bde90118cc2608c3a942f889f"
+    },
+    {
+      "path": "kavi-all-workbench/cm16-stage1/backup-20261216-1527/chains/chains.jsonl.bak-20261215-1111",
+      "bytes": 12906,
+      "sha256": "fb48913ecb6061ee4e0af2ca9fa598491fe2a636c8d9d14b88b8bed71705434a"
+    },
+    {
+      "path": "kavi-all-workbench/cm16-stage1/backup-20261216-1527/chains/chains.jsonl.bak-20261215-1113",
+      "bytes": 13576,
+      "sha256": "c49da77272e44a66f38f5ae436d92550db7ecb39775c1b0ccdb0f78b66c42b2f"
+    },
+    {
+      "path": "kavi-all-workbench/cm16-stage1/backup-20261216-1527/chains/chains.jsonl.bak-20261215-1115",
+      "bytes": 13609,
+      "sha256": "822ae19657e665b3dbed425172450a2cff18931659887f3560e161e62f83ed16"
+    },
+    {
+      "path": "kavi-all-workbench/cm16-stage1/backup-20261216-1527/chains/chains.jsonl.bak-MU1216-1253",
+      "bytes": 15201,
+      "sha256": "4af481e3de57aab930c3d2aa8141a7e31a8c5a174f49c9c3af44d5ab6014c6dc"
+    },
+    {
+      "path": "kavi-all-workbench/cm16-stage1/backup-20261216-1527/chains/chains.jsonl.bak-MU1216B-1257",
+      "bytes": 15325,
+      "sha256": "fc3d861d27a1a516f52741c12f10286627a9df2c8a2bf0f12e504b0e854e36f9"
+    },
+    {
+      "path": "kavi-all-workbench/cm16-stage1/backup-20261216-1527/chains/chains.jsonl.bak-MU1216C-1259",
+      "bytes": 15410,
+      "sha256": "ef6ab4dc807ac481cd7ca20ae414d7a2f0f9583c8960476e963678e656317822"
+    },
+    {
+      "path": "kavi-all-workbench/cm16-stage1/backup-20261216-1527/chains/chains.jsonl.bak-MU1216D-1304",
+      "bytes": 15633,
+      "sha256": "d49b88f87e28dada69e1dff962b1f1ce3957f0ad9b72678234aa52b76ffc9bbe"
+    },
+    {
+      "path": "kavi-all-workbench/cm16-stage1/backup-20261216-1527/manifest.json",
+      "bytes": 4440,
+      "sha256": "48fd22b32727afa955074c35efdc79caa4585df213843babb7a88a1e2995b460"
+    },
+    {
+      "path": "kavi-all-workbench/cm16-stage1/backup-20261216-1527/routing/copy-social.md",
+      "bytes": 1294,
+      "sha256": "6155609698f8b249de772a9b9721480a813ff4898f775f327203635d6e0664da"
+    },
+    {
+      "path": "kavi-all-workbench/cm16-stage1/backup-20261216-1527/routing/creative-media.md",
+      "bytes": 11113,
+      "sha256": "663fe64788dd3d04f9ccfdc002508b0d4e71760699ff11866d0e24648d10ea6b"
+    },
+    {
+      "path": "kavi-all-workbench/cm16-stage1/backup-20261216-1527/routing/creative-media.md.bak-20261215-1050",
+      "bytes": 4219,
+      "sha256": "2c6c56f5019d9da5796321fbc6da78ec64ce6dab6a1cc0c0b55f111bf2f85617"
+    },
+    {
+      "path": "kavi-all-workbench/cm16-stage1/backup-20261216-1527/routing/creative-media.md.bak-20261215-1111",
+      "bytes": 6048,
+      "sha256": "b1b5a6475cb88c6f50aa6049ddae07a836bdd38d6053e183ac93037deb8ca720"
+    },
+    {
+      "path": "kavi-all-workbench/cm16-stage1/backup-20261216-1527/routing/creative-media.md.bak-20261215-1113",
+      "bytes": 7471,
+      "sha256": "05367d52e61d579abf28e1445d4ce02cde2264f6a8eb6bdb39f825d7d223ec85"
+    },
+    {
+      "path": "kavi-all-workbench/cm16-stage1/backup-20261216-1527/routing/creative-media.md.bak-20261215-1115",
+      "bytes": 7632,
+      "sha256": "4ef9fd783fd47be04f921ff5aad2aaf46a6101fc4b99d6030d1df2b96b6735be"
+    },
+    {
+      "path": "kavi-all-workbench/cm16-stage1/backup-20261216-1527/routing/creative-media.md.bak-MU1216-1253",
+      "bytes": 10205,
+      "sha256": "8c65b484f6db8d43e3fd7f3d24cd624e1aba6cbf726bf9383c0e7e5a6ff72aec"
+    },
+    {
+      "path": "kavi-all-workbench/cm16-stage1/backup-20261216-1527/routing/creative-media.md.bak-MU1216B-1257",
+      "bytes": 10694,
+      "sha256": "c8c81359e3dc2d4019831f9002c56b73eedaecf786d1db211c7fcfeef0c4d8eb"
+    },
+    {
+      "path": "kavi-all-workbench/cm16-stage1/backup-20261216-1527/routing/creative-media.md.bak-MU1216C-1259",
+      "bytes": 10920,
+      "sha256": "476f40c6ad85599020ce515b9ae43dd064b530f7a78d093ba1f2f2b45abc8d4d"
+    },
+    {
+      "path": "kavi-all-workbench/cm16-stage1/backup-20261216-1527/routing/data-office.md",
+      "bytes": 1652,
+      "sha256": "4f5a01151fa946f3814985ff37ffa29309da773e2aa779f215bea8efc21910b6"
+    },
+    {
+      "path": "kavi-all-workbench/cm16-stage1/backup-20261216-1527/routing/design-engineering.md",
+      "bytes": 2139,
+      "sha256": "5751c378b4bbe4ee9ab221271d8296a45d7c4836c021f895e406642d02fed3d5"
+    },
+    {
+      "path": "kavi-all-workbench/cm16-stage1/backup-20261216-1527/routing/design-engineering.md.bak-20261215-1111",
+      "bytes": 1712,
+      "sha256": "8f90d3374a29029d03752e7260645a9483c4af720790d10a814726e73db44457"
+    },
+    {
+      "path": "kavi-all-workbench/cm16-stage1/backup-20261216-1527/routing/design-engineering.md.bak-20261215-1113",
+      "bytes": 1987,
+      "sha256": "ff30b897d54e4f70aca79c376a0251dae2c32bd5d9f5c901fe8e266397135e62"
+    },
+    {
+      "path": "kavi-all-workbench/cm16-stage1/backup-20261216-1527/routing/marketing-store.md",
+      "bytes": 2379,
+      "sha256": "53256efc37dc255dfd5c947faf5d275339d2477526f42fb861ab7132ebcad0e8"
+    },
+    {
+      "path": "kavi-all-workbench/cm16-stage1/backup-20261216-1527/routing/research-persona.md",
+      "bytes": 2226,
+      "sha256": "05d55098a83dcec9afbfbd129d199df73e63e19bcdf17a5cf2770b51c0fd846f"
+    },
+    {
+      "path": "kavi-all-workbench/cm16-stage1/backup-20261216-1527/routing/selection.md",
+      "bytes": 2512,
+      "sha256": "ed143c065f5d8fabc73779a52e55abfd6ccbef8bdaa0d6cc2048c66b2e4b5ce4"
+    },
+    {
+      "path": "kavi-all-workbench/cm16-stage1/backup-20261216-1527/routing/status-gates.md",
+      "bytes": 2485,
+      "sha256": "c9f76a13389e44ea6400ee02c06a089d040f688624cf7f8f85f7f67b09c8784b"
+    },
+    {
+      "path": "kavi-all-workbench/cm16-stage1/backup-20261216-1527/scripts/build_routing.py",
+      "bytes": 10754,
+      "sha256": "8c8a6e0bae4082319160671858549cf8989f6569ccf318a96b427611b57756f5"
+    },
+    {
+      "path": "kavi-all-workbench/cm16-stage1/backup-20261216-1527/scripts/rebuild_index.py",
+      "bytes": 4548,
+      "sha256": "077dedcf82ddf07eac0381485df503ea4b2dec261a4b4a36531cede9701a53bd"
+    },
+    {
+      "path": "kavi-all-workbench/cm16-stage1/backup-20261216-1527/scripts/search_catalog.py",
+      "bytes": 17194,
+      "sha256": "0d9e1270871f8d355f2be3dae418b69e31f7dc900148c18187627c1ede14a1f5"
+    },
+    {
+      "path": "kavi-all-workbench/cm16-stage1/backup-20261216-1527/scripts/search_catalog.py.bak-20261215-1113",
+      "bytes": 4501,
+      "sha256": "b2d0bb89a44a46799e1c81ab61fbe4dcd05bcba9f1dda50406e0bf3605b452e7"
+    },
+    {
+      "path": "kavi-all-workbench/cm16-stage1/backup-20261216-1527/scripts/search_catalog.py.bak-20261215-1115",
+      "bytes": 9005,
+      "sha256": "0b148b539b0f21ebd985f3dfae5fa5581ba469f4ce6ae49090c53f43360cd9d9"
+    },
+    {
+      "path": "kavi-all-workbench/cm16-stage1/backup-20261216-1527/scripts/search_catalog.py.bak-MU1216-1253",
+      "bytes": 10120,
+      "sha256": "f5cace890973565f1761dc4758b40c12047f4b8035b8d3919416b7d8c082a7fc"
+    },
+    {
+      "path": "kavi-all-workbench/cm16-stage1/backup-20261216-1527/scripts/search_catalog.py.bak-MU1216C-1259",
+      "bytes": 12972,
+      "sha256": "fe590f3e9ef4b10a4db5334760717cd1e94c67123ce3bdc760a39c0566f418eb"
+    },
+    {
+      "path": "kavi-all-workbench/cm16-stage1/backup-20261216-1527/scripts/search_catalog.py.bak-MU1216D-1304",
+      "bytes": 14835,
+      "sha256": "073dddb92553613b6d37766e9f68e75197796cfc6a9ea4cdcd5a31fc144a4be1"
+    },
+    {
+      "path": "kavi-all-workbench/cm16-stage1/backup-20261216-1527/teams/teams.json",
+      "bytes": 6764,
+      "sha256": "4170aa80eb34ae2918e98fd2d842dd91dd752a87bb27b66d2479d353c1689316"
+    },
+    {
+      "path": "kavi-all-workbench/cm16-stage1/backup-20261216-1527/teams/teams.json.bak-20261215-1111",
+      "bytes": 5917,
+      "sha256": "0463b77fcc2229b20e98912b464a7422bdabdf328298bd114d4bce68def4c5e5"
+    },
+    {
+      "path": "kavi-all-workbench/cm16-stage1/backup-20261216-1527/teams/teams.md",
+      "bytes": 5721,
+      "sha256": "2e7c97e0021fd0a74c179cbdb3d525fb65191b8d40da0da03b99fa2531f2702d"
+    },
+    {
+      "path": "kavi-all-workbench/cm16-stage1/backup-20261216-1527/teams/teams.md.bak-20261215-1111",
+      "bytes": 4885,
+      "sha256": "a0d784a6cc983e60192b46787e543db49e22b9517c4301eeb51af807977aa257"
+    },
+    {
+      "path": "kavi-all-workbench/cm16-stage1/backup-20261216-1527/teams/teams.md.bak-20261215-1115",
+      "bytes": 5483,
+      "sha256": "1fb5b0eebcd346f940438adece1fd83add87aa8ffb626861ef8f4031e9b0a971"
+    },
+    {
+      "path": "kavi-all-workbench/cm16-stage1/backup-20261216-1527/verify.txt",
+      "bytes": 55,
+      "sha256": "88223b1ce4d415eb6d9d10396265a6154cfb6804dc986901b83d0be79dcb22b7"
+    },
+    {
+      "path": "kavi-all-workbench/cm16-stage1/backup-20261216-1527/workflows.md",
+      "bytes": 7377,
+      "sha256": "3287da15eec6507bbd536e19544b221407d83d9e6323805dd5fbe7cdd7c47c4a"
+    },
+    {
+      "path": "kavi-all-workbench/cm16-stage1/backup-20261216-1527/workflows.md.bak-20261215-1050",
+      "bytes": 6522,
+      "sha256": "65465a5f0c6e1d2881e21785b2a13541c0ee10dc1c980c6e8218a0f6b672f00c"
+    },
+    {
+      "path": "kavi-all-workbench/cm16-stage1/backup-20261216-1527/workflows.md.bak-20261215-1111",
+      "bytes": 6822,
+      "sha256": "12d08affc7ac531808cac7076ab1980a2016149ef9a63c5de6dfa5410aa148d5"
+    },
+    {
+      "path": "kavi-all-workbench/cm16-stage1/backup-20261216-1527/workflows.md.bak-20261215-1113",
+      "bytes": 6993,
+      "sha256": "0e8e431eb524a8b60e18bf6b4bfa27b55559613d283dfdf86692e85550fcd3f6"
+    },
+    {
+      "path": "kavi-all-workbench/manifest.json",
+      "bytes": 4440,
+      "sha256": "48fd22b32727afa955074c35efdc79caa4585df213843babb7a88a1e2995b460"
+    },
+    {
+      "path": "kavi-all-workbench/routing/copy-social.md",
+      "bytes": 1294,
+      "sha256": "6155609698f8b249de772a9b9721480a813ff4898f775f327203635d6e0664da"
+    },
+    {
+      "path": "kavi-all-workbench/routing/creative-media.md",
+      "bytes": 11113,
+      "sha256": "663fe64788dd3d04f9ccfdc002508b0d4e71760699ff11866d0e24648d10ea6b"
+    },
+    {
+      "path": "kavi-all-workbench/routing/creative-media.md.bak-20261215-1050",
+      "bytes": 4219,
+      "sha256": "2c6c56f5019d9da5796321fbc6da78ec64ce6dab6a1cc0c0b55f111bf2f85617"
+    },
+    {
+      "path": "kavi-all-workbench/routing/creative-media.md.bak-20261215-1111",
+      "bytes": 6048,
+      "sha256": "b1b5a6475cb88c6f50aa6049ddae07a836bdd38d6053e183ac93037deb8ca720"
+    },
+    {
+      "path": "kavi-all-workbench/routing/creative-media.md.bak-20261215-1113",
+      "bytes": 7471,
+      "sha256": "05367d52e61d579abf28e1445d4ce02cde2264f6a8eb6bdb39f825d7d223ec85"
+    },
+    {
+      "path": "kavi-all-workbench/routing/creative-media.md.bak-20261215-1115",
+      "bytes": 7632,
+      "sha256": "4ef9fd783fd47be04f921ff5aad2aaf46a6101fc4b99d6030d1df2b96b6735be"
+    },
+    {
+      "path": "kavi-all-workbench/routing/creative-media.md.bak-MU1216-1253",
+      "bytes": 10205,
+      "sha256": "8c65b484f6db8d43e3fd7f3d24cd624e1aba6cbf726bf9383c0e7e5a6ff72aec"
+    },
+    {
+      "path": "kavi-all-workbench/routing/creative-media.md.bak-MU1216B-1257",
+      "bytes": 10694,
+      "sha256": "c8c81359e3dc2d4019831f9002c56b73eedaecf786d1db211c7fcfeef0c4d8eb"
+    },
+    {
+      "path": "kavi-all-workbench/routing/creative-media.md.bak-MU1216C-1259",
+      "bytes": 10920,
+      "sha256": "476f40c6ad85599020ce515b9ae43dd064b530f7a78d093ba1f2f2b45abc8d4d"
+    },
+    {
+      "path": "kavi-all-workbench/routing/data-office.md",
+      "bytes": 1652,
+      "sha256": "4f5a01151fa946f3814985ff37ffa29309da773e2aa779f215bea8efc21910b6"
+    },
+    {
+      "path": "kavi-all-workbench/routing/design-engineering.md",
+      "bytes": 2139,
+      "sha256": "5751c378b4bbe4ee9ab221271d8296a45d7c4836c021f895e406642d02fed3d5"
+    },
+    {
+      "path": "kavi-all-workbench/routing/design-engineering.md.bak-20261215-1111",
+      "bytes": 1712,
+      "sha256": "8f90d3374a29029d03752e7260645a9483c4af720790d10a814726e73db44457"
+    },
+    {
+      "path": "kavi-all-workbench/routing/design-engineering.md.bak-20261215-1113",
+      "bytes": 1987,
+      "sha256": "ff30b897d54e4f70aca79c376a0251dae2c32bd5d9f5c901fe8e266397135e62"
+    },
+    {
+      "path": "kavi-all-workbench/routing/marketing-store.md",
+      "bytes": 2379,
+      "sha256": "53256efc37dc255dfd5c947faf5d275339d2477526f42fb861ab7132ebcad0e8"
+    },
+    {
+      "path": "kavi-all-workbench/routing/research-persona.md",
+      "bytes": 2226,
+      "sha256": "05d55098a83dcec9afbfbd129d199df73e63e19bcdf17a5cf2770b51c0fd846f"
+    },
+    {
+      "path": "kavi-all-workbench/routing/selection.md",
+      "bytes": 2512,
+      "sha256": "ed143c065f5d8fabc73779a52e55abfd6ccbef8bdaa0d6cc2048c66b2e4b5ce4"
+    },
+    {
+      "path": "kavi-all-workbench/routing/status-gates.md",
+      "bytes": 2485,
+      "sha256": "c9f76a13389e44ea6400ee02c06a089d040f688624cf7f8f85f7f67b09c8784b"
+    },
+    {
+      "path": "kavi-all-workbench/scripts/build_routing.py",
+      "bytes": 10754,
+      "sha256": "8c8a6e0bae4082319160671858549cf8989f6569ccf318a96b427611b57756f5"
+    },
+    {
+      "path": "kavi-all-workbench/scripts/cm16_stage1_reconcile.py",
+      "bytes": 10570,
+      "sha256": "514cb1adbe61e2b2b13e0ba3576c2e684f43cc33dffd6bcaf1a05174dd78bbfb"
+    },
+    {
+      "path": "kavi-all-workbench/scripts/rebuild_index.py",
+      "bytes": 4548,
+      "sha256": "077dedcf82ddf07eac0381485df503ea4b2dec261a4b4a36531cede9701a53bd"
+    },
+    {
+      "path": "kavi-all-workbench/scripts/search_catalog.py",
+      "bytes": 17194,
+      "sha256": "0d9e1270871f8d355f2be3dae418b69e31f7dc900148c18187627c1ede14a1f5"
+    },
+    {
+      "path": "kavi-all-workbench/scripts/search_catalog.py.bak-20261215-1113",
+      "bytes": 4501,
+      "sha256": "b2d0bb89a44a46799e1c81ab61fbe4dcd05bcba9f1dda50406e0bf3605b452e7"
+    },
+    {
+      "path": "kavi-all-workbench/scripts/search_catalog.py.bak-20261215-1115",
+      "bytes": 9005,
+      "sha256": "0b148b539b0f21ebd985f3dfae5fa5581ba469f4ce6ae49090c53f43360cd9d9"
+    },
+    {
+      "path": "kavi-all-workbench/scripts/search_catalog.py.bak-MU1216-1253",
+      "bytes": 10120,
+      "sha256": "f5cace890973565f1761dc4758b40c12047f4b8035b8d3919416b7d8c082a7fc"
+    },
+    {
+      "path": "kavi-all-workbench/scripts/search_catalog.py.bak-MU1216C-1259",
+      "bytes": 12972,
+      "sha256": "fe590f3e9ef4b10a4db5334760717cd1e94c67123ce3bdc760a39c0566f418eb"
+    },
+    {
+      "path": "kavi-all-workbench/scripts/search_catalog.py.bak-MU1216D-1304",
+      "bytes": 14835,
+      "sha256": "073dddb92553613b6d37766e9f68e75197796cfc6a9ea4cdcd5a31fc144a4be1"
+    },
+    {
+      "path": "kavi-all-workbench/teams/teams.json",
+      "bytes": 6764,
+      "sha256": "4170aa80eb34ae2918e98fd2d842dd91dd752a87bb27b66d2479d353c1689316"
+    },
+    {
+      "path": "kavi-all-workbench/teams/teams.json.bak-20261215-1111",
+      "bytes": 5917,
+      "sha256": "0463b77fcc2229b20e98912b464a7422bdabdf328298bd114d4bce68def4c5e5"
+    },
+    {
+      "path": "kavi-all-workbench/teams/teams.md",
+      "bytes": 5721,
+      "sha256": "2e7c97e0021fd0a74c179cbdb3d525fb65191b8d40da0da03b99fa2531f2702d"
+    },
+    {
+      "path": "kavi-all-workbench/teams/teams.md.bak-20261215-1111",
+      "bytes": 4885,
+      "sha256": "a0d784a6cc983e60192b46787e543db49e22b9517c4301eeb51af807977aa257"
+    },
+    {
+      "path": "kavi-all-workbench/teams/teams.md.bak-20261215-1115",
+      "bytes": 5483,
+      "sha256": "1fb5b0eebcd346f940438adece1fd83add87aa8ffb626861ef8f4031e9b0a971"
+    },
+    {
+      "path": "kavi-all-workbench/verify.txt",
+      "bytes": 55,
+      "sha256": "88223b1ce4d415eb6d9d10396265a6154cfb6804dc986901b83d0be79dcb22b7"
+    },
+    {
+      "path": "kavi-all-workbench/workflows.md",
+      "bytes": 7377,
+      "sha256": "3287da15eec6507bbd536e19544b221407d83d9e6323805dd5fbe7cdd7c47c4a"
+    },
+    {
+      "path": "kavi-all-workbench/workflows.md.bak-20261215-1050",
+      "bytes": 6522,
+      "sha256": "65465a5f0c6e1d2881e21785b2a13541c0ee10dc1c980c6e8218a0f6b672f00c"
+    },
+    {
+      "path": "kavi-all-workbench/workflows.md.bak-20261215-1111",
+      "bytes": 6822,
+      "sha256": "12d08affc7ac531808cac7076ab1980a2016149ef9a63c5de6dfa5410aa148d5"
+    },
+    {
+      "path": "kavi-all-workbench/workflows.md.bak-20261215-1113",
+      "bytes": 6993,
+      "sha256": "0e8e431eb524a8b60e18bf6b4bfa27b55559613d283dfdf86692e85550fcd3f6"
+    },
+    {
+      "path": "codex-workbench/SKILL.md",
+      "bytes": 3291,
+      "sha256": "c397d51afa48594d4aa466c11ec45939f316b0afc03c52381b34e23d99445e06"
+    },
+    {
+      "path": "codex-workbench/workflows.md",
+      "bytes": 4271,
+      "sha256": "5f58c4d48b8ef1c30b78a3b3ce6cb3d7b2a27faf6820e9cf7b2298ea01aed186"
+    },
+    {
+      "path": "AGENTS.md",
+      "bytes": 6065,
+      "sha256": "20a7aa214415a572e2806b0da4f6fa55a725b4c108bb42d892337e8fb9be7a83"
+    }
+  ]
+}
