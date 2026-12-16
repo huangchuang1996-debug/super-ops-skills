@@ -1,0 +1,6 @@
+interface:
+  display_name: "baoyu-markdown-to-html"
+  short_description: "用本地Bun将Markdown转为公众号友好的内联HTML；处理主题与阅读排版，不创建公众号草稿或发布账号内容。"
+  default_prompt: "用 $baoyu-markdown-to-html 完成当前任务的对应阶段，并核查实际产物与未覆盖项。"
+policy:
+  allow_implicit_invocation: true

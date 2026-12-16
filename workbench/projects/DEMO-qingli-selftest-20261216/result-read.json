@@ -1,0 +1,14 @@
+{
+  "version": "DR-1216.1",
+  "kind": "result",
+  "job": "DEMO",
+  "rev": 1,
+  "parent": "29135173a024215139604f5caa3b6fd9dbba6764e62d35e71086a8122864b7eb",
+  "files": {
+    "result.md": "6735349a45fbbebac8712419592e9ec4a52e7a2bb8be99af43889cb4353cb03c",
+    "cover.png": "4398e6f22bbf661f24843eddfc9c645a9b8a8498b8f030c9ed28ced015bf9b79",
+    "sample.mp4": "8da25f20583b43f4b8bf10350d4a3013618ab04ee24a8adc41099ea6dab0912b"
+  },
+  "archive": "dbba5eb4dd566d84fda94b19e77d907cb141de0493db14faf9521152d8b03adc",
+  "parent_verified": true
+}

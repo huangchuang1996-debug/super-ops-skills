@@ -1,0 +1,6 @@
+interface:
+  display_name: "baoyu-xhs-images"
+  short_description: "将已确认的知识内容、教程或信息型文稿拆为图文卡片，调用Codex原生生图并逐张交付。实拍照片笔记、普通局部改图不默认采用"
+  default_prompt: "用 $baoyu-xhs-images 完成当前任务的对应阶段，并核查实际产物与未覆盖项。"
+policy:
+  allow_implicit_invocation: true

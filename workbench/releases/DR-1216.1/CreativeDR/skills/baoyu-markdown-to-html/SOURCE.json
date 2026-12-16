@@ -1,0 +1,10 @@
+{
+  "repo": "JimLiu/baoyu-skills",
+  "ref": "1567581c26ec29f4216c6e6835415bf30343b0e3",
+  "path": "skills/baoyu-markdown-to-html",
+  "source_url": "https://github.com/JimLiu/baoyu-skills/tree/1567581c26ec29f4216c6e6835415bf30343b0e3/skills/baoyu-markdown-to-html",
+  "adapted_at": "2026-11-01",
+  "upstream_skill_sha256": "f4a5bb1697f9387557897a9c58b6406765728089a8d84cfbb6c40a93c3d136f7",
+  "adaptation": "Codex原生执行、任务范围、客户隔离与本地后端适配；上游技术资料保留。",
+  "portable_bundle_version": "2026.11.01.3"
+}

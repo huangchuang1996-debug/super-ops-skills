@@ -1,0 +1,10 @@
+{
+  "repo": "JimLiu/baoyu-skills",
+  "ref": "1567581c26ec29f4216c6e6835415bf30343b0e3",
+  "path": "skills/baoyu-xhs-images",
+  "source_url": "https://github.com/JimLiu/baoyu-skills/tree/1567581c26ec29f4216c6e6835415bf30343b0e3/skills/baoyu-xhs-images",
+  "adapted_at": "2026-11-01",
+  "upstream_skill_sha256": "17bf5498641cc60cb98f0cc15fbea27fd42777d119a39fb54fd6418840442bba",
+  "adaptation": "Codex原生执行、任务范围、客户隔离与本地后端适配；上游技术资料保留。",
+  "portable_bundle_version": "2026.11.01.3"
+}

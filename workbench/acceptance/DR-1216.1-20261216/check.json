@@ -1,0 +1,35 @@
+{
+  "version": "DR-1216.1",
+  "files": 1904,
+  "skills": 53,
+  "manifest": "c77a0e2358b0add5a9fa3cc8449101075f4ffd7dacb2ca3e05fd6190b0c89a82",
+  "tests": {
+    "social-carousel": "xiaohongshu-content",
+    "image-replica": "image-visual",
+    "image-design": "image-visual",
+    "ai-film": "ai-film",
+    "footage-edit": "footage-post",
+    "copy-directing": "copy-strategy",
+    "motion-explainer": "motion-design",
+    "video-replica": "footage-post",
+    "note": [
+      "xiaohongshu-content",
+      "native-writing",
+      "xiaohongshu-title"
+    ],
+    "video": {
+      "frames": 48,
+      "size": [
+        180,
+        320
+      ],
+      "motion_backend": "ffmpeg-only",
+      "technical": "decoded",
+      "changed_pairs": 47,
+      "sha256": "13875d544a1fc0105369e93fbc6eb17ee4e26bc62a3654c03336ab90c67dc4a3"
+    },
+    "offline": ".......\n----------------------------------------------------------------------\nRan 7 tests in 8.476s\n\nOK"
+  },
+  "errors": {},
+  "status": "core-pass"
+}

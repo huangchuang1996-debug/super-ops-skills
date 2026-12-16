@@ -1,0 +1,149 @@
+{
+  "method": "green mask G-R>=20, G-B>=30, G>=90; bbox inclusive; aspect=w/h; reopened decoded files",
+  "cover": {
+    "file": "cover.png",
+    "size": [
+      720,
+      960
+    ],
+    "bbox": [
+      155,
+      107,
+      529,
+      796
+    ],
+    "w": 375,
+    "h": 690,
+    "aspect": 0.5435,
+    "green_px": 142172
+  },
+  "old_frame0": {
+    "file": "../qc/frame-0.png",
+    "size": [
+      360,
+      640
+    ],
+    "bbox": [
+      80,
+      72,
+      261,
+      531
+    ],
+    "w": 182,
+    "h": 460,
+    "aspect": 0.3957,
+    "green_px": 44992
+  },
+  "old_deviation_pct": 27.19,
+  "new_frame0": {
+    "file": "qc/frame-0.png",
+    "size": [
+      360,
+      640
+    ],
+    "bbox": [
+      78,
+      134,
+      263,
+      477
+    ],
+    "w": 186,
+    "h": 344,
+    "aspect": 0.5407,
+    "green_px": 34618
+  },
+  "new_frame0_deviation_pct": 0.52,
+  "new_frame23": {
+    "file": "qc/frame-23.png",
+    "size": [
+      360,
+      640
+    ],
+    "bbox": [
+      78,
+      134,
+      263,
+      477
+    ],
+    "w": 186,
+    "h": 344,
+    "aspect": 0.5407,
+    "green_px": 34562
+  },
+  "new_frame24_peel": {
+    "file": "qc/frame-24.png",
+    "size": [
+      360,
+      640
+    ],
+    "bbox": [
+      0,
+      0,
+      359,
+      639
+    ],
+    "w": 360,
+    "h": 640,
+    "aspect": 0.5625,
+    "green_px": 186436
+  },
+  "new_frame47_peel": {
+    "file": "qc/frame-47.png",
+    "size": [
+      360,
+      640
+    ],
+    "bbox": [
+      0,
+      0,
+      359,
+      639
+    ],
+    "w": 360,
+    "h": 640,
+    "aspect": 0.5625,
+    "green_px": 186440
+  },
+  "frame0_nonbg_bbox_incl_leaf_stem_shadow": [
+    71,
+    133,
+    266,
+    496
+  ],
+  "mad": {
+    "0_23": 0.007,
+    "23_24": 78.962,
+    "24_47": 0.002
+  },
+  "sha256": {
+    "cover.png": "4398e6f22bbf661f24843eddfc9c645a9b8a8498b8f030c9ed28ced015bf9b79",
+    "sample.mp4": "05c4e8f2fdd9577dac281db157439a9f3de6a46f0ae6527c7b7bc834200be5fd",
+    "frame_whole.png": "83c8601fe5b2d4724fa2d1ef8a53eeffe48b96e6d09be9a3ea713a667eacbd25",
+    "frame_peel.png": "0aa84e93de5aaba675f62fde427919164fa732298abce38b112e96df9839a1df",
+    "qc/frame-0.png": "8a0c83e169be7814b000b84a7bea15dd2312aeaee8c743c625f60185a8fb72fd",
+    "qc/frame-23.png": "b7a538d1e92ba47464c621b354ab0f2367a32b9dceec078b5e66a29e06bddba5",
+    "qc/frame-24.png": "d3e40a8be245cc90dc16232c6d7242a06d06971627077c5ac3a227f0ea5cacaf",
+    "qc/frame-47.png": "c439361749070d3116e7cb4c633b59beaf5307c00f4ba495b6f50f273d4079d2"
+  },
+  "version": "DR-1216.1",
+  "job": "DEMO",
+  "rev": 2,
+  "kind": "aspect-ratio-fix",
+  "workflow_entry": "releases/DR-1216.1/CreativeDR/START_HERE.md",
+  "roles": "Dot 主创兼终审；Kavi/Muse 协作端（指定素材、制作、复核）；Dot 未终审",
+  "transform_whole": "原封面 720x960 等比缩放 0.5 -> 360x480，米白底 (247,243,232) 上下各补 80px 居中至 360x640；无裁切、无非等比拉伸，完整叶尖与阴影保留",
+  "transform_peel": "第24帧果皮近景沿用原 frame_peel.png 360x640 像素，未做任何缩放/拉伸（SHA256 与原版一致）",
+  "video": {
+    "codec": "h264",
+    "size": [
+      360,
+      640
+    ],
+    "fps": 24,
+    "frames": 48,
+    "duration_s": 2.0,
+    "audio_streams": 0,
+    "cut_frame": 24
+  },
+  "pass_deviation_le_3pct": true
+}
