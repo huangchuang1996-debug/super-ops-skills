@@ -1,0 +1,6 @@
+NOTICE — brand-discovery（品牌二十轮，交叉并行1ob；改编自 zstvns/design-skills skills/brand）
+来源：zstvns/design-skills，MIT实读（Copyright (c) 2026 Zach Stevens），LICENSE随装。原技能名 brand，库内改名 brand-discovery（frontmatter已改，/brand 调用已改）。
+内容：SKILL.md 205行纯Markdown + references 4件（brand-audit、asset-intake、brand-doc-template、ai-slop；ai-slop原引 ../design-principles 路径不存在，已收为本地references/ai-slop.md）。无脚本、无API。
+窄增量：品牌工作的入口发现——只给一个网址就自主采集现有品牌资产（公开页面人工阅读、提取真实色值/字体/标志）、九类评分卡对确认后的竞品集打分、AI-slop检查、按诊断深度分流（重建/演进/优化执行）、.agents/brand.md 单一记录。与已装 brand-context（用户提供DNA建档）、brand-audit（问卷式健康评估）、brand-redesign（转型执行）分工。
+改编点（已改原文）：删去“检测已连接的MCP与是否设置了 QUIVER_API_KEY 等密钥”一条，改为永不探测连接、不读密钥；模板中“MCPs and keys detected in-session”一行改为用户口述的手动工具；asset-intake中“Read via the Figma connection”改为仅凭用户提供的链接、不连接任何账号。
+使用纪律：只读公开页面，人工阅读，不自动爬取、不批量下载、不登录；Figma/代码库只读用户提供的链接或本地文件；不读任何密钥、token、环境变量；.agents/brand.md 与已装 brand-context 的 .agents/brand-context.md 并存时先对版、不同时维护两份相互矛盾的记录；外部数字禁用，只用用户提供的自家数据；不代运营、不对外发布。

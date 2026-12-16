@@ -1,0 +1,2 @@
+# NOTICE
+来源 sonuyadav51/claude-code-skills（skills/marketing/blog-illustration），MIT（Copyright (c) 2026 Sonu Yadav；上游根 LICENSE 已实读核对，blob SHA 6e76345ebd4dbaf71773cc652b8d93444d400c5f，已随附为 LICENSE）。SKILL.md 4810 字节，blob SHA 2a62d675aaa8b4940f8b7ce41a43d1013bb59057（2026-12-12 第 5 页核查，GitHub 连接器只读抓取并校验通过）。scripts/check-and-render.mjs 1933 字节，blob SHA 387b96b32f2754cba8faca427c3687cbe5f4943e，已逐行审过：纯本地 SVG 规则校验（viewBox/禁用脚本与外链/文字量/体积上限），可选 sharp 生成 PNG 预览，无网络、无 API、无账号、无付费。方法：读文章定一个视觉创意，手绘扁平 SVG 封面（1200x630），不依赖 AI 生图与图库。
