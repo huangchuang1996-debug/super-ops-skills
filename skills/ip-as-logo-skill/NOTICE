@@ -1,0 +1,12 @@
+# NOTICE — ip-as-logo-skill
+
+- 来源：s1dashu/ip-as-logo-skill（MIT License，Copyright (c) 2026 s1dashu），取仓根 `SKILL.md` 纯 Markdown 单件 + LICENSE。件内 frontmatter 名为 `ip-as-logo`，按队列注记以仓名 `ip-as-logo-skill` 建目录；仓内示例图 assets/ip-as-logo-wall.webp 未随装。
+- 内容：32×32 可辨的极简 IP 吉祥物标志——三色语义（两主体色 + 一背景色）、左下角露出式构图、六候选提案流程。与已装 logo-design（mascot 型）/ character-design-continuity 部分重叠，极简 IP 标志为窄口。
+- 已剔除面（安装时改写，非原文照搬）：
+  - 指定外部图像模型（GPT Image / Seedance / Nano Banana）及索取 API key 的段落已改写为“使用已有内置图像生成能力，不指定外部模型、不索取 API key、不引导开通付费服务”；
+  - 模型名列举的提示词写法段落已中性化。
+- 约束：
+  - 外部数字禁用：境外案例数字不得直接平移五店；只用用户导出数据。
+  - 不含 API / MCP / 自动发布 / 代运营面；不含脚本。
+  - 真实改价、改页面、发布、签约、付款，须经用户批准后方可执行。
+- 许可：MIT，见同目录 LICENSE。

@@ -1,0 +1,4 @@
+interface:
+  display_name: "图片反推 Prompt"
+  short_description: "分析参考图片并生成忠实、可复用的中英文图像生成提示词"
+  default_prompt: "Use $image-to-prompt to analyze my uploaded image and reconstruct reusable generation prompts."

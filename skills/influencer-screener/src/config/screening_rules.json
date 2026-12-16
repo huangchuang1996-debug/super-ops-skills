@@ -1,0 +1,107 @@
+{
+  "_说明": "餐饮本地生活模板：原仓 AI 工具海外版的品类词、平台优先级与全部数值阈值（报价上限/粉丝/播放量）均为作者示例，已清空；使用前由用户按自家标准填写，空值 = 未设定，不得用原仓数值作判据。",
+  "L1": {
+    "commentMin": null,
+    "priceMaxDouyin": null,
+    "priceMaxXiaohongshu": null,
+    "priceMaxShipinhao": null,
+    "videoAgeMinDays": null,
+    "videoAgeMaxDays": null,
+    "excludeKeywords": [
+      "Web3",
+      "区块链",
+      "NFT",
+      "3C",
+      "硬件",
+      "手机测评"
+    ],
+    "excludeLanguages": [],
+    "excludeRegions": []
+  },
+  "L2": {
+    "productDescription": "【请替换为自家门店/产品描述，例如：昆山江南菜餐厅，主做家庭聚餐与商务宴请】",
+    "relevantTopics": {
+      "美食探店": [
+        "美食探店",
+        "探店",
+        "美食测评",
+        "餐厅推荐",
+        "好吃"
+      ],
+      "本地生活": [
+        "本地生活",
+        "同城",
+        "团购",
+        "到店",
+        "打卡"
+      ],
+      "餐饮品类": [
+        "火锅",
+        "自助",
+        "江南菜",
+        "湘菜",
+        "烤肉",
+        "下午茶",
+        "甜品"
+      ],
+      "生活方式": [
+        "家庭聚餐",
+        "朋友聚会",
+        "商务宴请",
+        "生日宴",
+        "亲子"
+      ]
+    },
+    "irrelevantTopics": {
+      "gaming": [
+        "游戏",
+        "电竞",
+        "游戏装机"
+      ],
+      "hardware3C": [
+        "3C",
+        "硬件开箱",
+        "手机测评",
+        "电脑装机"
+      ],
+      "entertainment": [
+        "娱乐",
+        "恶搞",
+        "prank",
+        "comedy"
+      ]
+    },
+    "edgeTopics": {
+      "泛生活": [
+        "生活 vlog",
+        "城市漫步",
+        "旅游攻略"
+      ]
+    }
+  },
+  "L3": {
+    "platformPriority": [
+      "抖音",
+      "小红书",
+      "视频号",
+      "大众点评"
+    ],
+    "regionPriority": {
+      "1": [
+        "昆山",
+        "苏州",
+        "上海"
+      ],
+      "2": [
+        "江苏",
+        "浙江"
+      ],
+      "3": []
+    },
+    "sizeAllocation": {
+      "top": {},
+      "mid": {},
+      "tail": {}
+    }
+  }
+}

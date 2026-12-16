@@ -1,0 +1,8 @@
+Source: ArnavPuri/designskills skills/icon-design (MIT, LICENSE included).
+Installed 2026-12-11, cross-parallel line 1ak visual round 3. Pure Markdown, no scripts, no API/account/payment.
+Local adaptations / limits:
+- Upstream prerequisite `.agents/design-context.md` / `design-context` skill is not installed; substitute the store's own brand contract / identity ledger / style guide, and report the gap instead of inventing brand marks.
+- The optional Playwright screenshot check in the text is not a dependency; do not install packages for it without approval. A local HTML scratchpad viewed in the existing browser is enough.
+- Third-party icon libraries named in the text (Lucide/Heroicons/Phosphor/Material Symbols) each carry their own licence; verify before copying any glyph into commercial store material. Drawing original SVG paths is preferred.
+- This covers UI icon systems, not ISO wayfinding/safety pictogram standards for physical store signage; do not present it as signage compliance.
+- External numbers in upstream text are not five-store parameters.

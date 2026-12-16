@@ -1,0 +1,10 @@
+# NOTICE — illustration-style
+
+- 来源：Owl-Listener/designer-skills（MIT License，Copyright (c) 2026 MC Dean），取 `ui-design/skills/illustration-style/SKILL.md` 纯 Markdown 单件 + 仓根 LICENSE。
+- 内容：插画系统风格轴（几何/有机、扁平/维度、线条）、色彩子集、角色、五类插画（重点/主视觉/空状态/引导/错误态）及应用规则。库内此前无 illustration 件。
+- 约束：
+  - 外部数字禁用：境外字号、尺寸、价格等数字不得直接平移五店物料，只作风格参考。
+  - 不含 API / MCP / 自动发布 / 代运营面；本件为纯 Markdown，无脚本。
+  - 真实改价、改页面、发布、签约、付款，须经用户批准后方可执行。
+  - 与库内 brand-guidelines / art-direction / icon-design 部分重叠，插画系统为窄口新增。
+- 许可：MIT，见同目录 LICENSE。

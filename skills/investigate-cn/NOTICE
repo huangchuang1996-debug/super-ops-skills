@@ -1,0 +1,3 @@
+方法来源：ediziks/investigate（MIT © 2026 ediziks）；本件为自写中文蒸馏版，纯 Markdown 无脚本。
+原版不装原因：原版插件含脚本，走 r.jina.ai/Exa/DeepWiki 等远程服务 + 可选 yt-dlp/gh，不合无 API 交付；本件只取方法（有来源答案、四种答案、三态缺口、路线记录、盲审校验、页面阅读规则）。
+安装：2026-12-12 轮次 round-2026-12-12-0309-github。

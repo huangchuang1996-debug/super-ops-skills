@@ -1,0 +1,3 @@
+Source: https://github.com/KKKKhazix/human-writing (human-writing/)
+License: MIT (see LICENSE). Includes scripts/check_prose.py, reviewed 2026-12-10: pure Python stdlib local text analysis, no network, no credential access.
+Installed: 2026-12-10 with user approval.

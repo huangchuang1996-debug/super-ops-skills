@@ -1,0 +1,1 @@
+Installed 2026-12-11 from ur-grue/autopunk-media-skills (MIT, Copyright (c) 2026 ur-grue, see LICENSE). Pure Markdown, no API/account/payment; evals not copied. Per-image clearance flags only, not legal advice; foreign jurisdiction structures do not transfer to CN platforms. Final gate remains material-license-check. External numbers banned.

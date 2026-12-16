@@ -1,0 +1,9 @@
+# NOTICE — image-seo
+
+- 来源：nowork-studio/NotFair（MIT License，Copyright (c) 2026 Toprank Contributors），取 `skills/image-seo/SKILL.md` + `seo/image-seo/WORKFLOW.md` 纯 Markdown 两件 + 仓根 LICENSE。仓内 MCP 面未取，只取本件。
+- 内容：图片 SEO 审计——alt 质量与覆盖、文件名、WebP/AVIF、压缩尺寸、srcset 懒加载、CLS 宽高、图片 sitemap、ImageObject 结构化。库内此前无 image-seo 件。
+- 约束：
+  - 外部数字禁用：境外案例、平台参数等数字不得直接平移五店；只用用户导出数据。
+  - 不含 API / MCP / 自动发布 / 代运营面；不含脚本。
+  - 真实改价、改页面、发布、签约、付款，须经用户批准后方可执行。
+- 许可：MIT，见同目录 LICENSE。

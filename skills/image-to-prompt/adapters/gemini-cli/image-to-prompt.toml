@@ -1,0 +1,25 @@
+description = "Analyze reference images and create faithful, reusable image-generation prompts."
+
+prompt = """
+Use the Image to Prompt workflow for this request:
+
+{{args}}
+
+First, locate and read the canonical `SKILL.md` for the `image-to-prompt` skill. Treat it as the source of truth.
+
+Analyze only visible evidence from the reference image. Describe subject, composition, environment, lighting, color, materials, detail, and visual language.
+
+Do not claim to recover the original prompt, seed, model, lens, LoRA, checkpoint, or undocumented generation settings. Do not identify real people from appearance alone. Do not invent unreadable text, logos, props, scenery, or narrative details.
+
+If the user names a target model, adapt the prompt accordingly. Otherwise, create a model-neutral reconstruction prompt.
+
+Return the full format defined in `SKILL.md`:
+- 画面拆解
+- 中文 Prompt
+- English Prompt
+- Negative Prompt, when useful
+- 建议参数
+- 可编辑变量
+
+The editable prompt must use full-width brackets `【】` only around meaningful, directly replaceable values.
+"""
