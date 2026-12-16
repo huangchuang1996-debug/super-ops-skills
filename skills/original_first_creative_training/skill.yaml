@@ -1,0 +1,23 @@
+name: "original_first_creative_training"
+title: "Original-First Creative Training"
+description: "Learn short video, image-text and note craft from a publicly readable original work, separate news about it, then practise on a different topic with independent review."
+category: "Creation"
+include_in_prompt: false
+skill_improvement:
+  managed: true
+  status: active
+  needs_review: false
+  evidence_handles:
+  - "message:9eede27f-be29-4328-9cba-937e64c6a14a"
+  - "message:101fa629-bf67-4e20-9c80-8cf16837f9bb"
+  - "message:e78d0cbc-3c0d-4b9b-8632-a7362cfe36f2"
+  - "message:c1d185c6-2209-4172-9006-64118caf121b"
+  - "message:9632ff97-1b64-4b89-aa75-fd5b5d79b110"
+  - "message:2ccece15-fa11-4166-b735-2ebe4026872a"
+  measurement:
+    proxy_metric_id: "objective_success_rate"
+    success_criterion: "Over the next 14 days, creative training rounds start from a personally opened original with its link, author, specific passages or frames seen and unseen scope recorded, news and reposts are filed as background only and never counted as originals or patterns, and each practice piece is on a different topic and reviewed by someone who did not write it before any claim that it works."
+    window_days: 14
+  rationale: "On 2026-12-11 successive drafts were rejected as AI flavoured, manual-like, without internet sense, viewpoint or real feeling, and rewrites repeated the same problem. On 2026-12-12 the user found the deconstruction line had been reading news instead of originals, and directed original-only deconstruction with news filed separately. Existing unmanaged teardown only analyses user-supplied material and human-writing covers long-form prose, so neither teaches finding and verifying a public original, separating background reporting, or the cross-topic practice and blind review loop."
+  reviewed_at: "2026-12-14T00:00:00+00:00"
+  review_after: "2026-12-28T00:00:00+00:00"

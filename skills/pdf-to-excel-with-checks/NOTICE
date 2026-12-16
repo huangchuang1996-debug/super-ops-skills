@@ -1,0 +1,4 @@
+来源：shortloopstudioks-sys/claude-code-never-guess-starter（MIT © 2026 Shortloop Studio），原版安装。
+内容：SKILL.md + scripts/pdf_to_excel.py。脚本已逐行审过：只 import argparse/json/re/sys/collections/datetime/decimal/pathlib + pdfplumber + openpyxl，无网络、无凭据、无 subprocess；Data/Exceptions/Reconciliation 三表 + 自检，歧义数字/日期只标不猜。
+注意：使用时需 pip install pdfplumber openpyxl（安装本技能不等于安装依赖、不等于运行）。
+安装：2026-12-12 轮次 round-2026-12-12-0309-github。

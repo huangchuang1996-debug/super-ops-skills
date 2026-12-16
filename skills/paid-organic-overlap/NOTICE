@@ -1,0 +1,10 @@
+NOTICE — paid-organic-overlap
+来源仓：slatehq-repo/marketing-skills（skills/paid-organic-overlap），许可：MIT License（Copyright (c) 2026 Slate (slatehq.com)，见 LICENSE）
+安装：2026-12-11 被拦仓全部放行批次 B11（队列 L288）
+
+使用约束（与五店运营营销本体一致）：
+- 已剔除面：Slate 连接面、Slate MCP、注册引流（app.slatehq.ai）已全部删除/改写；只用用户导出（Google Ads 搜索词报告 + Search Console 查询报告，同窗同地 join）。
+- 外部数字禁用：文档内阈值、样本量等外部数字一律不得作为五店自身指标；只用用户导出的门店数据。
+- 禁 API/MCP/抓取/自动发布：不调用任何 API、MCP 或厂商连接器；暂停/停投须经用户按关键词逐一批准，由用户在 Google Ads 执行。
+- 境外平台总体不平移：Google 境外总体不平移本地推/推广通/聚光/磁力/千川。
+- 门店数据只做参考，决策前须交叉核验。

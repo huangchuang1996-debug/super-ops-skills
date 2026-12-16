@@ -1,0 +1,6 @@
+# NOTICE — plan-my-video（小白老板短视频策划）
+
+- 来源：kyle-chalmers/script-to-screen 之 skills/plan-my-video（GitHub），许可 MIT（LICENSE 文件随附，Copyright (c) 2026 Kyle Chalmers）。
+- 安装范围：仅 SKILL.md 纯 Markdown 文档；同仓其余技能（write-my-script 除外：record-my-video、edit-my-video、set-up-my-studio、publish-my-video、share-my-video、build-my-voice）未随装。
+- 方法红线：plain-words 教练法，不用 prompt/token 等术语；答案一律用户原话，不虚构事实、数字、价格、时间与客户反应；调研发现每条须附链接，找不到就明说找不到；无 brief 不写稿。
+- 本技能不作 API 调用、不做自动发布、不做代运营。

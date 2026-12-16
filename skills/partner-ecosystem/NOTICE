@@ -1,0 +1,7 @@
+# NOTICE — partner-ecosystem（伙伴生态盘点）
+
+- 来源：mbfinotti/partnerships-skills（GitHub），许可 MIT（LICENSE 文件随附，Copyright (c) 2026 Nativa Labs）。
+- 安装范围：仅 SKILL.md + references/（discovery-workshops.md、ecosystem-health-kpis.md、overlap-and-conflict.md、partner-type-taxonomy.md、prioritization-scorecards.md）纯 Markdown 文档。
+- 外部数字禁用：references 中的生态健康 KPI、基准与评分示例均为源仓示例，不得当作用户的真实数据；盘点须用用户提供的真实伙伴清单与合作数据。
+- B2B 渠道总体不平移五店团购达人异业；用于五店时只取生态地图盘点结构（伙伴类型库存/覆盖缺口/重叠冲突区）。
+- 真实签约、对外承诺、付款须用户批准；本技能不作 API 调用、不做自动发布、不做代运营。

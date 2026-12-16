@@ -1,0 +1,5 @@
+来源：vladtarrow/plainvoice（MIT © 2026 Vladyslav Tarasenko）。
+内容：SKILL.md + tells.md（中文 AI 腔目录）+ examples.md（9 组改写对照）+ scripts/check.mjs（离线检查器，见下）。
+逐审（2026-12-12 轮次 round-2026-12-12-0509-github，check.mjs 1,821 行逐行读完，SHA 校验通过）：由 src/ 生成的单文件 bundle（Node 零依赖）；只读传入的文件或 stdin，只写 stdout/stderr；无网络、无子进程、无 eval、无凭据读取（process.env 只用于 NO_COLOR 判断）；内含 60 条中文规则（短语/结构/节奏/标点/语体/引号/变体/排版八类）+ 节奏与格式内置检查，输出 0–100 分与逐条定位。node --check 通过；冒烟测试：含“值得注意的是”的样例判 54/100 并正确定位 zh.phrases.attention-marker。
+完整性说明：tells.md / examples.md 经 GitHub 连接器抓取时有 11 处字符被连接器层替换为 U+FFFD，已按上下文修复（或者/售后组/接地气/效率/二字），修复后仍与上游 blob SHA 有残差（tells.md 48,924B，对照目录记录 48,918B；examples.md 12,769B，对照 12,766B）。文件结构完整（八类目录、全部检查规则 ID、全部示例均在），功能不受影响；有字节级通道时请再与上游核对一次。
+安装：2026-12-12 轮次 round-2026-12-12-0309-github（文档）；脚本补装于 round-2026-12-12-0509-github。

@@ -1,0 +1,7 @@
+# NOTICE — partner-ecosystem-expansion（伙伴品类范围扩展决策）
+
+- 来源：mbfinotti/partnerships-skills（GitHub），许可 MIT（LICENSE 文件随附，Copyright (c) 2026 Nativa Labs）。
+- 安装范围：仅 SKILL.md + references/（expansion-workshops.md、kpis-and-benchmarks.md、partner-category-economics.md、readiness-and-capacity-gates.md、sequencing-frameworks.md、worked-examples.md）纯 Markdown 文档。
+- 外部数字禁用：references 中的基准数字、品类经济模型与 worked examples 均为源仓示例，不得当作用户的真实数据；扩展顺序与门槛须用用户提供的真实合作条件与经营数据判定。
+- B2B 品类总体不平移五店团购达人异业；用于五店时只取品类范围决策与排序结构。
+- 真实签约、对外承诺、付款须用户批准；本技能不作 API 调用、不做自动发布、不做代运营。

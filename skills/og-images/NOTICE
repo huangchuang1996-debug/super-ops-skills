@@ -1,0 +1,12 @@
+# NOTICE — og-images
+
+- 来源：gwendall/skills（MIT License，Copyright (c) 2026 Gwendall Esnault），取 `skills/engineering/og-images/SKILL.md` + `references/platform-specs.md`、`references/satori-recipes.md` 纯 Markdown 三件 + 仓根 LICENSE。
+- 内容：OG/分享卡按手机缩略图构图——大字少词、安全区、方形裁切、字号下限、字节预算、爬虫缓存验证。库内此前无 og-images 件；与 social-media-cover / thumbnail-design 部分重叠。
+- 已剔除面（安装时改写，非原文照搬）：
+  - 两校验脚本 check-og.py（联网以多爬虫 UA 抓取生产页）与 thumb-sheet.py 未随装、不运行；核查第 2、3 步已改写为人工逐项核对；
+  - frontmatter 中脚本需联网的兼容性说明已改写。
+- 约束：
+  - 外部数字禁用：境外平台尺寸/字节预算等数字为平台规范参考，不得直接平移五店；只用用户导出数据。
+  - 不含 API / MCP / 自动发布 / 代运营面；不含脚本；不做爬虫抓取。
+  - 真实改价、改页面、发布、签约、付款，须经用户批准后方可执行。
+- 许可：MIT，见同目录 LICENSE。

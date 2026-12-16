@@ -1,0 +1,7 @@
+# NOTICE — payout-reconciliation-checker（协议原文结算复算）
+
+- 来源：samsational-code/business-skills（GitHub），许可 MIT（LICENSE 文件随附，Copyright (c) 2026 samsational-code）。
+- 安装范围：仅 SKILL.md 单件纯 Markdown 文档（184 行），无 references、无脚本。
+- 外部数字禁用：门槛、梯度、加速上限、分账与 clawback/true-up 一律按用户提供的协议原文与真实活动数据逐行复算，不得套用示例数字。
+- 非税务、会计与法律意见；复算结果只作对账草稿，真实付款、扣回与结算须用户批准。
+- 本技能不作 API 调用、不做自动发布、不做代运营。

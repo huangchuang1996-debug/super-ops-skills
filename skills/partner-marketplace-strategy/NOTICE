@@ -1,0 +1,7 @@
+# NOTICE — partner-marketplace-strategy（第三方市场入驻策略）
+
+- 来源：mbfinotti/partnerships-skills（GitHub），许可 MIT（LICENSE 文件随附，Copyright (c) 2026 Nativa Labs）。
+- 安装范围：仅 SKILL.md + references/（marketplace-economics.md、marketplace-taxonomy.md、prioritization-scorecard.md、roi-and-kpis.md）纯 Markdown 文档。
+- 外部数字禁用：references 中的市场费率、ROI 预期与评分示例均为源仓示例，不得当作用户的真实数据；入驻决策须用用户提供的真实费用、流量与转化数据。
+- 云市场/AWS/Azure/GCP 与 SaaS 应用商店面为境外 B2B 语境，不平移五店；用于五店时只取“入驻深度顺序投资与退出条件”的决策结构，对照美团/点评/抖音/电商平台的真实规则。
+- 真实入驻、签约、付款须用户批准；本技能不作 API 调用、不做自动发布、不做代运营。
