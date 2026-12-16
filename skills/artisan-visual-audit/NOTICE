@@ -1,0 +1,9 @@
+# NOTICE — artisan-visual-audit
+
+- 来源：dtsong/agentic-council（Apache License 2.0），取 `skills/artisan-visual-audit/SKILL.md` 纯 Markdown 单件 + 仓根 LICENSE。件内 frontmatter 名为 `visual-audit`，按队列注记以 `artisan-visual-audit` 建目录。
+- 内容：界面视觉审计——层级/对比/间距/字体/色彩/组件一致性，给出可执行修复建议。与 design-review / visual-hierarchy / color-accessibility 部分重叠，结构化视觉审计为窄口。
+- 约束：
+  - 外部数字禁用：境外 UI 总体与案例数字不平移五店物料；只用用户导出数据。
+  - 不含 API / MCP / 自动发布 / 代运营面；不含脚本。
+  - 真实改价、改页面、发布、签约、付款，须经用户批准后方可执行。
+- 许可：Apache-2.0，见同目录 LICENSE。

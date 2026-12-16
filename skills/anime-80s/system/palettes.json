@@ -1,0 +1,436 @@
+{
+  "schema_version": 1,
+  "rules": [
+    "The ground never counts as an ink; overprint overlaps never count as an ink.",
+    "Grounds are paper or a light-to-mid ink. No black or near-black grounds: the sheet must stay airy.",
+    "A brand's signature hex replaces the hero_slot only; the hero's shadow becomes a darker shade of that hex.",
+    "Rotate the ink family. Blue is never the default and no two pieces in a series lead with the same hue.",
+    "Pick the hue from the subject: food, beauty and youth lean hot pink, magenta, coral and marigold; nightlife, music and tech lean magenta, cyan and violet; outdoors and sport lean vermilion, teal and marigold; quiet, literary and botanical lean oxblood, indigo and green.",
+    "These are 1980s printing inks and cel paints: saturated but chalky, never glowing digital neon."
+  ],
+  "palettes": [
+    {
+      "id": "pal_bounty_red",
+      "name": "Poster Red",
+      "formats": [
+        "format_color_field",
+        "format_packaging"
+      ],
+      "hero_slot": "ground",
+      "inks": [
+        {
+          "slot": "ground",
+          "name": "Poster Red",
+          "hex": "#E4473F"
+        },
+        {
+          "slot": "light",
+          "name": "Paper Cream",
+          "hex": "#F6EBD8"
+        },
+        {
+          "slot": "shadow",
+          "name": "Ink Brown",
+          "hex": "#2A1A1C"
+        },
+        {
+          "slot": "type",
+          "name": "Marigold",
+          "hex": "#F4C21B"
+        }
+      ]
+    },
+    {
+      "id": "pal_hot_pink_violet",
+      "name": "Hot Pink Violet",
+      "formats": [
+        "format_color_field",
+        "format_packaging",
+        "format_type_sandwich"
+      ],
+      "hero_slot": "ground",
+      "inks": [
+        {
+          "slot": "ground",
+          "name": "Hot Pink",
+          "hex": "#F0559B"
+        },
+        {
+          "slot": "shadow",
+          "name": "Deep Violet",
+          "hex": "#3A1C63"
+        },
+        {
+          "slot": "light",
+          "name": "Lemon",
+          "hex": "#F7D64A"
+        }
+      ]
+    },
+    {
+      "id": "pal_marigold_black",
+      "name": "Marigold Black",
+      "formats": [
+        "format_color_field",
+        "format_packaging"
+      ],
+      "hero_slot": "ground",
+      "inks": [
+        {
+          "slot": "ground",
+          "name": "Marigold",
+          "hex": "#F3B92B"
+        },
+        {
+          "slot": "shadow",
+          "name": "Ink Black",
+          "hex": "#141018"
+        },
+        {
+          "slot": "light",
+          "name": "Signal Red",
+          "hex": "#D8362E"
+        }
+      ]
+    },
+    {
+      "id": "pal_mint_magenta",
+      "name": "Mint Magenta",
+      "formats": [
+        "format_color_field",
+        "format_packaging",
+        "format_overprint"
+      ],
+      "hero_slot": "ink",
+      "inks": [
+        {
+          "slot": "ground",
+          "name": "Pale Mint",
+          "hex": "#BFE8DA"
+        },
+        {
+          "slot": "ink",
+          "name": "Magenta",
+          "hex": "#D6246E"
+        },
+        {
+          "slot": "shadow",
+          "name": "Deep Teal",
+          "hex": "#0F4C4A"
+        }
+      ]
+    },
+    {
+      "id": "pal_bubblegum_maroon",
+      "name": "Bubblegum Maroon",
+      "formats": [
+        "format_packaging",
+        "format_mono_screen",
+        "format_color_field"
+      ],
+      "hero_slot": "ink",
+      "inks": [
+        {
+          "slot": "ground",
+          "name": "Bubblegum",
+          "hex": "#F3A6C3"
+        },
+        {
+          "slot": "ink",
+          "name": "Maroon",
+          "hex": "#7B1846"
+        }
+      ]
+    },
+    {
+      "id": "pal_cream_cobalt",
+      "name": "Cream Cobalt",
+      "formats": [
+        "format_mono_screen",
+        "format_packaging"
+      ],
+      "hero_slot": "ink",
+      "inks": [
+        {
+          "slot": "ground",
+          "name": "Cel Cream",
+          "hex": "#EDE6D9"
+        },
+        {
+          "slot": "ink",
+          "name": "Screen Cobalt",
+          "hex": "#1D4FB6"
+        }
+      ]
+    },
+    {
+      "id": "pal_kraft_indigo",
+      "name": "Kraft Indigo",
+      "formats": [
+        "format_pencil_plate"
+      ],
+      "hero_slot": "ink",
+      "inks": [
+        {
+          "slot": "ground",
+          "name": "Kraft Tan",
+          "hex": "#E4D2BF"
+        },
+        {
+          "slot": "ink",
+          "name": "Pencil Indigo",
+          "hex": "#3B4CC2"
+        }
+      ]
+    },
+    {
+      "id": "pal_kraft_oxblood",
+      "name": "Kraft Oxblood",
+      "formats": [
+        "format_pencil_plate",
+        "format_mono_screen"
+      ],
+      "hero_slot": "ink",
+      "inks": [
+        {
+          "slot": "ground",
+          "name": "Warm Kraft",
+          "hex": "#E8D9C3"
+        },
+        {
+          "slot": "ink",
+          "name": "Oxblood",
+          "hex": "#8C2F39"
+        }
+      ]
+    },
+    {
+      "id": "pal_rice_cobalt_mint",
+      "name": "Rice Cobalt Mint",
+      "formats": [
+        "format_type_sandwich"
+      ],
+      "hero_slot": "type",
+      "inks": [
+        {
+          "slot": "ground",
+          "name": "Rice Paper",
+          "hex": "#EBE9E2"
+        },
+        {
+          "slot": "type",
+          "name": "Poster Cobalt",
+          "hex": "#1E3FBF"
+        },
+        {
+          "slot": "light",
+          "name": "Seafoam",
+          "hex": "#5CD1B2"
+        },
+        {
+          "slot": "accent",
+          "name": "Blush",
+          "hex": "#F28B8B"
+        }
+      ]
+    },
+    {
+      "id": "pal_sunset_orange_violet",
+      "name": "Sunset Orange Violet",
+      "formats": [
+        "format_type_sandwich",
+        "format_one_sheet"
+      ],
+      "hero_slot": "hero",
+      "inks": [
+        {
+          "slot": "ground",
+          "name": "Warm Cream",
+          "hex": "#F7EFE2"
+        },
+        {
+          "slot": "hero",
+          "name": "Sunset Orange",
+          "hex": "#F2662B"
+        },
+        {
+          "slot": "shadow",
+          "name": "Violet",
+          "hex": "#6A3D9E"
+        },
+        {
+          "slot": "accent",
+          "name": "Teal",
+          "hex": "#17A2A2"
+        }
+      ]
+    },
+    {
+      "id": "pal_poster_red_sky",
+      "name": "Poster Red Sky",
+      "formats": [
+        "format_one_sheet"
+      ],
+      "hero_slot": "hero",
+      "inks": [
+        {
+          "slot": "ground",
+          "name": "Poster Cream",
+          "hex": "#EFE7D7"
+        },
+        {
+          "slot": "light",
+          "name": "Sky Blue",
+          "hex": "#7FB4D8"
+        },
+        {
+          "slot": "hero",
+          "name": "Machine Red",
+          "hex": "#D6281E"
+        },
+        {
+          "slot": "type",
+          "name": "Title Black",
+          "hex": "#111111"
+        }
+      ]
+    },
+    {
+      "id": "pal_riso_vermilion_blue",
+      "name": "Riso Vermilion Blue",
+      "formats": [
+        "format_overprint"
+      ],
+      "hero_slot": "line",
+      "inks": [
+        {
+          "slot": "ground",
+          "name": "Riso Paper",
+          "hex": "#EFE9DE"
+        },
+        {
+          "slot": "line",
+          "name": "Vermilion",
+          "hex": "#EE4A36"
+        },
+        {
+          "slot": "accent",
+          "name": "Riso Blue",
+          "hex": "#2A38C8"
+        }
+      ]
+    },
+    {
+      "id": "pal_riso_magenta_green",
+      "name": "Riso Magenta Green",
+      "formats": [
+        "format_overprint"
+      ],
+      "hero_slot": "accent",
+      "inks": [
+        {
+          "slot": "ground",
+          "name": "Riso White",
+          "hex": "#F2EEE6"
+        },
+        {
+          "slot": "line",
+          "name": "Engraving Green",
+          "hex": "#3D9A71"
+        },
+        {
+          "slot": "accent",
+          "name": "Fluoro Magenta",
+          "hex": "#E7236E"
+        }
+      ]
+    },
+    {
+      "id": "pal_masthead_pop",
+      "name": "Masthead Pop",
+      "formats": [
+        "format_magazine_cover"
+      ],
+      "hero_slot": "masthead",
+      "inks": [
+        {
+          "slot": "ground",
+          "name": "Cover Cream",
+          "hex": "#F6F1E7"
+        },
+        {
+          "slot": "masthead",
+          "name": "Masthead Pink",
+          "hex": "#EB4B73"
+        },
+        {
+          "slot": "shadow",
+          "name": "Ink Brown",
+          "hex": "#2A1A1C"
+        },
+        {
+          "slot": "light",
+          "name": "Denim",
+          "hex": "#6D9BC9"
+        }
+      ]
+    },
+    {
+      "id": "pal_masthead_teal",
+      "name": "Masthead Teal",
+      "formats": [
+        "format_magazine_cover"
+      ],
+      "hero_slot": "masthead",
+      "inks": [
+        {
+          "slot": "ground",
+          "name": "Cover Cream",
+          "hex": "#F6F1E7"
+        },
+        {
+          "slot": "masthead",
+          "name": "Turquoise",
+          "hex": "#17B2B8"
+        },
+        {
+          "slot": "shadow",
+          "name": "Ink Brown",
+          "hex": "#2A1A1C"
+        },
+        {
+          "slot": "light",
+          "name": "Lemon",
+          "hex": "#F7D64A"
+        }
+      ]
+    },
+    {
+      "id": "pal_sky_coral",
+      "name": "Sky Coral",
+      "formats": [
+        "format_color_field",
+        "format_one_sheet",
+        "format_packaging"
+      ],
+      "hero_slot": "hero",
+      "inks": [
+        {
+          "slot": "ground",
+          "name": "Pale Sky",
+          "hex": "#CFE6F2"
+        },
+        {
+          "slot": "hero",
+          "name": "Coral",
+          "hex": "#FF6B5A"
+        },
+        {
+          "slot": "shadow",
+          "name": "Ink Brown",
+          "hex": "#2A1A1C"
+        }
+      ]
+    }
+  ]
+}

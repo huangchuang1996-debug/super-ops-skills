@@ -1,0 +1,3 @@
+Source: anthropics/financial-services plugins/agent-plugins/pitch-agent/skills/audit-xls, Apache-2.0 (LICENSE included). Installed 2026-12-11 cross-parallel line 1an (data round 3).
+- Pure Markdown, no scripts. Upstream ../xlsx-author/scripts/recalc.py not installed; without cached values report static-lint only, do not fabricate evaluated results.
+- Formula/model audit only: report findings before changing anything; never overwrite user workbook without approval. Store data reference only.

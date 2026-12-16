@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "rules": [
+    "One primary display role, one support role, plus the optional Japanese echo; never more than three voices.",
+    "Title is 8-20x the smallest type.",
+    "Japanese is 8 characters or fewer and only a transliteration of the title or brand, or user-supplied.",
+    "Legible microtype must be supplied facts or plain generic labels; never real studio, staff, or distributor names.",
+    "Never reproduce a franchise logotype, title lettering, or tagline."
+  ],
+  "roles": [
+    {"id": "letter_condensed_title", "look": "ultra-heavy condensed grotesk caps, tight tracking, solid black or hero ink", "scale": "12:1 to 20:1", "placement": "lower third, full width, the figure or object nearly touching it"},
+    {"id": "letter_spaced_tagline", "look": "medium grotesk caps with very wide tracking; one word may break into letters separated by centered dots", "scale": "support", "placement": "top edge, full width"},
+    {"id": "letter_billing_block", "look": "compressed light grotesk credits in 3-5 tight lines with one larger name line", "scale": "microtype", "placement": "directly under the title"},
+    {"id": "letter_worn_display", "look": "ultra-black grotesk caps with grainy worn ink and slightly rounded corners", "scale": "10:1 to 18:1", "placement": "top band, overlapped by the figure's hair or head"},
+    {"id": "letter_vertical_markers", "look": "vertical katakana column; each character sits in its own filled circle or outlined box, alternating", "scale": "support", "placement": "one side edge, vertically centered or low"},
+    {"id": "letter_katakana_logo", "look": "stacked katakana logotype with thick brushy strokes, a thin rule, and a small wide slab-serif English subtitle in a bar", "scale": "6:1 to 12:1", "placement": "left third or top, locked to the hero's edge"},
+    {"id": "letter_italic_serif_tagline", "look": "bold italic soft serif caps ending with an ellipsis", "scale": "support", "placement": "bottom margin, flush left"},
+    {"id": "letter_masthead", "look": "heavy italic geometric sans spanning the full width, letters partly hidden behind the figure's head", "scale": "12:1 to 20:1", "placement": "top edge"},
+    {"id": "letter_cover_lines", "look": "small Japanese and English lines in the masthead color, 3-4 lines flush left", "scale": "microtype", "placement": "one corner under the masthead"},
+    {"id": "letter_subtitle", "look": "one line of rounded sans in pale yellow or white with a thin black outline", "scale": "support", "placement": "bottom center of a 4:3 frame"},
+    {"id": "letter_giant_crop", "look": "ultra-bold wide lowercase grotesk, cropped by the canvas edge", "scale": "15:1 to 25:1", "placement": "top edge and again, cropped or mirrored, at the bottom edge"},
+    {"id": "letter_brush_kana", "look": "big dry-brush katakana strokes in the accent ink overprinting the image", "scale": "10:1 to 18:1", "placement": "crossing the subject diagonally"},
+    {"id": "letter_condensed_riso", "look": "heavy condensed caps in two stacked lines, printed in the accent ink", "scale": "8:1 to 14:1", "placement": "center-left, overlapping the linework"},
+    {"id": "letter_hand_note", "look": "one small handwritten word in the same pencil", "scale": "support", "placement": "near an edge, never centered"}
+  ]
+}

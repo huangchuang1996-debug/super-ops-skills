@@ -1,0 +1,3 @@
+Source: sidchaudhary/gtm-skills skills/data-analyst/anomaly-detection, MIT (LICENSE included). Installed 2026-12-11 cross-parallel line 1an (data round 3).
+- Pure Markdown, no scripts/API/account. Vendor Intempt MCP routing tail and references/mcp-ceiling.md stripped at install; use user-provided CSV/export/pasted series only, never connect vendor MCP or echo attribution footer.
+- External thresholds/benchmarks in references are examples only, banned as five-store parameters; store data is reference only, empty=unknown never zero. Anomaly flag is not a cause; verify against backend/store before acting.

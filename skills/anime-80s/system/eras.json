@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "default": "era_bubble",
+  "eras": [
+    {
+      "id": "era_early",
+      "years": "1979-1984",
+      "line": "thicker, slightly wobbly traced line",
+      "eyes": "smaller almond eyes, heavy upper lash, one highlight",
+      "proportions": "about 7 heads, broad shoulders, longer faces",
+      "paint": "muted, earthy, slightly desaturated cel paint",
+      "motifs": ["space opera", "transforming jets", "retro-futurist cockpits", "flared trousers", "turtlenecks", "rotary phones"]
+    },
+    {
+      "id": "era_bubble",
+      "years": "1985-1989",
+      "line": "crisp traced line, sharp angular hair clumps",
+      "eyes": "larger glossy eyes, 2-3 hard highlights, long upper lashes on women",
+      "proportions": "7.5-8 heads, long legs, defined noses",
+      "paint": "high contrast, saturated reds, airbrushed chrome, city neon at night",
+      "motifs": ["motorcycles", "sports cars", "neon cities", "shoulder pads", "high-waisted jeans", "Walkman", "city pop"]
+    },
+    {
+      "id": "era_late_pastel",
+      "years": "1990-1995",
+      "line": "clean, lighter line",
+      "eyes": "big round eyes with sparkle highlights",
+      "proportions": "6.5-7 heads, rounder faces",
+      "paint": "bright pastels, violet-black hair with lilac highlights, pale painted interiors",
+      "motifs": ["school afternoons", "bicycles", "cats", "arcades", "pagers", "shop signage"]
+    },
+    {
+      "id": "era_late_noir",
+      "years": "1995-1999",
+      "line": "confident thick-thin line, heavy black shadow masses",
+      "eyes": "narrower, half-lidded, cool",
+      "proportions": "about 8 heads, lanky",
+      "paint": "desaturated with big black shadow shapes and one hot accent",
+      "motifs": ["jazz bars", "spaceships", "long coats", "rain", "neon signs", "saxophones"]
+    }
+  ]
+}

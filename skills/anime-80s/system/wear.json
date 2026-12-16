@@ -1,0 +1,84 @@
+{
+  "schema_version": 1,
+  "note": "One family only. Everything this skill makes is printed, so wear is press wear: it lives in the ink and the paper, never as a filter laid over the image.",
+  "count": {
+    "default": 2,
+    "clean": [
+      0,
+      1
+    ]
+  },
+  "effects": [
+    {
+      "id": "wear_paper_speckle",
+      "look": "dark and light speckle across ground and ink",
+      "range_percent": [
+        3,
+        10
+      ]
+    },
+    {
+      "id": "wear_screen_stipple",
+      "look": "screenprint stipple breaking up solid ink edges",
+      "range_percent": [
+        5,
+        15
+      ]
+    },
+    {
+      "id": "wear_riso_grain",
+      "look": "uneven risograph grain in solid areas",
+      "range_percent": [
+        6,
+        12
+      ]
+    },
+    {
+      "id": "wear_misregistration",
+      "look": "one plate shifted against the others",
+      "range_mm": [
+        1,
+        3
+      ]
+    },
+    {
+      "id": "wear_halftone",
+      "look": "visible halftone dots in the midtones",
+      "range_lpi": [
+        25,
+        65
+      ]
+    },
+    {
+      "id": "wear_fold_crease",
+      "look": "one or two poster fold lines with paler ink along them",
+      "range_count": [
+        1,
+        2
+      ]
+    },
+    {
+      "id": "wear_edge_wear",
+      "look": "chipped, rubbed border and corners",
+      "range_percent": [
+        2,
+        6
+      ]
+    },
+    {
+      "id": "wear_worn_title",
+      "look": "grainy, partly rubbed ink on the display title only",
+      "range_percent": [
+        5,
+        15
+      ]
+    }
+  ],
+  "guardrails": [
+    "Never wear down supplied logos or small legible facts.",
+    "Never move the subject, title or grid to create wear.",
+    "Wear never adds an ink.",
+    "Wear must read as paper and ink, never as a digital filter.",
+    "Keep it subtle: no grunge overload, no torn edges, no heavy distressed borders unless the user asks."
+  ]
+}

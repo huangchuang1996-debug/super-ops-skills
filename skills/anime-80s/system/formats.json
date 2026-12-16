@@ -1,0 +1,425 @@
+{
+  "schema_version": 1,
+  "direction": "Every format is a printed object from the cel era: cel-era anime drawing, limited inks, a light paper or light-to-mid ink ground that stays visible, and press wear. Never a black-ground piece, never a full-colour digital illustration, never a screenshot.",
+  "formats": [
+    {
+      "id": "format_one_sheet",
+      "name": "Theatrical one-sheet",
+      "ratio": "2:3",
+      "palette": "pal_poster_red_sky",
+      "shot": "shot_hero_machine",
+      "lettering": [
+        "letter_condensed_title",
+        "letter_spaced_tagline",
+        "letter_billing_block"
+      ],
+      "ink_budget": 3,
+      "subject_percent": [
+        45,
+        65
+      ],
+      "quiet_percent": [
+        25,
+        40
+      ],
+      "structure": [
+        "spaced tagline on the top edge",
+        "hero machine large with the character smaller beside it",
+        "massive condensed title in the lower third",
+        "compressed billing block",
+        "one date line"
+      ],
+      "use_for": [
+        "launch",
+        "release",
+        "event",
+        "announcement"
+      ],
+      "open_ground_percent": [
+        25,
+        45
+      ]
+    },
+    {
+      "id": "format_color_field",
+      "name": "Color-field poster",
+      "ratio": "3:4",
+      "palette": "pal_bounty_red",
+      "shot": "shot_low_foreshortened",
+      "lettering": [
+        "letter_worn_display",
+        "letter_vertical_markers"
+      ],
+      "ink_budget": 3,
+      "subject_percent": [
+        50,
+        70
+      ],
+      "quiet_percent": [
+        20,
+        35
+      ],
+      "structure": [
+        "solid ink ground",
+        "figure in one shadow ink and one light ink, the ground showing through as the third value",
+        "huge worn display word across the top band, overlapped by the figure",
+        "vertical katakana in markers down one side"
+      ],
+      "use_for": [
+        "brand statement",
+        "single bold word",
+        "music",
+        "merch poster",
+        "general default"
+      ],
+      "open_ground_percent": [
+        25,
+        45
+      ]
+    },
+    {
+      "id": "format_mono_screen",
+      "name": "One-ink screenprint",
+      "ratio": "2:3",
+      "palette": "pal_cream_cobalt",
+      "shot": "shot_profile_upturned",
+      "lettering": [
+        "letter_katakana_logo"
+      ],
+      "ink_budget": 1,
+      "subject_percent": [
+        60,
+        85
+      ],
+      "quiet_percent": [
+        15,
+        35
+      ],
+      "structure": [
+        "one ink on a pale ground, or inverted with an ink ground and paper-negative linework",
+        "stipple and speckle shading only",
+        "readable at t-shirt scale"
+      ],
+      "use_for": [
+        "merch",
+        "tee",
+        "tote",
+        "sticker",
+        "stamp",
+        "one ink"
+      ],
+      "open_ground_percent": [
+        25,
+        45
+      ]
+    },
+    {
+      "id": "format_packaging",
+      "name": "Package label",
+      "ratio": "1:1",
+      "palette": "pal_bubblegum_maroon",
+      "shot": "shot_three_quarter_glance",
+      "lettering": [
+        "letter_worn_display",
+        "letter_vertical_markers"
+      ],
+      "ink_budget": 2,
+      "subject_percent": [
+        55,
+        75
+      ],
+      "quiet_percent": [
+        15,
+        30
+      ],
+      "structure": [
+        "a real package form seen flat and front-facing: tin, pouch, bottle, box or jar",
+        "the label printed in one or two inks",
+        "only the package's own material sits outside the print",
+        "one small weight or volume line"
+      ],
+      "use_for": [
+        "packaging",
+        "label",
+        "tin",
+        "pouch",
+        "bottle",
+        "box",
+        "product"
+      ],
+      "open_ground_percent": [
+        25,
+        45
+      ]
+    },
+    {
+      "id": "format_magazine_cover",
+      "name": "Anime magazine cover",
+      "ratio": "1:2",
+      "palette": "pal_masthead_pop",
+      "shot": "shot_full_body_stand",
+      "lettering": [
+        "letter_masthead",
+        "letter_cover_lines"
+      ],
+      "ink_budget": 3,
+      "subject_percent": [
+        55,
+        75
+      ],
+      "quiet_percent": [
+        20,
+        35
+      ],
+      "structure": [
+        "heavy italic masthead across the top, partly hidden behind the hair",
+        "full-body figure on bare cream paper",
+        "figure printed in one shadow ink and one light ink",
+        "small cover lines stacked in one corner",
+        "issue number and month"
+      ],
+      "use_for": [
+        "brand face",
+        "fashion",
+        "lifestyle",
+        "social cover",
+        "podcast"
+      ],
+      "open_ground_percent": [
+        25,
+        45
+      ]
+    },
+    {
+      "id": "format_overprint",
+      "name": "Riso overprint",
+      "ratio": "2:3",
+      "palette": "pal_riso_vermilion_blue",
+      "shot": "shot_top_down",
+      "lettering": [
+        "letter_condensed_riso",
+        "letter_brush_kana"
+      ],
+      "ink_budget": 2,
+      "subject_percent": [
+        55,
+        80
+      ],
+      "quiet_percent": [
+        15,
+        35
+      ],
+      "structure": [
+        "one ink carries hatched linework of the subject",
+        "the other carries brush strokes, doodles or brush katakana",
+        "overlaps multiply darker"
+      ],
+      "use_for": [
+        "overprint",
+        "riso",
+        "flyer",
+        "zine",
+        "event"
+      ],
+      "open_ground_percent": [
+        25,
+        45
+      ]
+    },
+    {
+      "id": "format_type_sandwich",
+      "name": "Type sandwich",
+      "ratio": "4:5",
+      "palette": "pal_rice_cobalt_mint",
+      "shot": "shot_wind_bust",
+      "lettering": [
+        "letter_giant_crop",
+        "letter_vertical_markers"
+      ],
+      "ink_budget": 3,
+      "subject_percent": [
+        50,
+        70
+      ],
+      "quiet_percent": [
+        15,
+        30
+      ],
+      "structure": [
+        "giant word cropped by the top edge",
+        "the same word cropped or mirrored at the bottom edge",
+        "figure painted between them in brush and pencil",
+        "vertical katakana",
+        "small registration circle with a date"
+      ],
+      "use_for": [
+        "phrase is the subject",
+        "music",
+        "mood",
+        "campaign word"
+      ],
+      "open_ground_percent": [
+        25,
+        45
+      ]
+    },
+    {
+      "id": "format_pencil_plate",
+      "name": "Colored-pencil plate",
+      "ratio": "5:6",
+      "palette": "pal_kraft_indigo",
+      "shot": "shot_hand_to_face",
+      "lettering": [
+        "letter_hand_note"
+      ],
+      "ink_budget": 1,
+      "subject_percent": [
+        55,
+        75
+      ],
+      "quiet_percent": [
+        20,
+        40
+      ],
+      "structure": [
+        "one colored pencil on kraft or tan paper",
+        "hatching and loose contour",
+        "objects and leaves filled flat in the same colour",
+        "no lettering, or one handwritten word"
+      ],
+      "use_for": [
+        "tea",
+        "cafe",
+        "books",
+        "wellness",
+        "plants",
+        "tender"
+      ],
+      "open_ground_percent": [
+        25,
+        45
+      ]
+    }
+  ],
+  "shots": [
+    {
+      "id": "shot_profile_upturned",
+      "camera": "bust in profile, chin lifted, eyes closed, collar up",
+      "money_shot": "the lit profile edge against the shadow mass"
+    },
+    {
+      "id": "shot_top_down",
+      "camera": "bird's-eye view from directly above, one long cast shadow",
+      "money_shot": "the pattern or silhouette seen from above"
+    },
+    {
+      "id": "shot_back_view_vista",
+      "camera": "figure from behind, moving into open space",
+      "money_shot": "the open space ahead"
+    },
+    {
+      "id": "shot_low_foreshortened",
+      "camera": "extreme low angle, a hand or product huge in the foreground, the face above it",
+      "money_shot": "the foreshortened hand or product"
+    },
+    {
+      "id": "shot_full_body_stand",
+      "camera": "full-body standing pose, weight on one leg, hand in pocket, hair moving",
+      "money_shot": "the silhouette of hair and outfit"
+    },
+    {
+      "id": "shot_wind_bust",
+      "camera": "close bust, hair and petals blown sideways, eyes closed, smiling",
+      "money_shot": "the sweep of hair"
+    },
+    {
+      "id": "shot_three_quarter_glance",
+      "camera": "three-quarter bust glancing back over the shoulder, collar framing the jaw",
+      "money_shot": "the glance"
+    },
+    {
+      "id": "shot_comedy_wide",
+      "camera": "wide gag shot, character sprawled after a mishap, objects tipped over",
+      "money_shot": "the pratfall"
+    },
+    {
+      "id": "shot_two_shot_companion",
+      "camera": "character and a small companion animal side by side or curled together",
+      "money_shot": "the shared stillness"
+    },
+    {
+      "id": "shot_hero_machine",
+      "camera": "the product as key-art machine at a low three-quarter angle, with specular slashes and speed lines",
+      "money_shot": "the product's sheen"
+    },
+    {
+      "id": "shot_hand_to_face",
+      "camera": "close face with one hand resting against the cheek or mouth",
+      "money_shot": "the eyes above the hand"
+    }
+  ],
+  "carriers": [
+    {
+      "id": "carrier_b2_poster",
+      "name": "B2 theatrical poster",
+      "ratios": [
+        "2:3",
+        "5:7"
+      ]
+    },
+    {
+      "id": "carrier_zine",
+      "name": "Fanzine page",
+      "ratios": [
+        "2:3",
+        "3:4"
+      ]
+    },
+    {
+      "id": "carrier_sleeve",
+      "name": "Record sleeve",
+      "ratios": [
+        "1:1"
+      ]
+    },
+    {
+      "id": "carrier_magazine",
+      "name": "Anime magazine cover",
+      "ratios": [
+        "1:2",
+        "3:4"
+      ]
+    },
+    {
+      "id": "carrier_pencil_board",
+      "name": "Pencil board (shitajiki)",
+      "ratios": [
+        "5:7"
+      ]
+    },
+    {
+      "id": "carrier_social",
+      "name": "Social post",
+      "ratios": [
+        "4:5",
+        "1:1"
+      ]
+    },
+    {
+      "id": "carrier_tee",
+      "name": "Tee or tote print",
+      "ratios": [
+        "4:5",
+        "2:3"
+      ]
+    },
+    {
+      "id": "carrier_packaging",
+      "name": "Package: tin, pouch, bottle or box",
+      "ratios": [
+        "1:1",
+        "3:4"
+      ]
+    }
+  ]
+}
