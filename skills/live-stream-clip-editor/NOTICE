@@ -1,0 +1,9 @@
+# NOTICE — live-stream-clip-editor（直播切片剪辑）
+
+- 来源：zhengzhentao86/live-stream-clip-editor（GitHub），许可 MIT（LICENSE 文件随附，Copyright (c) 2026 郑镇涛）。
+- 安装范围：仅 SKILL.md + references/（asr-installation.md、data-contract.md、review-checklist.md）纯 Markdown 文档；scripts/（setup_asr.py、run_asr.py、render_clips.py 等）与 docs/、evals/ 不随装、不运行。
+- 厂商 CTA 已剔除：安装时删去 SKILL.md「首次使用与署名」节中的作者微信联系方式与外部知识库链接。
+- 脚本与模型面禁执行：不自动准备 Python 环境、不安装/下载 FunASR 或模型、不运行任何脚本；ASR 安装授权流程（references/asr-installation.md）只作阅读参考。无 ASR 时走 SRT/VTT/带时间戳 JSON 路线。
+- 外部数字禁用：只用用户提供的真实录屏、分时数据、商品资料与后台导出；教学模拟数字不得写成真实投放结论；投放数据未回流不宣称有效、不承诺效果。
+- 候选未确认不渲染；发布与投放必须由有权限的人确认；不代替用户发布；不碰密码、Token、支付信息与证件。
+- 本技能不作 API 调用、不做自动发布、不做代运营。

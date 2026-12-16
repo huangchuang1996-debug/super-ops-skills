@@ -1,0 +1,9 @@
+# NOTICE — local-ai-visibility（本地 AI 答案错事实审计）
+
+- 来源：romeoseo/seo-skills（GitHub），许可 MIT（LICENSE 文件随附，Copyright (c) 2026 Kourosh Ghaffari）。
+- 安装范围：仅 SKILL.md 单件纯 Markdown 文档（194 行），无 references、无脚本。
+- API/MCP/付费面已剔除：安装时删去整节 "Run it with DataForSEO (optional)"（DataForSEO MCP server、直接 API 调用、计费与 sandbox 面）与文末 RomeoSEO 技能库引流句；输出模板中的 DataForSEO 方法选项一并删去。只用人工提示词采样（手机/浏览器位置覆盖/城市写入提示词），不得调用任何 API/MCP、不得付费调用。
+- 境外 ChatGPT/Gemini/Siri/Google AI 总体不平移抖音/美团点评/小红书搜索；方法作对照参考，国内平台以用户提供的真实搜索结果与 listing 为准。
+- 外部数字禁用：提示词数量、运行次数与示例城市均为方法示例；错事实溯源以用户提供的真实 listing 与引用来源为准。
+- 真实改 listing、改页面、申诉须用户批准；不做操纵生成式 AI 答案的手段（不做虚假位置、关键词堆砌、隐藏文本、评价门控）。
+- 本技能不作 API 调用、不做自动发布、不做代运营。

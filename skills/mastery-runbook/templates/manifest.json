@@ -1,0 +1,41 @@
+{
+  "id": "sample-runbook",
+  "title": "Topic Name · Mastery Runbook",
+  "subtitle": "Concise Theory + Blind Drills + Trap Sheet",
+  "goal_label": "Target: ≥80% Mastery",
+  "pass_threshold": 80,
+  "blueprint_title": "Mastery Blueprint",
+  "blueprint_banner": "<strong>Protocol:</strong> Read one concise chapter completely to lock the mental model and invariants, <em>then</em> immediately hit that chapter's Blind Quiz with answers hidden.",
+  "mock_title": "Mixed Timed Drill Simulation",
+  "mock_count": 20,
+  "chapters": [
+    {
+      "id": "ch0",
+      "file": "00-roadmap-bridge.md",
+      "title": "Ch 0 · Mental Map & Bridge",
+      "slot": "Block 0 (20m)",
+      "quiz": null
+    },
+    {
+      "id": "ch1",
+      "file": "01-core-topic.md",
+      "title": "Ch 1 · Core Topic One",
+      "slot": "Block 1 (45m)",
+      "quiz": "mod1"
+    },
+    {
+      "id": "ch_traps",
+      "file": "99-trap-sheet.md",
+      "title": "Final · High-Yield Trap Sheet & Protocol",
+      "slot": "Final Review (15m)",
+      "quiz": null
+    }
+  ],
+  "resources": [
+    {
+      "title": "Official Reference / Source Doc",
+      "url": "https://example.com",
+      "kind": "link"
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+# NOTICE — local-outreach（本地异业/企业午餐地推）
+
+- 来源：aya-taleb/biz-boost-skills（GitHub），许可 MIT（LICENSE 文件随附，Copyright (c) 2026 Aya Taleb）。
+- 安装范围：仅 SKILL.md + references/scripts.md 纯 Markdown 文档；evals/ 不随装。
+- 路径面改自有路径：技能引用的 founder-context（`founder/context.md`、`~/.founder/`）、sales/leads.csv、sales/local/ 与同仓 lead-gen 脚本（leads.py）、humanize 均为源仓约定路径；本地无此结构时改用用户自有路径，脚本不随装、不运行，leads.csv 缺失时手工维护。
+- 外部数字禁用：示例中的人数、时长、频次（如“午餐 10 人”“每周 5 小时”）仅为方法示例；目标、价格、 proof 一律用用户提供的真实资料，不得编造客户数、评分与“深受喜爱”类宣称。
+- 真实到访、发送邮件、对外发布须用户批准；邮件只出草稿，由用户发送；遵守“禁止推销”标识与场所规则，不采集个人隐私信息。
+- 本技能不作 API 调用、不做自动发布、不做代运营。

@@ -1,0 +1,7 @@
+# NOTICE — livestream-clip-editor（直播切片精华拼接剪辑器）
+
+- 来源：avisii1680769-cell/livestream-clip-editor（GitHub），许可 MIT（LICENSE 文件随附，Copyright (c) 2026 Gabor Lu）。
+- 安装范围：仅 SKILL.md + references/（dedup-algorithm-guide.md、editing-recipe.md、windows-cn-pitfalls.md）纯 Markdown 文档；scripts/（probe_media.py、transcribe.py、render_edit.py、verify_output.py 等）、app.py 与 requirements.txt 不随装、不运行。
+- 脚本与模型面禁执行：SKILL.md 流程中调用 scripts/*.py、pip 安装 faster-whisper、下载转写模型的步骤一律不执行；方法文档只作剪辑方法与参数参考，执行走内置工具与人工步骤。
+- 外部数字禁用：时长、提速、响度等参数以用户提供的原片与确认为准；不编造钩子、卖点与逼单话术，选句以原片原话与时间戳为准。
+- 渲染成片与发布须用户确认；不做自动发布、不做代运营、不调用外部 API。

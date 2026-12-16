@@ -1,0 +1,8 @@
+# NOTICE — marketing-review-program
+
+- 来源：Muvon/octomind-tap（skills/marketing-review-program），许可 Apache-2.0（LICENSE 随附）。
+- 安装内容：仅纯 Markdown 技能文档（SKILL.md，126 行），无脚本、无 API、无抓取、无 MCP。
+- 内容：邀评计划——目标站、时机、中性话术、激励与 sentiment gating 合规。
+- 法域提示：文档内 FTC / 英国法域规则与各平台激励政策为境外原文，不直接平移国内；涉及美团 / 点评 / 抖音 / 小红书须按国内现行平台规则与法规原文核对。
+- 纪律：外部数字禁用，只用用户自有导出；不得诱导好评、不得选择性邀评；真实对外发布、申诉须经用户批准。
+- 与已装 reputation-ops-playbook、voice-of-customer legal-regimes 部分重叠。

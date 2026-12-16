@@ -1,0 +1,10 @@
+NOTICE — linkedin-ads-pause-rules
+来源仓：adwarp-dev/paid-ads-skills（skills/linkedin-ads-pause-rules），许可：MIT License（Copyright (c) 2026 Stan Rymkiewicz，见 LICENSE）
+安装：2026-12-11 被拦仓全部放行批次 B11（队列 L231）
+
+使用约束（与五店运营营销本体一致）：
+- 已剔除面：Adwarp MCP/CLI 连接模式整段、Adwarp 定时拉数 cron、update_ad/log_ad_change 等厂商工具面已全部删除/改写；只用 Campaign Manager 导出；暂停一律由用户在 Campaign Manager 手动执行，每次运行须单独确认。
+- 外部数字禁用：文档内 CTR 基线、1500 曝光等外部数字一律不得作为五店自身指标；只用用户导出的门店数据。
+- 禁 API/MCP/抓取/自动发布：不调用任何 API、MCP 或厂商连接器；定时运行永不自动暂停。
+- 境外平台总体不平移：LinkedIn 境外总体不平移本地推/推广通/聚光/磁力/千川。
+- 门店数据只做参考，决策前须交叉核验。

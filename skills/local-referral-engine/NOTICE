@@ -1,0 +1,8 @@
+# NOTICE — local-referral-engine（本地服务转介绍引擎）
+
+- 来源：SkillMedev/skills（GitHub），许可 MIT（LICENSE 文件随附，Copyright (c) 2026 Alexander Ouellet）。
+- 安装范围：仅 SKILL.md 单件纯 Markdown 文档，无 references、无脚本。
+- 外部数字禁用：技能内的 Summit Plumbing 示例数字（客单价、激励金额、获客成本、转介绍占比、门数等）均为源仓虚构示例，不得当作五店的真实数字；激励比例、占比目标与阈值一律按用户提供的真实客单、毛利与到店数据重算。
+- 交叉引用说明：技能提到的 review-engine、local-unit-economics、local-seo-playbook 等同仓技能未随装，相关触发与复算以用户自有数据与流程为准。
+- 境外本地服务总体不平移五店；异业合作的付费推荐须先核对本地许可与消费规则；真实发送邀约、承诺激励须用户批准。
+- 本技能不作 API 调用、不做自动发布、不做代运营。

@@ -1,0 +1,60 @@
+{
+  "modules": [
+    {
+      "id": "mod1",
+      "title": "Ch 1 · Core Topic One",
+      "source_url": "",
+      "source_label": ""
+    }
+  ],
+  "questions": [
+    {
+      "id": "mod1-q1",
+      "module": "mod1",
+      "num": 1,
+      "section": "Core Mechanism",
+      "type": "MCQ",
+      "prompt": "Concrete scenario prompt testing causal reasoning...",
+      "figure": "",
+      "figure_img": null,
+      "options": [
+        { "key": "A", "text": "Plausible distractor 1" },
+        { "key": "B", "text": "Correct mechanism" },
+        { "key": "C", "text": "Plausible distractor 2" },
+        { "key": "D", "text": "Plausible distractor 3" }
+      ],
+      "correct": ["B"],
+      "why": "Explain why B holds and why the top distractor fails."
+    },
+    {
+      "id": "mod1-q2",
+      "module": "mod1",
+      "num": 2,
+      "section": "Multi-Property Invariant",
+      "type": "Multiple Answers",
+      "prompt": "Select ALL statements that hold under failure condition X:",
+      "figure": "",
+      "figure_img": null,
+      "options": [
+        { "key": "A", "text": "True invariant 1" },
+        { "key": "B", "text": "False misconception" },
+        { "key": "C", "text": "True invariant 2" }
+      ],
+      "correct": ["A", "C"],
+      "why": "A and C follow directly from invariant X; B confuses Y with Z."
+    },
+    {
+      "id": "mod1-q3",
+      "module": "mod1",
+      "num": 3,
+      "section": "Active Recall",
+      "type": "Recall",
+      "prompt": "Without looking at notes, state the exact invariant and worst-case failure mode when...",
+      "figure": "",
+      "figure_img": null,
+      "options": [],
+      "correct": ["Concise key answer shown on reveal."],
+      "why": "Detailed explanation, complexity, and edge case to verify your spoken/written recall."
+    }
+  ]
+}

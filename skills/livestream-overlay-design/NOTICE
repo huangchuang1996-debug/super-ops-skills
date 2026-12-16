@@ -1,0 +1,8 @@
+# NOTICE — livestream-overlay-design（直播贴片设计）
+
+- 来源：w2968066/douyin-livestream-overlay-skill（GitHub），许可 MIT（LICENSE 文件随附，Copyright (c) 2026 w2968066）。
+- 安装范围：仅 SKILL.md + references/（layout-and-safety.md、materials-and-examples.md、style-research.md、visual-baseline.md）纯 Markdown 文档；scripts/（check_overlay.py、remove_purple_bg.py）与 agents/ 不随装、不运行。
+- MCP 面已剔除：SKILL.md 中「制作前实际查看 Pinterest MCP 图片」一步禁用，不接任何 MCP、不抓取；风格参考只用用户提供的图片或已留档的自有风格库。
+- API 面禁用：模式 3（用户自定义 API）只有用户明确提供自有接口时才可用，不得自行接入、不得索要 key；无可用生图时如实报告。
+- 文案与数字：不推断材质、价格、参数或承诺；不编造卖点；价格、活动、服务信息只用用户提供的真实卖点文档。
+- 本技能只做贴片设计与预览，不做自动发布、不做代运营。
