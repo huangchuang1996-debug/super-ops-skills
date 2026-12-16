@@ -1,0 +1,10 @@
+type	key	dir	name	kind	canonical_path	detail
+alias-collision	creatoroutreach	creator-outreach	creator-outreach	Skill（自定义）	workspace/custom-skills/creator-outreach/SKILL.md	同规范化名多入口，canonical 以 relative_path 区分，不合并删除
+alias-collision	creatoroutreach	creator-side-outreach	creator-outreach	Skill（自定义）	workspace/custom-skills/creator-side-outreach/SKILL.md	同规范化名多入口，canonical 以 relative_path 区分，不合并删除
+alias-collision	livestreamclipeditor	live-stream-clip-editor	live-stream-clip-editor	Skill（自定义）	workspace/custom-skills/live-stream-clip-editor/SKILL.md	同规范化名多入口，canonical 以 relative_path 区分，不合并删除
+alias-collision	livestreamclipeditor	livestream-clip-editor	livestream-clip-editor	Skill（自定义）	workspace/custom-skills/livestream-clip-editor/SKILL.md	同规范化名多入口，canonical 以 relative_path 区分，不合并删除
+alias-collision	messaging	messaging	messaging	Skill（系统内置）	/opt/muse/skills/messaging/SKILL.md	同规范化名多入口，canonical 以 relative_path 区分，不合并删除
+alias-collision	messaging	messaging	messaging	Skill（自定义）	workspace/custom-skills/messaging/SKILL.md	同规范化名多入口，canonical 以 relative_path 区分，不合并删除
+multi-routing-hit	form-design	form-design	form-design	Skill（系统内置）	/opt/muse/skills/form-design/SKILL.md	id=7001 status=已安装 chain=poster-image; id=2004 status=仅检索 chain=poster-image
+multi-routing-hit	task-management	task-management	task-management	Skill（系统内置）	/opt/muse/skills/task-management/SKILL.md	id=7841 status=已安装 chain=engineering; id=5034 status=仅检索 chain=media-replica
+unmapped	douyin-downloader	douyin-downloader	douyin-downloader	Skill（自定义）	workspace/custom-skills/douyin-downloader/SKILL.md	无 routing 链且不在任何链 steps
