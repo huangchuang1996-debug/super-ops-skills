@@ -1,0 +1,183 @@
+.landing-wrapper {
+  --landing-width: 1276px;
+  --landing-gutter: 24px;
+  min-height: 100dvh;
+  position: relative;
+  overflow-x: hidden;
+}
+
+.ln-anim-paused,
+.ln-anim-paused *,
+.ln-anim-paused *::before,
+.ln-anim-paused *::after {
+  animation-play-state: paused !important;
+}
+
+.landing-wrapper,
+.pro-landing {
+  --landing-bg: var(--bg-body);
+  --landing-surface: var(--bg-card);
+  --landing-ink: var(--text-primary);
+  --landing-muted: var(--text-muted);
+  --landing-line: var(--shell-border);
+  --landing-soft: var(--surface-ghost);
+  --landing-space: clamp(54px, 5vw, 78px);
+  --ln-shell: var(--bg-elevated);
+  --ln-shell-edge: var(--landing-line);
+  --ln-shell-highlight: transparent;
+  --ln-shell-shadow: 0 0 transparent;
+  --ln-well: var(--landing-bg);
+  --ln-well-edge: transparent;
+  color: var(--landing-ink);
+  background: var(--landing-bg);
+}
+
+:root[data-theme='light']
+  .landing-wrapper
+  :is(.ln-features-card, .ln-how-window, .ln-how-visual, .ln-tools-list, .ln-tools-frame) {
+  box-shadow: var(--shadow-frame);
+}
+
+:is(.landing-wrapper, .pro-landing)
+  :is(
+    .ln-features-title,
+    .ln-demo-title,
+    .ln-tools-title,
+    .ln-prospot-header h2,
+    .ln-how-title,
+    .ln-sp-title,
+    .ln-test-title,
+    .ln-faq-title,
+    .ln-cta-headline,
+    .prox-title
+  ) {
+  color: var(--landing-ink);
+  font-size: clamp(32px, 3.3vw, 44px);
+  font-weight: 500;
+  line-height: 1.07;
+  letter-spacing: -0.042em;
+  text-wrap: balance;
+}
+
+.landing-wrapper
+  :is(
+    .ln-features-section,
+    .ln-demo-section,
+    .ln-how-section,
+    .ln-prospot-section,
+    .ln-tools-section,
+    .ln-sp-section,
+    .ln-faq-section
+  ) {
+  background: var(--landing-bg);
+  padding-block: var(--landing-space);
+}
+
+.landing-wrapper .ln-sp-card {
+  transition: background-color var(--transition-base);
+}
+
+.landing-wrapper .ln-sp-card:is(:hover, :focus-visible) {
+  background-color: color-mix(in srgb, var(--landing-surface), var(--landing-ink) 4%);
+}
+
+:is(.landing-wrapper, .pro-landing) .ln-footer {
+  --footer-card: var(--landing-surface);
+  --footer-card-edge: none;
+  background: var(--landing-bg);
+}
+
+.pro-landing .ln-navbar.ln-navbar-docs:not(.ln-navbar-scrolled) .ln-navbar-inner {
+  background: var(--landing-bg);
+  border-color: transparent;
+}
+
+.ln-section-heading {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 16px 32px;
+  margin-bottom: clamp(28px, 3vw, 44px);
+}
+
+.ln-section-heading h2 {
+  margin: 0;
+}
+
+.ln-section-heading p {
+  margin: 0;
+  max-width: 41ch;
+  font:
+    16px/1.5 'Geist',
+    sans-serif;
+  color: var(--landing-muted);
+  text-wrap: pretty;
+}
+
+.ln-section-heading a {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 16px;
+  border-radius: 10px;
+  background: var(--landing-soft);
+  color: var(--landing-ink);
+  font:
+    500 14px/1.5 'Geist',
+    sans-serif;
+  text-decoration: none;
+  transition: background 180ms ease;
+}
+
+.ln-section-heading a:hover {
+  background: color-mix(in srgb, var(--landing-ink) 11%, transparent);
+}
+
+@media (max-width: 768px) {
+  .landing-wrapper {
+    --landing-gutter: 16px;
+  }
+  .landing-wrapper,
+  .pro-landing {
+    --landing-space: 44px;
+  }
+}
+
+@media (max-width: 360px) {
+  .landing-wrapper {
+    --landing-gutter: 12px;
+  }
+}
+
+:root[data-lite] .landing-wrapper *,
+:root[data-lite] .landing-wrapper *::before,
+:root[data-lite] .landing-wrapper *::after {
+  -webkit-backdrop-filter: none !important;
+  backdrop-filter: none !important;
+}
+:root[data-lite] .landing-wrapper {
+  --ln-shell: #1b1b1c;
+}
+:root[data-lite] .landing-wrapper .lh {
+  --lh-window: rgb(24 24 24 / 0.96);
+}
+:root[data-lite][data-theme='light'] .landing-wrapper {
+  --ln-shell: rgb(242 242 245 / 0.97);
+}
+:root[data-lite][data-theme='light'] .landing-wrapper .lh {
+  --lh-window: rgb(242 242 245 / 0.96);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  :is(.landing-wrapper, .pro-landing) [data-reveal='waiting']:not(:focus-within) {
+    opacity: 0;
+    transform: translateY(16px);
+  }
+
+  :is(.landing-wrapper, .pro-landing) [data-reveal='visible'] {
+    transition:
+      opacity 0.45s ease-out,
+      transform 0.5s var(--ease-out);
+  }
+}

@@ -1,0 +1,179 @@
+.pg {
+  position: relative;
+  width: 100%;
+  padding: clamp(124px, 11vw, 164px) 0 clamp(80px, 9vw, 128px);
+  background: var(--bg-body);
+  color: var(--text-primary);
+  font-family: 'Geist', sans-serif;
+}
+
+.pg-inner {
+  max-width: 1324px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+.pg-head,
+.pg-section-head {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 16px 32px;
+  margin-bottom: clamp(28px, 3vw, 44px);
+}
+
+.pg-title,
+.pg-section-title {
+  margin: 0;
+  color: var(--text-primary);
+  font:
+    500 clamp(38px, 4.1vw, 54px) / 1.07 'Geist',
+    sans-serif;
+  letter-spacing: -0.042em;
+  text-wrap: balance;
+}
+
+.pg-section-title {
+  font-size: clamp(32px, 3.3vw, 44px);
+}
+
+.pg-sub,
+.pg-section-sub {
+  margin: 16px 0 0;
+  max-width: 52ch;
+  color: var(--text-muted);
+  font-size: 16px;
+  line-height: 1.5;
+  text-wrap: pretty;
+}
+
+.pg-section-sub {
+  margin: 0;
+  max-width: 41ch;
+}
+
+.pg-section {
+  margin-top: clamp(80px, 8vw, 116px);
+  scroll-margin-top: 96px;
+}
+
+.pg-actions {
+  display: flex;
+  flex: none;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.pg-btn {
+  display: inline-flex;
+  flex: none;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 44px;
+  padding: 0 18px;
+  border: 0;
+  border-radius: 10px;
+  cursor: pointer;
+  font:
+    500 14px/1.5 'Geist',
+    sans-serif;
+  letter-spacing: -0.01em;
+  white-space: nowrap;
+  text-decoration: none;
+  transition:
+    background-color var(--transition-fast),
+    transform var(--dur-press) var(--ease-out);
+}
+
+.pg-btn-primary {
+  background: var(--text-primary);
+  color: var(--bg-body);
+}
+
+.pg-btn-primary:hover {
+  background: color-mix(in srgb, var(--text-primary) 87%, var(--bg-body));
+  color: var(--bg-body);
+}
+
+.pg-btn-secondary {
+  background: var(--surface-ghost);
+  color: var(--text-primary);
+}
+
+.pg-btn-secondary:hover {
+  background: var(--surface-ghost-hover);
+  color: var(--text-primary);
+}
+
+.pg :is(.pg-btn, .pg-tile, .ln-sp-card):focus-visible {
+  outline: var(--focus-ring);
+  outline-offset: 3px;
+}
+
+.pg-tile {
+  display: flex;
+  min-width: 0;
+  flex-direction: column;
+  padding: 6px;
+  border-radius: 22px;
+  background: var(--bg-card);
+  color: inherit;
+  text-decoration: none;
+}
+
+:root[data-theme='light'] .pg-tile {
+  box-shadow: var(--shadow-frame);
+}
+
+.pg-well {
+  position: relative;
+  overflow: hidden;
+  border-radius: 16px;
+  background: var(--bg-body);
+  isolation: isolate;
+}
+
+@media (max-width: 860px) {
+  .pg-head,
+  .pg-section-head {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .pg-head {
+    gap: 24px;
+  }
+
+  .pg-section-sub {
+    max-width: 52ch;
+  }
+}
+
+@media (max-width: 640px) {
+  .pg {
+    padding: 112px 0 80px;
+  }
+
+  .pg-inner {
+    padding: 0 16px;
+  }
+
+  .pg-btn {
+    padding-inline: 14px;
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .pg-btn:active {
+    transform: scale(0.97);
+  }
+
+  .pg-btn svg {
+    transition: transform 0.25s var(--ease-out);
+  }
+
+  .pg-btn:hover svg {
+    transform: translateX(2px);
+  }
+}

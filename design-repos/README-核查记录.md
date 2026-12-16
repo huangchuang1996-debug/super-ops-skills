@@ -12,3 +12,6 @@
 
 上游代码文本未推送：本地克隆内容触发执行风险检查，按安全规则停止复制/检出；需用户确认后改走连接器逐文件读取或本地 git push 补齐 design-repos/<name>/。
 ui-ux-pro-max 与 impeccable 此前已装，未重装。
+
+## 2026-12-17 尾巴补齐（用户授权个人学习存档）
+7 个设计仓库上游代码已全部复制推送到 design-repos/<name>/upstream/（含 react-bits，MIT+Commons Clause，个人学习使用标注在各 SOURCE.md）。参考技能保留不变。未运行任何上游脚本。

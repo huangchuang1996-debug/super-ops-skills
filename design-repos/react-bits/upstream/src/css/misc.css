@@ -1,0 +1,146 @@
+.rotating-text-demo {
+  width: 100%;
+  height: 100%;
+  font-size: 1.5rem;
+  line-height: 2rem;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  font-weight: 300;
+  overflow: hidden;
+  padding: 3rem;
+  color: #fff;
+}
+
+.rotating-text-split {
+  overflow: hidden;
+  padding-bottom: 0.125rem;
+}
+
+.rotating-text-ptag {
+  font-weight: 900;
+  display: flex;
+  align-items: center;
+  gap: 0.2em;
+}
+
+@media (min-width: 640px) {
+  .rotating-text-demo {
+    font-size: 1.875rem;
+    line-height: 2.25rem;
+    padding: 5rem;
+  }
+
+  .rotating-text-split {
+    padding-bottom: 0.25rem;
+  }
+}
+
+@media (min-width: 768px) {
+  .rotating-text-demo {
+    font-size: 3rem;
+    line-height: 1;
+    padding: 6rem;
+  }
+}
+
+@media (prefers-color-scheme: dark) {
+  .rotating-text-demo {
+    color: var(--muted);
+  }
+}
+
+.custom-text-type {
+  font-size: clamp(1.5rem, 4vw, 4rem);
+  font-weight: 700;
+}
+
+.browse-card {
+  background-color: var(--bg-card);
+  transition:
+    background-color var(--transition-base),
+    border-color var(--transition-base),
+    transform var(--dur-press) var(--ease-out),
+    box-shadow var(--transition-base);
+  will-change: transform;
+}
+
+:root[data-theme='light'] .browse-card {
+  box-shadow: var(--shadow-frame);
+}
+
+.browse-card-well {
+  position: relative;
+  background-color: var(--bg-body);
+}
+
+.browse-card-well::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: 5;
+  border: 1px solid var(--preview-border);
+  border-radius: inherit;
+  pointer-events: none;
+}
+
+.browse-card-video {
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: cover;
+  pointer-events: none;
+}
+
+/* Keep the whole chart in view when the grid switches to a wide single column. */
+.browse-card[data-item-key='Micro/ActivityRibbon'] .browse-card-video {
+  max-width: 320px;
+  margin-inline: auto;
+}
+
+.browse-card-empty {
+  background: var(--bg-body);
+}
+
+.browse-card:focus-visible {
+  outline-offset: -2px;
+}
+
+.browse-card:is(:hover, :focus-visible) {
+  background-color: color-mix(in srgb, var(--bg-card), var(--text-primary) 4%);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .browse-card:active {
+    transform: scale(0.985);
+    transition-duration: var(--dur-press);
+  }
+}
+
+[data-scope='menu'][data-part='trigger']:focus-visible {
+  outline: none;
+}
+
+:root[data-input-mode='keyboard'] [data-scope='menu'][data-part='trigger']:focus-visible {
+  outline: var(--focus-ring);
+  outline-offset: 2px;
+}
+
+/* Ark's floating positioner applies `transform: translate3d(var(--x), var(--y), 0)` one
+   frame before it assigns --x / --y. An undefined custom property invalidates the whole
+   transform, so for that frame the panel computes `transform: none` and paints at its
+   container's top-left corner, dragging its shadow across whatever sits there. Any
+   neighbouring element using backdrop-filter can then hold a stale sample of that flash.
+   These fallbacks keep it parked off-screen until real coordinates arrive; the inline
+   values Ark sets afterwards take precedence. */
+[data-scope='select'][data-part='positioner'],
+[data-scope='menu'][data-part='positioner'],
+[data-scope='popover'][data-part='positioner'],
+[data-scope='tooltip'][data-part='positioner'],
+[data-scope='hover-card'][data-part='positioner'],
+[data-scope='combobox'][data-part='positioner'],
+[data-scope='color-picker'][data-part='positioner'] {
+  --x: 0px;
+  --y: -100vh;
+}
