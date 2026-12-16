@@ -1,0 +1,22 @@
+[
+  {
+    "path": "scripts/search_catalog.py",
+    "sha256": "3f7ae2ca8e420edd4f5f4020d8a690b87c00f001804065e9f2eb09f9c2b12abc"
+  },
+  {
+    "path": "scripts/cm16_build_index.py",
+    "sha256": "bcb711b6a3a1c2ec39af7e16863a7260b393a804f1161a2d58f30d5d00893a1a"
+  },
+  {
+    "path": "scripts/cm16_stage2_tests.py",
+    "sha256": "156b775da291f87d425261275b30e808821e851e3976dabfbe74054642cac371"
+  },
+  {
+    "path": "cm16/index.jsonl",
+    "sha256": "a9c6c9fd6e37195f968428c7427ff8c7800b966841532135b74eb6667dde44a6"
+  },
+  {
+    "path": "SKILL.md",
+    "sha256": "004da03fbdac9a83f71ad2aa740c1c195ead4cb6f27bb1e66a5102dd4f1ed62c"
+  }
+]
