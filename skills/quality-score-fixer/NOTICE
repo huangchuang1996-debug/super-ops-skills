@@ -1,0 +1,10 @@
+NOTICE — quality-score-fixer
+来源仓：kelpi-ai/google-ads-skills（skills/quality-score-fixer），许可：MIT License（Copyright (c) 2026 Kelpi AI，见 LICENSE）
+安装：2026-12-11 被拦仓全部放行批次 B11（队列 L199）
+
+使用约束（与五店运营营销本体一致）：
+- 已剔除面：Google Ads MCP 连接面已删除两处，只用粘贴导出；skill.meta.json 未取。
+- 外部数字禁用：文档内质量分、CTR/CVR 等外部数字一律不得作为五店自身指标；只用用户导出的门店数据（抖音来客/美团/点评/小红书导出）。
+- 禁 API/MCP/抓取/自动发布：不调用任何 API、MCP 或厂商连接器；只读诊断，不改出价、关键词、广告与页面，真实改动须经用户批准。
+- 境外平台总体不平移：Google 境外搜索尺度不平移中文平台搜索投放。
+- 门店数据只做参考，决策前须交叉核验。

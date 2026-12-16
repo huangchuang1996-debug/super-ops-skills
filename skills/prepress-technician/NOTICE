@@ -1,0 +1,9 @@
+# NOTICE — prepress-technician
+
+- 来源：wonsukchoi/domain-experts（MIT License，Copyright (c) 2026 Wonsuk Choi and Domain Experts contributors），取 `roles/prepress-technician/SKILL.md` + `references/playbook.md`、`red-flags.md`、`vocabulary.md` 纯 Markdown 四件 + 仓根 LICENSE。
+- 内容：印前判读——ICC/网点扩大/合同打样/晚改是否重打样、印前检查判断。与 print-layout 部分重叠，印前判读为窄口。
+- 约束：
+  - 外部数字禁用：境外印前参数（网点扩大、打样标准等）为规范参考，不得直接平移五店；真实印刷前须以供应商实测与用户确认为准；只用用户导出数据。
+  - 不含 API / MCP / 自动发布 / 代运营面；不含脚本。
+  - 真实改价、改页面、发布、签约、付款，须经用户批准后方可执行。
+- 许可：MIT，见同目录 LICENSE。

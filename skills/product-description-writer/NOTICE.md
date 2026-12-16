@@ -1,0 +1,2 @@
+# NOTICE
+来源 sonuyadav51/claude-code-skills（skills/marketing/product-description-writer），MIT（Copyright (c) 2026 Sonu Yadav；上游根 LICENSE 已实读核对，blob SHA 6e76345ebd4dbaf71773cc652b8d93444d400c5f，已随附为 LICENSE）。SKILL.md 6236 字节，blob SHA 7f06205cb76856be3faeb070639297c882968478（2026-12-12 第 5 页核查，GitHub 连接器只读抓取并校验通过）。纯 Markdown，无脚本、无 API、无账号、无付费。事实以供稿（规格表/供应商资料）为准，不编造功效、奖项、销量宣称；受管制品类（保健品、化妆品、儿童用品、医疗器械）的宣称以供稿原文为准并提醒合规复核。

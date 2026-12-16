@@ -1,0 +1,3 @@
+# NOTICE
+Source: 15002010115-creator/qianchuan-master-optimizer (MIT, Copyright (c) 2026 Qianchuan Master Optimizer contributors). SKILL.md + references 10件纯Markdown；scripts/（qianchuan_cli.py、video_probe.py、extract_video_evidence.py、diagnose_metrics.py、record_navigation.py、record_learning.py）、agents/、tests/ 未随装、未运行。视频分析用 Muse 内置观看能力，不下载、不跑 ffmpeg。
+Discipline: 诊断先于改投放；瓶颈按投放→注意→意愿→承接→成交→结算/退款→利润逐段定位；只认净成交ROI/结算/毛利/退款，不拿支付ROI单独推断盈利；事实分级 official/observed/historical/creator claim/assumption；一次只改一个可逆变量。付费改动（建计划、改ROI/出价/预算/状态、追投、绑素材）一律逐项用户确认后、由用户本人在自己已登录的浏览器内操作，本技能不做浏览器/API执行、不自动改价改投放；不保存、不索要 cookie/token/密码/凭证。文内评分（0–100胜率分、阈值）与案例均为作者方法与合成数据，须按自家账户数据校准，禁用为门店参数；门店数据只作参考。
