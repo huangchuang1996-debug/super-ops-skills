@@ -1,0 +1,7 @@
+# NOTICE — media-monitor
+
+- 来源：SkillMedev/skills（skills/media-monitor），许可 MIT（LICENSE 随附，Copyright (c) 2026 Alexander Ouellet）。
+- 安装内容：仅纯 Markdown 技能文档（SKILL.md，112 行），无脚本、无 API、无抓取、无 MCP。
+- 内容：提及叙事漂移监测——精确查询设计、情感扎根原文、低置信标注、滚动基线漂移告警与严重度分诊日摘。
+- 纪律：外部阈值数字禁用，只用用户导出 / 粘贴的提及，不接监测 API；不自动发布、不代运营。
+- 与 social-pulse-monitor、brand-monitoring、engagement-inbox-manager 部分重叠，叙事漂移阈值分诊为窄口。

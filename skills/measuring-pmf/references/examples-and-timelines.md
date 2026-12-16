@@ -1,0 +1,62 @@
+# Measuring PMF — Examples & Timelines
+
+Detail companion to `artifacts.md`. Open for company stories, archetype examples, and time-to-PMF data. Source: Lenny's Podcast and Newsletter artifacts. Figures are as reported there, some dated; treat as historical illustrations, not current metrics.
+
+## How long PMF takes — the data
+
+B2B (24 successful startups): median idea→feeling PMF ~2 years; working product→PMF 9–18 months; alpha out the door 1–3 months for most; exceptions Figma, Airtable, Slack took 4+ years. Worry at 2+ years without feeling PMF, seriously worry at 3+. Unless you're building the next Figma, ship V1 fast. Many B2B companies took 3+ years, which complicates pivot calls; B2C is generally quicker, though some took 3+ years. If not immediate, B2C usually takes 6–18 months; network-effects products (marketplace, social) run longer. Pursuing PMF needs runway: raise a lot or conserve cash.
+
+B2B to $1M ARR: average ~2 years from founding, ~1.5 years from first customer. Faster: Ramp, Linear, Census, Zip. Slower: Loom 4 years (deliberate ubiquity before monetization; later acquired by Atlassian for $975M), Vanta 2+ years. No large difference between high-ACV (Looker, Gong, Sprig, Vanta) and low-ACV (Loom, Figma) companies. On pace = $1M ARR within 1.5 years of first customer.
+
+Consumer archetypes (see `artifacts.md` for definitions): over 80% found PMF within 2 years; under 20% felt it immediately; if not immediate, most took 6–18 months; most got there by iterating product or finding distribution; the moment was very clear when it came.
+- Lightning in a bottle: Instagram (immediate after 2-month build, but 1+ year of Burbn before), Tinder, Patreon (immediate after Jack Conte's YouTube video), Robinhood (10,000 sign-ups day one, 50,000 first week, ~1M first year), Dropbox (demo video topped Digg/Reddit).
+- Delayed lightning: Netflix 18 months, Uber ~1 year (obvious virality, zero marketing), YouTube ~6 months (MySpace embeds), Snapchat ~6 months (high-school word of mouth), Discord ~3 months (Reddit post).
+- Foothold: Instacart ~1 year, Lyft ~1 month in SF (day-one demand, unclear elsewhere), Cameo (first Cameo made the recipient cry; full confidence 3 years), Superhuman (reported as 3 years in one source list and 4 years in another), Product Hunt ~3 months.
+- Milestone: Substack ~1.5 years, DoorDash 9–12 months (replicated in city 2), Duolingo ~1 year private beta then launch, Outschool ~6 months post-launch after 2 years prototyping, Rover 9–12 months, Airbnb ~2 years (Lenny's mom booking = mainstream signal).
+- Grind: Thumbtack 5 years (2 supply, 2 demand, 1 revenue model), Coinbase ~2 years, Udemy 2–3 years (9 months by some accounts), OpenTable 2 years (software PMF year 1, survived 3x price increase year 2, repeat demand bookings year 2), Hipcamp 2 years (loved quickly; landowner partnerships and revenue model took 2 years).
+- 15 minutes of fame (fizzled): Clubhouse, Yik Yak, Poparazzi, Path, Vine. Fool's-gold examples Yo and CryptoKitties: heavy initial traction, quick fade — initial traction alone is not PMF.
+
+By manifestation pattern, roughly half of iconic companies felt sudden pull immediately and half reached clarity through steady compounding or a milestone — a looser count than the archetype data above, where under 20% felt clear PMF immediately. Immediate-PMF list from founder stories also includes: Segment (felt pull immediately in one account, 1.5 years in the same list — reported both ways), Box (nearly 100% inbound sales), Stripe (waitlist grew by word of mouth), GitHub (users asked to pay during free beta), PagerDuty 2 years (beta summer 2009, confident mid-2011), Amplitude 4 years (pivoted mobile→product analytics).
+
+### Marketplace time-to-PMF (13 companies; average ~1.5 years from launch, excluding 1+ years building v1)
+| Company | Time | Key signal |
+|---|---|---|
+| Lyft | Immediate in SF; months for 2nd city | Obvious day-1 demand in SF; weeks–months in LA |
+| Caviar | 3 months | Same super-users ordering repeatedly, strong retention without iOS app |
+| Outschool | 6–9 months | Growth and cohort retention (after 2 years building v1) |
+| Faire | 9 months | Customer reactions + numbers |
+| DoorDash | 9–12 months | Retention, order frequency, spend retention held at 6 months; replicated in city 2 |
+| Rover | 9–12 months | Organic customer/sitter acquisition in Seattle; Series B |
+| Uber | ~1 year | Word-of-mouth virality, almost no growth effort |
+| Cameo | ~1.5 years | Immediate resonance; confidence at Series A (Lightspeed) |
+| Airbnb | ~2 years | Mainstream adoption signal |
+| OpenTable | 2 years | Survived 3x price increase; repeat demand-side bookings |
+| Udemy | ~2 years | $10–20K per course launch → $70K in one day; scalable channel found |
+| Hipcamp | ~2 years | Loved quickly; partnerships/revenue model took 2 years |
+| Thumbtack | ~5 years | Supply, demand, revenue model converged at year 5 |
+
+Prosumer collaboration products wandered 3–4 years: Notion (4 years nowhere, ran out of money, Ivan Zhao borrowed from his mom; co-founders moved to Kyoto — cheaper than SF via renting out their SF place — and rebuilt from scratch); Figma (3 years stealth before Sho Kuwamoto joined; private beta 3 months after, public beta a year later); Coda (4.5 years to 1.0; displacing 50-year-old productivity surfaces sets a high bar — Shishir Mehrotra); Airtable (launched 2013, 3 years building the prototype, "forced delay" simmer periods). Miro and Slack followed similar patterns.
+
+## Company stories
+
+- Carta: after a phone-provider switch, "Press #1 for Sales" hung up on callers for three weeks, unnoticed because non-phone orders kept them busy. A prospect reached chat support: "I've been trying to get to your sales people for weeks and you keep hanging up on me!!! Why won't you take my money???" (Henry Ward: "That's what product-market fit feels like.")
+- Census (Boris Jabes): before, manual user-finding and heavy explaining of a "weird" concept ("Cool. I guess maybe, I suppose."); after, modern-data-stack tailwind, "I wish I had found you months ago," faster comprehension, more "wow." A friend noticed his demeanor change in June/July before he recognized PMF: "You're pushing what feels like molasses… as those conversations started shifting, my demeanor probably changed."
+- Coda: first alpha customer Springful (6 employees, DAU 6 daily) dropped to zero DAUs in a day; the team said they'd quit if forced to keep using it, but believed in the vision and gave a 25-item improvement list. Internal split: "what a gift" vs "he's reacting to the wrong product shape." Coda did not finish the list; it built the doc it originally envisioned (expected 3–4 months, took over a year). Lesson: churned customers may give the best feedback, but feedback can name real needs with the wrong solution shape — decide whether to follow the list or your vision.
+- Databricks (Ali Ghodsi): Q3 2015 open source exploding, no revenue strategy; end of 2015 $1.5M revenue ("same as a local restaurant," per a board member); end of 2016 $10M; Q1 2017 CFO projected $30M for the year; Q2 2017 first felt "this is a viable business." Even at $100M revenue, fear of hitting a wall remained — PMF is segment-specific.
+- Figma (customer-obsession results, as reported ~2023): net dollar retention over 150%, gross margins 90%, ARR $400M+, still growing 2x+ YoY 10 years in, #1 fastest-growing enterprise software (Okta Businesses at Work 2023). Engineers spent ~20% of time on support; features cut from launch for polish; started under 10 people.
+- Front: CEO's PMF signal was consistent 20% week-over-week MRR growth. "PMF is never black-and-white; you're most of the time on a course to getting PMF."
+- Gong: co-founder spent ~2 hours daily watching beta users' screen recordings, reverse-engineering intent by role, calling users directly — "what the person actually does versus what they tell you." 11 of 12 beta design partners converted to paid; the 12th bought a year later after its CRO left.
+- Grammarly: narrow PMF in "high-consequence writing" (term papers, cover letters, memos, public posts), targeted with custom creative, landing pages, onboarding; present across writing environments (keyboard, extension); bootstrapped, profitable, 2–4x leaner than comparable companies.
+- Gusto (Tomer London): first 30 customers visited in-office or watched by phone doing payroll; personally reviewed ~200 tooltips ("reduce three words"); optimized copy, care scripts, website text for love, not like. Signal: organic word-of-mouth sign-ups without paid marketing.
+- Instacart (Max Mullen): early PMF with a small ASAP-any-store segment; average customers wanted their favorite store, so retailer partnerships; partnerships → word of mouth → more partners (flywheel). "Initial signs feel like a calm breeze; true PMF feels like a powerful wind at your back."
+- Looker: ~10 pre-launch customers via founder selling; early buyers were atypical engineers stuck doing data projects who liked the developer-oriented, code-based product. PMF came in ~5 months post-launch when (1) a new generation of data people had the same revelation and (2) AWS launched Redshift, the first easily accessible cloud data warehouse. PMF can arrive because the market shifts to meet the product.
+- Netflix (Marc Randolph): original idea didn't work ("That Will Never Work"); hundreds of failed experiments over 18 months, then No Due Dates + No Late Fees + Subscription. Within days: traffic they couldn't keep up with, insufficient inventory, engagement soaring, churn down sharply. "The moment Netflix stopped being a startup and became a real company."
+- Nextdoor (Sarah Leary): ~10 neighborhoods, a few hundred users; an engineer took the database offline at lunchtime for an upgrade, expecting no one to notice. Within ~10 minutes, panicked calls and emails — one user needed a neighbor's contact, another was organizing a meeting that night. Urgent demand for access = real value. Related Elad Gil test: still used while broken (Twitter fail-whale era) signals PMF.
+- Nubank payments assistant (Jag Duggal): borderline 40% Sean Ellis score overall; a small cohort (4+ commitments across 2+ payment rails) scored 70%. Iterating for that multi-rail use case grew it from hundreds of thousands to over 10 million monthly active users.
+- Retool: custom analytics + FullStory Slack alerts on any product use; immediate outreach, often phone calls while users were mid-issue (high pickup rate). With DoorDash: issue → fix shipped → back next day, over 3 weeks; on-prem option shipped in 36 hours. Core idea stayed constant through rapid iteration.
+- Superhuman (Rahul Vohra): pockets of PMF with founders, managers, executives, BD professionals; narrowed focus to serve them best. Before a conference, updated analytics showed every metric amazing at once — growth, DAU/MAU, PMF score, NPS, virality, CAC payback, CAC:LTV, activation, long-term retention — enabling the Series B deck; within a month, NYT, Economist, Guardian front pages. Narrow targeting need not cap growth.
+- TaskRabbit: fill rate (% of posted tasks completed) well under 100%; unmatched users never returned. Scaled before PMF on top-line growth; later vetted supply and reached 86% fill rate. In a task marketplace, fill rate is the core PMF metric — don't scale until it's healthy.
+- Waze (Uri Levine): worked in Israel; global end of 2009, not good enough anywhere that mattered (only Czech Republic, Slovakia, Latvia, Ecuador). Over a year of churned-driver interviews → rebuild → repeat. Breakthrough beginning of 2011; US rollout LA → SF → DC → Chicago → NYC → Atlanta, then Europe and Latin America. Japan never worked: chronological house numbering is incompatible with crowdsourcing.
+- Real-company signal examples (Elad Gil et al.): Color received literal love letters (visible excitement); Twitter users stayed through constant downtime; PagerDuty had Apple, Zeplin had Facebook, Airtable had major brands adopting organically; Superhuman ran the Sean Ellis survey systematically.
+- a16z consumer data approaching Series A (social, subscription, marketplace; specifics were chart-only in source): judged on paid-vs-organic acquisition mix, acquisition-cost trend, engagement and retention. Social should be almost all organic; subscriptions hinge on the month-12 renewal inflection; marketplaces on user and GMV retention on both sides.
+

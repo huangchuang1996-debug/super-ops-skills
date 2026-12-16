@@ -1,0 +1,10 @@
+NOTICE — meta-lead-form-quality-check-local-ads
+来源仓：mardab96/local-business-ads-claude-skills（meta-lead-form-quality-check-local-ads），许可：MIT License（见 LICENSE）
+安装：2026-12-11 被拦仓全部放行批次 B11（队列 L125）
+
+使用约束（与五店运营营销本体一致）：
+- 外部数字禁用：文档及 references/thresholds.md 内 T01–T31 阈值、示例 CSV 数字均为上游启发值与示例数据，一律不得作为五店自身指标；只用用户导出的门店数据（抖音来客/美团/点评/小红书导出）；示例 CSV 未随装。
+- 禁 API/MCP/抓取/自动发布：不调用任何 API、MCP 或厂商连接器；只用用户手动导出与粘贴；不自动改价、改预算、改出价、启停投放、联系顾客，真实改动须经用户批准。
+- 脚本审查：上游 local-ads-shared/scripts/meta_lead_quality.py 及 local_ads_common.py 已实读（标准库本地 CSV 计算，无凭证、无联网），按原则不随装；如需使用须用户另行批准。
+- 境外平台总体不平移：文档内 Google/Meta 境外投放总体不平移本地推/推广通/聚光/磁力/千川。
+- 门店数据只做参考，决策前须交叉核验。
