@@ -1,0 +1,26 @@
+{{ $slots := site.Data.placements }}
+{{ if or $slots.sponsors $slots.contact }}
+<section class="sea-section sea-sponsors" aria-labelledby="sponsor-title">
+  <div class="sea-heading">
+    <h2 id="sponsor-title">商业赞助</h2>
+    {{ with $slots.contact }}<a href="{{ . | relURL }}">成为赞助商 <span aria-hidden="true">↗</span></a>{{ end }}
+  </div>
+  {{ with $slots.sponsors }}
+    <ul>{{ range . }}
+      <li>
+        <div class="sponsor-brand">
+          {{ with .url }}<a href="{{ . | relURL }}">{{ end }}
+          {{ if .logo }}<img src="{{ .logo | relURL }}" alt="{{ .name }}" loading="lazy">{{ else }}{{ .name }}{{ end }}
+          {{ with .url }}</a>{{ end }}
+        </div>
+        {{ if or .title .description }}
+          <div>
+            {{ with .title }}<h3>{{ . }}</h3>{{ end }}
+            {{ with .description }}<p>{{ . | markdownify }}</p>{{ end }}
+          </div>
+        {{ end }}
+      </li>
+    {{ end }}</ul>
+  {{ end }}
+</section>
+{{ end }}

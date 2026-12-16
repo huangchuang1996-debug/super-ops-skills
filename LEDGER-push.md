@@ -1,0 +1,103 @@
+# 推送账本
+
+Staging 时点：2026-12-16 23:46 CST 起。目标 huangchuang1996-debug/super-ops-skills main。共 74081 文本文件 / 121 批。
+
+- batch 1/121 FAIL rc=1 Error: MCP request failed with HTTP 413: request body too large
+
+- batch 1/225 FAIL rc=1 Error: MCP request failed with HTTP 413: request body too large
+
+- batch 1/446 OK 37 文件 2.1MB MANIFEST-binary.md .. pose-gallery/data/costume-anime-zh.json sha 0f7d9b55a675 2026-12-16T15:56:26.006910
+- batch 2/446 OK 6 文件 2.9MB pose-gallery/data/costume-gia-anime-zh.json .. pose-gallery/data/costume.json sha 2e21007fe507 2026-12-16T15:56:43.981341
+- batch 3/446 OK 15 文件 2.9MB pose-gallery/data/gia-anime/costume-anime.json .. pose-gallery/data/pose-zh.json sha 326b46665a43 2026-12-16T15:57:06.025155
+- batch 4/446 OK 109 文件 3.1MB pose-gallery/data/pose.json .. pose-gallery/src/routes/portraits.tsx sha 01aa81f114fe 2026-12-16T15:57:20.855013
+- batch 5/446 OK 271 文件 3.1MB pose-gallery/src/routes/poses.tsx .. opendesign-tv/server/config-path.ts sha 198e8d5b25a2 2026-12-16T15:57:37.890349
+- batch 6/446 OK 204 文件 3.1MB opendesign-tv/server/diagnostics.ts .. opendesign-tv/tests/agent-execution.test.ts sha 0881577549d4 2026-12-16T15:57:53.219503
+- batch 7 OK 285 文件 4.7MB opendesign-tv/tests/agent-guard.test.ts .. opendesign-tv/web/src/components/canvas/NodeParamDock.tsx sha 31229916c7bf 2026-12-16T15:58:25.831533
+- batch 8 OK 367 文件 4.7MB opendesign-tv/web/src/components/canvas/PromptMentionEditor.tsx .. workbench/releases/DR-1216.1/CreativeDR/skills/ffmpeg-skill/docs/design-decisions.md sha ba26f00cbec2 2026-12-16T15:58:44.968777
+- batch 9 OK 426 文件 4.3MB workbench/releases/DR-1216.1/CreativeDR/skills/ffmpeg-skill/docs/roadmap.md .. workbench/releases/DR-1216.1/CreativeDR/skills/media-ops-router/references/blocking-example.json sha f67d509d6a50 2026-12-16T15:59:03.179532
+- batch 10 OK 269 文件 4.7MB workbench/releases/DR-1216.1/CreativeDR/skills/media-ops-router/references/catalog-20261214.tsv .. workbench/releases/DR-1216.1/CreativeDR/studio/paths/CAM23-PedestalDown.json sha f3d9df4663dc 2026-12-16T15:59:19.689495
+- batch 11 OK 249 文件 3.6MB workbench/releases/DR-1216.1/CreativeDR/studio/paths/CAM24-ShortArc.json .. workbench/releases/DR-1216.1/CreativeDR/v7/.agents/skills/creative-expert-team/assets/icon.svg sha 5cb218098731 2026-12-16T15:59:50.013462
+- batch 12 OK 150 文件 4.7MB workbench/releases/DR-1216.1/CreativeDR/v7/.agents/skills/creative-expert-team/assets/market_catalog_v7.json .. workbench/releases/DR-1216.1/CreativeDR/v7/.agents/skills/creative-expert-team/scripts/visual_pipeline_v7.py sha d5c290164cc1 2026-12-16T16:00:07.937953
+- batch 13 OK 389 文件 4.7MB workbench/releases/DR-1216.1/CreativeDR/v7/.agents/skills/creative-expert-team/scripts/workflow_project.py .. workbench/releases/DR-1216.1/CreativeDR/v7/.agents/skills/creative-xiaohongshu-team/assets/brief.json sha de85ba027b75 2026-12-16T16:00:28.600976
+- batch 14 OK 366 文件 3.5MB workbench/releases/DR-1216.1/CreativeDR/v7/.agents/skills/creative-xiaohongshu-team/assets/commercial_prompts.json .. workbench/v1/tools/whisper-cpp-v196/src/examples/lsp/lsp.cpp sha 49a4abb13a22 2026-12-16T16:00:55.885125
+- batch 15 OK 17 文件 4.6MB workbench/v1/tools/whisper-cpp-v196/src/examples/miniaudio.h .. workbench/v1/tools/whisper-cpp-v196/src/examples/server/server.cpp sha b51db570d18c 2026-12-16T16:01:50.994547
+- batch 16 OK 196 文件 4.6MB workbench/v1/tools/whisper-cpp-v196/src/examples/stb_vorbis.c .. workbench/v1/tools/whisper-cpp-v196/src/ggml/src/ggml-cpu/llamafile/sgemm.h sha f2e9667a9671 2026-12-16T16:02:14.502895
+- batch 17 OK 191 文件 4.7MB workbench/v1/tools/whisper-cpp-v196/src/ggml/src/ggml-cpu/ops.cpp .. workbench/v1/tools/whisper-cpp-v196/src/ggml/src/ggml-hexagon/htp/hvx-mm-kernels-tiled.h sha 7545e2db7844 2026-12-16T16:02:43.008142
+- batch 18 OK 164 文件 4.5MB workbench/v1/tools/whisper-cpp-v196/src/ggml/src/ggml-hexagon/htp/hvx-norm.h .. workbench/v1/tools/whisper-cpp-v196/src/ggml/src/ggml-opt.cpp sha af6c0e21adf9 2026-12-16T16:03:04.037932
+- batch 19 OK 245 文件 4.6MB workbench/v1/tools/whisper-cpp-v196/src/ggml/src/ggml-quants.c .. workbench/v1/tools/whisper-cpp-v196/src/src/parakeet-arch.h sha 909538e7f9b8 2026-12-16T16:04:00.242299
+- batch 20 OK 900 文件 4.7MB workbench/v1/tools/whisper-cpp-v196/src/src/parakeet.cpp .. skills/ai-video-prompts/prompts/rifewithkaiju-499854.md sha 3af9f4614a93 2026-12-16T16:04:23.969438
+- batch 21 OK 287 文件 4.6MB skills/ai-video-prompts/prompts/rneayan-406275.md .. skills/anatomy/examples/raptor-engine/live.js sha 5a9bc93e54a4 2026-12-16T16:04:41.665898
+- batch 22 OK 30 文件 4.5MB skills/anatomy/examples/raptor-engine/raptor-engine-light.html .. skills/anatomy/examples/turning-dial/stress.mjs sha f14ee03a3717 2026-12-16T16:05:05.077528
+- batch 23 OK 114 文件 4.6MB skills/anatomy/examples/turning-dial/turning-dial-light.html .. skills/anidoodle/engine/assets/fonts/Poppins-OFL.txt sha 37f6927aaa67 2026-12-16T16:06:02.441885
+- batch 24 OK 301 文件 4.7MB skills/anidoodle/engine/assets/fonts/poppinsBold.ts .. skills/anidoodle/engine/src/canvas-core/webTour.ts sha 43f7e2a834d4 2026-12-16T16:06:22.232177
+- 2026-12-17 00:06 用户紧急变更：brain/ 全部移出推送计划；已推 brain 文件 0 个；MANIFEST-binary.md 中含 brain 二进制路径清单（仅路径/大小）。staging 本地保留不推。
+- batch 25 OK 896 文件 4.7MB skills/anidoodle/engine/src/canvas-core/woodcut.ts .. skills/anidoodle/example/src/canvas-core/butterfly/alive/water.ts sha 15f453ede807 2026-12-16T16:07:59.246409
+- batch 26 OK 442 文件 4.0MB skills/anidoodle/example/src/canvas-core/butterfly/alive/wingpaint.ts .. skills/awesome-muse-skills/scripts/search_catalog.py sha 22f118e9a767 2026-12-16T16:08:27.166432
+- batch 27 OK 394 文件 3.9MB skills/awesome-muse-skills/skills-imported.json .. skills/brand-identity/assets/ai-defaults.json sha bc85a36901fb 2026-12-16T16:08:43.869115
+- batch 28 OK 373 文件 4.7MB skills/brand-identity/assets/fonts/catalog.json .. skills/brand-protection/LICENSE sha 8bf659ec966d 2026-12-16T16:09:02.741771
+- batch 29 OK 506 文件 4.6MB skills/brand-protection/NOTICE.md .. skills/cinecode/tests/test_capture.py sha 0e1334445060 2026-12-16T16:09:32.060374
+- batch 30 OK 396 文件 4.7MB skills/cinecode/tests/test_context.py .. skills/codex-workbench/creative/market.jsonl sha f70681f7cbbd 2026-12-16T16:09:54.389306
+- batch 31 OK 703 文件 4.1MB skills/codex-workbench/creative/members.jsonl .. skills/customer-service-reply/SKILL.md sha e5b98bccddbe 2026-12-16T16:10:48.719477
+- batch 32 OK 454 文件 4.7MB skills/customer-service-reply/docs/data/templates.json .. skills/douyin-commerce-review/scripts/decision_v2.py sha 4e8163aad5e8 2026-12-16T16:11:36.126415
+- batch 33 OK 591 文件 4.7MB skills/douyin-commerce-review/scripts/review.py .. skills/experiment/reference/srm-detection.md sha f86e46550680 2026-12-16T16:12:51.521391
+- batch 34 OK 295 文件 4.7MB skills/experiment/reference/statistical-methods.md .. skills/floorcraft/catalog/retired.json sha 3e9ef416ba16 2026-12-16T16:13:31.322241
+- batch 35 OK 496 文件 4.7MB skills/floorcraft/catalog/rubrics.mjs .. skills/giveaway-prize-picker/references/buyer-prizes.md sha 3eb29c679886 2026-12-16T16:14:13.951527
+- batch 36 OK 574 文件 3.6MB skills/giveaway-prize-picker/references/decision-criteria.md .. skills/huashu-design/assets/style-specimens/xhs/_kit/xhs.js sha 7429955dfc1e 2026-12-16T16:15:22.514243
+- batch 37 OK 13 文件 4.7MB skills/huashu-design/assets/vendor/babel.min.js .. skills/huashu-design/demos/c3-motion-design.html sha 878db932b39a 2026-12-16T16:16:36.446711
+- batch 38 OK 589 文件 4.7MB skills/huashu-design/demos/c4-tweaks-en.html .. skills/jtbd-job-mapper/examples/invalid-job-maps.md sha 049b73074f6c 2026-12-16T16:17:26.020706
+- batch 39 OK 54 文件 0.2MB skills/jtbd-job-mapper/examples/valid-job-maps.md .. skills/kavi-all-workbench/SKILL.md sha 18ca7da9c195 2026-12-16T16:17:58.147716
+- batch 40 413 降档至3MiB重试 2026-12-16T16:18:09.267568
+- batch 40 FAIL rc=1 Error: MCP request failed with HTTP 413: request body too large
+ 2026-12-16T16:18:27.251869
+- batch 40 FAIL rc=1 Error: MCP request failed with HTTP 413: request body too large
+ 2026-12-16T16:20:02.329220
+- 单文件超通道上限拆分 17 个（>1.2MB 拆 1MB .partNNN）：skills/music-production/references/surge-catalog.json; skills/reel-teleprompter/app/vendor/pdfjs/pdf.worker.min.mjs; skills/kavi-all-workbench/catalog/all-catalog.tsv; skills/kavi-all-workbench/catalog/routing-catalog.tsv; skills/kavi-all-workbench/cm16-stage1/backup-20261216-1527/catalog/all-catalog.tsv; skills/kavi-all-workbench/cm16-stage1/backup-20261216-1527/catalog/routing-catalog.tsv; skills/kavi-all-workbench/cm16-stage2/backup-20261216-1543/kavi-all-workbench/catalog/all-catalog.tsv; skills/kavi-all-workbench/cm16-stage2/backup-20261216-1543/kavi-all-workbench/catalog/routing-catalog.tsv; skills/kavi-all-workbench/cm16-stage2/backup-20261216-1543/kavi-all-workbench/cm16-stage1/backup-20261216-1527/catalog/all-catalog.tsv; skills/kavi-all-workbench/cm16-stage2/backup-20261216-1543/kavi-all-workbench/cm16-stage1/backup-20261216-1527/catalog/routing-catalog.tsv; skills/kavi-all-workbench/cm16-stage2/backup-cm164-20261216-1606/cm16/index.jsonl; skills/kavi-all-workbench/cm16-stage2/backup-cm17-20261216-1624/cm16/index.jsonl; skills/kavi-all-workbench/cm16-stage2/backup-cm171-20261216-1644/cm16/index.jsonl; skills/kavi-all-workbench/cm16-stage2/backup-cm172-20261216-1655/cm16/index.jsonl; skills/kavi-all-workbench/cm16-stage2/backup-cm173-20261216-1705/cm16/index.jsonl; skills/kavi-all-workbench/cm16-stage2/backup-cm173b-20261216-1709/cm16/index.jsonl; skills/kavi-all-workbench/cm16/index.jsonl
+- batch 40 OK 3 文件 3.0MB skills/kavi-all-workbench/catalog/all-catalog.tsv.part001 .. skills/kavi-all-workbench/catalog/all-catalog.tsv.part003 sha 7c29d5b91892 2026-12-16T16:20:58.555562
+- batch 41 OK 8 文件 3.1MB skills/kavi-all-workbench/catalog/all-catalog.tsv.part004 .. skills/kavi-all-workbench/catalog/installed.tsv sha 5bc6f2ec54c6 2026-12-16T16:21:13.955751
+- batch 42 OK 3 文件 3.0MB skills/kavi-all-workbench/catalog/routing-catalog.tsv.part001 .. skills/kavi-all-workbench/catalog/routing-catalog.tsv.part003 sha f74b976f0330 2026-12-16T16:21:57.921546
+- batch 43 OK 13 文件 2.6MB skills/kavi-all-workbench/catalog/routing-catalog.tsv.part004 .. skills/kavi-all-workbench/cm16-stage1/backup-20261216-1527/catalog/all-catalog.tsv.part001 sha acb9540f1066 2026-12-16T16:22:34.464729
+- batch 44 OK 3 文件 3.0MB skills/kavi-all-workbench/cm16-stage1/backup-20261216-1527/catalog/all-catalog.tsv.part002 .. skills/kavi-all-workbench/cm16-stage1/backup-20261216-1527/catalog/all-catalog.tsv.part004 sha cc9c6af5dac1 2026-12-16T16:23:11.128715
+- batch 45 OK 8 文件 3.1MB skills/kavi-all-workbench/cm16-stage1/backup-20261216-1527/catalog/all-catalog.tsv.part005 .. skills/kavi-all-workbench/cm16-stage1/backup-20261216-1527/catalog/routing-catalog.tsv.part001 sha fdc1043bea68 2026-12-16T16:24:12.242522
+- batch 46 OK 3 文件 3.0MB skills/kavi-all-workbench/cm16-stage1/backup-20261216-1527/catalog/routing-catalog.tsv.part002 .. skills/kavi-all-workbench/cm16-stage1/backup-20261216-1527/catalog/routing-catalog.tsv.part004 sha 4616cf19ae4c 2026-12-16T16:24:36.184720
+- batch 47 OK 29 文件 2.4MB skills/kavi-all-workbench/cm16-stage1/backup-20261216-1527/catalog/routing-catalog.tsv.part005 .. skills/kavi-all-workbench/cm16-stage2/backup-20261216-1543/kavi-all-workbench/catalog/all-catalog.tsv.part002 sha 7f63015b8199 2026-12-16T16:25:34.451716
+- batch 48 OK 3 文件 3.0MB skills/kavi-all-workbench/cm16-stage2/backup-20261216-1543/kavi-all-workbench/catalog/all-catalog.tsv.part003 .. skills/kavi-all-workbench/cm16-stage2/backup-20261216-1543/kavi-all-workbench/catalog/all-catalog.tsv.part005 sha 96a60eacef49 2026-12-16T16:25:50.545165
+- batch 49 OK 8 文件 3.1MB skills/kavi-all-workbench/cm16-stage2/backup-20261216-1543/kavi-all-workbench/catalog/all-catalog.tsv.part006 .. skills/kavi-all-workbench/cm16-stage2/backup-20261216-1543/kavi-all-workbench/catalog/routing-catalog.tsv.part002 sha 64ebb14faeef 2026-12-16T16:26:08.547121
+- batch 50 OK 13 文件 2.6MB skills/kavi-all-workbench/cm16-stage2/backup-20261216-1543/kavi-all-workbench/catalog/routing-catalog.tsv.part003 .. skills/kavi-all-workbench/cm16-stage2/backup-20261216-1543/kavi-all-workbench/cm16-stage1/backup-20261216-1527/SKILL.md sha 5032841d2158 2026-12-16T16:26:24.422214
+- batch 51 OK 3 文件 3.0MB skills/kavi-all-workbench/cm16-stage2/backup-20261216-1543/kavi-all-workbench/cm16-stage1/backup-20261216-1527/catalog/all-catalog.tsv.part001 .. skills/kavi-all-workbench/cm16-stage2/backup-20261216-1543/kavi-all-workbench/cm16-stage1/backup-20261216-1527/catalog/all-catalog.tsv.part003 sha fb3d18cd2dd4 2026-12-16T16:27:13.335723
+- batch 52 OK 8 文件 3.1MB skills/kavi-all-workbench/cm16-stage2/backup-20261216-1543/kavi-all-workbench/cm16-stage1/backup-20261216-1527/catalog/all-catalog.tsv.part004 .. skills/kavi-all-workbench/cm16-stage2/backup-20261216-1543/kavi-all-workbench/cm16-stage1/backup-20261216-1527/catalog/installed.tsv sha 29f2a53dc01e 2026-12-16T16:27:52.050888
+- batch 53 OK 3 文件 3.0MB skills/kavi-all-workbench/cm16-stage2/backup-20261216-1543/kavi-all-workbench/cm16-stage1/backup-20261216-1527/catalog/routing-catalog.tsv.part001 .. skills/kavi-all-workbench/cm16-stage2/backup-20261216-1543/kavi-all-workbench/cm16-stage1/backup-20261216-1527/catalog/routing-catalog.tsv.part003 sha bb86d7cc613f 2026-12-16T16:28:15.619989
+- batch 54 OK 56 文件 2.6MB skills/kavi-all-workbench/cm16-stage2/backup-20261216-1543/kavi-all-workbench/cm16-stage1/backup-20261216-1527/catalog/routing-catalog.tsv.part004 .. skills/kavi-all-workbench/cm16-stage2/backup-cm164-20261216-1606/cm16/index.jsonl.part001 sha 50bb7fdfc2ed 2026-12-16T16:28:31.515773
+- batch 55 OK 8 文件 2.4MB skills/kavi-all-workbench/cm16-stage2/backup-cm164-20261216-1606/cm16/index.jsonl.part002 .. skills/kavi-all-workbench/cm16-stage2/backup-cm17-20261216-1624/cm16/index.jsonl.part001 sha 5afd9385525d 2026-12-16T16:28:47.354712
+- batch 56 OK 7 文件 2.4MB skills/kavi-all-workbench/cm16-stage2/backup-cm17-20261216-1624/cm16/index.jsonl.part002 .. skills/kavi-all-workbench/cm16-stage2/backup-cm171-20261216-1644/cm16/index.jsonl.part001 sha 5c571f765ced 2026-12-16T16:29:05.365691
+- batch 57 OK 10 文件 2.4MB skills/kavi-all-workbench/cm16-stage2/backup-cm171-20261216-1644/cm16/index.jsonl.part002 .. skills/kavi-all-workbench/cm16-stage2/backup-cm172-20261216-1655/cm16/index.jsonl.part001 sha c541992dcacf 2026-12-16T16:30:26.040469
+- batch 58 OK 5 文件 2.4MB skills/kavi-all-workbench/cm16-stage2/backup-cm172-20261216-1655/cm16/index.jsonl.part002 .. skills/kavi-all-workbench/cm16-stage2/backup-cm173-20261216-1705/cm16/index.jsonl.part001 sha de4de5019e62 2026-12-16T16:30:45.495344
+- batch 59 OK 5 文件 2.4MB skills/kavi-all-workbench/cm16-stage2/backup-cm173-20261216-1705/cm16/index.jsonl.part002 .. skills/kavi-all-workbench/cm16-stage2/backup-cm173b-20261216-1709/cm16/index.jsonl.part001 sha bc147a4fea1c 2026-12-16T16:31:06.606789
+- batch 60 OK 57 文件 2.8MB skills/kavi-all-workbench/cm16-stage2/backup-cm173b-20261216-1709/cm16/index.jsonl.part002 .. skills/kavi-all-workbench/cm16/github.json sha bb24208ffb99 2026-12-16T16:31:27.142848
+- batch 61 OK 98 文件 3.1MB skills/kavi-all-workbench/cm16/index.jsonl.part001 .. skills/landed-cost-pricing/config/category_map.json sha 5df34a417fc2 2026-12-16T16:31:53.773556
+- batch 62 OK 440 文件 3.1MB skills/landed-cost-pricing/docs/spec/02_cost_pricing.md .. skills/mc-counterpoint/reference.md sha 6a49aa2f9171 2026-12-16T16:32:50.391465
+- batch 63 OK 287 文件 3.1MB skills/mc-form/SKILL.md .. skills/mg-styles-15/demos/05-cel-boil/js/engine.js sha d39440cb0758 2026-12-16T16:33:10.291896
+- batch 64 OK 188 文件 3.1MB skills/mg-styles-15/demos/05-cel-boil/js/scene.js .. skills/mmm-modeling/scripts/report_generator.py sha 9179815dfa78 2026-12-16T16:33:43.820133
+- batch 65 OK 500 文件 3.1MB skills/moli-fission-calc/LICENSE .. skills/moodreel/packs/graphic-type/signal-plates/demo/kit/core.js sha d216c8e2d5ca 2026-12-16T16:34:03.161833
+- batch 66 OK 331 文件 3.1MB skills/moodreel/packs/graphic-type/signal-plates/demo/kit/eases.js .. skills/moodreel/styles/woodcut/style.json sha 01ecbad14d7c 2026-12-16T16:34:34.624803
+- batch 67 OK 217 文件 3.1MB skills/moodreel/tests/test_3dcv.py .. skills/music-production/NOTICE.md sha 5a42127b0179 2026-12-16T16:35:35.345720
+- batch 68 OK 96 文件 3.0MB skills/music-production/SKILL.md .. skills/music-production/references/soundbanks/vcsl.json sha f2730497b658 2026-12-16T16:35:53.923569
+- batch 69 OK 33 文件 2.6MB skills/music-production/references/soundbanks/vcsl.patch.json .. skills/music-production/references/surge-catalog.json.part002 sha 8f07ad876c57 2026-12-16T16:39:54.645720
+- batch 70 OK 73 文件 3.1MB skills/music-production/references/surge-catalog.json.part003 .. skills/music-production/scripts/musiclib/stage.py sha febe41690ede 2026-12-16T16:40:10.334435
+- batch 71 OK 124 文件 3.1MB skills/music-production/scripts/musiclib/starter.py .. skills/novel-outline/references/volume-pass.md sha 86b8d95a27a2 2026-12-16T16:40:28.729743
+- batch 72 OK 268 文件 3.1MB skills/novel-outline/scripts/novel-outline.mjs .. skills/nuwa-skill/scripts/merge_research.py sha 03c2fc396db2 2026-12-16T16:40:45.924672
+- batch 73 OK 525 文件 3.1MB skills/nuwa-skill/scripts/quality_check.py .. skills/ppt-master/references/strategist-template.md sha 9a8b90de6b1d 2026-12-16T16:41:57.946734
+- batch 74 OK 156 文件 3.1MB skills/ppt-master/references/strategist.md .. skills/ppt-master/scripts/pptx_ooxml/diagram_read.py sha ee2136f32bb1 2026-12-16T16:42:15.817427
+- batch 75 OK 105 文件 3.1MB skills/ppt-master/scripts/pptx_ooxml/edit_safety.py .. skills/ppt-master/scripts/svg_finalize/embed_icons.py sha 3da8b83e37be 2026-12-16T16:42:33.424527
+- batch 76 OK 88 文件 3.1MB skills/ppt-master/scripts/svg_finalize/embed_images.py .. skills/ppt-master/scripts/tests/test_beautify_hidden_content.py sha d9e6e6851186 2026-12-16T16:42:48.762357
+- git 切换受阻：克隆结果触发执行风险检查，未在 repo-git 运行 git；改回 push-files 继续，二进制待用户放行 git 后补推。
+- batch 77 OK 1877 文件 3.1MB skills/ppt-master/scripts/tests/test_chart_import_formatting.py .. skills/ppt-master/templates/icons/phosphor-duotone/orange.svg sha 44e4fde9d16d 2026-12-16T16:45:39.026199
+- batch 78 OK 1990 文件 2.5MB skills/ppt-master/templates/icons/phosphor-duotone/oven.svg .. skills/ppt-master/templates/icons/simple-icons/hyper.svg sha a19984bbdf44 2026-12-16T16:46:11.230761
+- batch 79 OK 1990 文件 2.9MB skills/ppt-master/templates/icons/simple-icons/hyperskill.svg .. skills/ppt-master/templates/icons/simple-icons/vultr.svg sha 50c14feb0900 2026-12-16T16:46:40.326067
+- git push 被拒：deploy key marked as read only（写权限未生效）；本地 commit dbe1b14a 已备。改回 push-files 推剩余文本。
+- batch 80 OK 1990 文件 1.3MB skills/ppt-master/templates/icons/simple-icons/vyond.svg .. skills/ppt-master/templates/icons/tabler-outline/brand-dingtalk.svg sha 7d450b7acb56 2026-12-16T16:52:48.447668
+- batch 81 OK 1990 文件 1.2MB skills/ppt-master/templates/icons/tabler-outline/brand-discord.svg .. skills/ppt-master/templates/icons/tabler-outline/hexagon.svg sha 0bc4d375c0a9 2026-12-16T16:54:05.427021
+- batch 82 OK 1990 文件 1.1MB skills/ppt-master/templates/icons/tabler-outline/hexagonal-prism-off.svg .. skills/ppt-master/templates/icons/tabler-outline/template.svg sha 171d9f582393 2026-12-16T16:55:27.148691
+- batch 83 OK 979 文件 3.1MB skills/ppt-master/templates/icons/tabler-outline/tent-off.svg .. skills/rank-tracker/references/tracking-setup-guide.md sha cac90a1bb290 2026-12-16T16:55:56.831680
+- batch 84 OK 172 文件 3.1MB skills/raster-to-svg/SKILL.md .. skills/remotion-best-practices/remotion-markup/cropping.md sha 30e776cc2aa5 2026-12-16T16:56:16.641199
+- batch 85 OK 613 文件 3.1MB skills/remotion-best-practices/remotion-markup/effects.md .. skills/seedance-prompt-library/SKILL.md sha 04399cb8ca20 2026-12-16T16:57:19.220770
+- 2026-12-17 git 推送完成：HEAD 5557544a（技能剩余文本+二进制、工作台/OpenDesign/Pose 二进制）。brain 已推 0 文件。设计 7 仓：6 装参考技能、react-bits 未装。创作仓库新增 4 个合格存档（nano-banana CC-BY、Jellyfish Apache、lucide ISC、iconoir MIT），6 个仅登记。creative-repo-router 已建。

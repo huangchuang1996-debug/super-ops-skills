@@ -1,0 +1,233 @@
+"""文件素材相关路由：上传 / 下载 / 列表 / 详情。"""
+
+from __future__ import annotations
+
+from dataclasses import asdict
+from typing import cast
+from urllib.parse import quote
+
+from fastapi import APIRouter, Depends, File, Form, Header, HTTPException, Query, UploadFile, status
+from fastapi.responses import StreamingResponse
+from sqlalchemy.ext.asyncio import AsyncSession
+
+from app.core.contracts.file_service import (
+    FileConflict, FileDeleted, FileListQuery, FileNotFound, FilePatch, FileUpload, FileUploadError,
+    FileUsageUpdate, InvalidFileRange,
+)
+from app.dependencies import get_db
+from app.models.types import FileType
+from app.schemas.common import ApiResponse, PaginatedData, created_response, empty_response, paginated_response, success_response
+from app.schemas.studio import FileDetailRead, FileRead, FileUpdate, FileUsageRead
+from app.services.studio.files import build_file_service
+router = APIRouter()
+
+
+@router.get(
+    "",
+    response_model=ApiResponse[PaginatedData[FileRead]],
+    summary="文件列表（分页）",
+)
+async def list_files_api(
+    db: AsyncSession = Depends(get_db),
+    q: str | None = Query(None, description="关键字，过滤 name"),
+    order: str | None = Query(None),
+    is_desc: bool = Query(False),
+    page: int = Query(1, ge=1),
+    page_size: int = Query(10, ge=1, le=100),
+    project_id: str | None = Query(None, description="按 file_usages 限定项目；提供后仅返回该项目下有关联记录的文件"),
+    file_type: FileType | None = Query(None, description="按文件类型筛选"),
+    chapter_title: str | None = Query(None, description="章节标题（精确匹配，与 project_id 联用）"),
+
+) -> ApiResponse[PaginatedData[FileRead]]:
+    if chapter_title is not None:
+        if not project_id:
+            raise HTTPException(
+                status_code=400,
+                detail="project_id is required when chapter_title or shot_title is set",
+            )
+
+    items, total = await build_file_service(db).list_files(FileListQuery(
+        q=q, order=order, is_desc=is_desc, page=page, page_size=page_size,
+        project_id=project_id, file_type=file_type, chapter_title=chapter_title,
+    ))
+    return paginated_response(
+        [FileRead.model_validate(item) for item in items], page=page, page_size=page_size, total=total,
+    )
+
+
+def _reject_canvas_origin_ref(usage_kind: str | None, source_ref: str | None) -> None:
+    """Only saved canvas media producers may establish these provenance refs."""
+    parts = (source_ref or '').split(':', 2)
+    if ((usage_kind or '').strip().casefold() == 'generation_upload' and len(parts) == 3
+            and parts[1].casefold() in {'media', 'processor', 'frame'}):
+        raise HTTPException(status_code=422, detail='画布媒体来源由系统记录')
+
+
+@router.post(
+    "/upload",
+    response_model=ApiResponse[FileRead],
+    status_code=status.HTTP_201_CREATED,
+    summary="上传文件并创建 FileItem 记录",
+)
+async def upload_file_api(
+    file: UploadFile = File(..., description="要上传的二进制文件"),
+    name: str | None = None,
+    db: AsyncSession = Depends(get_db, scope="function"),
+    project_id: str | None = Form(None, description="可选：写入 file_usages 的项目 ID"),
+    chapter_id: str | None = Form(None),
+
+    usage_kind: str | None = Form(None, description="与 project_id 同时提供时写入 file_usages"),
+    source_ref: str | None = Form(None),
+) -> ApiResponse[FileRead]:
+    _reject_canvas_origin_ref(usage_kind, source_ref)
+    try:
+        view = await build_file_service(db).upload_file(FileUpload(
+            filename=file.filename, data=file.file, content_type=file.content_type, size=file.size,
+            name=name, project_id=project_id, chapter_id=chapter_id,
+            usage_kind=usage_kind, source_ref=source_ref,
+        ))
+    except FileUploadError as error:
+        raise HTTPException(status_code=400, detail=str(error)) from error
+    except FileNotFound as error:
+        raise HTTPException(status_code=404, detail=str(error)) from error
+    return created_response(FileRead.model_validate(view))
+
+
+@router.get(
+    "/{file_id}/download",
+    summary="下载文件二进制内容",
+    response_class=StreamingResponse,
+    responses={200: {"content": {"application/octet-stream": {"schema": {"type": "string", "format": "binary"}}}}},
+)
+async def download_file_api(
+    file_id: str,
+    range_header: str | None = Header(default=None, alias="Range"),
+    db: AsyncSession = Depends(get_db),
+):
+    """返回整文件或浏览器请求的单段字节。"""
+    return await file_download_response(db, file_id, range_header)
+
+
+async def file_download_response(db: AsyncSession, file_id: str, range_header: str | None,
+                                 *, inline: bool = False) -> StreamingResponse:
+    """Project the file service download with consistent HTTP and byte range semantics."""
+    try:
+        download = await build_file_service(db).download_file(file_id, range_header)
+    except FileNotFound as error:
+        raise HTTPException(status_code=404, detail=str(error)) from error
+    except FileDeleted as error:
+        raise HTTPException(status_code=410, detail=str(error)) from error
+    except InvalidFileRange as error:
+        raise HTTPException(
+            status_code=416, detail=str(error), headers={"Content-Range": f"bytes */{error.total_size}"},
+        ) from error
+
+    disposition = "inline" if inline else "attachment"
+    headers = {
+        "Content-Disposition": f"{disposition}; filename*=UTF-8''{quote(download.filename)}",
+        "Accept-Ranges": "bytes",
+        "Content-Length": str(len(download.content)),
+    }
+    status_code = 200
+    if download.byte_range is not None:
+        start, end, total = download.byte_range.start, download.byte_range.end, download.byte_range.total
+        headers["Content-Range"] = f"bytes {start}-{end}/{total}"
+        status_code = 206
+    return StreamingResponse(iter([download.content]), status_code=status_code,
+                             media_type=download.content_type, headers=headers)
+
+
+@router.get(
+    "/{file_id}/storage-info",
+    response_model=ApiResponse[dict],
+    summary="获取对象存储详情（head_object）",
+)
+async def get_file_storage_info_api(
+    file_id: str,
+    db: AsyncSession = Depends(get_db),
+) -> ApiResponse[dict]:
+    try:
+        info = await build_file_service(db).get_storage_info(file_id)
+    except FileNotFound as error:
+        raise HTTPException(status_code=404, detail=str(error)) from error
+    except FileDeleted as error:
+        raise HTTPException(status_code=410, detail=str(error)) from error
+    return success_response(asdict(info))
+
+
+@router.get(
+    "/{file_id}",
+    response_model=ApiResponse[FileDetailRead],
+    summary="获取文件详情（元信息 + file_usages）",
+)
+async def get_file_detail(
+    file_id: str,
+    db: AsyncSession = Depends(get_db),
+) -> ApiResponse[FileDetailRead]:
+    try:
+        view, usages = await build_file_service(db).get_file(file_id)
+    except FileNotFound as error:
+        raise HTTPException(status_code=404, detail=str(error)) from error
+    return success_response(FileDetailRead(
+        **asdict(view), usages=[FileUsageRead.model_validate(usage) for usage in usages],
+    ))
+
+
+@router.patch(
+    "/{file_id}",
+    response_model=ApiResponse[FileRead],
+    summary="更新文件元信息",
+)
+async def update_file_meta(
+    file_id: str,
+    body: FileUpdate,
+    db: AsyncSession = Depends(get_db),
+) -> ApiResponse[FileRead]:
+    changes = cast(FilePatch, body.model_dump(exclude_unset=True, exclude={"usage"}))
+    usage = FileUsageUpdate(**body.usage.model_dump()) if body.usage is not None else None
+    if usage:
+        _reject_canvas_origin_ref(usage.usage_kind, usage.source_ref)
+    try:
+        view = await build_file_service(db).update_file(file_id, changes, usage=usage)
+    except FileNotFound as error:
+        raise HTTPException(status_code=404, detail=str(error)) from error
+    except FileDeleted as error:
+        raise HTTPException(status_code=410, detail=str(error)) from error
+    return success_response(FileRead.model_validate(view))
+
+
+@router.delete(
+    "/{file_id}",
+    response_model=ApiResponse[None],
+    summary="申请删除文件",
+    responses={409: {"model": ApiResponse[None], "description": "文件仍在使用，长期参考冲突列出使用对象和解除方法"}},
+)
+async def delete_file_api(
+    file_id: str,
+    db: AsyncSession = Depends(get_db),
+) -> ApiResponse[None]:
+    try:
+        await build_file_service(db).request_delete(file_id)
+    except FileConflict as error:
+        raise HTTPException(status_code=409, detail=str(error)) from error
+    return empty_response()
+
+
+@router.delete(
+    "/{file_id}/upload-retention", response_model=ApiResponse[None],
+    responses={409: {"model": ApiResponse[None], "description": "仍有其他用途，长期参考冲突列出使用对象和解除方法"}},
+    operation_id="release_upload_retention", summary="显式清理画布上传保留关系",
+)
+async def release_upload_retention_api(
+    file_id: str, project_id: str = Query(...), db: AsyncSession = Depends(get_db, scope="function"),
+) -> ApiResponse[None]:
+    """仅清理指定项目的上传保留；有其他使用者时拒绝，不删除文件字节。"""
+    try:
+        await build_file_service(db).release_upload_retention(file_id, project_id)
+    except FileNotFound as error:
+        raise HTTPException(status_code=404, detail=str(error)) from error
+    except FileDeleted as error:
+        raise HTTPException(status_code=410, detail=str(error)) from error
+    except FileConflict as error:
+        raise HTTPException(status_code=409, detail=str(error)) from error
+    return empty_response()

@@ -1,0 +1,314 @@
+"""媒体执行准备、文件收取和业务交付；网络等待始终位于数据库事务之外。"""
+
+from __future__ import annotations
+
+import base64
+import hashlib
+import mimetypes
+import subprocess
+from collections.abc import AsyncIterator
+from contextlib import asynccontextmanager
+from tempfile import NamedTemporaryFile, SpooledTemporaryFile
+from typing import cast, get_args
+
+import anyio
+import httpx
+from sqlalchemy import select
+from sqlalchemy.ext.asyncio import AsyncSession, async_sessionmaker
+
+from app.core import storage
+from app.core.contracts.file_service import GeneratedOutputSource, InvalidGeneratedOutput
+from app.core.contracts.generation import FrozenGenerationConfig, GenerationTargetKind, ResolvedGenerationSnapshot
+from app.core.contracts.media import ImageMediaInput, VideoMediaInput
+from app.core.contracts.model_capabilities import ModelCapabilityProfile
+from app.core.contracts.provider import ProviderConfig, ProviderKey
+from app.core.contracts.storage import StorageFailure
+from app.core.contracts.provider_media import CanvasProviderVideoInput, MediaResult, ProviderImageInput, ProviderImageReference, ProviderVideoFrames, ProviderVideoInput, ProviderVideoSubject
+from app.core.integrations.media_provider import ProviderDataError
+from app.core.integrations.model_capabilities import require_media_operation
+from app.core.integrations.image_capabilities import prepare_image_options
+from app.core.integrations.video_capabilities import validate_video_declaration
+from app.models.llm import ModelCategoryKey
+from app.models.task import Task, TaskInput, TaskOutput
+from app.models.studio_prompts_files_timeline import FileItem
+from app.services.directing.media import probe_duration
+from app.services.generation.task_snapshot import restore_snapshot
+from app.services.generation.publishers import AssetImagePublisher
+from app.services.llm.task_execution import frozen_model_basis, resolve_task_model_execution
+from app.services.studio.files import build_file_service
+
+
+class MediaPreparationFailed(ProviderDataError):
+    """已采用的素材未能准备完成；尚未提交供应商任务。"""
+
+
+class MediaTrackingInterrupted(ProviderDataError):
+    """The submitted task remains a remote fact, but local tracking cannot continue."""
+
+    def __init__(self, reason: str):
+        super().__init__(f"{reason}，本地跟踪中断，远端任务可能仍在执行")
+
+
+async def restore_media_config(
+    sessions: async_sessionmaker[AsyncSession], task: Task, *, tracking: bool = False,
+) -> ProviderConfig:
+    """校验固定路由并取得执行或轮询所需的当前凭据。"""
+    try:
+        frozen = FrozenGenerationConfig.model_validate(task.input_snapshot.get('execution_config'))
+        if frozen.provider_key not in get_args(ProviderKey) or not frozen.base_url:
+            raise ValueError("invalid media route")
+    except ValueError as error:
+        # 校验异常可能带原始凭据，只向任务记录写入固定摘要。
+        raise ProviderDataError("媒体任务缺少有效的供应商配置快照，请重新提交") from error
+    provider = cast(ProviderKey, frozen.provider_key)
+    basis = frozen_model_basis(frozen)
+    category = ModelCategoryKey.image if task.kind == "image_generation" else ModelCategoryKey.video
+    async with sessions() as db:
+        try:
+            config = await resolve_task_model_execution(db, basis, category, verify_model=not tracking)
+        except ProviderDataError as error:
+            reasons = {
+                "task_provider_unavailable": "供应商配置不可用",
+                "task_provider_route_changed": "供应商类型已变化",
+                "task_provider_endpoint_changed": "供应商服务地址已变化",
+                "task_model_unavailable": "模型配置不可用",
+                "task_model_binding_changed": "模型归属或类别已变化",
+                "task_model_name_changed": "模型型号已变化",
+            }
+            reason = reasons.get(str(error), "任务执行配置不可用")
+            if tracking:
+                raise MediaTrackingInterrupted(reason) from error
+            raise ProviderDataError(reason) from error
+    return ProviderConfig(provider=provider, api_key=config.api_key, base_url=config.base_url, api_secret=config.api_secret)
+
+
+async def load_media_inputs(db: AsyncSession, task: Task) -> tuple[ResolvedGenerationSnapshot, dict[str, FileItem]]:
+    """在首次执行或显式重试前校验输入文件，并重建完整生成输入。"""
+    relations = list(await db.scalars(select(TaskInput).where(TaskInput.task_id == task.id)))
+    files = list(await db.scalars(select(FileItem).where(FileItem.id.in_({item.file_id for item in relations})))) if relations else []
+    by_id = {file.id: file for file in files}
+    if any(item.file_id not in by_id for item in relations):
+        raise ProviderDataError("input_file_missing")
+    if any(file.deleted_at is not None or file.delete_requested_at is not None for file in files):
+        raise ProviderDataError("input_file_deleted")
+    snapshot = restore_snapshot(task, [(item, by_id[item.file_id]) for item in relations])
+    return snapshot, by_id
+
+
+_REFERENCE_VIDEO_MAX_BYTES = 300 * 1024 * 1024
+
+
+async def _reference_video_duration(file: FileItem) -> int:
+    """Use trusted recorded duration or probe the seekable local copy."""
+    if file.duration_ms is not None:
+        return file.duration_ms
+    with NamedTemporaryFile() as target:
+        await storage.storage_backend.copy_file_to(key=file.storage_key, target=target)
+        if not 0 < target.tell() <= _REFERENCE_VIDEO_MAX_BYTES:
+            raise ValueError("参考视频单段大小必须在 300 MB 以内")
+        target.flush()
+        return await anyio.to_thread.run_sync(lambda: probe_duration(target, mov_path=target.name))
+
+
+async def _validate_reference_video_files(model: str | None, files: list[FileItem]) -> dict[str, str]:
+    """Check local format, size and single/combined duration before signing."""
+    limit = 20_000 if model == "kling-4.0-flash" else 30_000
+    total_duration = 0
+    types = {}
+    for file in files:
+        try:
+            mime = file.content_type
+            if not mime or mime == "application/octet-stream":
+                mime = mimetypes.guess_type(file.storage_key)[0]
+            if mime not in {"video/mp4", "video/quicktime"}:
+                raise ValueError("参考视频需要 MP4 或 MOV 格式")
+            size = file.size_bytes
+            if size is None:
+                size = (await storage.storage_backend.get_file_info(key=file.storage_key)).size
+            if size is None or not 0 < size <= _REFERENCE_VIDEO_MAX_BYTES:
+                raise ValueError("参考视频单段大小必须在 300 MB 以内")
+            try:
+                duration = await _reference_video_duration(file)
+            except (subprocess.SubprocessError, OSError, KeyError, TypeError) as error:
+                raise ValueError("无法读取参考视频时长") from error
+            if not 3000 <= duration <= limit:
+                raise ValueError(f"参考视频单段时长须在 3 至 {limit // 1000} 秒之间")
+            total_duration += duration
+            types[file.id] = mime
+        except (StorageFailure, ValueError) as error:
+            raise MediaPreparationFailed(f"视频素材准备失败（{file.name}）：{error}") from None
+    if total_duration > limit:
+        raise MediaPreparationFailed(f"参考视频总时长不能超过 {limit // 1000} 秒")
+    return types
+
+
+async def build_media_input(task: Task, snapshot: ResolvedGenerationSnapshot, files: dict[str, FileItem]) -> ProviderImageInput | ProviderVideoInput:
+    """下载输入文件并构造执行期契约，调用方必须已退出数据库会话。"""
+    urls = {}
+    media = snapshot.media
+    references = list(media.reference_videos) if isinstance(media, VideoMediaInput) else []
+    if isinstance(media, VideoMediaInput) and media.base_video:
+        references.append(media.base_video)
+    signed_types = await _validate_reference_video_files(
+        task.input_snapshot.get("model_name"), [files[ref.file_id] for ref in references],
+    )
+    for file in files.values():
+        if file.id in signed_types:
+            try:
+                urls[file.id] = await storage.prepare_provider_media_url(key=file.storage_key, content_type=signed_types[file.id])
+            except StorageFailure as error:
+                raise MediaPreparationFailed(f"视频素材准备失败（{file.name}）：{error}") from None
+            continue
+        content = await storage.storage_backend.download_file(key=file.storage_key)
+        if not content:
+            raise ProviderDataError("input_file_empty")
+        content_type = file.content_type
+        if not content_type or content_type == "application/octet-stream":
+            content_type = mimetypes.guess_type(file.storage_key)[0]
+            if not content_type:
+                content_type = (await storage.storage_backend.get_file_info(key=file.storage_key)).content_type
+        if not content_type or not content_type.startswith(f"{file.type}/"):
+            raise ProviderDataError("input_file_type_mismatch")
+        urls[file.id] = f"data:{content_type};base64,{base64.b64encode(content).decode('ascii')}"
+    model_name = task.input_snapshot.get("model_name")
+    if not model_name:
+        raise ProviderDataError("model_name_missing")
+    operation = snapshot.operation_input
+    if task.kind == "image_generation":
+        media = snapshot.media
+        if media is not None and not isinstance(media, ImageMediaInput):
+            raise ProviderDataError("image_references_invalid")
+        image = ProviderImageInput(
+            prompt=snapshot.execution_prompt, model=model_name, n=operation.count,
+            target_ratio=operation.target_ratio, resolution_profile=operation.resolution_profile,
+            size=operation.size, seed=operation.seed, watermark=operation.watermark,
+            purpose="asset_image" if snapshot.canonical_target.kind == GenerationTargetKind.asset_image_slot else "video_reference",
+            images=[ProviderImageReference(image_url=urls[ref.file_id]) for ref in sorted(media.references, key=lambda ref: ref.ordinal)] if media else [],
+        )
+        if snapshot.execution_config:
+            profile = ModelCapabilityProfile.model_validate(snapshot.execution_config.capability_profile or {})
+            key = snapshot.execution_config.provider_key
+            effective = require_media_operation(key, model_name, profile, "image_generation")
+            return prepare_image_options(key, image, effective.image_modes)
+        return image
+    media = snapshot.media
+    if media is not None and not isinstance(media, VideoMediaInput):
+        raise ProviderDataError("video_references_invalid")
+    frames = ProviderVideoFrames()
+    subjects = []
+    if media:
+        frames = ProviderVideoFrames(
+            first_frame=urls[media.frames.first.file_id] if media.frames.first else None,
+            last_frame=urls[media.frames.last.file_id] if media.frames.last else None,
+            key_frames=[urls[ref.file_id] for ref in sorted(media.frames.keys, key=lambda ref: ref.ordinal)],
+        )
+        for subject in media.subjects:
+            refs = sorted(subject.media, key=lambda ref: ref.ordinal)
+            subjects.append(ProviderVideoSubject(name=subject.name,
+                images=[urls[ref.file_id] for ref in refs if ref.media_kind == "image"],
+                videos=[urls[ref.file_id] for ref in refs if ref.media_kind == "video"],
+            ))
+    canvas_submission = task.target_type == "canvas_node"
+    video_input = CanvasProviderVideoInput if canvas_submission else ProviderVideoInput
+    video = video_input(prompt=snapshot.execution_prompt, model=model_name, ratio=operation.ratio,
+                               seconds=operation.seconds, seed=operation.seed, resolution=operation.resolution,
+                               base_video=urls[media.base_video.file_id] if media and media.base_video else None,
+                               reference_videos=[urls[r.file_id] for r in sorted(media.reference_videos, key=lambda r: r.ordinal)] if media else [],
+                               reference_images=[urls[r.file_id] for r in sorted(media.reference_images, key=lambda r: r.ordinal)] if media else [],
+                               audio=operation.audio, frame_references=frames, subject_references=subjects)
+    config = snapshot.execution_config
+    if config:
+        profile = ModelCapabilityProfile.model_validate(config.capability_profile or {})
+        video_profile = ModelCapabilityProfile() if canvas_submission else profile
+        effective = require_media_operation(config.provider_key, model_name, video_profile, "video_generation")
+        validate_video_declaration(config.provider_key, video, effective.video_modes, canvas_submission=canvas_submission)
+    return video
+
+
+@asynccontextmanager
+async def _open_media_output(
+    client: httpx.AsyncClient, kind: str, output: MediaResult,
+) -> AsyncIterator[GeneratedOutputSource]:
+    """按需读取供应商内容并同时计算 SHA-256，保留可重读的二进制流。"""
+    content_type = "image/png" if kind == "image_generation" else "video/mp4"
+    with SpooledTemporaryFile(max_size=8 * 1024 * 1024) as target:
+        digest = hashlib.sha256()
+        size = 0
+        if output.b64_json:
+            content = base64.b64decode(output.b64_json, validate=True)
+            target.write(content)
+            digest.update(content)
+            size = len(content)
+        elif output.url:
+            async with client.stream("GET", output.url, headers=output.headers, follow_redirects=True) as response:
+                response.raise_for_status()
+                content_type = response.headers.get("content-type", content_type).split(";", 1)[0]
+                async for chunk in response.aiter_bytes():
+                    target.write(chunk)
+                    digest.update(chunk)
+                    size += len(chunk)
+        else:
+            raise ProviderDataError("provider_output_data_missing")
+        target.seek(0)
+        yield GeneratedOutputSource(target, size, content_type, digest.hexdigest())
+
+
+async def store_media_output(
+    sessions: async_sessionmaker[AsyncSession], client: httpx.AsyncClient, *,
+    task_id: str, ordinal: int, kind: str, output: MediaResult,
+) -> None:
+    """将供应商内容来源交给文件服务，保持现有任务错误语义。"""
+    try:
+        async with sessions() as db:
+            await build_file_service(db).store_generated_output(
+                task_id, ordinal, kind, lambda: _open_media_output(client, kind, output),
+            )
+    except InvalidGeneratedOutput as error:
+        raise ProviderDataError(str(error)) from error
+
+
+async def deliver_media(db: AsyncSession, task: Task) -> None:
+    """仅在 TaskService.finish 持有任务锁的事务中进行业务 CAS 发布。"""
+    relations = (await db.execute(select(TaskInput, FileItem).join(FileItem, FileItem.id == TaskInput.file_id)
+                                 .where(TaskInput.task_id == task.id))).all()
+    snapshot = restore_snapshot(task, relations)
+    outputs = list(await db.scalars(select(TaskOutput).where(TaskOutput.task_id == task.id)))
+    if snapshot.canonical_target.kind == GenerationTargetKind.canvas_node:
+        # Formal ResultSet/current publication is part of TaskService's terminal canvas fact hook.
+        for output in outputs:
+            output.delivery_status = 'published'
+            output.delivery_reason = 'canvas_history'
+        return
+    if snapshot.canonical_target.kind == GenerationTargetKind.directing_unit:
+        from app.services.directing.store import DirectingStore
+
+        store = DirectingStore(db, task.project_id)
+        for output in outputs:
+            await store.register_take(prompt_revision_id=snapshot.prompt_revision_id, task_id=task.id,
+                                      output_ordinal=output.ordinal, delivery_task=task)
+            output.delivery_status = "published"
+            output.delivery_reason = "candidate_take"
+        return
+    if snapshot.canonical_target.kind == GenerationTargetKind.directing_image:
+        from app.services.directing.store import DirectingStore
+        from app.services.studio.file_usages import upsert_file_usage
+
+        store = DirectingStore(db, task.project_id)
+        design = await store.revision(task.target_id, kind="design", confirmed=True)
+        sequence = await store.sequence(design.sequence_id)
+        for output in outputs:
+            await upsert_file_usage(db, file_id=output.file_id, project_id=task.project_id, chapter_id=sequence.chapter_id,
+                usage_kind="directing_reference", source_ref="image-task:" + task.id)
+            output.delivery_status = "published"
+            output.delivery_reason = "candidate_reference"
+        return
+    publishers = {
+        GenerationTargetKind.asset_image_slot: AssetImagePublisher,
+    }
+    publisher = publishers.get(snapshot.canonical_target.kind)
+    if publisher is None:
+        for output in outputs:
+            output.delivery_status = "skipped"
+            output.delivery_reason = "experiment_result"
+        return
+    await publisher().publish_terminal(db, snapshot=snapshot, artifacts=outputs)

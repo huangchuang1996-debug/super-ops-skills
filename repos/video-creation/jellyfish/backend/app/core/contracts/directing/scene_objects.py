@@ -1,0 +1,143 @@
+"""场次对象提取和资产参考准备的独立契约。"""
+
+from typing import Literal
+
+from pydantic import Field
+
+from app.core.contracts.directing.common import Contract, Identity, Text
+from app.core.contracts.directing.workspace import AssetSummary, SourceSpan
+from app.core.contracts.task import TaskStatus
+from app.schemas.source_explanations import SourceExplanation
+
+
+class ObjectExtractionRequest(Contract):
+    """以请求身份重复核实同一次场次对象提取。"""
+
+    request_id: Identity
+    model_id: Identity | None = None
+
+
+class SceneObjectAssetEvidence(Contract):
+    """提交时可与对象关联的项目资产摘要。"""
+
+    id: Identity = Field(description="资产 ID")
+    kind: Literal['character', 'scene', 'prop'] = Field(description="资产类型")
+    name: str = Field(description="资产名称")
+    description: str = Field(description="资产描述摘要")
+
+
+class SceneObjectExtractionInput(Contract):
+    """从冻结的场次原文与同一版本解释中提取对象。"""
+
+    sequence_id: Identity = Field(description="场次 ID")
+    script_text: Text = Field(description="场次中的原文摘录")
+    source_start: int | None = Field(description="场次摘录在章节中的起始位置")
+    source_version: str = Field(description="场次所属的章节原文版本")
+    source_digest: str = Field(description="场次摘录和位置的摘要")
+    source_explanations: list[SourceExplanation] = Field(description="同版本原文解释")
+    explanation_version: str = Field(description="解释依据版本")
+    preparation_revision: int = Field(description="提交时的对象准备修订")
+    existing_assets: list[SceneObjectAssetEvidence] = Field(max_length=120, description="已核实的项目资产目录摘要")
+
+
+class ExtractedSceneObject(Contract):
+    """模型只描述对象和明确出处，资产身份仅是关联建议。"""
+
+    kind: Literal['character', 'scene', 'prop']
+    name: Text = Field(max_length=255)
+    description: str = Field(default='', max_length=2000)
+    excerpt: Text = Field(max_length=1500)
+    asset_id: Identity | None = None
+
+
+class SceneObjectExtraction(Contract):
+    """有出处的候选清单，空场可以没有对象。"""
+
+    objects: list[ExtractedSceneObject] = Field(max_length=100)
+
+
+class SceneObjectCandidate(Contract):
+    """服务端建立故事对象身份，独立保存当前项目资源选用。"""
+
+    id: Identity
+    kind: Literal['character', 'scene', 'prop']
+    name: str
+    description: str
+    excerpt: str
+    span: SourceSpan
+    suggested_asset_id: Identity | None = None
+    asset_id: Identity | None = None
+
+
+class SceneObjectRead(SceneObjectCandidate):
+    """读取当前资源主图投影；图片身份不写入场次准备。"""
+
+    image_file_id: Identity | None = None
+    reference_state: Literal['unassociated', 'missing', 'ready', 'unavailable']
+
+
+class SceneObjectChoice(Contract):
+    """在同一准备修订上保存明确选择。只选用项目对象，不提前固定图片。"""
+
+    expected_revision: int = Field(gt=0)
+    asset_id: Identity | None = None
+
+
+class SceneObjectTaskRead(Contract):
+    """只公开任务状态和已清理的错误。"""
+
+    task_id: Identity
+    status: TaskStatus
+    stage: str
+    error: str | None = None
+
+
+class SceneObjectsRead(Contract):
+    """当前候选及项目资产，无待执行或已采用的画布输入。"""
+
+    revision: int = Field(ge=0)
+    source_version: str | None = None
+    source_changed: bool = False
+    task: SceneObjectTaskRead | None = None
+    candidate_task_id: Identity | None = None
+    objects: list[SceneObjectRead]
+    assets: list[AssetSummary]
+
+
+class SceneObjectCandidateApplication(Contract):
+    """绑定预览修订和候选依据的一次整批应用确认。"""
+
+    expected_revision: int = Field(ge=0)
+    preview_token: str = Field(min_length=64, max_length=64)
+
+
+class SceneObjectCandidateReceipt(Contract):
+    """重复确认返回实际保存时的修订，不覆盖之后的人工选择。"""
+
+    task_id: Identity
+    revision: int = Field(gt=0)
+
+
+class SceneObjectExtractionResult(Contract):
+    """Worker 保存冻结对象和采用状态。候选本身不包含人工准备选择。"""
+
+    objects: list[SceneObjectCandidate]
+    pending_application: bool
+    applied_revision: int | None = None
+    application: SceneObjectCandidateApplication | None = None
+
+
+class SceneObjectCandidateReview(Contract):
+    """冻结结果相对当前对象准备的差异，只提供整批预览依据。"""
+
+    task: SceneObjectTaskRead
+    candidate_available: bool
+    revision: int = Field(ge=0)
+    source_changed: bool
+    is_current: bool
+    applied_revision: int | None = None
+    preview_token: str | None = None
+    added: list[SceneObjectCandidate]
+    removed: list[SceneObjectCandidate]
+    modified: list[SceneObjectCandidate]
+    retained_choices: list[SceneObjectCandidate]

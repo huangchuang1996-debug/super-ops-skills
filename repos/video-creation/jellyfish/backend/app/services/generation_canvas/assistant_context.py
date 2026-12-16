@@ -1,0 +1,355 @@
+"""Restrict send-time draft context to the requested cards and adopted inputs."""
+
+import json
+import re
+from typing import Annotated, Literal
+
+from fastapi import HTTPException
+from pydantic import BaseModel, ConfigDict, Field, StringConstraints, ValidationError
+
+from app.models.generation_canvas import GenerationCanvas
+from app.schemas.canvas_assistant import CanvasAssistantDraftContext, CanvasAssistantReadContext
+from app.schemas.canvas_assistant_layout import CanvasAssistantLayout, CardId
+from app.schemas.canvas_assistant_subtasks import CanvasAssistantSubtask
+from app.schemas.generation_canvas import CanvasDocument
+from app.services.generation_canvas.allowed_cards import validate_canvas_cards
+from app.services.generation_canvas.catalog import CARD_TITLES
+from app.services.generation_canvas.assistant_targets import explicit_generation_quantity, named_shot_cards
+
+_CANVAS_DISCOVERY = re.compile(
+    r'整张画布|整个画布|整场|全场|全画布|(?:其他|其余|剩余|同类|所有|全部|每张)[^。？！\n]{0,16}(?:卡|镜头)|'
+    r'\b(?:whole canvas|all cards|other cards|remaining cards|all video cards)\b', re.I,
+)
+_CURRENT_SELECTION = re.compile(r'当前(?:选区|选择|选中)|只(?:改|修改|处理)选中的?卡|\bcurrent selection\b', re.I)
+
+
+def resolve_assistant_context(canvas: GenerationCanvas, request: CanvasAssistantDraftContext,
+                              intent: str = '', supplements: tuple[str, ...] = ()) -> CanvasAssistantReadContext:
+    """Read the local snapshot without modifying or resolving any other canvas."""
+    try:
+        draft = CanvasDocument.model_validate(request.draft)
+    except ValidationError as exc:
+        raise HTTPException(422, 'Invalid canvas assistant draft context') from exc
+    if draft.id != canvas.id or (draft.project_id or None) != canvas.project_id or request.revision > canvas.revision:
+        raise HTTPException(422, 'Canvas assistant context does not match this canvas')
+    validate_canvas_cards(canvas, draft)
+    cards = {card.id: card for card in draft.cards}
+    selection = list(dict.fromkeys(request.card_ids))
+    if len(cards) != len(draft.cards) or any(card_id not in cards for card_id in selection):
+        raise HTTPException(422, 'Canvas assistant context contains an invalid target')
+    targets = list(cards) if request.scope == 'canvas' else selection
+    priority = set()
+    scope = 'canvas' if request.scope == 'auto' else request.scope
+    if request.scope == 'auto':
+        intent, shots, priority, whole_canvas = automatic_targets(draft, intent, supplements)
+        generation = explicit_generation_quantity(intent)
+        if _CURRENT_SELECTION.search(intent):
+            targets, priority, scope = selection, set(), 'selection'
+        elif generation and not whole_canvas:
+            if shots is None:
+                raise HTTPException(422, 'CANVAS_TARGET_UNRESOLVED')
+            targets = [card_id for card_id in cards if card_id in priority] if priority else selection
+            scope = 'selection'
+        else:
+            priority.update(selection)
+            targets = sorted(cards, key=lambda card_id: card_id not in priority)
+
+    adopted = dict.fromkeys(sorted(targets, key=lambda card_id: card_id not in priority))
+    pending = list(targets)
+    while pending:
+        card = cards[pending.pop()]
+        for binding in getattr(card, 'input_bindings', ()):
+            source = binding.source
+            if source.canvas_id == canvas.id and source.card_id in cards and source.card_id not in adopted:
+                adopted[source.card_id] = None
+                pending.append(source.card_id)
+    return CanvasAssistantReadContext(
+        revision=request.revision, scope=scope, target_card_ids=targets,
+        cards=[cards[card_id].model_dump(mode='json') for card_id in adopted],
+        display_titles={card_id: title for card_id in adopted
+                        if (title := draft.display_titles.get(f'card:{card_id}'))},
+        edges=[edge.model_dump(mode='json', exclude_none=True) for edge in draft.edges
+               if edge.source_card in adopted and edge.target_card in adopted],
+        layout_positions={card_id: request.layout_positions[card_id] for card_id in targets
+                          if card_id in request.layout_positions} if request.layout_positions is not None else None,
+    )
+
+
+def card_read_details(canvas_id, cards, display_titles):
+    """Resolve names from the same draft that supplied the cards."""
+    return [{
+        'canvas_id': canvas_id, 'card_id': card['id'],
+        'name': visible_card_name(card, display_titles.get('card:' + card['id'])),
+    } for card in cards]
+
+
+def visible_card_name(card: dict, display_title: str | None) -> str:
+    """Use the visible title first, then the card's name or default label."""
+    return display_title or card.get('name') or card.get('title') or CARD_TITLES.get(card['type'], card['id'])
+
+
+def automatic_targets(draft, intent, supplements):
+    """Use the last supplemental directive that actually specifies a target or a wider read."""
+    for candidate in (*reversed(supplements), intent):
+        shots = named_shot_cards(candidate, draft)
+        names = (shots or set()) | {card.id for card in draft.cards
+                                   if names_card(candidate, card, draft.display_titles.get(f'card:{card.id}'))}
+        whole = bool(_CANVAS_DISCOVERY.search(candidate))
+        if names or whole or shots is None and draft.cards:
+            return candidate, shots, names, whole
+    return intent, named_shot_cards(intent, draft), set(), False
+
+
+def names_card(intent, card, display_title=None) -> bool:
+    """Match existing card labels or an ID delimited from nearby identifier characters."""
+    folded = intent.casefold()
+    names = [display_title, getattr(card, 'name', None), getattr(card, 'title', None)]
+    return (any(isinstance(name, str) and len(name) >= 2 and name.casefold() in folded for name in names)
+            or len(card.id) >= 2 and bool(re.search(r'(?<![a-z0-9_-])' + re.escape(card.id.casefold())
+                                                   + r'(?![a-z0-9_-])', folded)))
+
+
+CANVAS_PAGE_SIZE = 20
+CANVAS_READ_DESCRIPTION = ('分页读取本轮可见的卡片。可组合类型、ID 和显示名称筛选；翻页时保留筛选和视图。'
+                           'summary 用于找卡，修改已有卡片前用 detail 阅读正文。')
+_READ_FILTER_FIELDS = {'card_type', 'card_ids', 'query'}
+
+
+class CanvasReadOptions(BaseModel):
+    """Common read parameters for native and text models."""
+
+    model_config = ConfigDict(extra='forbid', frozen=True)
+    offset: int = Field(default=0, ge=0, description='从匹配结果中的这个偏移量开始读取。')
+    limit: int = Field(default=CANVAS_PAGE_SIZE, ge=1, le=CANVAS_PAGE_SIZE, description='每页最多读取的卡片数。')
+    card_type: str | None = Field(default=None, description='精确卡片类型，例如 model.video。')
+    card_ids: tuple[CardId, ...] | None = Field(
+        default=None, min_length=1, max_length=CANVAS_PAGE_SIZE, description='已知卡片 ID，只匹配本轮可见范围。')
+    query: Annotated[str, StringConstraints(strip_whitespace=True, min_length=1, max_length=128)] | None = Field(
+        default=None, description='按显示名称做不区分大小写的字面子串匹配。')
+    view: Literal['summary', 'detail'] = Field(default='detail', description='summary 只返回 ID、类型和名称；detail 包含正文及关系。')
+
+    def filters(self) -> dict:
+        """Return only the selectors supplied for this read."""
+        return self.model_dump(mode='json', include=_READ_FILTER_FIELDS, exclude_none=True)
+
+
+class CanvasReadReference(BaseModel):
+    """The original page receipt or the latest matching read of a historical card."""
+
+    turn_id: str | None = None
+    tool_call_id: str | None = None
+    card_id: str | None = None
+
+
+def prioritize_context_cards(context: CanvasAssistantReadContext, request: str) -> list[dict]:
+    """Read explicitly named targets and their adopted sources before the rest of the canvas."""
+    request = request.casefold()
+    cards = {card['id']: card for card in context.cards}
+    named = [card['id'] for card in context.cards if any(
+        isinstance(value, str) and len(value) >= 2 and value.casefold() in request
+        for value in (card['id'], context.display_titles.get(card['id']), card.get('name'), card.get('title'))
+    )]
+    priority = dict.fromkeys([*named, *(context.target_card_ids if context.scope == 'selection' else ())])
+    for card_id in named:
+        for binding in cards[card_id].get('input_bindings') or ():
+            source_id = binding.get('source', {}).get('card_id')
+            if source_id in cards:
+                priority[source_id] = None
+    return [cards[card_id] for card_id in dict.fromkeys([*priority, *cards])]
+
+
+def filter_context_cards(cards: list[dict], display_titles: dict[str, str], *, card_type=None, card_ids=None,
+                         query=None) -> list[dict]:
+    """Filter an ordered, authorized snapshot before taking the page."""
+    if card_type is None and card_ids is None and query is None:
+        return cards
+    ids = set(card_ids) if card_ids is not None else None
+    query = query.casefold() if query is not None else None
+    return [card for card in cards if (card_type is None or card['type'] == card_type)
+            and (ids is None or card['id'] in ids)
+            and (query is None or query in visible_card_name(card, display_titles.get(card['id'])).casefold())]
+
+
+def context_page(context: CanvasAssistantReadContext, cards: list[dict], *, offset: int, limit: int,
+                 options: CanvasReadOptions | None = None) -> dict:
+    """Expose only the indexed page and its actual identifiers to the model."""
+    page = cards[offset:offset + limit]
+    ids = {card['id'] for card in page}
+    payload = {
+        'revision': context.revision,
+        'scope': context.scope,
+        'target_card_ids': [card_id for card_id in context.target_card_ids if card_id in ids],
+        'cards': page,
+        'available_card_count': len(cards),
+        'next_offset': offset + limit if offset + limit < len(cards) else None,
+    }
+    if options is not None:
+        payload.update(options.filters(), view=options.view)
+        if options.view == 'summary':
+            payload['cards'] = [{'id': card['id'], 'type': card['type'],
+                                 'name': visible_card_name(card, context.display_titles.get(card['id']))} for card in page]
+            return payload
+    if context.layout_positions is not None:
+        payload['layout_positions'] = {key: value.model_dump(mode='json')
+                                       for key, value in context.layout_positions.items() if key in ids}
+    if context.display_titles:
+        payload['display_titles'] = {key: value for key, value in context.display_titles.items() if key in ids}
+    if context.edges:
+        payload['edges'] = [edge for edge in context.edges if edge['target_card'] in ids]
+    return payload
+
+
+def summarize_canvas_page(page: dict, reference: dict, *, preview: bool = True) -> dict:
+    """Keep the page's exact coverage and provide short, non-authoritative card previews."""
+    cards = []
+    for card in page['cards']:
+        item = {key: card[key] for key in ('id', 'type')}
+        if preview:
+            for key in ('title', 'name', 'text'):
+                if isinstance(value := card.get(key), str) and value:
+                    item[f'{key}_preview'] = value[:120]
+        cards.append(item)
+    fields = {'revision', 'scope', 'target_card_ids', 'available_card_count', 'next_offset', 'view'} | _READ_FILTER_FIELDS
+    summary = {key: value for key, value in page.items() if key in fields}
+    return {**summary, 'cards': cards, 'summarized': True, 'read_reference': reference,
+            **({'details_unavailable': True} if not preview else {})}
+
+
+def captured_canvas_read(history, reference: CanvasReadReference, *, current_turn: str | None):
+    """Resolve only previously returned evidence from this conversation."""
+    for turn_id, (context, results, subtasks, layout) in reversed(history.items()):
+        if reference.turn_id and turn_id != reference.turn_id:
+            continue
+        if turn_id == current_turn and not (reference.turn_id or reference.tool_call_id):
+            continue
+        for call_id, content in reversed(results.items()):
+            if reference.tool_call_id and call_id != reference.tool_call_id:
+                continue
+            identity = {'turn_id': turn_id, 'tool_call_id': call_id, 'card_id': reference.card_id}
+            if isinstance(content, dict):
+                if not (reference.turn_id and reference.tool_call_id) or reference.card_id:
+                    continue
+                if content.get('layout_preview'):
+                    if layout:
+                        return identity, CanvasAssistantLayout.model_validate(layout).preview_json()
+                    continue
+                if 'subtask_ids' not in content:
+                    return identity, content.get('original', content['content'])
+                ids = content['subtask_ids']
+                if all(task_id in subtasks for task_id in ids):
+                    tasks = [CanvasAssistantSubtask.model_validate(subtasks[task_id]).model_dump(mode='json') for task_id in ids]
+                    return identity, json.dumps(tasks, ensure_ascii=False)
+                continue
+            page = _canvas_read_payload(content) if context is not None else None
+            if page and (not reference.card_id or any(card['id'] == reference.card_id for card in page['cards'])):
+                frozen = _frozen_canvas_page(context, page)
+                if reference.card_id:
+                    frozen = next(card for card in frozen['cards'] if card['id'] == reference.card_id)
+                return identity, frozen
+    return None
+
+
+def _frozen_canvas_page(context, page):
+    if not page.get('summarized'):
+        return page
+    frozen = CanvasAssistantReadContext.model_validate(context)
+    cards = {card['id']: card for card in frozen.cards}
+    returned = [cards[card['id']] for card in page['cards']]
+    options = None
+    if 'view' in page:
+        options = CanvasReadOptions(**{key: page[key] for key in _READ_FILTER_FIELDS | {'view'} if key in page})
+    original = context_page(frozen, returned, offset=0, limit=len(returned), options=options)
+    return {**original, 'available_card_count': page['available_card_count'], 'next_offset': page['next_offset']}
+
+
+def _canvas_read_payload(content):
+    try:
+        payload = json.loads(content)
+    except (TypeError, ValueError):
+        return None
+    return payload if isinstance(payload, dict) and 'cards' in payload else None
+
+
+def canvas_read_page(message):
+    """Recognize a successful scoped page and leave historical fragments out of coverage."""
+    if message.type == 'tool' and message.name == 'read_canvas' and message.status == 'success':
+        return _canvas_read_payload(message.content)
+    return None
+
+
+def read_text_context_coverage(history):
+    """Recover the actual text page from the checkpointed user message."""
+    message = next(entry for entry in reversed(history) if entry.type == 'human')
+    marker = '\n本轮画布参考数据：\n'
+    candidates = [message.content] if isinstance(message.content, str) else [
+        part.get('text', '') for part in message.content if isinstance(part, dict) and part.get('type') == 'text'
+    ]
+    evidence = next((text for text in candidates if text.startswith('当前画布支持的卡片：') and marker in text), '')
+    if not evidence:
+        return None
+    payload, _ = json.JSONDecoder().raw_decode(evidence.split(marker, 1)[1])
+    return {card['id'] for card in payload['cards']}
+
+
+def read_canvas_pages(messages):
+    """Recover successful read receipts, including those from older checkpoints."""
+    return [page for message in messages if (page := canvas_read_page(message)) is not None]
+
+
+def has_canvas_detail(pages):
+    """Recognize a body read or an unfiltered read of an empty scope."""
+    return any(page.get('view') != 'summary' and (page['cards'] or
+               (page['available_card_count'] == 0 and not _READ_FILTER_FIELDS.intersection(page))) for page in pages)
+
+
+def read_context_coverage(pages, cards, display_titles):
+    """Count only bodies, using the union of the corresponding filters as the coverage scope."""
+    detail_pages = [page for page in pages if page.get('view') != 'summary']
+    observed = {card['id'] for page in detail_pages for card in page['cards']}
+    selectors = {(page.get('card_type'), tuple(page.get('card_ids', ())) or None, page.get('query'))
+                 for page in detail_pages}
+    if (None, None, None) in selectors:
+        return observed, len(cards)
+    candidates = {card['id'] for card_type, card_ids, query in selectors for card in filter_context_cards(
+        cards, display_titles, card_type=card_type, card_ids=card_ids, query=query)}
+    return observed, len(candidates)
+
+
+def compact_reference_groups(groups: list[dict]) -> list[dict]:
+    """Retain only the pasted group identity, display name, and selected membership."""
+    return [{'id': group['id'], 'name': group['name'][:120], 'card_ids': group['card_ids'][:20]}
+            for group in groups[:20]]
+
+
+async def resolve_external_canvas_cards(store, canvas_id, references):
+    """Freeze explicitly pasted card bodies through the ordinary canvas read boundary."""
+    snapshots = []
+    evidence = []
+    saved_references = []
+    for reference in references:
+        if reference.canvas_id == canvas_id:
+            raise HTTPException(422, 'Select local cards through the current canvas draft')
+        source = await store.get(reference.canvas_id)
+        document = source.document or {}
+        cards = {item['id']: item for item in document.get('cards', [])}
+        if any(card_id not in cards for card_id in reference.card_ids):
+            raise HTTPException(409, 'A referenced source card is no longer available')
+        names = {group['id']: group.get('name', group['id']) for group in document.get('groups', [])}
+        groups = [{'id': group.id, 'name': names.get(group.id, group.name), 'card_ids': group.card_ids}
+                  for group in reference.groups]
+        snapshot = {'canvas_id': source.id, 'name': document.get('name', source.id), 'revision': source.revision,
+                    'cards': [cards[card_id] for card_id in dict.fromkeys(reference.card_ids)]}
+        if groups:
+            snapshot['groups'] = groups
+        snapshots.append(snapshot)
+        observed = card_read_details(source.id, snapshot['cards'], document.get('display_titles') or {})
+        evidence.extend(observed)
+        source_evidence = {'canvas_id': source.id, 'revision': source.revision, 'name': snapshot['name'][:120],
+                           'cards': [{'card_id': card['card_id'], 'name': card['name'][:120]} for card in observed]}
+        if groups:
+            source_evidence['groups'] = compact_reference_groups(groups)
+        saved_references.append(source_evidence)
+    payload = json.dumps(snapshots, ensure_ascii=False)
+    if len(payload) > 24000:
+        raise HTTPException(422, 'Referenced canvas cards exceed the assistant reading limit')
+    return (payload if snapshots else None), evidence, saved_references

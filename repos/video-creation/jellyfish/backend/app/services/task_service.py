@@ -1,0 +1,682 @@
+"""任务生命周期的唯一写入口，所有调用方只报告事实或请求操作。
+
+每次调用在调用方的短事务内完成，调用方负责提交/回滚；网络 I/O 必须在事务外。
+终态、取消竞争、输出登记及领域交付在这里统一受 Task 行锁保护。
+"""
+
+from collections.abc import Awaitable, Callable, Sequence
+from copy import deepcopy
+from datetime import UTC, datetime, timedelta
+from uuid import uuid4
+
+from fastapi import HTTPException
+from sqlalchemy import delete, or_, select, update
+from sqlalchemy.ext.asyncio import AsyncSession
+
+from app.core.contracts.task_presentation import default_task_presentation
+from app.core.contracts.directing.storyboard_interaction import StoryboardAnswer
+from app.core.contracts.task import TASK_MEDIA_OUTPUT_EVENT, TASK_TEXT_DELTA_EVENT, TASK_TRACKING_INTERRUPTED, TERMINAL_TASK_STATUSES, TaskExecutionMode, TaskStatus
+from app.core.contracts.provider_media import RemoteCancellation
+from app.core.contracts.text_generation import TEXT_CHAT_PUBLIC_FIELD
+from app.models.generation_canvas import GenerationCanvas
+from app.models.studio import FileItem
+from app.models.task import Task, TaskInput, TaskOutput
+from app.schemas.interaction import ChatToolCall
+from app.schemas.storyboard_interaction import StoryboardDialogueMessage
+
+from app.services.one_shot_agents import ONE_SHOT_AGENTS
+from app.services.chat.tool_calls import close_unconfirmed_calls
+
+AWAITING_STORYBOARD_ANSWER = 'awaiting_storyboard_answer'
+CANVAS_MEDIA_PROCESSING = 'canvas_media_processing'
+AUTO_CHECK_DISPATCH = 'canvas_auto_check'
+SUBMISSION_IN_FLIGHT = 'submission_in_flight'
+SUBMISSION_UNKNOWN = 'submission_unknown'
+REMOTE_CANCEL_SENT = {"cancel_sending", "cancel_accepted"}
+TASK_KINDS = frozenset({
+    "text_chat", "canvas_check", CANVAS_MEDIA_PROCESSING, AUTO_CHECK_DISPATCH, "image_generation", "video_generation",
+    "directing_storyboard", "directing_design", "directing_review", "directing_review_revision",
+}) | frozenset(key for key, _version in ONE_SHOT_AGENTS)
+MEDIA_KINDS = frozenset({"image_generation", "video_generation"})
+Delivery = Callable[[AsyncSession, Task], Awaitable[None]]
+
+
+def utcnow() -> datetime:
+    """使用无时区 UTC 值，统一 MySQL 与 SQLite 的时间比较语义。"""
+    return datetime.now(UTC).replace(tzinfo=None)
+
+
+class TaskService:
+    """统一管理创建、领取、远端观察、取消、结果与终态。"""
+
+    def __init__(self, db: AsyncSession) -> None:
+        """绑定一个事务会话；实例不跨并发请求共享。"""
+        self.db = db
+
+    async def submit(
+        self, *, kind: str, snapshot: dict, title: str = "", target_type: str | None = None,
+        target_id: str | None = None, project_id: str | None = None,
+        expected_target_version: int | None = None, provider_id: str | None = None,
+        execution_mode: str = TaskExecutionMode.direct, retry_of_task_id: str | None = None,
+        inputs: Sequence[tuple[str, int, str]] = (), queue_timeout_seconds: int = 86400,
+        public_text_field: str | None = None,
+    ) -> Task:
+        """在提交业务事务中冻结一份输入，并登记受删除保护的参考文件。"""
+        if kind not in TASK_KINDS:
+            raise ValueError(f"unsupported task kind: {kind}")
+        mode = TaskExecutionMode(execution_mode)
+        if mode is TaskExecutionMode.remote and kind not in MEDIA_KINDS:
+            raise ValueError("only media tasks support remote execution")
+        if retry_of_task_id and await self.db.get(Task, retry_of_task_id) is None:
+            raise ValueError("retry source task not found")
+        positions = {(role, ordinal) for role, ordinal, _ in inputs}
+        if len(positions) != len(inputs) or any(not role or ordinal < 0 for role, ordinal, _ in inputs):
+            raise ValueError("task input positions must be unique and non-negative")
+        file_ids = sorted({file_id for _, _, file_id in inputs})
+        for file_id in file_ids:
+            file = await self.db.get(FileItem, file_id, with_for_update=True, populate_existing=True)
+            if file is None or file.delete_requested_at is not None or file.deleted_at is not None:
+                raise ValueError(f"input file is unavailable: {file_id}")
+        frozen_snapshot = deepcopy(snapshot)
+        if "task_result_presentation" not in frozen_snapshot:
+            presentation = default_task_presentation(kind)
+            if presentation is not None:
+                frozen_snapshot["task_result_presentation"] = presentation.model_dump(mode="json")
+        row = Task(
+            id=uuid4().hex, kind=kind, title=title[:255], target_type=target_type, target_id=target_id,
+            project_id=project_id, expected_target_version=expected_target_version,
+            provider_id=provider_id, execution_mode=mode, input_snapshot=frozen_snapshot,
+            public_text_field=public_text_field,
+            status=TaskStatus.queued, stage="queued", progress=0,
+            deadline_at=utcnow() + timedelta(seconds=queue_timeout_seconds),
+            retry_of_task_id=retry_of_task_id,
+        )
+        self.db.add(row)
+        await self.db.flush()
+        self._publish_status(row)
+        self.db.add_all([TaskInput(task_id=row.id, role_path=role, ordinal=ordinal, file_id=file_id)
+                         for role, ordinal, file_id in inputs])
+        await self.db.flush()
+        return row
+
+    async def delete_retired_tasks(self, task_ids: Sequence[str]) -> None:
+        """清理已解除业务引用的开发库历史任务。"""
+        await self.db.execute(delete(Task).where(Task.id.in_(task_ids)))
+
+    async def retry(self, task_id: str, *, request_id: str, reject_active: bool) -> tuple[Task, bool]:
+        """复制原任务输入，按原任务和动作标识重放受理；调用方负责核对业务准入与占用锁。"""
+        source = await self._lock(task_id)
+        if source is None:
+            raise HTTPException(404, detail="Task not found")
+        existing = await self.db.scalar(select(Task).where(
+            Task.retry_of_task_id == source.id,
+            Task.input_snapshot["retry_request_id"].as_string() == request_id,
+        ))
+        if existing is not None:
+            return existing, True
+        if source.status not in TERMINAL_TASK_STATUSES:
+            raise HTTPException(409, detail="task_retry_requires_terminal")
+        if reject_active:
+            active = await self.db.scalar(select(Task.id).where(
+                Task.kind == source.kind, Task.target_type == source.target_type, Task.target_id == source.target_id,
+                Task.status.in_((TaskStatus.queued, TaskStatus.running)),
+            ).limit(1))
+            if active is not None:
+                raise HTTPException(409, detail="task_target_busy")
+        snapshot = {key: value for key, value in source.input_snapshot.items() if key != "agent_request_id"}
+        snapshot["retry_request_id"] = request_id
+        input_files = (await self.db.execute(select(TaskInput.role_path, TaskInput.ordinal, TaskInput.file_id)
+                       .where(TaskInput.task_id == source.id))).all()
+        try:
+            child = await self.submit(
+                kind=source.kind, snapshot=snapshot, title=source.title, target_type=source.target_type,
+                target_id=source.target_id, project_id=source.project_id, provider_id=source.provider_id,
+                expected_target_version=source.expected_target_version, execution_mode=TaskExecutionMode(source.execution_mode),
+                retry_of_task_id=source.id, inputs=[tuple(row) for row in input_files],
+                public_text_field=source.public_text_field,
+            )
+        except ValueError as error:
+            raise HTTPException(409, detail="task_retry_input_unavailable") from error
+        return child, False
+
+    async def claim(self, task_id: str, *, worker_id: str, timeout_seconds: int = 1800) -> bool:
+        """原子领取一次；重复领取、过期和取消任务不获得执行权。"""
+        now = utcnow()
+        result = await self.db.execute(
+            update(Task).where(
+                Task.id == task_id, Task.status == TaskStatus.queued,
+                Task.cancel_requested_at.is_(None),
+                or_(Task.deadline_at.is_(None), Task.deadline_at > now),
+            ).values(status=TaskStatus.running, stage="submitting", worker_instance_id=worker_id,
+                     started_at=now, deadline_at=now + timedelta(seconds=timeout_seconds), progress=0)
+        )
+        if result.rowcount:
+            row = await self.db.get(Task, task_id, populate_existing=True)
+            await self._sync_target(row)
+            await self.db.flush()
+        return bool(result.rowcount)
+
+    async def claim_next(self, *, worker_id: str, kinds: Sequence[str], timeout_seconds: int = 1800) -> Task | None:
+        """有容量时才从相应任务类型领取一条，行锁在短事务提交后释放。"""
+        row = await self.db.scalar(select(Task).where(
+            Task.status == TaskStatus.queued, Task.kind.in_(kinds),
+            Task.cancel_requested_at.is_(None),
+            or_(Task.deadline_at.is_(None), Task.deadline_at > utcnow()),
+        ).order_by(Task.created_at, Task.id).limit(1).with_for_update(skip_locked=True))
+        if row is None or not await self.claim(row.id, worker_id=worker_id, timeout_seconds=timeout_seconds):
+            return None
+        await self.db.refresh(row)
+        return row
+
+    async def record_submission(
+        self, task_id: str, *, provider_task_id: str | None, tracking_seconds: int = 86400,
+        expected_stage: str | None = None,
+    ) -> Task | None:
+        """受理 ID 必须非空且只登记一次；缺失直接失败，不重新 create。"""
+        row = await self._lock(task_id)
+        if row is None or row.status != TaskStatus.running:
+            return row
+        if expected_stage is not None and row.stage != expected_stage:
+            return row
+        if row.execution_mode != TaskExecutionMode.remote:
+            raise ValueError("direct task cannot record a remote submission")
+        tracked_approval = row.stage in (SUBMISSION_IN_FLIGHT, SUBMISSION_UNKNOWN)
+        remote_id = (provider_task_id or "").strip()
+        if not remote_id:
+            return await self.finish(task_id, error_code="provider_task_id_missing", error="供应商成功响应缺少任务 ID")
+        if len(remote_id) > 255:
+            return await self.finish(task_id, error_code="provider_task_id_invalid", error="供应商任务 ID 无效")
+        if row.provider_task_id:
+            if row.provider_task_id != remote_id:
+                raise ValueError("provider task id is immutable")
+            return row
+        row.provider_task_id = remote_id
+        row.remote_status = "submitted"
+        row.stage = "polling"
+        row.next_poll_at = utcnow()
+        row.deadline_at = utcnow() + timedelta(seconds=tracking_seconds)
+        if tracked_approval:
+            row.error_code = row.error_message = None
+        await self.db.flush()
+        if tracked_approval:
+            await self._sync_target(row)
+        else:
+            self._publish_status(row)
+        return row
+
+    async def begin_provider_submission(self, task_id: str, *, worker_id: str, lookup_supported: bool = False) -> bool:
+        """对已获批媒体调用，在网络 I/O 之前记录不可自动重提的边界。"""
+        row = await self._lock(task_id)
+        if (row is None or row.status != TaskStatus.running or row.stage != 'submitting'
+                or row.worker_instance_id != worker_id):
+            return False
+        if row.cancel_requested_at:
+            await self.finish(task_id, cancelled=True)
+            return False
+        row.stage = SUBMISSION_IN_FLIGHT
+        if lookup_supported:
+            row.next_poll_at = utcnow()
+        await self.db.flush()
+        await self._sync_target(row)
+        return True
+
+    async def mark_provider_submission_unknown(self, task_id: str) -> bool:
+        """保留原提交身份，等待可信对账事实。"""
+        row = await self._lock(task_id)
+        if (row is None or row.status != TaskStatus.running or row.provider_task_id
+                or row.stage not in (SUBMISSION_IN_FLIGHT, SUBMISSION_UNKNOWN)):
+            return False
+        if row.cancel_requested_at:
+            await self.finish(task_id, cancelled=True)
+        elif row.stage != SUBMISSION_UNKNOWN:
+            row.stage = SUBMISSION_UNKNOWN
+            row.deadline_at = None
+            row.error_code = SUBMISSION_UNKNOWN
+            row.error_message = '供应商受理结果未确定，系统会保留原任务等待核对'
+            await self.db.flush()
+            await self._sync_target(row)
+        return True
+
+    async def defer_submission_lookup(self, task_id: str) -> bool:
+        """保留不确定任务，限制临时故障或未找到受理记录时的查询频率。"""
+        row = await self._lock(task_id)
+        now = utcnow()
+        if (row is None or (row.status, row.stage, row.provider_task_id) != (TaskStatus.running, SUBMISSION_UNKNOWN, None)
+                or row.next_poll_at is None or row.next_poll_at > now):
+            return False
+        row.next_poll_at = now + timedelta(seconds=30)
+        return True
+
+    async def record_poll_result(
+        self, task_id: str, *, remote_status: str | None = None, error: str | None = None,
+        next_poll_seconds: int = 5, failure_message: str | None = None, keep_tracking: bool = False,
+    ) -> Task | None:
+        """保存一次观察；远端成功仅进入收取阶段，不能直接完成本地任务。"""
+        row = await self._lock(task_id)
+        if row is None or row.status != TaskStatus.running:
+            return row
+        if not row.provider_task_id:
+            return await self.finish(task_id, error_code="provider_task_id_missing", error="缺少供应商任务 ID")
+        row.last_polled_at = utcnow()
+        row.last_poll_error = error[:2048] if error else None
+        row.next_poll_at = utcnow() + timedelta(seconds=max(1, next_poll_seconds))
+        if keep_tracking and row.deadline_at and row.deadline_at <= row.last_polled_at:
+            row.deadline_at = None
+        if error:
+            await self.db.flush()
+            return row
+        if remote_status != "running" or row.remote_status not in REMOTE_CANCEL_SENT:
+            row.remote_status = remote_status
+        if remote_status == "failed":
+            return await self.finish(task_id, error_code="provider_failed", error=failure_message or "供应商生成失败")
+        if remote_status == "cancelled":
+            return await self.finish(task_id, cancelled=True)
+        next_stage = "saving" if remote_status == "succeeded" else "polling"
+        if row.stage != next_stage:
+            row.stage = next_stage
+            self._publish_status(row)
+        await self.db.flush()
+        return row
+
+    async def begin_remote_cancel(self, task_id: str) -> bool:
+        """保存取消请求发送边界，恢复时查询原任务，避免重复发送。"""
+        row = await self._lock(task_id)
+        if (row is None or row.status != TaskStatus.running or not row.provider_task_id
+                or not row.cancel_requested_at or row.remote_status in REMOTE_CANCEL_SENT):
+            return False
+        row.remote_status = "cancel_sending"
+        row.next_poll_at = utcnow() + timedelta(seconds=5)
+        await self.db.flush()
+        return True
+
+    async def record_remote_cancel(self, task_id: str, outcome: RemoteCancellation) -> None:
+        """保存供应商回执；只在供应商确认时登记远端已取消。"""
+        row = await self._lock(task_id)
+        if row is None or row.status != TaskStatus.running or row.remote_status != "cancel_sending":
+            return
+        row.remote_status = "cancelled" if outcome == "confirmed" else f"cancel_{outcome}"
+        if outcome == "accepted":
+            self._publish_status(row)
+            await self.db.flush()
+        else:
+            await self.finish(task_id, cancelled=True)
+
+    async def report_progress(self, task_id: str, *, progress: int | None, stage: str) -> None:
+        """更新活动任务进度；终态不可被迟到事件修改。"""
+        if progress is not None and not 0 <= progress <= 100:
+            raise ValueError("progress must be between 0 and 100")
+        await self.db.execute(update(Task).where(Task.id == task_id, Task.status == TaskStatus.running)
+                              .values(progress=progress, stage=stage))
+        row = await self._lock(task_id)
+        if row is not None and row.status == TaskStatus.running:
+            await self._sync_target(row)
+
+    async def checkpoint_storyboard_review(self, task_id: str, draft: dict, *, stage: str, repair: dict | None = None,
+                                           used_seconds: float | None = None) -> bool:
+        """Persist the validated draft and repair progress before calling the model."""
+        row = await self._lock(task_id)
+        if (row is None or row.kind not in ('directing_storyboard', 'directing_storyboard_check')
+                or row.status != TaskStatus.running or row.cancel_requested_at):
+            return False
+        repaired = (draft.get('storyboard_structure') or {}).get('grounded_repair_details', [])
+        previous = ((row.result or {}).get('storyboard_structure') or {}).get('grounded_repair_details', [])
+        added = [description for description in repaired if description not in previous]
+        if added:
+            message = StoryboardDialogueMessage(id=uuid4().hex, role='assistant', text='已完成可核实的局部修正。', result_details=added)
+            self._storyboard_event(row, 'storyboard.message', message.model_dump(mode='json'))
+        row.result = deepcopy(draft)
+        row.stage = stage
+        if repair:
+            state = row.storyboard_interaction or {}
+            scopes = (state.get('repair') or {}).get('attempted_scopes', [])
+            row.storyboard_interaction = {**state, 'repair': {
+                **repair, 'attempted_scopes': list(dict.fromkeys([*scopes, repair['scope']])),
+            }}
+        if used_seconds is not None:
+            state = row.storyboard_interaction or {}
+            row.storyboard_interaction = {**state, 'used_seconds': used_seconds,
+                'claim_start_used_seconds': (state.get('used_seconds', 0) if state.get('claim_start_used_seconds') is None
+                                            else state['claim_start_used_seconds'])}
+        self._publish_status(row)
+        await self.db.flush()
+        return True
+
+    @staticmethod
+    def _storyboard_event(row: Task, event: str, payload: dict, **state) -> None:
+        previous = row.storyboard_interaction or {}
+        row.storyboard_interaction = {**previous, **state,
+            'events': [*previous.get('events', []), {'type': event, 'payload': payload}]}
+
+    def _close_storyboard_tools(self, row: Task) -> None:
+        events = (row.storyboard_interaction or {}).get('events', [])
+        latest = {event['payload']['id']: ChatToolCall.model_validate(event['payload'])
+                  for event in events if event['type'].startswith('tool.')}
+        for call in close_unconfirmed_calls(list(latest.values())):
+            if call.state != latest[call.id].state:
+                self._storyboard_event(row, 'tool.failed', call.model_dump(mode='json'))
+
+    async def publish_storyboard_tool(self, task_id: str, worker_id: str, *, event: str, payload: dict) -> None:
+        """Record a public lifecycle update for a tool selected in the active loop."""
+        row = await self._lock(task_id)
+        if row and row.status == TaskStatus.running and row.worker_instance_id == worker_id:
+            self._storyboard_event(row, event, payload)
+            await self.db.flush()
+
+    async def pause_storyboard(self, task_id: str, worker_id: str, *, draft: dict, question: dict,
+                               question_scope: str, used_seconds: float, phase: str = 'review', proposal: dict | None = None, capability: dict | None = None) -> bool:
+        """Release the Worker slot and keep the current draft and question in one commit."""
+        row = await self._lock(task_id)
+        if row is None or row.status != TaskStatus.running or row.worker_instance_id != worker_id:
+            return False
+        if row.cancel_requested_at is not None:
+            await self.finish(task_id, cancelled=True)
+            return False
+        row.stage = AWAITING_STORYBOARD_ANSWER
+        row.worker_instance_id = row.deadline_at = row.progress = None
+        row.result = deepcopy(draft)
+        self._storyboard_event(row, 'storyboard.question', question, pending=question,
+                               pending_scope=question_scope, pending_phase=phase, pending_proposal=proposal, pending_capability=capability,
+                               resume=None, repair=None, used_seconds=used_seconds, claim_start_used_seconds=None)
+        self._publish_status(row)
+        await self.db.flush()
+        return True
+
+    async def answer_storyboard_question(self, task_id: str, command: StoryboardAnswer, *, current_scene: bool) -> int:
+        """Commit one answer per question and make the same task claimable again."""
+        row = await self._lock(task_id)
+        if row is None:
+            raise HTTPException(404, 'Chat session not found')
+        state = row.storyboard_interaction or {}
+        answers = state.get('answers', {})
+        answer = command.model_dump(mode='json', exclude={'feedback_id'})
+        if previous := answers.get(command.question_id):
+            if previous['answer'] == answer:
+                return previous['cursor']
+            raise HTTPException(409, '此问题已收到答复，请刷新后重新核对')
+        question = state.get('pending')
+        matches = question and (command.question_id, command.draft_revision) == (question['id'], question['draft_revision'])
+        if (not current_scene or not matches or row.cancel_requested_at
+                or (row.status, row.stage) != (TaskStatus.running, AWAITING_STORYBOARD_ANSWER)):
+            raise HTTPException(409, '问题或草案版本已更新，请刷新后重试')
+        canvas_revision = await self.db.scalar(select(GenerationCanvas.revision).where(
+            GenerationCanvas.id == row.input_snapshot['canvas_id'], GenerationCanvas.project_id == row.project_id,
+            GenerationCanvas.sequence_id == row.target_id).with_for_update())
+        if canvas_revision != row.input_snapshot['interactive_initial_revision']:
+            raise HTTPException(409, '画布版本已更新，请刷新后重新核对')
+        cursor = len(state.get('events', []))
+        label = {'agree': '同意建议', 'reject': '拒绝建议', 'opinion': '其他意见'}[command.action]
+        text = f"「{question['question']}」：{label}。"
+        if command.opinion:
+            text = f"{text} {command.opinion}"
+        message = StoryboardDialogueMessage(id=uuid4().hex, role='user', text=text, question_id=command.question_id,
+                                            question_resolved=True)
+        resume = {'answer': answer, 'question': question, 'scope': state['pending_scope'],
+                  'phase': state.get('pending_phase', 'review'), 'cursor': cursor, 'proposal': state.get('pending_proposal'),
+                  'capability': state.get('pending_capability')}
+        self._storyboard_event(row, 'storyboard.message', message.model_dump(mode='json'),
+                               pending=None, pending_proposal=None, pending_capability=None, resume=resume, answers={**answers, command.question_id: resume})
+        paused = next((event['payload'] for event in reversed(state.get('events', [])) if event['type'] == 'tool.paused'), None)
+        if paused:
+            self._storyboard_event(row, 'tool.completed', {**paused, 'state': 'completed'})
+        row.status, row.stage = TaskStatus.queued, 'queued'
+        row.started_at = None
+        row.deadline_at = utcnow() + timedelta(days=1)
+        self._publish_status(row)
+        await self.db.flush()
+        return cursor
+
+    async def record_storyboard_feedback(self, task: Task, feedback_id: str, command: dict, reply: str,
+                                         *, pending: dict | None = None, failed_suggestion: str | None = None) -> int:
+        """Append read-only feedback and an optional replacement card under the task lock."""
+        state = task.storyboard_interaction or {}
+        cursor = len(state.get('events', []))
+        self._storyboard_event(task, 'storyboard.message', StoryboardDialogueMessage(
+            id=uuid4().hex, role='user', text=command.get('opinion') or '拒绝建议',
+            question_id=command['question_id'], question_resolved=bool(pending or failed_suggestion)).model_dump(mode='json'))
+        self._storyboard_event(task, 'storyboard.message', StoryboardDialogueMessage(
+            id=uuid4().hex, role='assistant', text=reply, question_id=command['question_id'],
+            question_resolved=False).model_dump(mode='json'),
+            feedback_receipts={**state.get('feedback_receipts', {}), feedback_id: {'command': command, 'cursor': cursor}},
+            failed_suggestion=failed_suggestion or state.get('failed_suggestion'))
+        if pending:
+            self._storyboard_event(task, 'storyboard.question', pending['question'], pending=pending['question'],
+                                   pending_proposal=pending['proposal'], pending_capability=pending.get('capability'),
+                                   pending_phase=pending.get('phase') or state.get('pending_phase', 'review'))
+        await self.db.flush()
+        return cursor
+
+    async def record_storyboard_retry(self, task: Task, text: str) -> None:
+        """Record the accepted retry decision with the new task's admission."""
+        message = StoryboardDialogueMessage(id=uuid4().hex, role='user', text=text)
+        self._storyboard_event(task, 'storyboard.message', message.model_dump(mode='json'))
+        await self.db.flush()
+
+    async def record_storyboard_outcome(self, task: Task, text: str, *, details: list[str] | None = None) -> None:
+        """Project an actual result in the same transaction as the task outcome."""
+        self._close_storyboard_tools(task)
+        state = task.storyboard_interaction or {}
+        question = (state.get('resume') or {}).get('question') or state.get('pending')
+        message = StoryboardDialogueMessage(id=uuid4().hex, role='assistant', text=text,
+                                           question_id=question['id'] if question else None,
+                                           question_resolved=True if state.get('pending') else None, result_details=details or [])
+        self._storyboard_event(task, 'storyboard.message', message.model_dump(mode='json'), pending=None)
+        await self.db.flush()
+
+    async def request_cancel(self, task_id: str, *, reason: str | None = None) -> Task | None:
+        """排队任务立即取消，执行任务只登记意图，由统一终结规则裁决。"""
+        row = await self._lock(task_id)
+        if row is None or row.status in TERMINAL_TASK_STATUSES:
+            return row
+        if row.cancel_requested_at is None:
+            row.cancel_requested_at = utcnow()
+            row.cancel_reason = (reason or "")[:255] or None
+        if row.status == TaskStatus.queued or row.stage in (SUBMISSION_UNKNOWN, AWAITING_STORYBOARD_ANSWER):
+            return await self.finish(task_id, cancelled=True)
+        await self.db.flush()
+        await self._sync_target(row)
+        return row
+
+    async def add_output(self, task_id: str, *, ordinal: int, file_id: str) -> TaskOutput | None:
+        """在 Task 行锁下登记完整文件，重复收取必须指向相同文件。"""
+        row = await self._lock(task_id)
+        if row is None or row.status != TaskStatus.running:
+            return None
+        if ordinal < 0:
+            raise ValueError("output ordinal must be non-negative")
+        file = await self.db.get(FileItem, file_id, with_for_update=True, populate_existing=True)
+        if file is None or file.delete_requested_at is not None or file.deleted_at is not None:
+            raise ValueError("output file is unavailable")
+        output = await self.db.get(TaskOutput, (task_id, ordinal))
+        if output is not None:
+            if output.file_id != file_id:
+                raise ValueError("task output is immutable")
+            return output
+        output = TaskOutput(task_id=task_id, ordinal=ordinal, file_id=file_id)
+        self.db.add(output)
+        if row.kind in MEDIA_KINDS:
+            from app.services.task_events import append_task_event
+            append_task_event(self.db, row, TASK_MEDIA_OUTPUT_EVENT, {
+                "ordinal": ordinal, "file_id": file_id, "media_type": file.type,
+            })
+        await self.db.flush()
+        return output
+
+    async def finish(
+        self, task_id: str, *, result: dict | None = None, error_code: str | None = None,
+        error: str | None = None, cancelled: bool = False, deliver: Delivery | None = None,
+    ) -> Task | None:
+        """唯一终态入口：锁定任务后先裁决取消，再原子发布业务结果与终态。
+
+        deliver 只允许数据库业务写入，不能执行网络 I/O 或自行提交事务。
+        交付异常回滚当前事务，由执行器在新事务报告失败。
+        """
+        row = await self._lock(task_id)
+        if row is None or row.status in TERMINAL_TASK_STATUSES:
+            return row
+        if cancelled or row.cancel_requested_at is not None:
+            status = TaskStatus.cancelled
+            if error_code != TASK_TRACKING_INTERRUPTED:
+                error_code, error = "task_cancelled", row.cancel_reason or "任务已取消"
+        elif error_code or error:
+            status = TaskStatus.failed
+            error_code = error_code or "execution_failed"
+        else:
+            if row.status != TaskStatus.running:
+                raise ValueError("only running tasks can succeed")
+            if row.kind in MEDIA_KINDS:
+                outputs = list(await self.db.scalars(select(TaskOutput).where(TaskOutput.task_id == task_id)))
+                expected = int((row.input_snapshot.get("operation_input") or {}).get("count", 1))
+                if sorted(output.ordinal for output in outputs) != list(range(expected)):
+                    raise ValueError("all media outputs must be saved before completing a task")
+            if deliver is not None:
+                await deliver(self.db, row)
+            status = TaskStatus.succeeded
+        row.status = status
+        row.stage = "finished"
+        row.finished_at = utcnow()
+        row.next_poll_at = None
+        row.error_code = error_code
+        row.error_message = error
+        if status == TaskStatus.succeeded or status == TaskStatus.failed and result is not None:
+            row.result = deepcopy(result)
+        if status == TaskStatus.succeeded:
+            row.progress = 100
+        await self.db.flush()
+        if status != TaskStatus.succeeded and 'interactive_initial_revision' in row.input_snapshot:
+            await self.record_storyboard_outcome(row, error or '分镜生成失败。')
+        await self._sync_target(row)
+        return row
+
+    async def record_storyboard_application_error(self, task: Task, reason: str) -> None:
+        """Attach a save rejection to the completed draft in its terminal transaction."""
+        task.result = {**task.result, 'application_error': reason}
+        await self.db.flush()
+
+    async def interrupt_previous_workers(self, *, worker_id: str) -> int:
+        """单 Worker 启动时中断旧本地请求；有远端 ID 的媒体继续查询。"""
+        rows = list(await self.db.scalars(select(Task).where(
+            Task.status == TaskStatus.running, Task.stage != AWAITING_STORYBOARD_ANSWER,
+            or_(Task.worker_instance_id.is_(None), Task.worker_instance_id != worker_id),
+            or_(Task.execution_mode == TaskExecutionMode.direct, Task.provider_task_id.is_(None)),
+        )))
+        for row in rows:
+            if row.kind == AUTO_CHECK_DISPATCH and await self.requeue_automatic_dispatch(row.id):
+                continue
+            if row.kind == 'directing_storyboard' and await self.requeue_storyboard(row.id, worker_id=row.worker_instance_id, stopped=False):
+                continue
+            if row.stage in (SUBMISSION_IN_FLIGHT, SUBMISSION_UNKNOWN) and await self.mark_provider_submission_unknown(row.id):
+                continue
+            await self.finish(row.id, error_code="submission_interrupted" if row.execution_mode == "remote" else "execution_interrupted",
+                              error="服务重启，任务已中断，请重新提交")
+        return len(rows)
+
+    async def requeue_storyboard(self, task_id: str, *, worker_id: str | None, stopped: bool = True) -> bool:
+        """Return an interrupted interactive task with a committed draft to the same queue."""
+        row = await self._lock(task_id)
+        if row is None or (row.status, row.worker_instance_id) != (TaskStatus.running, worker_id) or row.cancel_requested_at:
+            return False
+        if (row.kind != 'directing_storyboard' or 'interactive_initial_revision' not in row.input_snapshot
+                or row.stage == AWAITING_STORYBOARD_ANSWER
+                or not (set(row.result or {}) & {'review_draft', 'storyboard_structure'})):
+            return False
+        now = utcnow()
+        # After a crash only the last committed update establishes active time.
+        elapsed = max(0, ((now if stopped else row.updated_at) - row.started_at).total_seconds()) if row.started_at else 0
+        state = row.storyboard_interaction or {}
+        saved = state.get('used_seconds', 0)
+        claim_start = state.get('claim_start_used_seconds')
+        # A checkpoint already includes the active claim through its measured save time.
+        recovered = max(saved, (saved if claim_start is None else claim_start) + elapsed)
+        row.storyboard_interaction = {**state, 'used_seconds': recovered, 'claim_start_used_seconds': None}
+        self._close_storyboard_tools(row)
+        row.status, row.stage = TaskStatus.queued, 'queued'
+        row.worker_instance_id = row.started_at = None
+        row.deadline_at = now + timedelta(days=1)
+        self._publish_status(row)
+        await self.db.flush()
+        return True
+
+    async def requeue_automatic_dispatch(self, task_id: str) -> bool:
+        """Retry a DB-only dispatch whose report writes and terminal status commit together."""
+        row = await self._lock(task_id)
+        if row is None or row.kind != AUTO_CHECK_DISPATCH or row.status != TaskStatus.running or row.cancel_requested_at:
+            return False
+        row.status, row.stage = TaskStatus.queued, 'queued'
+        row.worker_instance_id, row.started_at = None, None
+        row.deadline_at = utcnow() + timedelta(seconds=86400)
+        self._publish_status(row)
+        await self.db.flush()
+        return True
+
+    async def expire_tasks(self) -> int:
+        """结束超期排队/本地执行，远端跟踪期限由 Poller 最后核对后结束。"""
+        rows = list(await self.db.scalars(select(Task).where(
+            Task.status.in_([TaskStatus.queued, TaskStatus.running]), Task.deadline_at <= utcnow(),
+            or_(Task.status == TaskStatus.queued, Task.execution_mode == TaskExecutionMode.direct,
+                Task.provider_task_id.is_(None)),
+        )))
+        for row in rows:
+            if row.stage == SUBMISSION_IN_FLIGHT and await self.mark_provider_submission_unknown(row.id):
+                continue
+            await self.finish(row.id, error_code="queue_expired" if row.status == TaskStatus.queued else "execution_timeout",
+                              error="任务等待或执行超时")
+        return len(rows)
+
+    async def _lock(self, task_id: str) -> Task | None:
+        """统一取得最新任务行，先 flush 同事务事实，避免覆盖未提交的取消/受理信息。"""
+        await self.db.flush()
+        return await self.db.scalar(select(Task).where(Task.id == task_id).with_for_update()
+                                    .execution_options(populate_existing=True))
+
+
+    def _publish_status(self, row: Task) -> None:
+        """Save a public status projection in the same transaction as the change."""
+        from app.services.task_events import append_task_status
+        append_task_status(self.db, row)
+
+    async def _sync_target(self, row: Task, *, delta: str | None = None) -> None:
+        """Publish task status and domain updates in the transaction that changes the task."""
+        if delta is None:
+            self._publish_status(row)
+        if row.target_type == 'canvas_node':
+            from app.services.generation_canvas.settlement import sync_task_fact
+            await sync_task_fact(self.db, row, delta=delta)
+        elif row.kind == CANVAS_MEDIA_PROCESSING and row.status in TERMINAL_TASK_STATUSES:
+            from app.services.generation_canvas.events import append_event, event_head
+            from app.models.generation_canvas import CanvasEventHead
+            canvas_id = row.input_snapshot['canvas_id']
+            if await self.db.get(CanvasEventHead, canvas_id):
+                await append_event(self.db, await event_head(self.db, canvas_id), 'processor.updated',
+                                   payload={'card_id': row.input_snapshot['card_id']})
+        elif row.target_type == "experiment_session" and row.kind in MEDIA_KINDS:
+            from app.services.studio.media_receipts import publish_media_fact
+            await publish_media_fact(self.db, row.id, row.target_id)
+        elif row.target_type == "experiment_session" and row.input_snapshot.get("agent_output_version") is not None:
+            from app.services.studio.experiment_messages import publish_analysis_task_message
+            await publish_analysis_task_message(self.db, row.id, row.target_id)
+
+    async def append_canvas_text(self, task_id: str, delta: str, *, field: str = TEXT_CHAT_PUBLIC_FIELD) -> bool:
+        """Commit a canvas text batch and its canvas projection under the task lock."""
+        return await self.append_public_text(task_id, delta, field=field, canvas=True)
+
+    async def append_public_text(self, task_id: str, delta: str, *, field: str, canvas: bool = False) -> bool:
+        """Write a batch only for the admitted public text field."""
+        row = await self._lock(task_id)
+        if row is None or row.status != TaskStatus.running or row.cancel_requested_at is not None:
+            if row is not None and row.status == TaskStatus.running and row.cancel_requested_at is not None:
+                await self.finish(task_id, cancelled=True)
+            return False
+        if canvas and row.target_type != 'canvas_node':
+            raise ValueError('stream target is not a canvas node')
+        if not canvas and row.public_text_field != field:
+            raise ValueError('stream field was not admitted for public output')
+        if row.stage != 'generating':
+            row.stage = 'generating'
+            self._publish_status(row)
+        if row.public_text_field == field:
+            from app.services.task_events import append_task_event
+            append_task_event(self.db, row, TASK_TEXT_DELTA_EVENT, {"field": field, "delta": delta})
+        await self.db.flush()
+        if canvas:
+            await self._sync_target(row, delta=delta)
+        return True

@@ -1,0 +1,140 @@
+import type { VideoCard } from './videoCardOptions'
+import { useUiText } from '../../../uiText'
+import { useContext, useEffect, useId, useLayoutEffect, useRef, useState } from 'react'
+import { CanvasEditorTitle } from './CanvasCardEditor'
+import { CaretDownOutlined, CaretRightOutlined } from '@ant-design/icons'
+import { Input, InputNumber, Popover, Select, Switch, Tooltip, theme, type GetRef, type InputRef } from 'antd'
+import type { CanvasImageModeCapability, CanvasModelCapability, ImageModelCard } from '../../../services/generated'
+import { videoAudioCapabilities, videoRatios, type CanvasVideoMode, type videoOutputChoices } from './videoCardOptions'
+
+type Props<T> = { card: T; capability?: CanvasModelCapability; disabled?: boolean; onChange: (next: T) => void }
+const options = (values: string[] = []) => values.map(value => ({ value, label: value }))
+
+/** 已核实的能力决定控件可见性；隐藏不支持参数时保留原配置供预检诊断。 */
+export function ImageModelParameters({ card, capability, disabled, onChange, mode }: Props<ImageModelCard> & { mode?: CanvasImageModeCapability }) {
+  const uiText = useUiText()
+  const config = card.config || {}
+  const profiles = mode?.resolution_profiles || capability?.resolution_profiles || {}
+  const ratios = mode ? Object.keys(profiles).sort() : capability?.ratios || []
+  const resolutions = Object.keys(profiles[config.target_ratio || ''] || {})
+  const supportsResolution = Object.keys(profiles).length > 0
+  const defaultResolution = !mode || !config.target_ratio || resolutions.includes(mode.default_resolution_profile)
+  const maxCount = mode?.max_count ?? capability?.max_count
+  return <>
+    {(ratios.length > 0 || config.target_ratio) && <Select size="small" bordered={false} disabled={disabled} aria-label={uiText("图片画幅")} data-diagnostic-control="target_ratio" value={config.target_ratio || 'default'}
+      options={[{ value: 'default', label: uiText("默认画幅") }, ...options(ratios)]} onChange={value => onChange({ ...card, config: { ...config, target_ratio: value === 'default' ? null : value } })} />}
+    {(supportsResolution || config.resolution_profile) && <Select size="small" bordered={false} disabled={disabled || (!resolutions.length && !config.resolution_profile)} aria-label={uiText("图片分辨率")} data-diagnostic-control="resolution_profile" placeholder={uiText("分辨率")} title={!resolutions.length ? uiText("先选择支持的画幅") : undefined} value={config.resolution_profile || (defaultResolution ? 'default' : undefined)}
+      options={[...(defaultResolution ? [{ value: 'default', label: uiText("默认分辨率") }] : []), ...options(resolutions)]} onChange={value => onChange({ ...card, config: { ...config, resolution_profile: value === 'default' ? null : value } })} />}
+    {typeof capability?.min_count === 'number' && typeof maxCount === 'number' && <InputNumber size="small" bordered={false} disabled={disabled} aria-label={uiText("图片数量")} data-diagnostic-control="count" value={config.count ?? 1} min={capability.min_count} max={maxCount}
+      formatter={value => Number(value) === 1 ? uiText("1 张") : uiText("{{value}} 张", { value: value ?? '' })} parser={value => Number(value?.replace(/[^\d]/g, ''))}
+      onChange={value => onChange({ ...card, config: { ...config, count: value ?? 1 } })} />}
+  </>
+}
+
+export function VideoModelParameters({ card, capability, disabled, onChange, mode, output, secondsDraft, onSecondsDraftChange, onSecondsCommit }: Props<VideoCard> & {
+  mode: CanvasVideoMode; output: ReturnType<typeof videoOutputChoices>; secondsDraft?: string
+  onSecondsDraftChange: (value: string) => void; onSecondsCommit: () => void
+}) {
+  const uiText = useUiText()
+  const editor = useContext(CanvasEditorTitle)
+  const advancedId = useId()
+  const advancedTrigger = useRef<HTMLButtonElement>(null)
+  const advancedPopup = useRef<GetRef<typeof Popover>>(null)
+  const [advancedOpen, setAdvancedOpen] = useState(false)
+  useEffect(() => {
+    if (!editor?.open) setAdvancedOpen(false)
+  }, [editor?.open])
+  useLayoutEffect(() => {
+    const anchor = advancedTrigger.current?.closest('.generation-card-editor')
+    if (!advancedOpen || !anchor) return
+    // Panning can move the editor without resizing or scrolling the popup container.
+    const observer = new MutationObserver(() => advancedPopup.current?.forceAlign())
+    observer.observe(anchor, { attributes: true, attributeFilter: ['style', 'data-expanded'] })
+    return () => observer.disconnect()
+  }, [advancedOpen])
+  const secondsId = useId()
+  const { token } = theme.useToken()
+  const config = card.config || {}
+  const { resolutions, resolution, duration, defaultSeconds, secondsIssue, invalidSeconds, needsResolution, min, max } = output
+  const seconds = secondsDraft ?? String(config.seconds ?? '')
+  const secondsHint = needsResolution ? uiText("视频时长（秒）") : Array.isArray(duration) ? uiText("仅支持 {{values}} 秒", { values: duration.join(uiText("、")) })
+    : min !== undefined && max !== undefined ? (min === max ? uiText("仅支持 {{values}} 秒", { values: min })
+      : uiText("{{min}}–{{max}} 秒", { min, max }))
+      : min !== undefined ? uiText("至少 {{value}} 秒", { value: min })
+        : max !== undefined ? uiText("最多 {{value}} 秒", { value: max }) : uiText("视频时长（秒）")
+  const defaultHint = defaultSeconds !== undefined ? uiText("默认 {{value}} 秒", { value: defaultSeconds })
+    : needsResolution ? uiText("先选择分辨率") : duration ? uiText("填写时长") : uiText("模型默认")
+  const inputRef = useRef<InputRef>(null)
+  const measureRef = useRef<HTMLSpanElement>(null)
+  const [listFits, setListFits] = useState(false)
+  const list = Array.isArray(duration) ? uiText("{{values}} 秒", { values: duration.join(' / ') }) : undefined
+  useLayoutEffect(() => {
+    // 用实际输入容器的内宽衡量本语言的完整枚举，包括字体加载后的变化。
+    const wrapper = inputRef.current?.input?.parentElement
+    const sample = measureRef.current
+    if (!wrapper || !sample) return
+    const measure = () => {
+      const style = getComputedStyle(wrapper)
+      const available = wrapper.clientWidth - parseFloat(style.paddingLeft) - parseFloat(style.paddingRight)
+      setListFits(sample.getBoundingClientRect().width <= available)
+    }
+    measure()
+    const observer = new ResizeObserver(measure)
+    observer.observe(wrapper)
+    observer.observe(sample)
+    return () => observer.disconnect()
+  }, [list])
+  const placeholder = needsResolution ? uiText("先选择分辨率")
+    : list && Array.isArray(duration) ? (listFits ? list : uiText("{{count}} 档时长", { count: duration.length }))
+      : min !== undefined && min === max ? uiText("{{seconds}} 秒", { seconds: min })
+        : min !== undefined || max !== undefined ? secondsHint : defaultHint
+  const hint = <>{secondsIssue && <div>{uiText(secondsIssue)}</div>}<div>{secondsHint}</div><div>{defaultHint}</div></>
+  const ratios = videoRatios(capability, mode)
+  const { audioSwitch, nativeAudio, defaultAudio } = videoAudioCapabilities(capability, mode)
+  const knownAudio = capability?.native_audio_output?.declaration === 'unsupported'
+    || Object.values(capability?.video_modes || {}).some(rule => rule.native_audio_output)
+  const advancedSettings = <div id={advancedId} className="generation-video-advanced-panel">
+    <label>{uiText("生成有声视频")} <Switch size="small" aria-label={uiText("生成有声视频")}
+      data-diagnostic-control="audio" disabled={disabled || !audioSwitch} checked={audioSwitch && (config.audio ?? defaultAudio ?? false)}
+      onChange={audio => onChange({ ...card, config: { ...config, audio } })} /></label>
+    {audioSwitch && config.audio == null && defaultAudio == null && <small>{uiText("音轨由供应商决定")}</small>}
+    {!audioSwitch && <small>{uiText(nativeAudio ? "当前视频模式支持原生音轨，音轨由供应商决定" : knownAudio ? "当前模式不支持有声视频" : "声音能力未确认")}</small>}
+    <label>{uiText("随机种子")} <InputNumber size="small" aria-label={uiText("随机种子")} data-diagnostic-control="seed" value={config.seed} disabled={disabled || !capability?.supports_seed}
+      onChange={value => onChange({ ...card, config: { ...config, seed: value } })} /></label>
+    {config.seed !== undefined && config.seed !== null && !capability?.supports_seed && <span role="alert">{uiText("当前模型不支持已有随机种子，配置已保留")}</span>}
+  </div>
+  return <>
+    <Select size="small" bordered={false} disabled={disabled || !ratios.length} aria-label={uiText("视频画幅")} data-diagnostic-control="ratio" placeholder={uiText("读取默认画幅")} value={config.ratio || undefined} allowClear options={options([...new Set([...(config.ratio ? [config.ratio] : []), ...ratios])])}
+      onChange={value => onChange({ ...card, config: { ...config, ratio: value ?? null } })} />
+    {(resolutions.length > 0 || config.resolution) && <Select size="small" bordered={false} disabled={disabled} aria-label={uiText('分辨率')}
+      data-diagnostic-control="resolution" placeholder={uiText('分辨率')} allowClear value={resolution}
+      options={options([...new Set([...(config.resolution ? [config.resolution] : []), ...resolutions])])} onChange={value => onChange({ ...card, config: { ...config, resolution: value ?? null } })} />}
+    <Tooltip trigger={['hover', 'focus']} title={hint}>
+      <div className="generation-video-duration" data-invalid={invalidSeconds}>
+        <Input ref={inputRef} size="small" variant="borderless" style={invalidSeconds ? { borderColor: token.colorError } : undefined} disabled={disabled || !capability} inputMode="numeric"
+          aria-label={uiText("视频时长（秒）")} aria-invalid={invalidSeconds} status={invalidSeconds ? 'error' : secondsIssue ? 'warning' : undefined}
+          aria-describedby={secondsId}
+          data-diagnostic-control="seconds" value={seconds} placeholder={placeholder} suffix={<span>{seconds && uiText("{{seconds}} 秒", { seconds: "" }).trim()}</span>}
+          onChange={event => onSecondsDraftChange(event.target.value)} onBlur={onSecondsCommit} onPressEnter={event => {
+            if (event.nativeEvent.isComposing) return
+            event.preventDefault()
+            event.stopPropagation()
+            event.currentTarget.blur()
+          }} />
+        <span hidden id={secondsId}>{[secondsIssue && uiText(secondsIssue), secondsHint, defaultHint].filter(Boolean).join(' · ')}</span>
+        <span className="sr-only" aria-live="polite">{secondsIssue && uiText(secondsIssue)}</span>
+        {list && <span className="generation-duration-measure" aria-hidden><span ref={measureRef}>{list}</span></span>}
+      </div>
+    </Tooltip>
+    <Popover ref={advancedPopup} placement="bottomLeft" autoAdjustOverflow
+      trigger="click" arrow={false} destroyOnHidden open={advancedOpen && !!editor?.open} onOpenChange={setAdvancedOpen}
+      getPopupContainer={trigger => trigger.closest<HTMLElement>('.generation-card-editor') || document.body}
+      content={advancedSettings}>
+      <button ref={advancedTrigger} type="button" className="generation-video-advanced"
+        aria-expanded={advancedOpen} aria-controls={advancedOpen ? advancedId : undefined}>
+        {advancedOpen ? <CaretDownOutlined aria-hidden /> : <CaretRightOutlined aria-hidden />}
+        {uiText("高级设置")}
+      </button>
+    </Popover>
+  </>
+}
