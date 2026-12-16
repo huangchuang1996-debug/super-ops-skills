@@ -1,0 +1,4 @@
+Aqui fica o modelo de nós do DaVinci Resolve (cinema_colorist_14nos.drx),
+criado uma única vez pelo comando `resolve_colorist.py capturar-modelo` ou pelo menu
+Workspace > Scripts > CC_0_Capturar_Modelo (na pagina Color).
+Veja references/davinci-resolve.md.

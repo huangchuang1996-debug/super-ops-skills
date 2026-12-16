@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>CinemaColorist</title>
+<style>
+  body { background:#232323; color:#ddd; font:12px/1.4 system-ui, sans-serif; margin:10px; }
+  input { width:100%; box-sizing:border-box; background:#111; color:#eee; border:1px solid #444; padding:5px; }
+  button { width:100%; margin-top:6px; padding:7px; background:#5b3a8e; color:#fff; border:0; border-radius:3px; cursor:pointer; }
+  button.sec { background:#3a3a3a; }
+  pre { white-space:pre-wrap; background:#111; padding:6px; min-height:40px; }
+</style>
+</head>
+<body>
+  <label>Pasta de trabalho da cor (a mesma que a skill usa)</label>
+  <input id="wd" placeholder="C:\...\COR">
+  <button id="exp">1 &#x00b7; Exportar planos da sequ&#x00ea;ncia</button>
+  <button id="app">2 &#x00b7; Aplicar plano de cor</button>
+  <button id="diag" class="sec">Diagn&#x00f3;stico do Lumetri (clipe selecionado)</button>
+  <pre id="out"></pre>
+  <div id="auto" style="color:#8f8;margin-top:6px">modo autom&#x00e1;tico: aguardando a pasta</div>
+<script>
+  var wd = document.getElementById('wd'), out = document.getElementById('out'), auto = document.getElementById('auto');
+  try { wd.value = localStorage.getItem('cc_wd') || ''; } catch (e) {}
+  function path() { return wd.value.replace(/\\/g, '/').replace(/\/$/, '').replace(/"/g, ''); }
+  function run(fn) {
+    try { localStorage.setItem('cc_wd', wd.value); } catch (e) {}
+    out.textContent = 'rodando...';
+    window.__adobe_cep__.evalScript(fn + '("' + path() + '")', function (r) { out.textContent = r; });
+  }
+  document.getElementById('exp').onclick = function () { run('ccExport'); };
+  document.getElementById('app').onclick = function () { run('ccApply'); };
+  document.getElementById('diag').onclick = function () { run('ccDiagnose'); };
+  wd.onchange = function () { try { localStorage.setItem('cc_wd', wd.value); } catch (e) {} };
+  // MODO AUTOMATICO: a skill deixa <pasta>/_cc_cmd.txt com o NOME de uma acao fixa; o painel executa so essa acao
+  var busy = false, n = 0;
+  setInterval(function () {
+    if (busy || !path()) return;
+    busy = true;
+    window.__adobe_cep__.evalScript('ccPoll("' + path() + '")', function (r) {
+      busy = false; n++;
+      if (r && r !== 'idle') { out.textContent = r; }
+      auto.textContent = 'modo automatico ativo (' + path() + ') - verificacoes: ' + n;
+    });
+  }, 1500);
+</script>
+</body>
+</html>

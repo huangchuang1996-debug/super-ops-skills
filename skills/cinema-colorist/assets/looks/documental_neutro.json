@@ -1,0 +1,37 @@
+{
+  "name": "Documental Neutro",
+  "descricao": "Documental/realista: neutro, contraste natural, saturação levemente contida",
+  "contrast": {
+    "amount": 1.02,
+    "pivot": 0.435
+  },
+  "shadows": {
+    "offset": [
+      0,
+      0,
+      0
+    ]
+  },
+  "midtones": {
+    "power": [
+      1,
+      1,
+      1
+    ]
+  },
+  "highlights": {
+    "slope": [
+      1,
+      1,
+      1
+    ]
+  },
+  "saturation": 0.96,
+  "hsl": {},
+  "curve": {
+    "black": 0.01,
+    "white": 0.97,
+    "s": 0.06
+  },
+  "skin_protect": 0.6
+}

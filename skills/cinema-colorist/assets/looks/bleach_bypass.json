@@ -1,0 +1,43 @@
+{
+  "name": "Bleach Bypass",
+  "descricao": "Bleach bypass: dessaturado, alto contraste, metálico — guerra, tensão, crueza",
+  "contrast": {
+    "amount": 1.18,
+    "pivot": 0.435
+  },
+  "shadows": {
+    "offset": [
+      0.0,
+      0.002,
+      0.004
+    ]
+  },
+  "midtones": {
+    "power": [
+      1.0,
+      1.0,
+      1.0
+    ]
+  },
+  "highlights": {
+    "slope": [
+      1.0,
+      1.0,
+      0.98
+    ]
+  },
+  "saturation": 0.6,
+  "hsl": {
+    "orange": [
+      0,
+      1.1,
+      0
+    ]
+  },
+  "curve": {
+    "black": 0.01,
+    "white": 0.97,
+    "s": 0.25
+  },
+  "skin_protect": 0.5
+}

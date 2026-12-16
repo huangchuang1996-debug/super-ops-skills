@@ -1,0 +1,48 @@
+{
+  "name": "Terror Verde",
+  "descricao": "Terror/doença: cast verde-ciano, sombras esmagadas, pele pálida",
+  "contrast": {
+    "amount": 1.15,
+    "pivot": 0.435
+  },
+  "shadows": {
+    "offset": [
+      -0.01,
+      0.008,
+      0.004
+    ]
+  },
+  "midtones": {
+    "power": [
+      1.03,
+      0.98,
+      1.0
+    ]
+  },
+  "highlights": {
+    "slope": [
+      0.97,
+      1.02,
+      0.98
+    ]
+  },
+  "saturation": 0.7,
+  "hsl": {
+    "red": [
+      0,
+      0.8,
+      0
+    ],
+    "orange": [
+      0,
+      0.85,
+      0
+    ]
+  },
+  "curve": {
+    "black": 0.0,
+    "white": 0.93,
+    "s": 0.2
+  },
+  "skin_protect": 0.3
+}

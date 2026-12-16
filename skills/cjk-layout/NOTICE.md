@@ -1,0 +1,1 @@
+Installed 2026-12-11 from sichengchen/cjk-layout-skills (MIT, Copyright 2026 Sicheng Chen, see LICENSE). Pure Markdown, no API/account/payment. W3C CLReq/JLReq/KLReq structure only; font licensing still governed by chinese-font-selector/material-license-check red lines. External numbers banned.

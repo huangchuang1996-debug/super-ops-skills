@@ -1,0 +1,63 @@
+{
+  "name": "Pastel Quente",
+  "descricao": "Romântico/intimista: rosas e vermelhos quentes, contraste suave, pretos leitosos, verdes e azuis calmos",
+  "contrast": {
+    "amount": 0.93,
+    "pivot": 0.435
+  },
+  "shadows": {
+    "offset": [
+      0.012,
+      0.002,
+      -0.002
+    ]
+  },
+  "midtones": {
+    "power": [
+      0.97,
+      1.0,
+      1.02
+    ]
+  },
+  "highlights": {
+    "slope": [
+      1.03,
+      1.0,
+      0.97
+    ]
+  },
+  "saturation": 0.95,
+  "hsl": {
+    "red": [
+      0,
+      1.12,
+      0
+    ],
+    "orange": [
+      0,
+      1.05,
+      0
+    ],
+    "green": [
+      -10,
+      0.72,
+      0
+    ],
+    "blue": [
+      0,
+      0.8,
+      0
+    ],
+    "cyan": [
+      0,
+      0.8,
+      0
+    ]
+  },
+  "curve": {
+    "black": 0.05,
+    "white": 0.95,
+    "s": -0.05
+  },
+  "skin_protect": 0.7
+}

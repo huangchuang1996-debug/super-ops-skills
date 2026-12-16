@@ -1,0 +1,53 @@
+{
+  "name": "Institucional Limpo",
+  "descricao": "Institucional/político: limpo, levemente quente, pele em primeiro plano, céu e verde elegantes",
+  "contrast": {
+    "amount": 1.03,
+    "pivot": 0.435
+  },
+  "shadows": {
+    "offset": [
+      -0.002,
+      0.0,
+      0.004
+    ]
+  },
+  "midtones": {
+    "power": [
+      0.99,
+      1.0,
+      1.005
+    ]
+  },
+  "highlights": {
+    "slope": [
+      1.015,
+      1.0,
+      0.985
+    ]
+  },
+  "saturation": 1.02,
+  "hsl": {
+    "blue": [
+      -4,
+      0.9,
+      -0.1
+    ],
+    "green": [
+      5,
+      0.88,
+      0
+    ],
+    "orange": [
+      0,
+      1.04,
+      0
+    ]
+  },
+  "curve": {
+    "black": 0.012,
+    "white": 0.955,
+    "s": 0.08
+  },
+  "skin_protect": 0.8
+}

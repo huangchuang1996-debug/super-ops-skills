@@ -1,0 +1,12 @@
+[project]
+name = "cinema-colorist"
+version = "2.0.0"
+description = "Skill de color grading cinematográfico cena a cena (DaVinci Resolve, Premiere Pro, CapCut) com geração de LUT .CUBE"
+requires-python = ">=3.10,<3.14"
+dependencies = [
+    "numpy>=1.26",
+    "pillow>=10.3",
+]
+
+[tool.uv]
+package = false
