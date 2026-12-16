@@ -1,0 +1,13 @@
+# NOTICE — sign-md
+
+- 来源：isatimur/sign-md（MIT License，Copyright (c) 2026 Timur Isachenko），取 `skills/sign-md/SKILL.md` + `references/schema.md`、`references/themes.md` 纯 Markdown 三件 + 仓根 LICENSE。
+- 内容：门店印刷标识——营业时间/价目墙/Wi-Fi 卡/A 字牌/导向牌；字高按视距（默认每米 5.8 mm）、对比度校验（正文 4.5:1、导向 7:1）、象形图必配文字、单 HTML 打印件。库内此前无 signage 件。
+- 已剔除面（安装时改写，非原文照搬）：
+  - Node 渲染引擎脚本（skills/sign-md/scripts/、cli/sign-md.mjs）未随装、不运行；SKILL.md 内“运行引擎/校验/预览/渲染/PDF”各步已改写为人工校验与手工成稿；
+  - Playwright 出 PDF、Google Fonts 联网字体面剔除（只用本地字体，浏览器打印/另存 PDF）；
+  - 原仓 schema.json 未随装，字段以 schema.md 为准。
+- 约束：
+  - 外部数字禁用：视距字高、ADA 美标字高为规范参考值，不得直接平移五店；价目/时间/名称/密码只用用户给出的真实内容，不得编造；只用用户导出数据。
+  - 不含 API / MCP / 自动发布 / 代运营面；不含脚本。
+  - 真实改价、改页面、发布、签约、付款，须经用户批准后方可执行；Wi-Fi 密码等敏感信息只按用户提供的内容呈现。
+- 许可：MIT，见同目录 LICENSE。

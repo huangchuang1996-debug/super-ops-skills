@@ -1,0 +1,35 @@
+shortfilm-prompt — Attribution & Dual-Licensing NOTICE
+
+Source: https://github.com/jnMetaCode/ai-shortfilm-prompts
+Skill path in source repository: skills/shortfilm-prompt/ (SKILL.md, examples/)
+Installed from the public repository pages only; no scripts were copied or run.
+
+[A] jnMetaCode — MIT License
+The skill installed here (skills/shortfilm-prompt/: SKILL.md, TESTING.md,
+examples/) is listed in the upstream NOTICE under the MIT-licensed scope of
+work authored by jnMetaCode, free for any use including commercial, with
+attribution preserved. See LICENSE in this directory. The upstream NOTICE is
+incorporated by reference into the upstream MIT LICENSE.
+Upstream NOTICE: https://github.com/jnMetaCode/ai-shortfilm-prompts/blob/main/NOTICE
+
+[B] Mx-Shell — original prompts, all rights reserved (NOT installed here)
+The 5-stage structure was first proven by Mx-Shell in *Zombie Scavenger*, and
+the upstream repository archives Mx-Shell's complete original prompts
+(prompts/, marked "Source: mx-shell prompts collection") and quoted excerpts
+from his fan-group documents and public Douyin livestream. Those materials
+remain © Mx-Shell, all rights reserved: use is limited to study, research,
+and methodology reference with attribution preserved; any commercial use
+(paid courses, training datasets, commercial AI model training, etc.) or
+out-of-context redistribution of the original prompt text requires contacting
+Mx-Shell directly. None of Mx-Shell's original prompt archive (prompts/) is
+included in this installation — only the MIT-licensed skill and its examples.
+
+[C] Third-party upstream credits (per upstream NOTICE)
+- SKILL.md frontmatter format + TDD-driven skill-writing methodology derived
+  from obra/superpowers (MIT License): https://github.com/obra/superpowers
+
+Note on scope: SKILL.md refers to a templates/ directory at the upstream
+repository root (21 genre templates etc.). That directory was outside this
+installation's scope and is not present locally; the SKILL.md rules stand on
+their own, and template files must be obtained from the source repository
+above if wanted.

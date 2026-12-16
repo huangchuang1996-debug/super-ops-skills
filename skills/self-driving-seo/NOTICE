@@ -1,0 +1,6 @@
+NOTICE — self-driving-seo
+来源：KylonAI/self-driving-seo（https://github.com/KylonAI/self-driving-seo），创建 2026-12-08，MIT License（Copyright (c) 2026 Pure Reason Inc.），LICENSE 随装。
+安装：2026-12-11，交叉并行线 1ny（GitHub 新仓猎取 created:>2026-12-01，二十轮）。
+内容：SKILL.md（32 行）+ references/four-tracks.md + references/keyword-desk-schema.json + automations/ 两件 + scripts/weekly_scoreboard.py（161 行）+ scripts/watch_guardrail.py（441 行）。
+脚本审查：两脚本全文已读，Python 标准库-only，无 API Key、无凭据、无回传；weekly_scoreboard.py 只读本地 JSON 导出，watch_guardrail.py 只对用户给定的 URL 做公开页面 GET（标题/meta/canonical/JSON-LD 核查），未运行。
+本地化：Search Console 数据只取用户自供导出文件，不接 GSC API；作者 README 的“8x 点击”等数字为作者自述，禁用；四轨分类中的 /alternatives/、/vs/ 等路径规则为英文站示例，本地生活站须按自家路径重配；automations 模板中的 Kylon 工作区面只作流程参考。

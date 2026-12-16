@@ -1,0 +1,8 @@
+# NOTICE — short-video-script-director（短视频编剧与导演级口播稿）
+
+- 来源：taobinxian/short-video-skills 之 skills/short-video-script-director（GitHub），许可 MIT（LICENSE 文件随附，Copyright (c) 2026 taobinxian）。
+- 安装范围：SKILL.md + references/（viral-structures-and-redlines.md、leadgen-100pt-checklist.md）纯 Markdown 文档；同仓 install.sh、ai-video-growth-pipeline、jc-video-studio 的脚本与模板不随装、不运行。
+- eval-prompt-loop 技能未随装、库内亦无此件：SKILL.md 中要求的前置 Rubric 打分，改用 references/leadgen-100pt-checklist.md 的 100 分获客验收表执行，不另拉外部技能。
+- 成片渲染面：SKILL.md 注明脚本渲染成片请用 jc-video-studio，该件含 TTS/数字人 API 面未装；本件只作口播稿与分镜方法，不渲染、不配音。
+- 外部数字禁用：4.6 字/秒、60–75 秒、四幕字数锚点、100 分表阈值等为作者方法参数，须自家实测校准，不作效果承诺；0 极限词/0 虚数/0 AI 味红线须遵守；商品事实只用用户提供的真实信息，不编造时间、价格与案例。
+- 本技能不作 API 调用、不做自动发布、不做代运营。

@@ -1,0 +1,8 @@
+# NOTICE — sentiment-analysis
+
+- 来源：phuryn/pm-skills（pm-market-research/skills/sentiment-analysis），许可 MIT（LICENSE 随附，Copyright (c) 2026 Pawel Huryn）。
+- 安装内容：仅纯 Markdown 技能文档（SKILL.md，83 行），无脚本、无 API、无抓取、无 MCP。
+- 内容：分人群情感分析——多源反馈建库存、分人群主题与满意驱动 / 抱怨、每人群 -1 到 +1 情感分、NPS 代理、小样本标记、频次严重度影响度排序。
+- 纪律：外部情感阈值 / 基准禁用，只用用户自有反馈导出；-1 到 +1 情感分与 NPS 代理仅作分人群排序参考；小样本须标记不确定；真实发布结论须经用户批准。
+- 境外 SaaS 总体不平移五店评价问卷，字段与口径须按自有数据改写。
+- 与已装 feedback-themes、review-mining、feedback-triage 部分重叠，分人群情感分与小样本标记为窄增量。
