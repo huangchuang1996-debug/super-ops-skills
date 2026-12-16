@@ -1,0 +1,4427 @@
+meta:
+  generated: '2026-11-30'
+  installed_total: 305  # 304 + skill-router 本身
+  uninstalled_total: 18
+  note: 智能路由目录：用户说大白话，先按 intents/trigger 匹配技能，成套任务走 workflows 串联。
+domains:
+- name: 视频动效
+  count: 63
+  skills:
+  - dir: 2d-character-rig-animation
+    name: 2d-character-rig-animation
+    status: installed
+    domain: 视频动效
+    desc_zh: 做可复用的分层 2D 角色骨架：SVG 层级、关节点、正逆运动学、姿态和表情库，用于浏览器和视频。
+    intents:
+    - 做个 2D 角色骨架
+    - 人物动作怎么绑骨骼
+    - 表情库怎么做
+    when: 用户要做 2D 角色动画骨架时用
+    related:
+    - hairline-create
+    - anidoodle
+  - dir: ai-video-prompts
+    name: ai-video-prompts
+    status: installed
+    domain: 视频动效
+    desc_zh: 545 条真实爆款 AI 视频提示词库，按模型和类别查，照着改就能用。
+    intents:
+    - 病毒视频提示词有没有
+    - 这个爆款视频提示词怎么写
+    - 找个好用的视频提示词
+    when: 用户要找现成爆款视频提示词、不知道提示词怎么写时查
+    related:
+    - muse-video-prompt-skill
+    - ai-image-prompting
+  - dir: anidoodle
+    name: anidoodle
+    status: installed
+    domain: 视频动效
+    desc_zh: 用代码画静帧、影片、3D 动态图形、解说和网页动画，共 32 种风格，带配乐旁白字幕。
+    intents:
+    - 用代码做个动画
+    - 做个解说动画
+    - 换种动画风格
+    when: 用户要代码手绘风格动画或解说片时用
+    related:
+    - cinecode
+    - every-frame-is-code
+  - dir: awesome-claude-video-prompts
+    name: awesome-claude-video-prompts
+    status: installed
+    domain: 视频动效
+    desc_zh: 带可播放成片的视频提示词案例库，每个提示词都有出处和原作者。
+    intents:
+    - 找个有成片参考的视频提示词
+    - 这个效果提示词怎么写
+    - 带成片参考的提示词案例
+    when: 用户要带成片参考的提示词案例时查
+    related:
+    - ai-video-prompts
+    - muse-video-prompt-skill
+  - dir: breakdown
+    name: breakdown
+    status: installed
+    domain: 视频动效
+    desc_zh: 做 3D 拆解动画：一部手机在暗色影棚背景里逐层拆开，适合产品结构展示。
+    intents:
+    - 做个产品拆解动画
+    - 手机拆开来展示
+    - 爆炸图效果
+    when: 用户要产品结构拆解动画时用
+    related:
+    - video-shotcraft
+    - device-3d-stage
+  - dir: cinecode
+    name: cinecode
+    status: installed
+    domain: 视频动效
+    desc_zh: 全程用代码和用户一起做短片、动画、广告或 MV，先问模式再动手。
+    intents:
+    - 用代码做个短片
+    - 做个广告片
+    - 一起做个 MV
+    when: 用户要边聊边用代码做片子时用
+    related:
+    - every-frame-is-code
+    - anidoodle
+  - dir: cinematic-shot-direction
+    name: cinematic-shot-direction
+    status: installed
+    domain: 视频动效
+    desc_zh: 把故事意图翻译成镜头语言：景别、焦距、机位和覆盖方案。
+    intents:
+    - 这个镜头怎么拍
+    - 景别怎么选
+    - 帮我定一下拍摄方案
+    when: 用户要定镜头语言时用
+    related:
+    - cinematic-video-skill
+    - video-shotcraft
+  - dir: cinematic-video-skill
+    name: cinematic-video
+    status: installed
+    domain: 视频动效
+    desc_zh: 执导并制作电影感动态视频：公司史、里程碑、品牌片、宣传片。
+    intents:
+    - 做个品牌宣传片
+    - 公司发展史视频
+    - 企业形象片
+    when: 用户要电影感品牌片、公司史视频时用
+    related:
+    - cinematic-shot-direction
+    - muse-video-skill
+  - dir: claude-animated-short-film
+    name: animated_short_film
+    status: installed
+    domain: 视频动效
+    desc_zh: 从头到尾做动画短片：收需求、画角色表、定稿再做。
+    intents:
+    - 做个动画短片
+    - 从零做个卡通片
+    - 动画短片从头到尾做
+    when: 用户要完整动画短片流程时用
+    related:
+    - claude-animated-shorts
+    - anidoodle
+  - dir: claude-animated-shorts
+    name: cartoon-3d-short
+    status: installed
+    domain: 视频动效
+    desc_zh: 做 55–70 秒竖屏卡通故事短片：彩色 3D 世界里的扁平豆头卡通。
+    intents:
+    - 做个卡通故事短视频
+    - 竖屏动画小短片
+    - 卡通小短片做一个
+    when: 用户要卡通故事短片时用
+    related:
+    - claude-animated-short-film
+    - anidoodle
+  - dir: dan-koe
+    name: dan-koe
+    status: installed
+    domain: 视频动效
+    desc_zh: 做 Dan Koe 风格极简黑白线条动画：黑底上一个白点长成发丝树，适合开场。
+    intents:
+    - 做个黑白线条动画
+    - Dan Koe 那种风格
+    - 开场来个生长动画
+    when: 用户要极简黑白线条动画时用
+    related:
+    - minimalistic-graphics
+    - graph
+  - dir: device-3d-stage
+    name: device-3d-stage
+    status: installed
+    domain: 视频动效
+    desc_zh: 把真实 3D 设备（手机、电脑、手表）放进 Remotion 画面里，屏幕上播真实产品录像。
+    intents:
+    - 产品视频里放个 3D 手机
+    - 屏幕上播我们的 App 录像
+    - 在视频里展示带屏幕的 3D 设备
+    when: 用户要在视频里展示带屏幕的 3D 设备时用
+    related:
+    - video-shotcraft
+    - remotion-marketing-video
+  - dir: every-frame-is-code
+    name: motion-kit
+    status: installed
+    domain: 视频动效
+    desc_zh: 用代码做 1–3 分钟动态图形、解说视频：故事、动态字体、转场、Three.js 场景。
+    intents:
+    - 做个代码动态图形
+    - 解说视频 2 分钟
+    - 动态字体效果
+    when: 用户要代码驱动的解说或动态图形视频时用
+    related:
+    - cinecode
+    - anidoodle
+  - dir: ffmpeg-skill
+    name: ffmpeg-skill
+    status: installed
+    domain: 视频动效
+    desc_zh: 本地 FFmpeg 剪视频音频：裁剪、拼接、变速、加字幕、调音量、转格式、按平台导出。
+    intents:
+    - 把两段视频拼起来
+    - 视频剪掉几秒
+    - 加个字幕
+    - 转个格式
+    - 查一下视频多长
+    when: 用户要剪辑、拼接、转码或查视频参数时用
+    related:
+    - video-editor
+    - video-transcribe
+    - muse-video-prompt-skill
+  - dir: graph
+    name: graph
+    status: installed
+    domain: 视频动效
+    desc_zh: 做极简折线图动画：黑线在白底上自己画出来，一个大数字跟着涨。
+    intents:
+    - 做个数字增长动画
+    - 折线图动起来
+    - 数据变化做个动效
+    when: 用户要数据增长类极简动画时用
+    related:
+    - dan-koe
+    - minimalistic-graphics
+  - dir: hairline-adopt
+    name: hairline-adopt
+    status: installed
+    domain: 视频动效
+    desc_zh: 手头已有 SVG（图标、logo、插画）时，把它转成 Hairline 风格的等距线条人物。
+    intents:
+    - 把这个图标转成线条小人
+    - logo 变成 Hairline 风格
+    - 把现有图形转成 Hairline 线条人物
+    when: 用户要把现有图形转成 Hairline 线条人物时用
+    related:
+    - hairline-create
+    - anidoodle
+  - dir: hairline-create
+    name: hairline-create
+    status: installed
+    domain: 视频动效
+    desc_zh: 按想法新画一个 Hairline 等距线条人物，回答画面里的指示。
+    intents:
+    - 画个线条小人
+    - 来个 Hairline 风格的人物
+    - 新画 Hairline 线条人物
+    when: 用户要新画 Hairline 线条人物时用
+    related:
+    - hairline-adopt
+    - anidoodle
+  - dir: kurzgesagt
+    name: kurzgesagt
+    status: installed
+    domain: 视频动效
+    desc_zh: 做 Kurzgesagt 风格扁平矢量太空解说镜头：深蓝紫太空、单面光照的扁平星球。
+    intents:
+    - 做个 Kurzgesagt 风格的解说
+    - 太空科普动画
+    - Kurzgesagt 风科普解说镜头
+    when: 用户要 Kurzgesagt 风科普解说镜头时用
+    related:
+    - claude-animated-shorts
+    - anidoodle
+  - dir: longform-script
+    name: longform-script
+    status: installed
+    domain: 视频动效
+    desc_zh: 写 5–15 分钟长视频口播脚本：先判视频类型，再按类型写高留存稿。
+    intents:
+    - 写个长视频脚本
+    - YouTube 长视频稿子
+    - 10 分钟口播怎么写
+    when: 用户要长视频口播脚本时用
+    related:
+    - yt-hook-scripter
+    - youtube-storytelling
+  - dir: low-poly
+    name: low-poly
+    status: installed
+    domain: 视频动效
+    desc_zh: 做 PS1/N64 时代低多边形 3D 动画：像素块、抖动顶点、暖色平光、小黄字幕，内置站台等狗的场景。
+    intents:
+    - 做个复古低多边形动画
+    - PS1 风格小短片
+    - 等狗那个风格
+    when: 用户要 PS1 复古低多边形动画时用
+    related:
+    - minecraft
+    - zach-3d-films
+  - dir: map-route
+    name: map-route
+    status: installed
+    domain: 视频动效
+    desc_zh: 做 3D 地图路线动画：干净白城、公园河流，一条彩色路线从起点画到终点。
+    intents:
+    - 做个地图路线动画
+    - 从这到那的路线画出来
+    - 地图路线动画
+    when: 用户要地图路线动画时用
+    related:
+    - breakdown
+    - video-shotcraft
+  - dir: mg-styles-15
+    name: mg-styles-15
+    status: installed
+    domain: 视频动效
+    desc_zh: 15 种动态设计风格，每种带完整导演提示词、源文件和 10 秒参考片。
+    intents:
+    - 换个动效风格
+    - 这 15 种风格哪个好
+    - 给我个参考片
+    when: 用户要挑动效风格、看参考片时用
+    related:
+    - motion-design
+    - video-shotcraft
+  - dir: minecraft
+    name: minecraft
+    status: installed
+    domain: 视频动效
+    desc_zh: 做 Minecraft 风格方块体素动画：小屋一块一块自己盖起来，约 165 块方块落下。
+    intents:
+    - 做个方块世界动画
+    - Minecraft 风格盖房子
+    - Minecraft 方块动画
+    when: 用户要 Minecraft 方块动画时用
+    related:
+    - low-poly
+    - zach-3d-films
+  - dir: minimalistic-graphics
+    name: minimalistic-graphics
+    status: installed
+    domain: 视频动效
+    desc_zh: 做极简黑白线条动画：细线台阶一级级升起，白点跳上去，顶上有轨道。
+    intents:
+    - 做个极简线条动画
+    - 黑白小动画
+    - 极简黑白线条动画
+    when: 用户要极简黑白线条动画时用
+    related:
+    - dan-koe
+    - graph
+  - dir: moodreel
+    name: moodreel
+    status: installed
+    domain: 视频动效
+    desc_zh: 拿参考片逐镜比对节奏和配色，再按参考风格渲染新片，还能回测复刻得像不像。
+    intents:
+    - 照这个参考视频做一个
+    - 复刻得像不像
+    - 比一下节奏和配色
+    when: 用户给参考片要求“照这个做”时，先拆参考再动手
+    related:
+    - motion-design
+    - reference_faithful_short_video
+    - ffmpeg-skill
+  - dir: motion-design
+    name: motion-design
+    status: installed
+    domain: 视频动效
+    desc_zh: 用迪士尼 12 原则定动画节奏：时间、缓动、编排，让动效有情绪。
+    intents:
+    - GIF 动效节奏怎么定
+    - 这个动画太生硬了
+    - 做个流畅的转场
+    - 动效没感觉
+    when: 用户要定动画节奏、缓动和编排时用
+    related:
+    - moodreel
+    - ffmpeg-skill
+  - dir: motion-from-reference
+    name: motion-from-reference
+    status: installed
+    domain: 视频动效
+    desc_zh: 逐帧测量参考片，提炼出它的运动语法，而不是凭感觉模仿。
+    intents:
+    - 照这个视频的运动方式做
+    - 分析一下参考片怎么动的
+    - 说“动效要像这个视频”
+    when: 用户说“动效要像这个视频”时，先量参考再动手
+    related:
+    - moodreel
+    - motion-design
+  - dir: muse-video-prompt-skill
+    name: muse-video-prompt-skill
+    status: installed
+    domain: 视频动效
+    desc_zh: 专给 Muse 内置视频生成的提示词工作流：六段式提示词 → 分段生成 → 拼接 → 抽帧检查。
+    intents:
+    - 做个双人舞视频
+    - 按 8.5 秒那个方案重做后半段
+    - 视频分段生成再拼起来
+    - 跳舞视频人物别换脸
+    - 21 秒视频怎么做
+    when: 用户要生成视频、尤其是要分段拼、保人物一致时，先用它定计划
+    related:
+    - muse-video-skill
+    - video-shotcraft
+    - ffmpeg-skill
+  - dir: muse-video-skill
+    name: muse-video
+    status: installed
+    domain: 视频动效
+    desc_zh: 虚拟剧组做视频策划：创意、分镜、美术方向、拍摄方案，先策划再动手。
+    intents:
+    - 帮我策划一个广告创意
+    - 这个产品视频怎么拍
+    - 写个分镜脚本
+    - 给我品牌 TVC 的美术方向
+    when: 用户要策划、构思、写分镜而不是直接出片时用
+    related:
+    - muse-video-prompt-skill
+    - video-shotcraft
+  - dir: music-video-production
+    name: music-video-production
+    status: installed
+    domain: 视频动效
+    desc_zh: 做 MV、歌词视频、视觉化视频、舞蹈视频的完整流程，覆盖编导到交付。
+    intents:
+    - 做个音乐视频
+    - 歌词视频怎么做
+    - 跳舞视频出个成片
+    when: 用户要做 MV 或舞蹈类视频时用
+    related:
+    - muse-video-prompt-skill
+    - audio-mixing-mastering
+  - dir: reference_faithful_short_video
+    name: reference_faithful_short_video
+    status: installed
+    domain: 视频动效
+    desc_zh: 先锁定参考片的时长、尺寸、帧数、风格再生成；先做一条样片等用户点头，验帧数和定格字幕。
+    intents:
+    - 照参考 GIF 做菜品动图
+    - 做 10 秒的菜 GIF
+    - 先做一条给我看看
+    - 定格字幕别重复
+    when: 用户要按参考风格批量做短视频或 GIF 时，先锁规格、出一版样片
+    related:
+    - motion-design
+    - moodreel
+    - ffmpeg-skill
+  - dir: remotion-best-practices
+    name: remotion-best-practices
+    status: installed
+    domain: 视频动效
+    desc_zh: Remotion 全套技能的总路由，写 Remotion 视频时先走它分流。
+    intents:
+    - 用 Remotion 做视频
+    - 该用哪个技能
+    - 用 Remotion 做视频、不知从哪下手
+    when: 用户要用 Remotion 做视频、不知从哪下手时先路由
+    related:
+    - remotion-create
+    - remotion-render
+  - dir: remotion-captions
+    name: remotion-captions
+    status: installed
+    domain: 视频动效
+    desc_zh: 给 Remotion 视频做字幕：转录、显示、动画字幕。
+    intents:
+    - Remotion 视频加字幕
+    - 字幕动起来
+    - 在 Remotion 视频里做字幕
+    when: 用户要在 Remotion 视频里做字幕时用
+    related:
+    - remotion-create
+    - remotion-render
+  - dir: remotion-create
+    name: remotion-create
+    status: installed
+    domain: 视频动效
+    desc_zh: 新建一个 Remotion 视频工程，从零搭片子。
+    intents:
+    - 新建 Remotion 视频
+    - 搭个 Remotion 工程
+    - 新开 Remotion 项目
+    when: 用户要新开 Remotion 项目时用
+    related:
+    - remotion-studio
+    - remotion-render
+  - dir: remotion-docs
+    name: remotion-docs
+    status: installed
+    domain: 视频动效
+    desc_zh: 查 Remotion 官方文档，遇到 API 或用法问题时先查。
+    intents:
+    - Remotion 这个 API 怎么用
+    - 查一下文档
+    - Remotion 用法、查文档
+    when: 用户问 Remotion 用法、查文档时用
+    related:
+    - remotion-best-practices
+    - remotion-create
+  - dir: remotion-elements
+    name: remotion-elements
+    status: installed
+    domain: 视频动效
+    desc_zh: 给 Remotion 工程装 Elements：标题、背景、图表、字幕样式等可复用组件。
+    intents:
+    - Remotion 里加个标题组件
+    - 装个现成视频组件
+    - 在 Remotion 里用现成组件
+    when: 用户要在 Remotion 里用现成组件时用
+    related:
+    - remotion-create
+    - remotion-markup
+  - dir: remotion-interactivity
+    name: remotion-interactivity
+    status: installed
+    domain: 视频动效
+    desc_zh: 让 Remotion 画面里的图层、时间和样式能在 Remotion Studio 里直接改。
+    intents:
+    - Remotion 画面要在 Studio 里能改
+    - 图层可编辑
+    - 做可在 Studio 里改的 Remotion 画面
+    when: 用户要做可在 Studio 里改的 Remotion 画面时用
+    related:
+    - remotion-create
+    - remotion-studio
+  - dir: remotion-license
+    name: remotion-license
+    status: installed
+    domain: 视频动效
+    desc_zh: 查 Remotion 的授权信息、常见问题、条款和购买入口。
+    intents:
+    - Remotion 要不要买授权
+    - 商用许可怎么算
+    - Remotion 授权和费用
+    when: 用户问 Remotion 授权和费用时查
+    related:
+    - remotion-best-practices
+    - remotion-create
+  - dir: remotion-maps
+    name: remotion-maps
+    status: installed
+    domain: 视频动效
+    desc_zh: Remotion 地图动画知识：路线、标记、缩放怎么做。
+    intents:
+    - Remotion 里做地图动画
+    - 在 Remotion 里做地图动画
+    - Remotion 地图怎么做
+    when: 用户要在 Remotion 里做地图动画时用
+    related:
+    - remotion-create
+    - map-route
+  - dir: remotion-marketing-video
+    name: remotion-marketing-video
+    status: installed
+    domain: 视频动效
+    desc_zh: 用 Remotion 做营销和发布视频：场景结构、时间计算、动态字体。
+    intents:
+    - 用 Remotion 做营销视频
+    - 发布视频怎么做
+    - 用 Remotion 做营销、发布类视频
+    when: 用户要用 Remotion 做营销、发布类视频时用
+    related:
+    - video-shotcraft
+    - remotion-render
+  - dir: remotion-markup
+    name: remotion-markup
+    status: installed
+    domain: 视频动效
+    desc_zh: Remotion 内容、动画和特效的最佳实践写法。
+    intents:
+    - Remotion 动画怎么写才规范
+    - 特效最佳实践
+    - 写 Remotion 动画要按最佳实践
+    when: 用户写 Remotion 动画要按最佳实践时查
+    related:
+    - remotion-create
+  - dir: remotion-multimedia
+    name: remotion-multimedia
+    status: installed
+    domain: 视频动效
+    desc_zh: 在 Remotion 里接 Mediabunny 处理多媒体：音视频读写和转换。
+    intents:
+    - Remotion 里处理音视频文件
+    - 读写媒体
+    - 在 Remotion 里处理媒体文件
+    when: 用户要在 Remotion 里处理媒体文件时用
+    related:
+    - remotion-create
+    - remotion-render
+  - dir: remotion-render
+    name: remotion-render
+    status: installed
+    domain: 视频动效
+    desc_zh: 导出 Remotion 视频、静帧或可编辑时间线。
+    intents:
+    - 把 Remotion 视频导出来
+    - 渲染成片
+    - 导出 Remotion 成片
+    when: 用户要导出 Remotion 成片时用
+    related:
+    - remotion-create
+    - remotion-studio
+  - dir: remotion-saas
+    name: remotion-saas
+    status: installed
+    domain: 视频动效
+    desc_zh: 用 Remotion 搭一个应用：把视频能力做成产品。
+    intents:
+    - 用 Remotion 做个应用
+    - 把视频做成服务
+    - 用 Remotion 搭应用
+    when: 用户要用 Remotion 搭应用时用
+    related:
+    - remotion-create
+    - remotion-docs
+  - dir: remotion-studio
+    name: remotion-studio
+    status: installed
+    domain: 视频动效
+    desc_zh: 在 Remotion Studio 里预览视频，边改边看。
+    intents:
+    - 预览一下 Remotion 视频
+    - 在 Studio 里看看效果
+    - 预览 Remotion 视频
+    when: 用户要预览 Remotion 视频时用
+    related:
+    - remotion-create
+    - remotion-render
+  - dir: remotion-upgrade
+    name: remotion-upgrade
+    status: installed
+    domain: 视频动效
+    desc_zh: 升级 Remotion 及相关包到新版本。
+    intents:
+    - Remotion 升个级
+    - 更新一下版本
+    - 升级 Remotion
+    when: 用户要升级 Remotion 时用
+    related:
+    - remotion-create
+    - remotion-docs
+  - dir: rossark-motion-skill
+    name: rossark-motion-skill
+    status: installed
+    domain: 视频动效
+    desc_zh: 让画出来的东西平静可信地动起来：眨眼、呼吸、点头、全身动作。
+    intents:
+    - 让画的人物动起来
+    - 眨眼呼吸这种细腻动作
+    - 让插画角色自然动起来
+    when: 用户要让插画角色自然动起来时用
+    related:
+    - anidoodle
+    - claude-animated-shorts
+  - dir: short-video-scripter
+    name: short-video-scripter
+    status: installed
+    domain: 视频动效
+    desc_zh: 给一条短视频写脚本：开场钩子、口播、画面，专治开头就划走。
+    intents:
+    - 这条抖音脚本帮我写
+    - 开头三秒留不住人
+    - 帮我改改这个钩子
+    when: 用户要具体一条短视频的脚本时用
+    related:
+    - short-form-video-script
+    - hook-writer
+  - dir: stick-figure
+    name: stick-figure
+    status: installed
+    domain: 视频动效
+    desc_zh: 用代码做火柴人解说短片（竖屏 30–45 秒）：亮色卡通世界、粗轮廓、火柴人讲一个问题。
+    intents:
+    - 做个火柴人解说视频
+    - 火柴人讲个道理
+    - 火柴人解说短片
+    when: 用户要火柴人解说短片时用
+    related:
+    - stickman-video-director
+    - claude-animated-shorts
+  - dir: stickman-video-director
+    name: stickman-video-director
+    status: installed
+    domain: 视频动效
+    desc_zh: 做火柴人风格的短视频导演流程，2026-11-17 实测可用。
+    intents:
+    - 做个火柴人视频
+    - 火柴人短片怎么做
+    - 火柴人风格短视频
+    when: 用户要火柴人风格短视频时用
+    related:
+    - stick-figure
+    - claude-animated-shorts
+  - dir: storyboard-previsualization
+    name: storyboard-previsualization
+    status: installed
+    domain: 视频动效
+    desc_zh: 给短片、广告、社媒视频做分镜和预演：从脚本到画面先排一遍。
+    intents:
+    - 做个分镜
+    - 视频开拍前先预演一下
+    - 拍视频前要先画分镜、做预演
+    when: 用户拍视频前要先画分镜、做预演时用
+    related:
+    - muse-video-skill
+    - video-shotcraft
+  - dir: studio-script
+    name: studio-script
+    status: installed
+    domain: 视频动效
+    desc_zh: 给创作者的视频写脚本：YouTube Shorts、TikTok、IG Reels 的 30–60 秒短脚本，按本人说话方式写。
+    intents:
+    - 写个 Shorts 脚本
+    - 短视频脚本按我的口吻写
+    - 按自己口吻写短视频脚本
+    when: 用户要按自己口吻写短视频脚本时用
+    related:
+    - short-form-video-script
+    - yt-hook-scripter
+  - dir: video
+    name: video
+    status: installed
+    domain: 视频动效
+    desc_zh: 用 AI 工具或代码做视频：先判断用录屏、数字人、生成还是模板，再动手。
+    intents:
+    - 做个视频
+    - 用 AI 做视频
+    - 这段怎么做成视频
+    when: 用户只说“做个视频”还没定做法时，先定路线
+    related:
+    - muse-video-prompt-skill
+    - video-marketer
+  - dir: video-analyze
+    name: video-analyze
+    status: installed
+    domain: 视频动效
+    desc_zh: 分析视频文件给剪辑建议：探查参数、切分镜头、每镜头的运动亮度音量。
+    intents:
+    - 这条视频怎么剪
+    - 帮我看看这段素材
+    - 镜头切分一下
+    when: 剪之前要先看懂素材时用
+    related:
+    - ffmpeg-skill
+    - video-editor
+  - dir: video-audio-stack
+    name: video-audio-stack
+    status: installed
+    domain: 视频动效
+    desc_zh: 给 Remotion 营销视频配三层音：音乐底、转场冲击、界面触感音，按帧调音量。
+    intents:
+    - 营销视频音效怎么配
+    - 三层音怎么搭
+    - 给 Remotion 营销视频做声音设计
+    when: 用户要给 Remotion 营销视频做声音设计时用
+    related:
+    - remotion-marketing-video
+    - audio-mixing-mastering
+  - dir: video-editor
+    name: video-editor
+    status: installed
+    domain: 视频动效
+    desc_zh: 按叙事、节奏、剪切、音效、调色的工作流剪视频，从粗剪到成片。
+    intents:
+    - 帮我剪这条视频
+    - 这段节奏太拖了
+    - 调一下色
+    - 配个音效
+    when: 用户要剪一条完整视频时用
+    related:
+    - ffmpeg-skill
+    - video-transcribe
+  - dir: video-highlights
+    name: video-highlights
+    status: installed
+    domain: 视频动效
+    desc_zh: 把一堆视频照片剪成指定时长的社交竖版集锦，可配旁白和烧录字幕。
+    intents:
+    - 把直播剪个集锦
+    - 照片拼成短视频
+    - 剪个 30 秒高光
+    when: 用户要集锦、混剪时用
+    related:
+    - livestream-and-realtime
+    - ffmpeg-skill
+  - dir: video-marketer
+    name: video-marketer
+    status: installed
+    domain: 视频动效
+    desc_zh: 定视频营销打法：YouTube 策略、短视频、视频广告、把视频变成线索。
+    intents:
+    - 视频怎么做营销
+    - 短视频怎么涨粉变现
+    - 这条视频发哪几个平台
+    when: 用户问视频营销策略时先定打法再动手
+    related:
+    - short-form-video-script
+    - muse-video-prompt-skill
+  - dir: video-motion-craft
+    name: video-motion-craft
+    status: installed
+    domain: 视频动效
+    desc_zh: 用 Remotion 做电影感动态视频，加 FFmpeg 做转码：动态图形、片头、预告、标题。
+    intents:
+    - 做个电影感片头
+    - 动态标题
+    - 游戏预告片
+    when: 用户要电影感动态图形、片头预告时用
+    related:
+    - video-shotcraft
+    - ffmpeg-skill
+  - dir: video-shotcraft
+    name: video-shotcraft
+    status: installed
+    domain: 视频动效
+    desc_zh: 给产品视频挑镜头：150 个镜头示例和 124 张镜头卡，配 Remotion 实拍页面、卡点同步。
+    intents:
+    - 产品视频镜头怎么拍
+    - 给我几个镜头方案
+    - 这个网页怎么做成视频
+    - 镜头太单调了
+    when: 做产品宣传片要选镜头、定运镜时用
+    related:
+    - muse-video-skill
+    - muse-video-prompt-skill
+    - ffmpeg-skill
+  - dir: video-transcribe
+    name: video-transcribe
+    status: installed
+    domain: 视频动效
+    desc_zh: 本地把视频音频转文字，带词级时间戳，直接出字幕文件。
+    intents:
+    - 把这段视频转成文字
+    - 给我出个字幕
+    - 音频听写一下
+    when: 用户要听写、字幕或文稿时用
+    related:
+    - ffmpeg-skill
+    - video-editor
+  - dir: zach-3d-films
+    name: zach-3d-films
+    status: installed
+    domain: 视频动效
+    desc_zh: 用 three.js 全代码做 3D 卡通“假如”解说短片（竖屏），Zack D. Films 风格。
+    intents:
+    - 做个假如类 3D 解说短片
+    - Zack D. 风格视频
+    - 3D 卡通假如类解说短片
+    when: 用户要 3D 卡通假如类解说短片时用
+    related:
+    - zach-d-films
+    - low-poly
+  - dir: zach-d-films
+    name: zach-d-films
+    status: installed
+    domain: 视频动效
+    desc_zh: 用 three.js 全代码做 3D 卡通“假如”解说短片（竖屏），Zack D. Films 风格，程序化卡通人物。
+    intents:
+    - 做个假如类 3D 解说短片
+    - Zack D. 风格视频
+    - 3D 卡通假如类解说短片
+    when: 用户要 3D 卡通假如类解说短片时用
+    related:
+    - zach-3d-films
+    - low-poly
+- name: PPT文档设计
+  count: 7
+  skills:
+  - dir: docx
+    name: docx
+    status: installed
+    domain: PPT文档设计
+    desc_zh: 直接读写和编辑 Word 文档：新建、改稿、套模板，适合方案、报告这类长文档。
+    intents:
+    - 帮我写个 Word 文档
+    - 改一下这份方案的 Word 版
+    - 把内容整理成文档
+    when: 用户要 Word 文档时用
+    related:
+    - pptx
+    - xlsx
+  - dir: frontend-slides
+    name: frontend-slides
+    status: installed
+    domain: PPT文档设计
+    desc_zh: 用 HTML 做动画丰富的演示文稿，可从 PPTX 转换，适合要动效和网页感的演示。
+    intents:
+    - 做个带动画的演示文稿
+    - 把 PPT 转成网页版
+    - 演示要酷一点
+    when: 用户要动效演示或网页版幻灯片时用
+    related:
+    - ppt-master
+    - guizang-ppt-skill
+  - dir: guizang-ppt-skill
+    name: guizang-ppt-skill
+    status: installed
+    domain: PPT文档设计
+    desc_zh: 生成单文件横向翻页网页 PPT，杂志风或瑞士风，带演讲者视图、讲稿备注和数据大字报模板。
+    intents:
+    - 做个杂志风的网页 PPT
+    - 做个能翻页的演示
+    - 给我个瑞士风排版
+    when: 用户要网页 PPT 或杂志风、瑞士风排版时用
+    related:
+    - ppt-master
+    - frontend-slides
+  - dir: ppt-master
+    name: ppt-master
+    status: installed
+    domain: PPT文档设计
+    desc_zh: 用 AI 生成可编辑的 PPTX：出结构、套品牌模板、填内容，还能把成稿加旁白做成自播放视频。
+    intents:
+    - 做个 PPT
+    - 帮我做 2027 年营销方案的 PPT
+    - 把这份内容做成幻灯片
+    - PPT 太丑了帮我改改
+    when: 用户要做、改、套模板或给 PPT 加旁白时用
+    related:
+    - frontend-slides
+    - guizang-ppt-skill
+    - theme-factory
+  - dir: pptx
+    name: pptx
+    status: installed
+    domain: PPT文档设计
+    desc_zh: 直接读写和编辑 PPTX 文件本身：新建、改文字改图片、调版式，配合 ppt-master 做精细修改。
+    intents:
+    - 改一下 PPT 里的字
+    - 往 PPT 里加一页
+    - PPTX 打不开帮我修修
+    when: 需要直接改 PPTX 文件内容而不是重新生成时用
+    related:
+    - ppt-master
+    - docx
+  - dir: theme-factory
+    name: theme-factory
+    status: installed
+    domain: PPT文档设计
+    desc_zh: 给幻灯片、文档、落地页配主题：10 套预设配色和字体，直接定一套视觉风格。
+    intents:
+    - 给 PPT 配个颜色
+    - 这套方案用什么主题好
+    - 定一下配色和字体
+    when: 做 PPT 或文档需要先定配色字体主题时用
+    related:
+    - ppt-master
+    - frontend-design
+  - dir: xlsx
+    name: xlsx
+    status: installed
+    domain: PPT文档设计
+    desc_zh: 直接读写和编辑 Excel 表格：算数、做表、填基线数据，适合预算表、排班表、数据底表。
+    intents:
+    - 帮我做个 Excel 表
+    - 算一下这个预算
+    - 把数据填进表格里
+    when: 用户要 Excel 表格或算表时用
+    related:
+    - docx
+    - pptx
+- name: 营销推广
+  count: 100
+  skills:
+  - dir: ab-testing
+    name: ab-testing
+    status: installed
+    domain: 营销推广
+    desc_zh: 规划、跑和读 A/B 测试：样本量、时长、显著性，判断结果是不是真的、能不能停。
+    intents:
+    - 做个 A/B 测试
+    - 这版和那版哪个赢了
+    - 测试结果可信吗
+    when: 用户要做或判断 A/B 测试时用
+    related:
+    - cro
+    - analytics
+  - dir: ad-creative
+    name: ad-creative
+    status: installed
+    domain: 营销推广
+    desc_zh: 写和评判广告创意：标题、正文、不同角度，创意疲劳了就换新角度。
+    intents:
+    - 广告文案怎么写
+    - 这个广告创意行不行
+    - 换个角度试试
+    when: 用户要写或判断广告创意时用
+    related:
+    - ads
+    - copywriting
+  - dir: ads
+    name: ads
+    status: installed
+    domain: 营销推广
+    desc_zh: 规划、跑和修付费广告：Google、Meta、LinkedIn，值不值得投、预算怎么分、CPA 为什么涨。
+    intents:
+    - 投一下广告
+    - 广告预算怎么分
+    - CPA 涨了怎么办
+    when: 用户要做付费投放或判断投放效果时用
+    related:
+    - ad-creative
+    - conversion-tracking
+  - dir: advocacy-program-designer
+    name: advocacy-program-designer
+    status: installed
+    domain: 营销推广
+    desc_zh: 设计员工倡导计划：创始人带头分享、团队分享包，自愿参加、不搞强制转发。
+    intents:
+    - 让员工帮我们分享
+    - 设计个内部分享计划
+    - 做员工或创始人分享计划
+    when: 用户要做员工或创始人分享计划时用
+    related:
+    - linkedin-employee-advocacy
+    - campaign-planner
+  - dir: ai-seo
+    name: ai-seo
+    status: installed
+    domain: 营销推广
+    desc_zh: 让品牌在 AI 回答里被引用和推荐：ChatGPT、Perplexity、AI 概览，查为什么 AI 推竞品。
+    intents:
+    - AI 搜索里找不到我们
+    - 怎么让 AI 推荐我们
+    - 在 AI 回答里露脸
+    when: 用户要在 AI 回答里露脸时用
+    related:
+    - seo-audit
+    - programmatic-seo
+  - dir: analytics
+    name: analytics
+    status: installed
+    domain: 营销推广
+    desc_zh: 搭和审数据分析：埋点、事件命名、指标算得对不对，先定追踪再看数。
+    intents:
+    - 埋点怎么设
+    - 这个指标算得对不对
+    - 要追踪什么
+    when: 用户要搭数据追踪、验指标时用
+    related:
+    - attribution
+    - conversion-tracking
+  - dir: aso
+    name: aso
+    status: installed
+    domain: 营销推广
+    desc_zh: 优化应用商店列表：标题、关键词、截图，查为什么下载量上不去。
+    intents:
+    - 应用商店排名怎么提
+    - 关键词怎么选
+    - 做 ASO
+    when: 用户要做 ASO 时用
+    related:
+    - seo-audit
+    - ads
+  - dir: attribution
+    name: attribution
+    status: installed
+    domain: 营销推广
+    desc_zh: 算清哪个渠道真带来收入：哪个渠道有效、数字能不能信、功劳怎么分。
+    intents:
+    - 钱到底是哪个渠道带来的
+    - 这个渠道值不值
+    - 分清渠道功劳
+    when: 用户要分清渠道功劳时用
+    related:
+    - analytics
+    - conversion-tracking
+  - dir: audience-mapper
+    name: audience-mapper
+    status: installed
+    domain: 营销推广
+    desc_zh: 画目标受众图：为达人定向、社群研究、细分市场做受众画像。
+    intents:
+    - 目标用户画像画一下
+    - 达人要找哪类人群
+    - 做受众画像
+    when: 用户要做受众画像时用
+    related:
+    - audience-research
+    - customer-research
+  - dir: brief-generator
+    name: brief-generator
+    status: installed
+    domain: 营销推广
+    desc_zh: 写达人 brief 或 campaign brief：交付物、核心信息、要求一次写清。
+    intents:
+    - 给达人写个 brief
+    - 活动简报写一下
+    - 给合作方写 brief
+    when: 用户要给合作方写 brief 时用
+    related:
+    - campaign-planner
+    - outreach-manager
+  - dir: budget-optimizer
+    name: budget-optimizer
+    status: installed
+    domain: 营销推广
+    desc_zh: 分达人预算：在层级和平台之间比方案，看钱怎么花最值。
+    intents:
+    - 达人预算怎么分
+    - 钱花在哪最值
+    - 分营销预算
+    when: 用户要分营销预算时用
+    related:
+    - campaign-planner
+    - roi-calculator
+  - dir: campaign-planner
+    name: campaign-planner
+    status: installed
+    domain: 营销推广
+    desc_zh: 规划达人 campaign：从蓝图到执行到收尾，全程跟。
+    intents:
+    - 策划个达人活动
+    - campaign 怎么做
+    - 做达人营销活动
+    when: 用户要做达人营销活动时用
+    related:
+    - influencer-marketing
+    - brief-generator
+  - dir: channel-portfolio-planner
+    name: channel-portfolio-planner
+    status: installed
+    domain: 营销推广
+    desc_zh: 定跑哪些社媒渠道：要不要上小红书、怎么搭配渠道组合。
+    intents:
+    - 我们该上哪些平台
+    - 渠道组合怎么定
+    - 选社媒渠道组合
+    when: 用户要选社媒渠道组合时用
+    related:
+    - social
+    - platform-norm-profiler
+  - dir: churn-prevention
+    name: churn-prevention
+    status: installed
+    domain: 营销推广
+    desc_zh: 降流失：为什么用户取消、要不要给折扣或暂停，挽留流程和话术。
+    intents:
+    - 用户老流失怎么办
+    - 挽留一下要走的客户
+    - 降流失、做挽留
+    when: 用户要降流失、做挽留时用
+    related:
+    - customer-research
+    - onboarding
+  - dir: co-marketing
+    name: co-marketing
+    status: installed
+    domain: 营销推广
+    desc_zh: 找联合营销伙伴：合不合适、体量差不差、活儿和线索怎么分。
+    intents:
+    - 找个品牌一起做活动
+    - 联合营销怎么做
+    - 做联合营销
+    when: 用户要做联合营销时用
+    related:
+    - campaign-planner
+    - events
+  - dir: cold-email
+    name: cold-email
+    status: installed
+    domain: 营销推广
+    desc_zh: 写和跑 B2B 冷邮件：开场白、联系理由、为什么没人回。
+    intents:
+    - 写封开发信
+    - 冷邮件没人回怎么办
+    - 做 B2B 冷启动邮件
+    when: 用户要做 B2B 冷启动邮件时用
+    related:
+    - emails
+    - prospecting
+  - dir: community-launch-runner
+    name: community-launch-runner
+    status: installed
+    domain: 营销推广
+    desc_zh: 准备社区和目录上线：Product Hunt、Hacker News 的提交材料和节奏。
+    intents:
+    - 要上 Product Hunt 了
+    - 提交材料准备一下
+    - 在社区平台首发产品
+    when: 用户要在社区平台首发产品时用
+    related:
+    - launch
+    - community-marketing
+  - dir: community-marketing
+    name: community-marketing
+    status: installed
+    domain: 营销推广
+    desc_zh: 建和养线上社群：值不值得做、放哪、成员为什么不说话。
+    intents:
+    - 社群怎么做
+    - 群里没人说话怎么办
+    - 做社群营销
+    when: 用户要做社群营销时用
+    related:
+    - community-building
+    - engagement-inbox-manager
+  - dir: competitor-profiling
+    name: competitor-profiling
+    status: installed
+    domain: 营销推广
+    desc_zh: 把竞品写成带日期的档案：卖多少钱、说什么、在干什么。
+    intents:
+    - 竞品档案建一下
+    - 对手最近在干嘛
+    - 系统追踪竞品
+    when: 用户要系统追踪竞品时用
+    related:
+    - competitor-tracker
+    - competitors
+  - dir: competitor-tracker
+    name: competitor-tracker
+    status: installed
+    domain: 营销推广
+    desc_zh: 追踪竞品的达人合作：对手找了谁、合作效果怎么样。
+    intents:
+    - 对手找了哪些达人
+    - 竞品合作盯一下
+    - 盯竞品达人合作
+    when: 用户要盯竞品达人合作时用
+    related:
+    - competitor-profiling
+    - influencer-discovery
+  - dir: competitors
+    name: competitors
+    status: installed
+    domain: 营销推广
+    desc_zh: 做对比页和替代页：“X vs Y”“X 的替代品”，把公开信息写成页。
+    intents:
+    - 做个对比页
+    - 我们和竞品比有什么优势
+    - 做竞品对比内容
+    when: 用户要做竞品对比内容时用
+    related:
+    - competitor-profiling
+    - copywriting
+  - dir: content-amplifier
+    name: content-amplifier
+    status: installed
+    domain: 营销推广
+    desc_zh: 用付费放大达人内容：白名单、Spark Ads、哪条值得推。
+    intents:
+    - 这条达人内容推一下
+    - 花钱放大哪条
+    - 花钱放大已有内容
+    when: 用户要花钱放大已有内容时用
+    related:
+    - ads
+    - influencer-marketing
+  - dir: content-strategy
+    name: content-strategy
+    status: installed
+    domain: 营销推广
+    desc_zh: 定内容策略：写什么、优先写哪篇、为什么发了没客户。
+    intents:
+    - 内容策略定一下
+    - 写什么才有客户
+    - 规划内容方向
+    when: 用户要规划内容方向时用
+    related:
+    - marketing-plan
+    - content-pillars
+  - dir: conversion-tracking
+    name: conversion-tracking
+    status: installed
+    domain: 营销推广
+    desc_zh: 搭、审、修转化追踪：Google Ads、Meta、GA4、领英、TikTok，转化丢了先查它。
+    intents:
+    - 转化追踪掉了
+    - 像素怎么设
+    - 转化数对不上
+    when: 用户要做转化追踪时用
+    related:
+    - ads
+    - analytics
+  - dir: copy-editing
+    name: copy-editing
+    status: installed
+    domain: 营销推广
+    desc_zh: 改文案：收紧、校对、刷新，不重写，只动该动的句子。
+    intents:
+    - 这段文案改改
+    - 校对一下
+    - 收紧一点
+    when: 用户要改已有文案时用
+    related:
+    - copywriting
+    - ad-creative
+  - dir: copywriting
+    name: copywriting
+    status: installed
+    domain: 营销推广
+    desc_zh: 写和改页面文案：首页、落地页、定价、功能页，标题和卖点先定。
+    intents:
+    - 帮我写个落地页文案
+    - 标题怎么写
+    - 卖点怎么讲
+    when: 用户要写页面文案时用
+    related:
+    - copy-editing
+    - landing-optimizer
+  - dir: crisis-response-planner
+    name: crisis-response-planner
+    status: installed
+    domain: 营销推广
+    desc_zh: 建社媒危机预案：提到爆了先做什么、什么时候停更。
+    intents:
+    - 危机预案做一下
+    - 网上炸了先干什么
+    - 提前备危机预案
+    when: 用户要提前备危机预案时用
+    related:
+    - crisis-and-moderation
+    - public-relations
+  - dir: cro
+    name: cro
+    status: installed
+    domain: 营销推广
+    desc_zh: 让页面多转化：为什么不转化、先改哪、加什么减什么。
+    intents:
+    - 落地页转化率太低
+    - 页面哪里要改
+    - 提页面转化率
+    when: 用户要提页面转化率时用
+    related:
+    - copywriting
+    - landing-optimizer
+  - dir: customer-research
+    name: customer-research
+    status: installed
+    domain: 营销推广
+    desc_zh: 做和综合用户调研：用户原话、评价、反馈到底说明什么。
+    intents:
+    - 用户到底怎么想
+    - 调研一下客户
+    - 做用户调研
+    when: 用户要做用户调研时用
+    related:
+    - audience-research
+    - marketing-psychology
+  - dir: dark-social-attributor
+    name: dark-social-attributor
+    status: installed
+    domain: 营销推广
+    desc_zh: 搞清直接流量到底从哪来：暗社媒、私域转发，加“你从哪知道我们”字段。
+    intents:
+    - 直接流量从哪来的
+    - 暗社媒怎么算
+    - 搞清流量真实来源
+    when: 用户要搞清流量真实来源时用
+    related:
+    - attribution
+    - analytics
+  - dir: directory-submissions
+    name: directory-submissions
+    status: installed
+    domain: 营销推广
+    desc_zh: 把产品提交到创业、SaaS、AI、测评目录：哪个值得上、值不值。
+    intents:
+    - 产品上几个目录
+    - 提交到哪些榜单
+    - 做目录提交
+    when: 用户要做目录提交时用
+    related:
+    - community-launch-runner
+    - launch
+  - dir: early-access-designer
+    name: early-access-designer
+    status: installed
+    domain: 营销推广
+    desc_zh: 设计内测计划：等候名单、内测阶段、毕业标准。
+    intents:
+    - 搞个内测计划
+    - 等候名单怎么做
+    - 做内测、等候名单
+    when: 用户要做内测、等候名单时用
+    related:
+    - launch
+    - signup
+  - dir: emails
+    name: emails
+    status: installed
+    domain: 营销推广
+    desc_zh: 做和改自动化邮件序列：欢迎、新手引导、挽回，什么时间发。
+    intents:
+    - 写个邮件序列
+    - 欢迎邮件怎么写
+    - 做邮件营销
+    when: 用户要做邮件营销时用
+    related:
+    - cold-email
+    - market-emails
+  - dir: events
+    name: events
+    status: installed
+    domain: 营销推广
+    desc_zh: 规划、办、赞助活动或上台讲：值不值、展位怎么弄。
+    intents:
+    - 办个活动
+    - 参展值不值
+    - 活动方案做一下
+    when: 用户要做活动时用
+    related:
+    - co-marketing
+    - launch
+  - dir: fit-scorer
+    name: fit-scorer
+    status: installed
+    domain: 营销推广
+    desc_zh: 给达人打分排序：谁最适合这次 campaign，一把尺子量所有人。
+    intents:
+    - 达人排个名
+    - 哪个达人最适合
+    - 挑达人、比达人
+    when: 用户要挑达人、比达人时用
+    related:
+    - influencer-discovery
+    - roi-calculator
+  - dir: free-tools
+    name: free-tools
+    status: installed
+    domain: 营销推广
+    desc_zh: 把免费工具当营销：计算器、评分器，值不值得做、做哪个。
+    intents:
+    - 做个免费小工具引流
+    - 工具营销怎么做
+    - 想用免费工具获客
+    when: 用户想用免费工具获客时用
+    related:
+    - lead-magnets
+    - content-strategy
+  - dir: influencer-discovery
+    name: influencer-discovery
+    status: installed
+    domain: 营销推广
+    desc_zh: 找达人：按领域建候选池，多平台一起找。
+    intents:
+    - 找几个合适的达人
+    - 达人名单拉一下
+    - 找达人
+    when: 用户要找达人时用
+    related:
+    - influencer-marketing
+    - fit-scorer
+  - dir: influencer-marketing
+    name: influencer-marketing
+    status: installed
+    domain: 营销推广
+    desc_zh: 做达人、KOL、大使合作：找谁、付多少、买什么权益、赞助值不值。
+    intents:
+    - 找达人合作
+    - 商单怎么谈
+    - 达人报价合不合理
+    when: 用户要做达人合作时用
+    related:
+    - campaign-planner
+    - budget-optimizer
+  - dir: landing-optimizer
+    name: landing-optimizer
+    status: installed
+    domain: 营销推广
+    desc_zh: 优化落地页接达人流量：优惠码页、转化漏斗，先修再投。
+    intents:
+    - 落地页接不住流量
+    - 优惠码页改一下
+    - 优化落地页承接
+    when: 用户要优化落地页承接时用
+    related:
+    - cro
+    - copywriting
+  - dir: launch
+    name: launch
+    status: installed
+    domain: 营销推广
+    desc_zh: 规划产品或功能发布：准没准备好、什么时候官宣、怎么被看见。
+    intents:
+    - 产品要发布了
+    - 发布计划做一下
+    - 做产品发布
+    when: 用户要做产品发布时用
+    related:
+    - launch-readiness-auditor
+    - marketing-plan
+  - dir: launch-asset-packager
+    name: launch-asset-packager
+    status: installed
+    domain: 营销推广
+    desc_zh: 打包发布物料：新闻资料包、应用商店页、上线清单。
+    intents:
+    - 发布物料打包一下
+    - 新闻包准备好
+    - 打包发布物料
+    when: 用户要打包发布物料时用
+    related:
+    - launch-day-conductor
+    - press-media-relations
+  - dir: launch-day-conductor
+    name: launch-day-conductor
+    status: installed
+    domain: 营销推广
+    desc_zh: 跑发布日：执行手册、作战室，出问题继续还是回滚。
+    intents:
+    - 发布日怎么跑
+    - 上线出问题了怎么办
+    - 执行发布日
+    when: 用户要执行发布日时用
+    related:
+    - launch-monitor
+    - launch-readiness-auditor
+  - dir: launch-feedback-synthesizer
+    name: launch-feedback-synthesizer
+    status: installed
+    domain: 营销推广
+    desc_zh: 汇总发布后的反馈：评论、评价、帖子归类成主题，搭“你说了我们改了”的回路。
+    intents:
+    - 发布后反馈整理一下
+    - 用户说了什么
+    - 整理发布反馈
+    when: 用户要整理发布反馈时用
+    related:
+    - launch-retro-analyzer
+    - launch-monitor
+  - dir: launch-monitor
+    name: launch-monitor
+    status: installed
+    domain: 营销推广
+    desc_zh: 盯发布：Product Hunt、Hacker News 排名、发布窗口期。
+    intents:
+    - 发布后排名盯一下
+    - 发布窗口监控
+    - 监控发布表现
+    when: 用户要监控发布表现时用
+    related:
+    - launch-feedback-synthesizer
+    - launch-retro-analyzer
+  - dir: launch-readiness-auditor
+    name: launch-readiness-auditor
+    status: installed
+    domain: 营销推广
+    desc_zh: 审发布计划：准备好了吗，按检查表过一遍再上线。
+    intents:
+    - 发布前检查一下
+    - 准备好了吗
+    - 在发布前做 readiness 检查
+    when: 用户要在发布前做 readiness 检查时用
+    related:
+    - launch
+    - launch-day-conductor
+  - dir: launch-retro-analyzer
+    name: launch-retro-analyzer
+    status: installed
+    domain: 营销推广
+    desc_zh: 做发布复盘：结果和目标比、哪个渠道行、下一轮留什么砍什么。
+    intents:
+    - 发布复盘做一下
+    - 这次哪里做得好
+    - 复盘发布
+    when: 用户要复盘发布时用
+    related:
+    - launch-monitor
+    - launch-feedback-synthesizer
+  - dir: launch-tier-planner
+    name: launch-tier-planner
+    status: installed
+    domain: 营销推广
+    desc_zh: 定发布级别：这次发布搞多大、风险登记、砍掉的标准。
+    intents:
+    - 这次发布搞多大
+    - 定个级别
+    - 定发布规模
+    when: 用户要定发布规模时用
+    related:
+    - launch-window-planner
+    - launch
+  - dir: launch-window-planner
+    name: launch-window-planner
+    status: installed
+    domain: 营销推广
+    desc_zh: 挑发布日期和窗口：禁发期、发布时间点、窗口对比。
+    intents:
+    - 发布定哪天
+    - 窗口怎么选
+    - 定发布时间
+    when: 用户要定发布时间时用
+    related:
+    - launch-tier-planner
+    - launch
+  - dir: lead-magnets
+    name: lead-magnets
+    status: installed
+    domain: 营销推广
+    desc_zh: 做获客钩子：拿什么换邮箱、要多少信息、门槛怎么设。
+    intents:
+    - 做个资料包换邮箱
+    - 获客钩子怎么做
+    - 做获客资料包
+    when: 用户要做获客资料包时用
+    related:
+    - free-tools
+    - signup
+  - dir: link-building
+    name: link-building
+    status: installed
+    domain: 营销推广
+    desc_zh: 拿外链和提及提排名和 AI 引用：怎么拿到、哪种做法安全。
+    intents:
+    - 外链怎么做
+    - 排名提不上去
+    - 做外链
+    when: 用户要做外链时用
+    related:
+    - seo-audit
+    - programmatic-seo
+  - dir: market-ads
+    name: market-ads
+    status: installed
+    domain: 营销推广
+    desc_zh: 给一个网址生成完整广告 campaign：多平台、多版文案、受众。
+    intents:
+    - 这个产品广告怎么做
+    - 一键出广告方案
+    - 快速出整套广告方案
+    when: 用户要快速出整套广告方案时用
+    related:
+    - ads
+    - ad-creative
+  - dir: market-audit
+    name: market-audit
+    status: installed
+    domain: 营销推广
+    desc_zh: 给网址做全套营销审计：5 路并行查，汇总成一份统一诊断。
+    intents:
+    - 这个网站营销审计一下
+    - 全套查一遍
+    - 全面审计一个网站的营销
+    when: 用户要全面审计一个网站的营销时用
+    related:
+    - market-report
+    - market-seo
+  - dir: market-brand
+    name: market-brand
+    status: installed
+    domain: 营销推广
+    desc_zh: 分析品牌在各渠道的声音语调，出一份品牌声音规范。
+    intents:
+    - 品牌声音规范做一下
+    - 我们说话什么调性
+    - 定品牌声音规范
+    when: 用户要定品牌声音规范时用
+    related:
+    - brand-profile
+    - market-copy
+  - dir: market-competitors
+    name: market-competitors
+    status: installed
+    domain: 营销推广
+    desc_zh: 给网址做竞品情报：找竞品、拆它们的营销打法。
+    intents:
+    - 竞品在怎么做营销
+    - 对手分析一下
+    - 分析竞品营销
+    when: 用户要分析竞品营销时用
+    related:
+    - competitor-profiling
+    - market-audit
+  - dir: market-copy
+    name: market-copy
+    status: installed
+    domain: 营销推广
+    desc_zh: 分析现有网站文案、打分，再生成优化版。
+    intents:
+    - 网站文案打个分
+    - 改一版更好的
+    - 审改网站文案
+    when: 用户要审改网站文案时用
+    related:
+    - copywriting
+    - market-landing
+  - dir: market-emails
+    name: market-emails
+    status: installed
+    domain: 营销推广
+    desc_zh: 给主题或网址生成整套可直接发的邮件序列：标题、正文都齐。
+    intents:
+    - 写一套营销邮件
+    - 邮件序列生成一下
+    - 整套邮件序列
+    when: 用户要整套邮件序列时用
+    related:
+    - emails
+    - cold-email
+  - dir: market-funnel
+    name: market-funnel
+    status: installed
+    domain: 营销推广
+    desc_zh: 画完整转化漏斗：从第一次访问到下单，哪步掉人。
+    intents:
+    - 漏斗分析一下
+    - 哪步流失最多
+    - 分析转化漏斗
+    when: 用户要分析转化漏斗时用
+    related:
+    - cro
+    - analytics
+  - dir: market-landing
+    name: market-landing
+    status: installed
+    domain: 营销推广
+    desc_zh: 给落地页做 CRO 诊断：逐段拆解，哪里改。
+    intents:
+    - 落地页诊断一下
+    - 哪段有问题
+    - 诊断落地页
+    when: 用户要诊断落地页时用
+    related:
+    - cro
+    - market-copy
+  - dir: market-launch
+    name: market-launch
+    status: installed
+    domain: 营销推广
+    desc_zh: 生成一周一周的发布打法手册：带模板的战术计划。
+    intents:
+    - 发布打法手册做一份
+    - 按周排
+    - 发布执行手册
+    when: 用户要发布执行手册时用
+    related:
+    - launch
+    - marketing-plan
+  - dir: market-proposal
+    name: market-proposal
+    status: installed
+    domain: 营销推广
+    desc_zh: 生成能直接发客户的营销服务提案书。
+    intents:
+    - 写份营销提案
+    - 给客户的方案
+    - 写营销服务提案
+    when: 用户要写营销服务提案时用
+    related:
+    - marketing-plan
+    - market-audit
+  - dir: market-report
+    name: market-report
+    status: installed
+    domain: 营销推广
+    desc_zh: 生成 Markdown 格式的完整营销报告：汇总之前审计和分析的结果。
+    intents:
+    - 营销报告生成一份
+    - 汇总成报告
+    - 出营销报告
+    when: 用户要出营销报告时用
+    related:
+    - market-report-pdf
+    - market-audit
+  - dir: market-report-pdf
+    name: market-report-pdf
+    status: installed
+    domain: 营销推广
+    desc_zh: 生成排版好的 PDF 营销报告，用脚本出正式版。
+    intents:
+    - 出个 PDF 版营销报告
+    - 正式 PDF 报告
+    - 出个 PDF 版报告
+    when: 用户要正式 PDF 报告时用
+    related:
+    - market-report
+    - market-audit
+  - dir: market-seo
+    name: market-seo
+    status: installed
+    domain: 营销推广
+    desc_zh: 给网页或网站做 SEO 审计：站内、内容质量、关键词、技术 SEO。
+    intents:
+    - 网站 SEO 审计一下
+    - 排名为什么掉
+    - 审网站 SEO
+    when: 用户要审网站 SEO 时用
+    related:
+    - seo-audit
+    - ai-seo
+  - dir: market-social
+    name: market-social
+    status: installed
+    domain: 营销推广
+    desc_zh: 生成 30 天社媒内容日历：各平台帖子一次给齐。
+    intents:
+    - 30 天内容日历做一份
+    - 各平台帖子
+    - 月度社媒日历
+    when: 用户要月度社媒日历时用
+    related:
+    - content-calendar
+    - social-media-posts
+  - dir: marketing-council
+    name: marketing-council
+    status: installed
+    domain: 营销推广
+    desc_zh: 开模拟营销董事会：几个营销大师会怎么看这个决策。
+    intents:
+    - 这个决策听听大师们怎么说
+    - 换个角度看看
+    - 多角度看营销决策
+    when: 用户要多角度看营销决策时用
+    related:
+    - marketing-psychology
+    - marketing-plan
+  - dir: marketing-ideas
+    name: marketing-ideas
+    status: installed
+    domain: 营销推广
+    desc_zh: 给软件产品想营销点子和增长打法：小预算怎么拿注意力。
+    intents:
+    - 营销点子想几个
+    - 没钱怎么做推广
+    - 营销创意
+    when: 用户要营销创意时用
+    related:
+    - marketing-loops
+    - content-strategy
+  - dir: marketing-loops
+    name: marketing-loops
+    status: installed
+    domain: 营销推广
+    desc_zh: 设计 AI 按节奏自动跑的营销任务：每周、每日检查什么、触发什么。
+    intents:
+    - 营销自动化怎么做
+    - 每周自动跑什么
+    - 搭营销自动化循环
+    when: 用户要搭营销自动化循环时用
+    related:
+    - marketing-plan
+    - analytics
+  - dir: marketing-plan
+    name: marketing-plan
+    status: installed
+    domain: 营销推广
+    desc_zh: 写完整营销计划或上市计划：排优先级、定节奏。
+    intents:
+    - 营销计划做一份
+    - 明年怎么做
+    - 完整营销计划
+    when: 用户要完整营销计划时用
+    related:
+    - marketing-council
+    - content-strategy
+  - dir: marketing-psychology
+    name: marketing-psychology
+    status: installed
+    domain: 营销推广
+    desc_zh: 把心理学用在营销上：买家为什么这么想、这个说服法诚不诚实。
+    intents:
+    - 用户心理怎么回事
+    - 这个说法会不会太套路
+    - 从心理角度看营销
+    when: 用户要从心理角度看营销时用
+    related:
+    - marketing-council
+    - customer-research
+  - dir: message-house-builder
+    name: message-house-builder
+    status: installed
+    domain: 营销推广
+    desc_zh: 搭信息屋：发布叙事、价值支柱、PR 问答一次定。
+    intents:
+    - 信息屋搭一下
+    - 发布口径定一下
+    - 定发布叙事和口径
+    when: 用户要定发布叙事和口径时用
+    related:
+    - press-media-relations
+    - launch
+  - dir: momentum-planner
+    name: momentum-planner
+    status: installed
+    domain: 营销推广
+    desc_zh: 发布周之后保持热度：更新日志、发版节奏排起来。
+    intents:
+    - 发布后热度怎么续
+    - 更新节奏排一下
+    - 做发布后持续运营
+    when: 用户要做发布后持续运营时用
+    related:
+    - launch-retro-analyzer
+    - emails
+  - dir: offers
+    name: offers
+    status: installed
+    domain: 营销推广
+    desc_zh: 设计和改进 offer 本身：卖不动是为什么、怎么加紧迫感才诚实。
+    intents:
+    - 优惠怎么设计才卖得动
+    - 加点紧迫感
+    - 设计优惠方案
+    when: 用户要设计优惠方案时用
+    related:
+    - pricing
+    - lead-magnets
+  - dir: onboarding
+    name: onboarding
+    status: installed
+    domain: 营销推广
+    desc_zh: 做新用户引导和激活：为什么新用户留不下来、第一次用该干什么。
+    intents:
+    - 新手引导怎么做
+    - 新用户留不住
+    - 做新手引导
+    when: 用户要做新手引导时用
+    related:
+    - signup
+    - churn-prevention
+  - dir: outreach-manager
+    name: outreach-manager
+    status: installed
+    domain: 营销推广
+    desc_zh: 写达人外联：约达人、跟进、约记者、谈合作。
+    intents:
+    - 联系一下这个达人
+    - 跟进一下合作
+    - 联系达人或媒体
+    when: 用户要联系达人或媒体时用
+    related:
+    - influencer-discovery
+    - press-media-relations
+  - dir: paywalls
+    name: paywalls
+    status: installed
+    domain: 营销推广
+    desc_zh: 做和改应用内付费墙：什么时候问用户付钱、问多狠。
+    intents:
+    - 付费墙怎么做
+    - 什么时候弹窗让付钱
+    - 做付费墙
+    when: 用户要做付费墙时用
+    related:
+    - signup
+    - onboarding
+  - dir: performance-analyzer
+    name: performance-analyzer
+    status: installed
+    domain: 营销推广
+    desc_zh: 分析达人 campaign 表现：比达人、找哪条内容有效，出指标记分卡。
+    intents:
+    - 这次达人活动效果怎么样
+    - 哪个达人最好
+    - 复盘达人活动
+    when: 用户要复盘达人活动时用
+    related:
+    - roi-calculator
+    - competitor-tracker
+  - dir: popups
+    name: popups
+    status: installed
+    domain: 营销推广
+    desc_zh: 做和改弹窗、滑入条、横幅：有没有用、会不会烦、什么时候出现。
+    intents:
+    - 弹窗怎么做才不烦
+    - 弹窗策略定一下
+    - 做弹窗
+    when: 用户要做弹窗时用
+    related:
+    - signup
+    - cro
+  - dir: positioning-mapper
+    name: positioning-mapper
+    status: installed
+    domain: 营销推广
+    desc_zh: 画定位图：竞品替代品、滩头市场，先定打哪。
+    intents:
+    - 定位定一下
+    - 我们先打哪个细分市场
+    - 做定位
+    when: 用户要做定位时用
+    related:
+    - audience-mapper
+    - competitor-profiling
+  - dir: press-media-relations
+    name: press-media-relations
+    status: installed
+    domain: 营销推广
+    desc_zh: 建媒体名单、写发布会通稿、 embargo 期内约媒体。
+    intents:
+    - 媒体名单建一下
+    - 通稿写一篇
+    - 做媒体关系
+    when: 用户要做媒体关系时用
+    related:
+    - message-house-builder
+    - public-relations
+  - dir: pricing
+    name: pricing
+    status: installed
+    domain: 营销推广
+    desc_zh: 定价和打包：收多少、要不要涨价、老用户怎么移。
+    intents:
+    - 定价怎么定
+    - 涨不涨价
+    - 定价
+    when: 用户要定价时用
+    related:
+    - pricing-packaging-planner
+    - offers
+  - dir: pricing-packaging-planner
+    name: pricing-packaging-planner
+    status: installed
+    domain: 营销推广
+    desc_zh: 规划发布定价：定价层级、打包、早鸟优惠。
+    intents:
+    - 发布定价怎么做
+    - 早鸟价定多少
+    - 做发布定价
+    when: 用户要做发布定价时用
+    related:
+    - pricing
+    - launch
+  - dir: product-marketing
+    name: product-marketing
+    status: installed
+    domain: 营销推广
+    desc_zh: 维护产品营销上下文文档：写什么、放哪、定位对不对。
+    intents:
+    - 产品营销文档写一下
+    - 定位更新一下
+    - 写产品营销文档
+    when: 用户要写产品营销文档时用
+    related:
+    - marketing-plan
+    - positioning-mapper
+  - dir: programmatic-seo
+    name: programmatic-seo
+    status: installed
+    domain: 营销推广
+    desc_zh: 用模板和数据批量做 SEO 页面：会不会排、会不会显得单薄。
+    intents:
+    - 批量做 SEO 页面
+    - 几百个页面怎么做
+    - 规模化做 SEO 页面
+    when: 用户要规模化做 SEO 页面时用
+    related:
+    - seo-audit
+    - ai-seo
+  - dir: prospecting
+    name: prospecting
+    status: installed
+    domain: 营销推广
+    desc_zh: 找和筛潜在客户：先找谁、看什么信号、在哪发现买家。
+    intents:
+    - 潜在客户找一下
+    - 先找谁谈
+    - 找 B2B 潜在客户
+    when: 用户要找 B2B 潜在客户时用
+    related:
+    - cold-email
+    - outreach-manager
+  - dir: public-relations
+    name: public-relations
+    status: installed
+    domain: 营销推广
+    desc_zh: 做媒体报道：跟记者说什么、值不值得报、危机怎么说。
+    intents:
+    - 媒体报道怎么做
+    - 记者问了怎么办
+    - 做 PR
+    when: 用户要做 PR 时用
+    related:
+    - press-media-relations
+    - crisis-response-planner
+  - dir: referrals
+    name: referrals
+    status: installed
+    domain: 营销推广
+    desc_zh: 做推荐和分销计划：奖励什么、给多少、从哪个循环开始。
+    intents:
+    - 推荐奖励怎么做
+    - 老带新计划
+    - 做推荐、分销
+    when: 用户要做推荐、分销时用
+    related:
+    - lead-magnets
+    - offers
+  - dir: report-generator
+    name: report-generator
+    status: installed
+    domain: 营销推广
+    desc_zh: 按受众出 campaign 报告、高管摘要、客户结果汇报。
+    intents:
+    - 活动报告出一下
+    - 给客户的结果汇报
+    - 出 campaign 报告
+    when: 用户要出 campaign 报告时用
+    related:
+    - market-report
+    - performance-analyzer
+  - dir: reverse-engineer-marketing
+    name: reverse-engineer-marketing
+    status: installed
+    domain: 营销推广
+    desc_zh: 查别家公司怎么长起来的：按时间排它们的动作，抄能抄的。
+    intents:
+    - 这家公司怎么火的
+    - 拆一下它的增长路
+    - 学别家增长打法
+    when: 用户要学别家增长打法时用
+    related:
+    - competitor-profiling
+    - marketing-ideas
+  - dir: revops
+    name: revops
+    status: installed
+    domain: 营销推广
+    desc_zh: 设计营收运营：线索什么时候转销售、销售和市场为什么吵。
+    intents:
+    - 线索转销售的标准定一下
+    - 做营收运营
+    - 营收运营怎么做
+    when: 用户要做营收运营时用
+    related:
+    - analytics
+    - marketing-plan
+  - dir: roi-calculator
+    name: roi-calculator
+    status: installed
+    domain: 营销推广
+    desc_zh: 算达人 ROI：直接 ROI、ROAS、赚到的媒体价值。
+    intents:
+    - 这次投放 ROI 多少
+    - 值不值
+    - 算投放回报
+    when: 用户要算投放回报时用
+    related:
+    - performance-analyzer
+    - budget-optimizer
+  - dir: sales-enablement
+    name: sales-enablement
+    status: installed
+    domain: 营销推广
+    desc_zh: 做销售物料：给 champion 和销售代表的 deck、单页、异议回答。
+    intents:
+    - 销售物料做一下
+    - 客户异议怎么回
+    - 做销售支持材料
+    when: 用户要做销售支持材料时用
+    related:
+    - sales-enablement-kit
+    - copywriting
+  - dir: sales-enablement-kit
+    name: sales-enablement-kit
+    status: installed
+    domain: 营销推广
+    desc_zh: 给发布准备内部销售包：竞品卡、销售培训、内部 FAQ。
+    intents:
+    - 销售团队培训材料
+    - 竞品卡做一下
+    - 准备内部销售包
+    when: 用户要准备内部销售包时用
+    related:
+    - sales-enablement
+    - launch-readiness-auditor
+  - dir: schema
+    name: schema
+    status: installed
+    domain: 营销推广
+    desc_zh: 加、修、验结构化数据：JSON-LD，产品、评价等类型。
+    intents:
+    - 结构化数据加上
+    - schema 验一下
+    - 做 schema 标记
+    when: 用户要做 schema 标记时用
+    related:
+    - seo-audit
+    - programmatic-seo
+  - dir: seo-audit
+    name: seo-audit
+    status: installed
+    domain: 营销推广
+    desc_zh: 审和诊断 SEO：流量掉了、排不上、canonical 和跳转有没有问题。
+    intents:
+    - SEO 诊断一下
+    - 流量掉了为什么
+    - 诊断 SEO
+    when: 用户要诊断 SEO 时用
+    related:
+    - market-seo
+    - ai-seo
+  - dir: seo-local-business
+    name: seo-local-business
+    status: installed
+    domain: 营销推广
+    desc_zh: 给本地商家网站做全套 SEO：head 标签、本地商家 schema、robots、sitemap。
+    intents:
+    - 本地商家 SEO 怎么做
+    - 门店网站优化
+    - 做本地商家 SEO
+    when: 用户要做本地商家 SEO 时用
+    related:
+    - schema
+    - seo-audit
+  - dir: share-of-voice-tracker
+    name: share-of-voice-tracker
+    status: installed
+    domain: 营销推广
+    desc_zh: 追踪声量份额：我们占了多少讨论、和竞品比怎么样。
+    intents:
+    - 声量份额查一下
+    - 我们占多少
+    - 看声量份额
+    when: 用户要看声量份额时用
+    related:
+    - social-pulse-monitor
+    - competitor-tracker
+  - dir: signup
+    name: signup
+    status: installed
+    domain: 营销推广
+    desc_zh: 优化注册和试用流程：砍字段、要不要绑卡、SSO。
+    intents:
+    - 注册流程改一下
+    - 注册转化率太低
+    - 改注册流程
+    when: 用户要改注册流程时用
+    related:
+    - onboarding
+    - paywalls
+  - dir: site-architecture
+    name: site-architecture
+    status: installed
+    domain: 营销推广
+    desc_zh: 规划和重组网站结构：需要哪些页、放哪、导航怎么走。
+    intents:
+    - 网站结构理一下
+    - 页面怎么排
+    - 规划网站结构
+    when: 用户要规划网站结构时用
+    related:
+    - programmatic-seo
+    - landing-optimizer
+  - dir: sms
+    name: sms
+    status: installed
+    domain: 营销推广
+    desc_zh: 做短信、彩信、WhatsApp 营销：弃购、赢回、促销，合不合规。
+    intents:
+    - 短信营销怎么做
+    - 弃购短信发一下
+    - 做短信营销
+    when: 用户要做短信营销时用
+    related:
+    - emails
+    - churn-prevention
+  - dir: social-selling-planner
+    name: social-selling-planner
+    status: installed
+    domain: 营销推广
+    desc_zh: 搭创始人社媒销售日常：每天固定时间互动目标客户、把融资招聘变成线索。
+    intents:
+    - 创始人每天社媒做什么
+    - 社媒卖货日常
+    - 做创始人社媒销售
+    when: 用户要做创始人社媒销售时用
+    related:
+    - linkedin-employee-advocacy
+    - social-measurement-loop
+- name: 小红书社媒
+  count: 60
+  skills:
+  - dir: agent-reach
+    name: agent-reach
+    status: installed
+    domain: 小红书社媒
+    desc_zh: 只读跨平台搜索阅读：贴链接或提平台名就能搜帖子、读评论、取字幕、查行情职位，不代登不要密码。
+    intents:
+    - 搜一下小红书上这个话题
+    - 看看 B 站这条视频讲了什么
+    - 查一下这家公司招聘
+    when: 用户要查各平台现成内容、行情或职位时用
+    related:
+    - xhs-visual-director
+    - competitor-analysis
+  - dir: analytics-and-reporting
+    name: analytics-and-reporting
+    status: installed
+    domain: 小红书社媒
+    desc_zh: 读各平台原生数据，诚实地转成下一步动作：先看数，再说改什么。
+    intents:
+    - 看一下账号数据
+    - 这周数据怎么样
+    - 哪个平台涨了
+    when: 用户要看社媒数据、做复盘时用
+    related:
+    - social-measurement-loop
+    - social-pulse-monitor
+  - dir: audience-research
+    name: audience-research
+    status: installed
+    domain: 小红书社媒
+    desc_zh: 搞清楚品牌内容到底写给谁：画像要具体到每条内容都能对上人。
+    intents:
+    - 我们的内容写给谁
+    - 目标用户到底是谁
+    - 画像做一下
+    when: 用户要定受众画像再写内容时先做
+    related:
+    - brand-profile
+    - content-pillars
+  - dir: baoyu-xhs-images
+    name: baoyu-xhs-images
+    status: installed
+    domain: 小红书社媒
+    desc_zh: 把一篇文章拆成 1–10 张小红书图文卡片，12 种风格 × 8 种版式 × 3 种配色，生成前先确认。
+    intents:
+    - 把这篇文章做成小红书组图
+    - 一篇文章拆几张卡片
+    - 把长文拆成小红书图文卡
+    when: 用户要把长文拆成小红书图文卡时用
+    related:
+    - xhs-visual-director
+    - hook-writer
+  - dir: batch-content-plan
+    name: batch-content-plan
+    status: installed
+    domain: 小红书社媒
+    desc_zh: 一次排好一周或一个月整批内容：主题均衡、风格统一、按日历排布。
+    intents:
+    - 一次排好下个月的内容
+    - 批量做 30 条内容
+    - 批量规划一段时间的内容
+    when: 用户要批量规划一段时间的内容时用
+    related:
+    - content-calendar
+    - content-pillars
+  - dir: brand-profile
+    name: brand-profile
+    status: installed
+    domain: 小红书社媒
+    desc_zh: 先建品牌档案再写任何内容：这家店是谁、服务谁、说话什么样，之后所有技能都按它写。
+    intents:
+    - 先把品牌档案建一下
+    - 我们家店到底是个什么调性
+    - 写任何社媒内容之前
+    - 先建品牌档案
+    when: 写任何社媒内容之前，先建品牌档案
+    related:
+    - voice-builder
+    - audience-research
+  - dir: caption-writer
+    name: caption-writer
+    status: installed
+    domain: 小红书社媒
+    desc_zh: 按平台习惯写配文：配 Instagram、LinkedIn、TikTok 的正文，用品牌自己的声音。
+    intents:
+    - 写个配文
+    - 帖子正文怎么写
+    - 配个文案
+    when: 用户要写社媒帖子正文时用
+    related:
+    - hook-writer
+    - carousel-writer
+  - dir: carousel-writer
+    name: carousel-writer
+    status: installed
+    domain: 小红书社媒
+    desc_zh: 写轮播组图：IG 轮播、领英文档轮播、TikTok 图文轮播，一张一张排好。
+    intents:
+    - 写个轮播帖
+    - 组图每页写什么
+    - 做轮播组图
+    when: 用户要做轮播组图时用
+    related:
+    - baoyu-xhs-images
+    - caption-writer
+  - dir: cn-content-matrix
+    name: cn-content-matrix
+    status: installed
+    domain: 小红书社媒
+    desc_zh: 中文多平台内容矩阵：给一个话题，自动生成适配小红书、公众号、抖音、B 站的版本。
+    intents:
+    - 一个话题发四个平台
+    - 每个平台写一版
+    - 一次多平台发同一话题
+    when: 用户要一次多平台发同一话题时用
+    related:
+    - social-creative-builder
+    - baoyu-xhs-images
+  - dir: community-building
+    name: community-building
+    status: installed
+    domain: 小红书社媒
+    desc_zh: 在 Discord、Slack、论坛上建开发者社群并养起来。
+    intents:
+    - 建个社群
+    - 社群怎么做起来
+    - 群里没人说话怎么办
+    when: 用户要建、养线上社群时用
+    related:
+    - community-marketing
+    - engagement-inbox-manager
+  - dir: competitor-analysis
+    name: competitor-analysis
+    status: installed
+    domain: 小红书社媒
+    desc_zh: 用公开数据做社媒竞品侦察，找自家品牌能占住的空位。
+    intents:
+    - 看看竞品在社媒上怎么做
+    - 我们和竞品比差在哪
+    - 分析社媒竞品
+    when: 用户要分析社媒竞品时用
+    related:
+    - agent-reach
+    - viral-reverse-engineering
+  - dir: content-calendar
+    name: content-calendar
+    status: installed
+    domain: 小红书社媒
+    desc_zh: 排内容日历：哪个支柱、哪种形式、哪天发、发哪个平台，形成可持续节奏。
+    intents:
+    - 排一下内容日历
+    - 这周发什么
+    - 哪天发什么
+    when: 用户要排发帖日历时用
+    related:
+    - batch-content-plan
+    - content-pillars
+  - dir: content-pillars
+    name: content-pillars
+    status: installed
+    domain: 小红书社媒
+    desc_zh: 定 3–5 条内容支柱：品牌反复讲的那几个主题，是内容策略的骨架。
+    intents:
+    - 内容支柱定一下
+    - 我们固定讲哪几个话题
+    - 定内容主题方向
+    when: 用户要定内容主题方向时先做
+    related:
+    - brand-profile
+    - content-calendar
+  - dir: content-recycling
+    name: content-recycling
+    status: installed
+    domain: 小红书社媒
+    desc_zh: 把验证过的老内容翻出来：更新、重发、换形式，让好内容多活几轮。
+    intents:
+    - 老内容再发一遍
+    - 这篇爆款能不能翻新
+    - 复用老内容
+    when: 用户要复用老内容时用
+    related:
+    - repurpose-content
+    - batch-content-plan
+  - dir: creator-content-auditor
+    name: creator-content-auditor
+    status: installed
+    domain: 小红书社媒
+    desc_zh: 按品牌规范审达人内容：发布前过一道关，逐项打分。
+    intents:
+    - 这条达人内容能不能发
+    - 审一下这篇稿子
+    - 审达人、合作方的内容
+    when: 用户要审达人、合作方的内容时用
+    related:
+    - social-quality-auditor
+    - brand-profile
+  - dir: creator-monetization
+    name: creator-monetization
+    status: installed
+    domain: 小红书社媒
+    desc_zh: 给创作者搭收入组合：会员、产品、商单、平台分成，不只靠一条腿。
+    intents:
+    - 靠内容怎么赚钱
+    - 变现路子有哪些
+    - 内容变现
+    when: 用户问内容变现时用
+    related:
+    - social-media-posts
+    - community-building
+  - dir: crisis-and-moderation
+    name: crisis-and-moderation
+    status: installed
+    domain: 小红书社媒
+    desc_zh: 社媒出事时的应对：负面、冲塔、谣言、深伪，先稳住再回应。
+    intents:
+    - 网上有人骂我们
+    - 出现负面了怎么办
+    - 社媒出现危机、负面
+    when: 社媒出现危机、负面时用
+    related:
+    - crisis-response-planner
+    - social-pulse-monitor
+  - dir: engagement-inbox-manager
+    name: engagement-inbox-manager
+    status: installed
+    domain: 小红书社媒
+    desc_zh: 分流评论、私信和提及，起草回复，决定哪条能转发。
+    intents:
+    - 评论私信回一下
+    - 这条粉丝帖子能不能转
+    - 处理评论区和私信
+    when: 用户要处理评论区和私信时用
+    related:
+    - social-pulse-monitor
+    - community-building
+  - dir: facebook-groups
+    name: facebook-groups
+    status: installed
+    domain: 小红书社媒
+    desc_zh: 把 Facebook 小组当成真正的自然流量阵地来做：建组、养组、转化。
+    intents:
+    - Facebook 小组怎么做
+    - 小组里怎么发
+    - 在 Facebook 小组上做运营
+    when: 用户要在 Facebook 小组上做运营时用
+    related:
+    - community-building
+    - social-media-posts
+  - dir: hook-writer
+    name: hook-writer
+    status: installed
+    domain: 小红书社媒
+    desc_zh: 写钩子：标题第一行、视频前三秒、轮播第一页，先把人留住。
+    intents:
+    - 开头怎么写才留人
+    - 给我个钩子
+    - 标题想不出来
+    when: 用户要写开场钩子时用
+    related:
+    - caption-writer
+    - short-form-video-script
+  - dir: ig-caption
+    name: ig-caption
+    status: installed
+    domain: 小红书社媒
+    desc_zh: 写 IG 配文：熬过“...更多”折叠的那一行、正文、一个提问、搜索词和三个标签。
+    intents:
+    - 写个 IG 配文
+    - Instagram 文案怎么写
+    - 发 IG 时写配文用
+    when: 用户要发 IG 时写配文用
+    related:
+    - ig-reel
+    - caption-writer
+  - dir: ig-hook-extractor
+    name: ig-hook-extractor
+    status: installed
+    domain: 小红书社媒
+    desc_zh: 从爆款 IG Reels 或轮播反推钩子：给链接或文案，识别它用的 10 种公式之一。
+    intents:
+    - 这个爆款开头好在哪
+    - 拆一下它的钩子
+    - 拆解爆款钩子
+    when: 用户要拆解爆款钩子时用
+    related:
+    - ig-viral
+    - hook-writer
+  - dir: ig-profile
+    name: ig-profile
+    status: installed
+    domain: 小红书社媒
+    desc_zh: 按 12 项标准给 IG 主页打分并改掉丢分项：名字、简介、链接、精选、置顶。
+    intents:
+    - IG 主页帮我看看
+    - 简介怎么写
+    - 涨粉主页怎么改
+    when: 用户要优化 IG 主页时用
+    related:
+    - ig-caption
+    - instagram-seo
+  - dir: ig-reel
+    name: ig-reel
+    status: installed
+    domain: 小红书社媒
+    desc_zh: 从一个想法写 IG Reels：26 种钩子公式里挑、口播稿、屏幕字、按节拍排。
+    intents:
+    - 写个 IG Reels 脚本
+    - Reels 怎么拍
+    - 做 IG Reels
+    when: 用户要做 IG Reels 时用
+    related:
+    - ig-caption
+    - short-form-video-script
+  - dir: ig-story
+    name: ig-story
+    status: installed
+    domain: 小红书社媒
+    desc_zh: 写当天 IG 快拍：逐帧排、贴纸放哪、哪一张把人引进私信。
+    intents:
+    - 今天快拍发什么
+    - Stories 怎么排
+    - 做 IG 快拍
+    when: 用户要做 IG 快拍时用
+    related:
+    - ig-reel
+    - engagement-inbox-manager
+  - dir: ig-viral
+    name: ig-viral
+    status: installed
+    domain: 小红书社媒
+    desc_zh: 找用户所在领域现在真正跑起来的 Reels，按超自身账号均值排序，点出钩子公式。
+    intents:
+    - 最近什么 Reels 火
+    - 找找同行爆款
+    - 找同领域爆款 Reels
+    when: 用户要找同领域爆款 Reels 时用
+    related:
+    - ig-hook-extractor
+    - trend-spotter
+  - dir: instagram-seo
+    name: instagram-seo
+    status: installed
+    domain: 小红书社媒
+    desc_zh: 做 IG 搜索优化：关键词布局，让内容在 IG 搜索里被找到。
+    intents:
+    - IG 怎么做搜索排名
+    - 关键词怎么埋
+    - 在 IG 里做搜索流量
+    when: 用户要在 IG 里做搜索流量时用
+    related:
+    - ig-profile
+    - ig-caption
+  - dir: linkedin-employee-advocacy
+    name: linkedin-employee-advocacy
+    status: installed
+    domain: 小红书社媒
+    desc_zh: 在领英上搭员工倡导计划：14 天启动手册、品牌规范、每人发帖节奏。
+    intents:
+    - 让员工在领英上帮我们发
+    - 公司领英怎么做
+    - 在领英上做员工倡导
+    when: 用户要在领英上做员工倡导时用
+    related:
+    - linkedin-interviewer
+    - brand-profile
+  - dir: linkedin-interviewer
+    name: linkedin-interviewer
+    status: installed
+    domain: 小红书社媒
+    desc_zh: 采访用户攒素材库：角色、数字、转折点、伤疤、立场，领英帖子就从这里出。
+    intents:
+    - 领英写什么
+    - 先采访我攒点素材
+    - 在领英持续发帖、先攒素材
+    when: 用户要在领英持续发帖、先攒素材时用
+    related:
+    - linkedin-employee-advocacy
+    - voice-builder
+  - dir: meme-and-culture
+    name: meme-and-culture
+    status: installed
+    domain: 小红书社媒
+    desc_zh: 用梗和网络文化做品牌内容：跟得上、不尴尬、不惹法律麻烦。
+    intents:
+    - 做个梗图
+    - 跟个热梗
+    - 这梗我们能玩吗
+    when: 用户要用梗做内容时先过这一关
+    related:
+    - trend-jacking
+    - trend-spotter
+  - dir: participation-warmup-planner
+    name: participation-warmup-planner
+    status: installed
+    domain: 小红书社媒
+    desc_zh: 发推广前先把账号养起来：要多少历史、多少 karma、按什么节奏预热。
+    intents:
+    - 新号直接发推广行不行
+    - 先养号要多久
+    - 在新社区发推广前先做预热规划
+    when: 用户要在新社区发推广前先做预热规划时用
+    related:
+    - community-building
+    - platform-norm-profiler
+  - dir: pinterest-growth
+    name: pinterest-growth
+    status: installed
+    domain: 小红书社媒
+    desc_zh: 2026 年 Pinterest 增长打法：要流量、要策略、要发帖节奏。
+    intents:
+    - Pinterest 怎么做
+    - Pinterest 引流
+    - 在 Pinterest 上涨粉引流
+    when: 用户要在 Pinterest 上涨粉引流时用
+    related:
+    - social-media-posts
+    - content-calendar
+  - dir: platform-norm-profiler
+    name: platform-norm-profiler
+    status: installed
+    domain: 小红书社媒
+    desc_zh: 给平台建一张“规矩卡”：字数、折叠线、链接放哪，每个平台的潜规则。
+    intents:
+    - 这个平台字数限制多少
+    - 链接放哪
+    - 规矩是怎样
+    when: 用户要摸清某个平台的发帖规矩时用
+    related:
+    - platform-specs-and-validation
+    - channel-portfolio-planner
+  - dir: platform-specs-and-validation
+    name: platform-specs-and-validation
+    status: installed
+    domain: 小红书社媒
+    desc_zh: 多平台分发前核对各平台规格，发布前先过验证那一步。
+    intents:
+    - 发之前先核对一下规格
+    - 这个尺寸对不对
+    - 多平台分发前要验规格
+    when: 多平台分发前要验规格时用
+    related:
+    - platform-norm-profiler
+    - social-creative-builder
+  - dir: reddit-marketing
+    name: reddit-marketing
+    status: installed
+    domain: 小红书社媒
+    desc_zh: 在 Reddit 上可信地出现：只做建议，不硬推，让品牌在 AI 引用层里被准确呈现。
+    intents:
+    - Reddit 上怎么露脸
+    - 品牌在 Reddit 怎么说
+    - 在 Reddit 上建立存在
+    when: 用户要在 Reddit 上建立存在时用
+    related:
+    - agent-reach
+    - community-building
+  - dir: reels-script
+    name: reels-script
+    status: installed
+    domain: 小红书社媒
+    desc_zh: 写 IG Reels 原生脚本：静音优先、3 秒钩子、按发现页算法优化。
+    intents:
+    - 写个 Reels 脚本
+    - IG 短视频脚本
+    - 写 IG Reels 脚本
+    when: 用户要写 IG Reels 脚本时用
+    related:
+    - ig-reel
+    - short-form-video-script
+  - dir: repurpose-content
+    name: repurpose-content
+    status: installed
+    domain: 小红书社媒
+    desc_zh: 一份内容拆成所有衍生形态：切片、帖子、通讯、轮播、引用、跨平台版。
+    intents:
+    - 这篇内容多发几个平台
+    - 拆成短视频和帖子
+    - 一份内容多用
+    when: 用户要一份内容多用时用
+    related:
+    - content-recycling
+    - social-creative-builder
+  - dir: seasonal-and-moment-marketing
+    name: seasonal-and-moment-marketing
+    status: installed
+    domain: 小红书社媒
+    desc_zh: 排一年里真正适合品牌的节点：先筛 fit 和真实性，再做借势。
+    intents:
+    - 明年节点怎么排
+    - 节气热点跟哪个
+    - 借势怎么做
+    when: 用户要排全年节点、做借势时用
+    related:
+    - content-calendar
+    - trend-spotter
+  - dir: short-form-video-script
+    name: short-form-video-script
+    status: installed
+    domain: 小红书社媒
+    desc_zh: 写能拍的竖屏短视频脚本：因果节拍、开场变体、动作和时间对得上。
+    intents:
+    - 给这条抖音写个脚本
+    - 短视频开场怎么写
+    - Reels 脚本帮我写一个
+    when: 用户要短视频拍摄脚本时用
+    related:
+    - video-marketer
+    - short-video-scripter
+  - dir: social
+    name: social
+    status: installed
+    domain: 小红书社媒
+    desc_zh: 写 LinkedIn、X、IG、TikTok、Facebook 的自然流量内容：发什么、什么形式、从哪切。
+    intents:
+    - 今天发点什么
+    - 社媒发什么好
+    - 帮我写条帖子
+    when: 用户只说“发条社媒”还没定平台时先定方向
+    related:
+    - social-media-posts
+    - social-creative-builder
+  - dir: social-calendar-builder
+    name: social-calendar-builder
+    status: installed
+    domain: 小红书社媒
+    desc_zh: 排社媒发帖日历：每周 slots、队列深度、老内容轮换节奏。
+    intents:
+    - 排个发帖日历
+    - 每周发几条
+    - 老内容轮换
+    when: 用户要排社媒发布节奏时用
+    related:
+    - content-calendar
+    - social-measurement-loop
+  - dir: social-captions
+    name: social-captions
+    status: installed
+    domain: 小红书社媒
+    desc_zh: 写算法友好的社媒配文：支持 IG、TikTok、Threads、Facebook 的 Reels 和帖子。
+    intents:
+    - 配文怎么写更容易被推荐
+    - 写个带话题的文案
+    - 写多平台配文
+    when: 用户要写多平台配文时用
+    related:
+    - caption-writer
+    - hook-writer
+  - dir: social-creative-builder
+    name: social-creative-builder
+    status: installed
+    domain: 小红书社媒
+    desc_zh: 一个想法变成各平台帖子：X 长帖、领英帖、小红书笔记、轮播排版一次给齐。
+    intents:
+    - 一个想法发所有平台
+    - 帮我写各平台版本
+    - 一个想法多平台成帖
+    when: 用户要一个想法多平台成帖时用
+    related:
+    - cn-content-matrix
+    - social-media-posts
+  - dir: social-measurement-loop
+    name: social-measurement-loop
+    status: installed
+    domain: 小红书社媒
+    desc_zh: 跑每周社媒复盘：互动率分母怎么算、哪篇赢了、下周改什么。
+    intents:
+    - 每周复盘一下
+    - 哪篇帖子效果好
+    - 定期复盘社媒数据
+    when: 用户要定期复盘社媒数据时用
+    related:
+    - analytics-and-reporting
+    - social-pulse-monitor
+  - dir: social-media-posts
+    name: social-media-posts
+    status: installed
+    domain: 小红书社媒
+    desc_zh: 写 LinkedIn、Facebook、IG、Reddit 的平台专属帖子：字数、标签、钩子位置都按平台来。
+    intents:
+    - 写个领英帖子
+    - 发个 Facebook 帖子
+    - Reddit 发什么
+    when: 用户要写具体平台的帖子时用
+    related:
+    - social
+    - social-creative-builder
+  - dir: social-pulse-monitor
+    name: social-pulse-monitor
+    status: installed
+    domain: 小红书社媒
+    desc_zh: 监听品牌提及和舆情：有没有突然冒出来的讨论、要盯的账号。
+    intents:
+    - 有没有人在说我们
+    - 舆情监控一下
+    - 监听品牌声量、舆情
+    when: 用户要监听品牌声量、舆情时用
+    related:
+    - social-measurement-loop
+    - crisis-and-moderation
+  - dir: social-quality-auditor
+    name: social-quality-auditor
+    status: installed
+    domain: 小红书社媒
+    desc_zh: 发之前审一轮：过品牌规范关，查这一批能不能发。
+    intents:
+    - 这批内容能不能发
+    - 审一下再发
+    - 发布前要过审
+    when: 发布前要过审时用
+    related:
+    - creator-content-auditor
+    - brand-profile
+  - dir: threads-growth
+    name: threads-growth
+    status: installed
+    domain: 小红书社媒
+    desc_zh: Threads 涨号策略：在 threads-post 之上的渠道层打法。
+    intents:
+    - Threads 怎么涨粉
+    - Threads 账号怎么做
+    - 在 Threads 上涨粉
+    when: 用户要在 Threads 上涨粉时用
+    related:
+    - twitter-algorithm-optimizer
+    - social-media-posts
+  - dir: thumbnail-design
+    name: thumbnail-design
+    status: installed
+    domain: 小红书社媒
+    desc_zh: 做 YouTube 封面：手机上看得清、一个焦点、诚实不标题党。
+    intents:
+    - 做个视频封面
+    - YouTube 封面怎么设计
+    - 做视频封面
+    when: 用户要做视频封面时用
+    related:
+    - youtube-storytelling
+    - yt-hook-scripter
+  - dir: tiktok-photo-mode
+    name: tiktok-photo-mode
+    status: installed
+    domain: 小红书社媒
+    desc_zh: TikTok 图文模式打法：图文轮播、幻灯片式、可滑动的 TikTok 帖子。
+    intents:
+    - 做个 TikTok 图文
+    - 做个滑动图集
+    - 做 TikTok 图文轮播
+    when: 用户要做 TikTok 图文轮播时用
+    related:
+    - carousel-writer
+    - tiktok-script
+  - dir: tiktok-script
+    name: tiktok-script
+    status: installed
+    domain: 小红书社媒
+    desc_zh: 写 TikTok 原生脚本：按推荐算法优化，1 秒内必须抓住人。
+    intents:
+    - 写个 TikTok 脚本
+    - 抖音开头怎么写
+    - 写 TikTok 脚本
+    when: 用户要写 TikTok 脚本时用
+    related:
+    - short-form-video-script
+    - hook-writer
+  - dir: trend-jacking
+    name: trend-jacking
+    status: installed
+    domain: 小红书社媒
+    desc_zh: 蹭热点：热门声音、格式、梗、标签、新闻，借势涨 reach。
+    intents:
+    - 蹭个热点
+    - 这个梗能不能跟
+    - 借势热点
+    when: 用户要借势热点时用
+    related:
+    - trend-spotter
+    - meme-and-culture
+  - dir: trend-spotter
+    name: trend-spotter
+    status: installed
+    domain: 小红书社媒
+    desc_zh: 找值得跟的趋势：给品牌排个序，定什么节点跟、什么活动卡时间。
+    intents:
+    - 最近有什么趋势能跟
+    - 热点排一下
+    - 找趋势、排借势时间
+    when: 用户要找趋势、排借势时间时用
+    related:
+    - trend-jacking
+    - seasonal-and-moment-marketing
+  - dir: twitter-algorithm-optimizer
+    name: twitter-algorithm-optimizer
+    status: installed
+    domain: 小红书社媒
+    desc_zh: 按 X 公开的算法逻辑改推文，提高 reach，逐条改。
+    intents:
+    - 这条推文怎么改才有人看
+    - X 怎么发效果好
+    - 优化 X 推文
+    when: 用户要优化 X 推文时用
+    related:
+    - threads-growth
+    - social-media-posts
+  - dir: viral-reverse-engineering
+    name: viral-reverse-engineering
+    status: installed
+    domain: 小红书社媒
+    desc_zh: 拆解一篇爆款为什么爆：自己的或别人的，提炼出能复用的机制。
+    intents:
+    - 这篇为什么爆了
+    - 拆一下爆款逻辑
+    - 复盘爆款、找可复制打法
+    when: 用户要复盘爆款、找可复制打法时用
+    related:
+    - competitor-analysis
+    - ig-viral
+  - dir: voice-builder
+    name: voice-builder
+    status: installed
+    domain: 小红书社媒
+    desc_zh: 分析真人真写过的文字，沉淀一份可复用的 voice.md，让别的技能都按这个声音写。
+    intents:
+    - 我们的文案声音定一下
+    - 按我的风格写
+    - 统一写作声音
+    when: 用户要统一写作声音时先建
+    related:
+    - brand-profile
+    - voice-dossier-builder
+  - dir: voice-dossier-builder
+    name: voice-dossier-builder
+    status: installed
+    domain: 小红书社媒
+    desc_zh: 把创始人的说话方式写成档案：80% 靠提炼，定内容支柱。
+    intents:
+    - 创始人说话风格整理一下
+    - 写个声音档案
+    - 把创始人口吻固定下来
+    when: 用户要把创始人口吻固定下来时用
+    related:
+    - voice-builder
+    - linkedin-interviewer
+  - dir: xhs-visual-director
+    name: xhs-visual-director
+    status: installed
+    domain: 小红书社媒
+    desc_zh: 定小红书组图的视觉：封面、每页画面、提示词规划，默认 3:4。
+    intents:
+    - 小红书组图视觉怎么定
+    - 封面怎么做
+    - 每页画什么
+    when: 用户要做小红书图文视觉时先定视觉
+    related:
+    - baoyu-xhs-images
+    - layman-prompt-library
+  - dir: youtube-storytelling
+    name: youtube-storytelling
+    status: installed
+    domain: 小红书社媒
+    desc_zh: 按免费故事课的方法规划、写稿、本地化、打包 YouTube 长视频和 Shorts，不编事实。
+    intents:
+    - YouTube 长视频怎么做
+    - 故事怎么讲
+    - 做 YouTube 长视频
+    when: 用户要做 YouTube 长视频时用
+    related:
+    - yt-hook-scripter
+    - thumbnail-design
+  - dir: yt-hook-scripter
+    name: yt-hook-scripter
+    status: installed
+    domain: 小红书社媒
+    desc_zh: 写决定留存的开场：长视频前 30 秒、Shorts 前 3 秒的口播。
+    intents:
+    - YouTube 开头怎么写
+    - 前 30 秒留人
+    - 写 YouTube 开场
+    when: 用户要写 YouTube 开场时用
+    related:
+    - youtube-storytelling
+    - hook-writer
+- name: 图片作图
+  count: 14
+  skills:
+  - dir: ai-image-prompting
+    name: ai-image-prompting
+    status: installed
+    domain: 图片作图
+    desc_zh: 写结构化的 AI 作图提示词：主体、风格、构图、技术参数，再迭代优化。
+    intents:
+    - 图片提示词怎么写
+    - 作图提示词优化一下
+    - 写或改作图提示词
+    when: 用户要写或改作图提示词时用
+    related:
+    - layman-prompt-library
+    - canvas-design
+  - dir: anatomy
+    name: anatomy
+    status: installed
+    domain: 图片作图
+    desc_zh: 用等距 SVG 做高细节的实物解剖图：把一个技术想法画成真实物件讲明白。
+    intents:
+    - 做个产品结构解剖图
+    - 技术原理画出来
+    - 把技术想法画成实物图讲明白
+    when: 用户要把技术想法画成实物图讲明白时用
+    related:
+    - anatomy-reveal
+    - sketch-concept
+  - dir: anatomy-reveal
+    name: anatomy-reveal
+    status: installed
+    domain: 图片作图
+    desc_zh: 把任何实物（产品、工具、家具、鞋子、厨具）做成可交互的解剖展示。
+    intents:
+    - 这个产品内部结构展示一下
+    - 拆开来看看
+    - 展示实物内部结构
+    when: 用户要展示实物内部结构时用
+    related:
+    - anatomy
+    - sketch-concept
+  - dir: baoyu-infographic
+    name: baoyu-infographic
+    status: installed
+    domain: 图片作图
+    desc_zh: 做信息图：21 种布局 × 21 种风格，把数据和信息画成图。
+    intents:
+    - 做张信息图
+    - 数据可视化一下
+    - 做信息图
+    when: 用户要做信息图时用
+    related:
+    - baoyu-xhs-images
+    - canvas-design
+  - dir: brandkit
+    name: brandkit
+    status: installed
+    domain: 图片作图
+    desc_zh: 生成高端品牌视觉板：logo 系统、品牌规范、视觉世界展示。
+    intents:
+    - 品牌视觉板做一下
+    - logo 系统整理一下
+    - 做品牌视觉系统
+    when: 用户要做品牌视觉系统时用
+    related:
+    - canvas-design
+    - brand-profile
+  - dir: candid-photography-direction
+    name: candid-photography-direction
+    status: installed
+    domain: 图片作图
+    desc_zh: 执导抓拍感 AI 摄影：一场活动、自然反应、朋友视角，相机光线材质都要可信。
+    intents:
+    - 拍点抓拍感的照片
+    - 活动照片自然一点
+    - 抓拍感照片
+    when: 用户要抓拍感照片时用
+    related:
+    - image
+    - lighting-direction
+  - dir: canvas-design
+    name: canvas-design
+    status: installed
+    domain: 图片作图
+    desc_zh: 先写设计哲学再出图：海报、视觉作品，出 .png 和 .pdf。
+    intents:
+    - 做张海报
+    - 海报设计先定个调子
+    - 做海报、视觉作品
+    when: 用户要做海报、视觉作品时先定设计哲学
+    related:
+    - layman-prompt-library
+    - ai-image-prompting
+  - dir: character-design-continuity
+    name: character-design-continuity
+    status: installed
+    domain: 图片作图
+    desc_zh: 给生成图片和视频做角色设计与一致性：创建、保留、修改、质检同一个角色。
+    intents:
+    - 这个角色每次长得不一样
+    - 角色一致性怎么做
+    - 反复用同一个角色、保长相一致
+    when: 用户要反复用同一个角色、保长相一致时用
+    related:
+    - ai-image-prompting
+    - image
+  - dir: cionejr
+    name: cionejr
+    status: installed
+    domain: 图片作图
+    desc_zh: 用基本图形搭建和点评插画、角色、构图：从参考画起，按比例来。
+    intents:
+    - 插画怎么起稿
+    - 构图帮我看看
+    - 起插画稿、评构图
+    when: 用户要起插画稿、评构图时用
+    related:
+    - sketch-concept
+    - anatomy
+  - dir: image
+    name: image
+    status: installed
+    domain: 图片作图
+    desc_zh: 做、改、优化营销图片：先定路线是生成、设计还是实拍，再动手。
+    intents:
+    - 做张营销图片
+    - 配图怎么做
+    - 这张图改一下
+    when: 用户要做营销配图时用
+    related:
+    - ai-image-prompting
+    - canvas-design
+  - dir: layman-prompt-library
+    name: layman-prompt-library
+    status: installed
+    domain: 图片作图
+    desc_zh: 把用户的大白话翻译成结构化作图提示词：先锁定主体、场景、风格、版式、文字三级、颜色、留白。
+    intents:
+    - 我就想要个红烧肉海报
+    - 这种大白话怎么变成提示词
+    - 用大白话说作图需求
+    when: 用户用大白话说作图需求时，先翻译成提示词再出图
+    related:
+    - ai-image-prompting
+    - canvas-design
+  - dir: lighting-direction
+    name: lighting-direction
+    status: installed
+    domain: 图片作图
+    desc_zh: 给 AI 图片、视频、广告、产品照定灯光：方向、质感、氛围。
+    intents:
+    - 这张图灯光怎么打
+    - 产品照光线不对
+    - 给画面定灯光
+    when: 用户要给画面定灯光时用
+    related:
+    - image
+    - candid-photography-direction
+  - dir: raster-to-svg
+    name: raster-to-svg
+    status: installed
+    domain: 图片作图
+    desc_zh: 把位图（logo、图标、插画、吉祥物）转成准确的分层 SVG。
+    intents:
+    - logo 转成 SVG
+    - 图片矢量化一下
+    - 把图片转矢量
+    when: 用户要把图片转矢量时用
+    related:
+    - image
+    - sketch-concept
+  - dir: sketch-concept
+    name: sketch-concept
+    status: installed
+    domain: 图片作图
+    desc_zh: 手绘 SVG 插画讲清一个技术机制或数据洞察：架构、并发、存储、缓存、队列。
+    intents:
+    - 技术原理画个手绘图解释一下
+    - 手绘图讲技术
+    - sketch concept 怎么用
+    when: 用户要手绘图讲技术时用
+    related:
+    - anatomy
+    - cionejr
+- name: 门店数据飞书
+  count: 3
+  skills:
+  - dir: feishu_bitable_daily_sync
+    name: feishu_bitable_daily_sync
+    status: installed
+    domain: 门店数据飞书
+    desc_zh: 每天把五家店飞书多维表格的新数据同步进本地库并重建检索库，回答数据问题只认这个库。
+    intents:
+    - 查今天门店数据
+    - 同步一下飞书数据
+    - 库里最新到哪天
+    - 五家店数据更新了吗
+    when: 用户问门店数据或每天同步前，先确认库是不是最新的
+    related:
+    - five_store_weekly_comparison
+    - meituan-jingyingbao-ops
+  - dir: five_store_weekly_comparison
+    name: five_store_weekly_comparison
+    status: installed
+    domain: 门店数据飞书
+    desc_zh: 按同一口径对比五家店两周经营：先对齐天数，再看曝光和退款，最后报净额。
+    intents:
+    - 对比上周和这周
+    - 这周生意怎么样
+    - 为什么销售额掉了
+    - 五家店谁好谁差
+    when: 用户要周对比或问“跌了怎么办”时，先对齐口径再下结论
+    related:
+    - feishu_bitable_daily_sync
+    - meituan-jingyingbao-ops
+  - dir: meituan-jingyingbao-ops
+    name: meituan-jingyingbao-ops
+    status: installed
+    domain: 门店数据飞书
+    desc_zh: 美团经营宝门店操作：先核对门店名和 ID 再取数，装修、套餐、推广通、笔记都要用户给准内容再确认才提交。
+    intents:
+    - 帮我看美团后台
+    - 改一下门店套餐
+    - 投一下推广通
+    - 发个笔记
+    - 查某天经营数据
+    when: 用户提到美团门店操作时，先验店名和 ID，只读数，写操作一事一确认
+    related:
+    - feishu_bitable_daily_sync
+    - five_store_weekly_comparison
+- name: 直播电商
+  count: 1
+  skills:
+  - dir: livestream-and-realtime
+    name: livestream-and-realtime
+    status: installed
+    domain: 直播电商
+    desc_zh: 策划、预热、执行和复用直播与实时内容，覆盖抖音、视频号、IG、TikTok、YouTube 直播。
+    intents:
+    - 排一下直播
+    - 这周直播怎么播
+    - 直播预热怎么写
+    - 把直播剪成短视频
+    when: 用户要开直播、排直播表或把直播内容再利用时用
+    related:
+    - video-highlights
+    - content-calendar
+    - social-media-posts
+- name: 音乐音频
+  count: 14
+  skills:
+  - dir: audio-mixing-mastering
+    name: audio-mixing-mastering
+    status: installed
+    domain: 音乐音频
+    desc_zh: 给生成好的视频、广告、播客做混音和母带：不挑工具，只管出成品音质。
+    intents:
+    - 音频混一下
+    - 成片声音做个母带
+    - 给成片做混音母带
+    when: 用户要给成片做混音母带时用
+    related:
+    - podcast-production
+    - sound-design-foley
+  - dir: audiobook-production
+    name: audiobook-production
+    status: installed
+    domain: 音乐音频
+    desc_zh: 把书稿或长文做成完整有声书：多小时旁白，用生成语音。
+    intents:
+    - 做个有声书
+    - 长文转音频
+    - 把文字做成有声书
+    when: 用户要把文字做成有声书时用
+    related:
+    - podcast-production
+    - audio-mixing-mastering
+  - dir: mc-counterpoint
+    name: mc-counterpoint
+    status: installed
+    domain: 音乐音频
+    desc_zh: 对位与声部写作：写一条真正独立的第二声部，而不是和声。
+    intents:
+    - 对位怎么写
+    - 第二声部怎么配
+    - 写对位、配声部
+    when: 用户要写对位、配声部时用
+    related:
+    - mc-harmony
+    - mc-melody
+  - dir: mc-form
+    name: mc-form
+    status: installed
+    domain: 音乐音频
+    desc_zh: 曲式与段落设计：标准模板、怎么从副歌倒推段落。
+    intents:
+    - 歌的结构怎么排
+    - 曲式设计一下
+    - 设计歌曲结构
+    when: 用户要设计歌曲结构时用
+    related:
+    - mc-melody
+    - mc-progressions
+  - dir: mc-harmony
+    name: mc-harmony
+    status: installed
+    domain: 音乐音频
+    desc_zh: 和声：功能与色彩，给旋律配和弦再升级，不过火。
+    intents:
+    - 和弦怎么配
+    - 给旋律配和声
+    - 配和弦
+    when: 用户要配和弦时用
+    related:
+    - mc-progressions
+    - mc-melody
+  - dir: mc-melody
+    name: mc-melody
+    status: installed
+    domain: 音乐音频
+    desc_zh: 旋律写作：旋律线表达什么、怎么写得好唱。
+    intents:
+    - 旋律怎么写
+    - 写条好唱的旋律
+    - 写旋律
+    when: 用户要写旋律时用
+    related:
+    - mc-harmony
+    - songwriting-and-ai-music
+  - dir: mc-orchestration
+    name: mc-orchestration
+    status: installed
+    domain: 音乐音频
+    desc_zh: 配器：哪件乐器担哪条线、音色怎么混。
+    intents:
+    - 配器怎么分
+    - 乐器怎么搭
+    - 做配器
+    when: 用户要做配器时用
+    related:
+    - mc-texture-layering
+    - mc-sound-design
+  - dir: mc-progressions
+    name: mc-progressions
+    status: installed
+    domain: 音乐音频
+    desc_zh: 和弦进行速查库：8 个有名进行及其变体，各自什么情绪。
+    intents:
+    - 和弦进行查一下
+    - 这个情绪用什么进行
+    - 查和弦进行
+    when: 用户要查和弦进行时用
+    related:
+    - mc-harmony
+    - mc-form
+  - dir: mc-rhythm-groove
+    name: mc-rhythm-groove
+    status: installed
+    domain: 音乐音频
+    desc_zh: 节奏与律动：拍感和速度是两个独立变量，轻重怎么放。
+    intents:
+    - 节奏怎么编
+    - 律动感怎么做
+    - 编节奏、做律动
+    when: 用户要编节奏、做律动时用
+    related:
+    - mc-melody
+    - songwriting-and-ai-music
+  - dir: mc-sound-design
+    name: mc-sound-design
+    status: installed
+    domain: 音乐音频
+    desc_zh: 音色设计：先定声音要干什么，再动旋钮。
+    intents:
+    - 这个音色怎么做
+    - 合成器音色设计
+    - 设计合成器音色
+    when: 用户要设计合成器音色时用
+    related:
+    - mc-texture-layering
+    - audio-mixing-mastering
+  - dir: mc-texture-layering
+    name: mc-texture-layering
+    status: installed
+    domain: 音乐音频
+    desc_zh: 织体与频谱分层：把编曲当空间预算排，前中后景怎么分。
+    intents:
+    - 编曲层次怎么排
+    - 织体太满了
+    - 排编曲层次
+    when: 用户要排编曲层次时用
+    related:
+    - mc-orchestration
+    - mc-sound-design
+  - dir: podcast-production
+    name: podcast-production
+    status: installed
+    domain: 音乐音频
+    desc_zh: 做播客：定节目形态（访谈、叙事、简报、双人主持），用生成工具出成集。
+    intents:
+    - 做期播客
+    - 播客怎么做
+    - 做播客
+    - 帮我做个播客节目
+    - 做个播客节目
+    - 录个播客
+    - 播客节目
+    when: 用户要做播客时用
+    related:
+    - audio-mixing-mastering
+    - sound-design-foley
+  - dir: songwriting-and-ai-music
+    name: songwriting-and-ai-music
+    status: installed
+    domain: 音乐音频
+    desc_zh: 写歌和 Suno AI 音乐提示词：词曲创作加 AI 生成。
+    intents:
+    - 写首歌
+    - Suno 提示词怎么写
+    - 写歌或用 Suno 做音乐
+    when: 用户要写歌或用 Suno 做音乐时用
+    related:
+    - mc-melody
+    - mc-progressions
+  - dir: sound-design-foley
+    name: sound-design-foley
+    status: installed
+    domain: 音乐音频
+    desc_zh: 给生成媒体做声音设计和拟音：规划、找音、生成、剪辑、混音、交付。
+    intents:
+    - 音效怎么做
+    - 拟音设计一下
+    - 给成片做音效
+    when: 用户要给成片做音效时用
+    related:
+    - audio-mixing-mastering
+    - video-audio-stack
+- name: 开发工具
+  count: 26
+  skills:
+  - dir: skill-router
+    name: skill-router
+    status: installed
+    domain: 开发工具
+    desc_zh: 技能总入口：用户说大白话时先查总目录匹配技能，成套任务按 workflows 工作流链自动串联执行。
+    intents:
+    - 技能总路由怎么用
+    - 你有哪些技能
+    - 这个需求该用哪个技能
+    - 把所有技能整理成路由
+    when: 用户问技能包本身、或需求不知道该用哪个技能时
+    related:
+    - layman-prompt-library
+    - muse-video-prompt-skill
+    - feishu_bitable_daily_sync
+  - dir: animation-vocabulary
+    name: animation-vocabulary
+    status: installed
+    domain: 开发工具
+    desc_zh: 反查词典：把“那个弹出来的东西”这类模糊描述翻译成准确的动画术语。
+    intents:
+    - 这个动效叫什么
+    - 那个弹跳效果术语是啥
+    - 说不清动效名字、要查术语
+    when: 用户说不清动效名字、要查术语时用
+    related:
+    - motion-design
+    - improve-animations
+  - dir: apple-design
+    name: apple-design
+    status: installed
+    domain: 开发工具
+    desc_zh: 苹果的界面设计和流畅物理动效，翻译成网页版：手势、弹簧动画。
+    intents:
+    - 做个苹果风界面
+    - 手势动效怎么做
+    - 苹果风 UI 动效
+    when: 用户要苹果风 UI 动效时用
+    related:
+    - design-taste-frontend
+    - emil-design-eng
+  - dir: design-review
+    name: design-review
+    status: installed
+    domain: 开发工具
+    desc_zh: 审网页或页面的视觉设计：布局、字体、间距、颜色、层级、一致性。
+    intents:
+    - 这个页面设计看看哪里不行
+    - 审一下视觉
+    - 审页面视觉质量
+    when: 用户要审页面视觉质量时用
+    related:
+    - design-taste-frontend
+    - redesign-existing-projects
+  - dir: design-taste-frontend
+    name: design-taste-frontend
+    status: installed
+    domain: 开发工具
+    desc_zh: 反套路前端审美：做出 figma.com、x.ai 级别的专业公司网站，文案要人话。
+    intents:
+    - 网站太模板化了
+    - 做个有品味的官网
+    - 高品味公司网站
+    when: 用户要高品味公司网站时用
+    related:
+    - frontend-design
+    - gpt-taste
+  - dir: emil-design-eng
+    name: emil-design-eng
+    status: installed
+    domain: 开发工具
+    desc_zh: Emil Kowalski 的设计工程哲学：UI 打磨、组件、动画决策和看不见的细节。
+    intents:
+    - 界面细节打磨一下
+    - 动效决策怎么做
+    - 打磨界面细节
+    when: 用户要打磨界面细节时用
+    related:
+    - design-taste-frontend
+    - review-animations
+  - dir: frontend-design
+    name: frontend-design
+    status: installed
+    domain: 开发工具
+    desc_zh: 给新 UI 或改版定视觉方向：美学、字体、排版，去模板化。
+    intents:
+    - 界面视觉方向定一下
+    - UI 太普通了
+    - 定 UI 视觉方向
+    when: 用户要定 UI 视觉方向时用
+    related:
+    - design-taste-frontend
+    - theme-factory
+  - dir: full-output-enforcement
+    name: full-output-enforcement
+    status: installed
+    domain: 开发工具
+    desc_zh: 强制大模型完整输出代码：不截断、不留占位符，超长分段处理干净。
+    intents:
+    - 代码输出一半断了
+    - 补全一下
+    - 完整代码输出、不被截断
+    when: 用户要完整代码输出、不被截断时用
+    related:
+    - prompt-engineering-patterns
+    - prompt-master
+  - dir: gpt-taste
+    name: gpt-taste
+    status: installed
+    domain: 开发工具
+    desc_zh: 经典审美技能（点名才用）：版式多变、严格 AIDA 结构、GSAP 滚动动效。
+    intents:
+    - 网页审美校验一下
+    - 按 gpt-taste 审
+    - 点名要 gpt-taste 审美
+    when: 用户点名要 gpt-taste 审美时用
+    related:
+    - design-taste-frontend
+    - canvas-design
+  - dir: high-end-visual-design
+    name: high-end-visual-design
+    status: installed
+    domain: 开发工具
+    desc_zh: 经典高级视觉风格（点名才用）：低对比、大留白、弹簧动效，冷静精致。
+    intents:
+    - 按高级视觉风格做一下
+    - 点名要高级视觉风格
+    - 高级视觉风格做一下
+    when: 用户点名要高级视觉风格时用
+    related:
+    - design-taste-frontend
+    - gpt-taste
+  - dir: impeccable
+    name: impeccable
+    status: installed
+    domain: 开发工具
+    desc_zh: 设计、改版、点评、打磨或动效化前端：网站、落地页、看板、App 界面、组件。
+    intents:
+    - 前端设计审一下
+    - 落地页改高级点
+    - 审改前端设计
+    when: 用户要审改前端设计时用
+    related:
+    - design-review
+    - redesign-existing-projects
+  - dir: improve-animations
+    name: improve-animations
+    status: installed
+    domain: 开发工具
+    desc_zh: 像资深动效顾问一样审代码里的动画：排优先级，出可执行的改进方案。
+    intents:
+    - 代码里动画审一下
+    - 动效怎么改
+    - 审改代码动效
+    when: 用户要审改代码动效时用
+    related:
+    - review-animations
+    - animation-vocabulary
+  - dir: landing-page
+    name: landing-page
+    status: installed
+    domain: 开发工具
+    desc_zh: 按 brief 生成完整可部署落地页：单文件 HTML、Tailwind、响应式。
+    intents:
+    - 做个落地页
+    - 单页网站做一个
+    - 做落地页
+    when: 用户要做落地页时用
+    related:
+    - product-showcase
+    - frontend-design
+  - dir: minimalist-ui
+    name: minimalist-ui
+    status: installed
+    domain: 开发工具
+    desc_zh: 极简编辑风 UI（点名才用）：暖单色、字体对比、扁平微弯。
+    intents:
+    - 极简风界面做一下
+    - 点名要极简风
+    - minimalist ui 怎么用
+    when: 用户点名要极简风时用
+    related:
+    - design-taste-frontend
+    - apple-design
+  - dir: particle-system
+    name: particle-system
+    status: installed
+    domain: 开发工具
+    desc_zh: 做粒子系统：五彩纸屑、雪、烟、火花、连线星座。
+    intents:
+    - 做个粒子特效
+    - 下雪效果
+    - 撒花效果
+    when: 用户要粒子特效时用
+    related:
+    - shader-glsl
+    - threejs-animation
+  - dir: pretext
+    name: pretext
+    status: installed
+    domain: 开发工具
+    desc_zh: 用无 DOM 的文字排版做创意浏览器演示。
+    intents:
+    - 做个文字排版演示
+    - 浏览器小演示
+    - 做文字排版浏览器演示
+    when: 用户要做文字排版浏览器演示时用
+    related:
+    - frontend-design
+    - landing-page
+  - dir: product-showcase
+    name: product-showcase
+    status: installed
+    domain: 开发工具
+    desc_zh: 给 Web 应用生成完整营销网站：多页、真实截图、动态 GIF 演示、功能详解。
+    intents:
+    - 产品官网做一个
+    - 营销站搭一下
+    - 给产品做营销网站
+    when: 用户要给产品做营销网站时用
+    related:
+    - landing-page
+    - frontend-design
+  - dir: prompt-engineering-patterns
+    name: prompt-engineering-patterns
+    status: installed
+    domain: 开发工具
+    desc_zh: 优化提示词、提性能、设计模板、写更好的提示词。
+    intents:
+    - 提示词优化一下
+    - 提示词模板设计一个
+    - 优化提示词方法
+    when: 用户要优化提示词方法时用
+    related:
+    - prompt-master
+    - full-output-enforcement
+  - dir: prompt-master
+    name: prompt-master
+    status: installed
+    domain: 开发工具
+    desc_zh: 给指定 AI 工具写、修、改提示词，用户明确说要才启动。
+    intents:
+    - 帮我写个提示词
+    - 这个提示词改一下
+    - 明确说要写或改提示词
+    when: 用户明确说要写或改提示词时用
+    related:
+    - prompt-engineering-patterns
+    - layman-prompt-library
+  - dir: redesign-existing-projects
+    name: redesign-existing-projects
+    status: installed
+    domain: 开发工具
+    desc_zh: 把现有网站和应用升级到高级水准：审现状、去 AI 模板味、按高级标准改。
+    intents:
+    - 现有网站升级一下
+    - 太像 AI 做的了
+    - 升级现有网站设计
+    when: 用户要升级现有网站设计时用
+    related:
+    - design-review
+    - impeccable
+  - dir: review-animations
+    name: review-animations
+    status: installed
+    domain: 开发工具
+    desc_zh: 按 Emil Kowalski 的高标准审动画代码：默认挑毛病，通过很难。
+    intents:
+    - 动画代码审一下
+    - 动效够不够高级
+    - 严格审动画代码
+    when: 用户要严格审动画代码时用
+    related:
+    - improve-animations
+    - emil-design-eng
+  - dir: sakuga-vfx
+    name: sakuga-vfx
+    status: installed
+    domain: 开发工具
+    desc_zh: 做会像动漫一样反应的 UI 控件：弹簧挤压、烟雾、冲击、斩击、水花、漫画速度线。
+    intents:
+    - 按钮按下去像动漫一样
+    - UI 动效要燃一点
+    - 动漫风 UI 动效
+    when: 用户要动漫风 UI 动效时用
+    related:
+    - motion-design
+    - particle-system
+  - dir: shadcn-ui
+    name: shadcn-ui
+    status: installed
+    domain: 开发工具
+    desc_zh: 给 React 项目装和配 shadcn/ui 组件：选型、安装顺序、依赖、定制。
+    intents:
+    - 装一下 shadcn 组件
+    - 组件库配置
+    - 在 React 项目里用 shadcn
+    when: 用户要在 React 项目里用 shadcn 时用
+    related:
+    - tailwind-theme-builder
+    - frontend-design
+  - dir: shader-glsl
+    name: shader-glsl
+    status: installed
+    domain: 开发工具
+    desc_zh: 写片元着色器：GLSL 渐变、噪点、等离子背景、图片转场。
+    intents:
+    - 写个着色器背景
+    - 渐变噪点效果
+    - 写 GLSL 着色器
+    when: 用户要写 GLSL 着色器时用
+    related:
+    - threejs-animation
+    - particle-system
+  - dir: tailwind-theme-builder
+    name: tailwind-theme-builder
+    status: installed
+    domain: 开发工具
+    desc_zh: 搭 Tailwind v4 + shadcn/ui 主题：深色模式、CSS 变量、开关。
+    intents:
+    - Tailwind 主题配一下
+    - 深色模式加上
+    - 搭 Tailwind 主题
+    when: 用户要搭 Tailwind 主题时用
+    related:
+    - shadcn-ui
+    - frontend-design
+  - dir: threejs-animation
+    name: threejs-animation
+    status: installed
+    domain: 开发工具
+    desc_zh: 用 Three.js 做 3D 主视觉、WebGL 背景、GLTF 动画播放和交叉淡化。
+    intents:
+    - 做个 3D 主视觉
+    - WebGL 背景
+    - 做 Three.js 3D 动效
+    when: 用户要做 Three.js 3D 动效时用
+    related:
+    - shader-glsl
+    - particle-system
+- name: 商业经营
+  count: 17
+  skills:
+  - dir: aussie-business-english
+    name: aussie-business-english
+    status: installed
+    domain: 商业经营
+    desc_zh: 澳大利亚商务英语写作：温暖直接，澳式拼写。
+    intents:
+    - 用澳洲英语写封邮件
+    - 澳式商务英语
+    - 澳洲英语写邮件
+    when: 用户要澳式商务英语时用
+    related:
+    - us-business-english
+    - uk-business-english
+  - dir: bookkeeping-copilot
+    name: bookkeeping-copilot
+    status: installed
+    domain: 商业经营
+    desc_zh: 记账助手：分类交易、抓异常、对账、月结。
+    intents:
+    - 账目分类一下
+    - 对个账
+    - 月结做一下
+    when: 用户要做记账、对账时用
+    related:
+    - zero-based-budget
+    - tax-prep
+  - dir: complaint-resolution-copilot
+    name: complaint-resolution-copilot
+    status: installed
+    domain: 商业经营
+    desc_zh: 替小生意跑投诉台：学一次处理政策，按“认错—担责—解决”写每封回复。
+    intents:
+    - 客户投诉回一下
+    - 投诉处理流程
+    - 处理客户投诉
+    when: 用户要处理客户投诉时用
+    related:
+    - customer-support-autopilot
+    - vendor-contract-reviewer
+  - dir: contract-helper
+    name: contract-helper
+    status: installed
+    domain: 商业经营
+    desc_zh: 起草和审合同：达人合同、合作协议、模板。
+    intents:
+    - 合同起草一下
+    - 条款审一下
+    - 写或审合同
+    when: 用户要写或审合同时用
+    related:
+    - vendor-contract-reviewer
+    - tax-prep
+  - dir: customer-support-autopilot
+    name: customer-support-autopilot
+    status: installed
+    domain: 商业经营
+    desc_zh: 客服起草助手：分流来信、按品牌声音写好能直接发的回复。
+    intents:
+    - 客服回复写一下
+    - 客诉分流一下
+    - 回客服消息
+    when: 用户要回客服消息时用
+    related:
+    - complaint-resolution-copilot
+    - bookkeeping-copilot
+  - dir: debt-payoff
+    name: debt-payoff
+    status: installed
+    domain: 商业经营
+    desc_zh: 做雪崩或雪球还债计划：还款时间表。
+    intents:
+    - 债务怎么还
+    - 还款计划做一个
+    - 规划还债
+    when: 用户要规划还债时用
+    related:
+    - zero-based-budget
+    - tax-prep
+  - dir: hiring-assistant
+    name: hiring-assistant
+    status: installed
+    domain: 商业经营
+    desc_zh: 招人助手：职位描述、面试包、筛选标准、入职计划。
+    intents:
+    - 招人启事写一下
+    - 面试题准备一下
+    - 招人
+    when: 用户要招人时用
+    related:
+    - job-estimate-builder
+    - contract-helper
+  - dir: inventory-manager
+    name: inventory-manager
+    status: installed
+    domain: 商业经营
+    desc_zh: 看销售和库存导出做库存分析：补货点、呆滞库存、持有成本。
+    intents:
+    - 库存盘一下
+    - 哪些货滞销了
+    - 补货点算一下
+    when: 用户要管库存时用
+    related:
+    - bookkeeping-copilot
+    - vendor-contract-reviewer
+  - dir: job-estimate-builder
+    name: job-estimate-builder
+    status: installed
+    domain: 商业经营
+    desc_zh: 把现场口述转成书面报价：范围、除外、备料、价格一次写清。
+    intents:
+    - 现场报价写一下
+    - 估价单出一个
+    - 做报价单
+    when: 用户要做报价单时用
+    related:
+    - hiring-assistant
+    - contract-helper
+  - dir: nz-business-english
+    name: nz-business-english
+    status: installed
+    domain: 商业经营
+    desc_zh: 新西兰商务英语写作：温暖包容，新西兰拼写。
+    intents:
+    - 用新西兰英语写封邮件
+    - 新西兰式商务英语
+    - 新西兰英语写邮件
+    when: 用户要新西兰式商务英语时用
+    related:
+    - aussie-business-english
+    - uk-business-english
+  - dir: rental-property
+    name: rental-property
+    status: installed
+    domain: 商业经营
+    desc_zh: 按房源记租金收入、支出、回报率和资本化率。
+    intents:
+    - 出租房收益算一下
+    - 几套房管一下
+    - 管出租房收益
+    when: 用户要管出租房收益时用
+    related:
+    - bookkeeping-copilot
+    - tax-prep
+  - dir: tariff-impact-analyzer
+    name: tariff-impact-analyzer
+    status: installed
+    domain: 商业经营
+    desc_zh: 按用户贴的关税表算每件商品到岸成本和毛利变化，排调价优先级。
+    intents:
+    - 关税涨了影响多大
+    - 调价先调哪个
+    - 算关税影响
+    when: 用户要算关税影响时用
+    related:
+    - inventory-manager
+    - bookkeeping-copilot
+  - dir: tax-prep
+    name: tax-prep
+    status: installed
+    domain: 商业经营
+    desc_zh: 按美国 Schedule C 类别整理公司开支，备着报税。
+    intents:
+    - 报税资料整理一下
+    - 开支分类
+    - 准备报税
+    when: 用户要准备报税时用
+    related:
+    - bookkeeping-copilot
+    - debt-payoff
+  - dir: uk-business-english
+    name: uk-business-english
+    status: installed
+    domain: 商业经营
+    desc_zh: 英国商务英语写作：克制优雅，英式拼写。
+    intents:
+    - 用英式英语写封邮件
+    - 英式商务英语
+    - 英式英语写邮件
+    when: 用户要英式商务英语时用
+    related:
+    - us-business-english
+    - aussie-business-english
+  - dir: us-business-english
+    name: us-business-english
+    status: installed
+    domain: 商业经营
+    desc_zh: 美国商务英语写作：直接、行动导向，美式拼写。
+    intents:
+    - 用美式英语写封邮件
+    - 美式商务英语
+    - 美式英语写邮件
+    when: 用户要美式商务英语时用
+    related:
+    - uk-business-english
+    - aussie-business-english
+  - dir: vendor-contract-reviewer
+    name: vendor-contract-reviewer
+    status: installed
+    domain: 商业经营
+    desc_zh: 读供应商、软件、租赁合同里最烧钱的 8 条条款，用大白话总结。
+    intents:
+    - 合同里坑人的条款找出来
+    - 供应商合同审一下
+    - 审供应商合同
+    when: 用户要审供应商合同时用
+    related:
+    - contract-helper
+    - complaint-resolution-copilot
+  - dir: zero-based-budget
+    name: zero-based-budget
+    status: installed
+    domain: 商业经营
+    desc_zh: 零基预算：每分钱收入都分到一个类别。
+    intents:
+    - 预算按零基分一下
+    - 每分钱有着落
+    - 做零基预算
+    when: 用户要做零基预算时用
+    related:
+    - bookkeeping-copilot
+    - debt-payoff
+workflows:
+- name: 作图/海报
+  trigger:
+  - 帮我做张海报
+  - 做个红烧肉海报
+  - 宣传海报怎么做
+  - 给这道菜做张图
+  - 海报文案怎么排
+  - 做张图发朋友圈
+  steps:
+  - skill: layman-prompt-library
+    output: 结构化作图提示词（主体、场景、风格、版式、文字三级、颜色、留白、不要什么）
+    passes: 提示词 → ai-image-prompting
+  - skill: ai-image-prompting
+    output: 细化后的英文结构化提示词
+    passes: 提示词 → canvas-design
+  - skill: canvas-design
+    output: 设计哲学 + 版式方案（.png/.pdf 方向）
+    passes: 版式与提示词 → Muse 自身作图
+  - action: Muse 自身作图
+    output: 成图
+    passes: 成图 → gpt-taste
+  - skill: gpt-taste
+    output: 审美校验意见（版式、AIDA 结构、动效）
+    passes: 修改意见 → 返工或交付
+  notes:
+  - 海报文案三级（标题、主文案、副文案）齐全
+  - 不编价格、电话、二维码
+  - 文字是画面的一部分，先定位置字号再出图
+  - 审美校验不通过回 canvas-design 改版式，不直接修图
+  - design-taste-frontend 可替 gpt-taste 做审美校验
+- name: 视频/双人舞/宣传片
+  trigger:
+  - 做个双人舞视频
+  - 年会跳舞视频怎么做
+  - 做个产品宣传片
+  - 21 秒视频怎么做
+  - 视频里人物别换脸
+  - 做个品牌视频
+  steps:
+  - skill: muse-video-prompt-skill
+    output: 分段生成计划（六段式提示词、分段点、拼接方案）
+    passes: 计划 → muse-video-skill
+  - skill: muse-video-skill
+    output: 分镜脚本与美术方向
+    passes: 分镜 → video-shotcraft
+  - skill: video-shotcraft
+    output: 镜头清单（镜头卡、卡点）
+    passes: 镜头方案 → 视频生成
+  - action: Muse 视频生成
+    output: 成片分段
+    passes: 分段 → ffmpeg-skill
+  - skill: ffmpeg-skill
+    output: 拼接成片 + 参数校验（时长、帧数、尺寸、帧率）
+    passes: 成片 → moodreel
+  - skill: moodreel
+    output: 对照参考片复核意见（节奏、配色）
+    passes: 验收意见 → 返工或交付
+  notes:
+  - 先做一条样片等用户点头再批量
+  - 人物长相、左右位置全程不换
+  - 每段先验参数再拼
+  - 双人舞拼接点是 8.5 秒（最后全身帧）
+- name: 菜品 GIF
+  trigger:
+  - 做个菜品 GIF
+  - 10 秒的菜 GIF
+  - 照参考 GIF 做一道菜
+  - 食材从上面掉下来那种动图
+  - 菜品动图怎么做
+  steps:
+  - skill: reference_faithful_short_video
+    output: 锁定的参考规格（时长、尺寸、帧数、帧率、风格元素）
+    passes: 规格 → motion-design
+  - skill: motion-design
+    output: 动效节奏方案（时间、缓动、编排）
+    passes: 节奏方案 → 视频生成
+  - action: Muse 视频生成
+    output: GIF 候选
+    passes: 候选 → ffmpeg-skill
+  - skill: ffmpeg-skill
+    output: 校验结果（时长、帧数、尺寸、文件大小）
+    passes: 合格文件 → moodreel
+  - skill: moodreel
+    output: 对照参考片复核意见
+    passes: 验收意见 → 返工或交付
+  notes:
+  - 先做一道样片等用户 verdict 再批量
+  - 定格帧上菜名只出现一次，每条标注线只指一个食材
+  - 不编不存在的食材
+- name: 小红书图文
+  trigger:
+  - 做个小红书图文
+  - 这篇文章发小红书
+  - 小红书组图怎么做
+  - 封面怎么做
+  - 小红书笔记配图
+  steps:
+  - skill: xhs-visual-director
+    output: 视觉方案（封面、每页画面、提示词规划，3:4）
+    passes: 方案 → layman-prompt-library
+  - skill: layman-prompt-library
+    output: 大白话转成的结构化作图提示词
+    passes: 提示词 → ai-image-prompting
+  - skill: ai-image-prompting
+    output: 细化提示词
+    passes: 提示词 → 作图 + baoyu-xhs-images
+  - action: Muse 自身作图
+    output: 图片
+    passes: 图片 → baoyu-xhs-images
+  - skill: baoyu-xhs-images
+    output: 拆成的 1–10 张卡片（风格、版式、配色）
+    passes: 卡片 → hook-writer
+  - skill: hook-writer
+    output: 钩子（标题首行）
+    passes: 钩子 → caption-writer
+  - skill: caption-writer
+    output: 正文配文成稿
+    passes: 成稿 → 交付
+  notes:
+  - 默认审美偏黑灰杂志风，按每家店调风格
+  - 生成图片前先跟用户确认
+  - 文案不编价格电话
+- name: PPT/营销方案
+  trigger:
+  - 做个 PPT
+  - 2027 年营销方案做成 PPT
+  - 方案整理成文档
+  - 帮我做个 22 页的方案
+  - 营销方案 PPT
+  steps:
+  - skill: ppt-master
+    output: 结构与版式（品牌模板、章节）
+    passes: 结构 → theme-factory
+  - skill: theme-factory
+    output: 主题（配色、字体）
+    passes: 主题 → marketing-plan
+  - skill: marketing-plan
+    output: 营销计划内容（节点、预算、目标）
+    passes: 内容 → content-strategy
+  - skill: content-strategy
+    output: 内容策略（写什么、优先级）
+    passes: 内容 → ppt-master 填页
+  - action: 校验
+    output: 逐项核对结果（页数、数字口径、预算合计）
+    passes: 核对结果 → 交付
+  notes:
+  - 数字只认用户给的文件和库里算出的口径，不编预算、KPI、GMV
+  - 苏杭汇和江南公社分开写
+  - frontend-design 可替 theme-factory 定主题
+- name: 门店数据问答
+  trigger:
+  - 查上周门店数据
+  - 这周生意怎么样
+  - 五家店谁好谁差
+  - 为什么销售额掉了
+  - 上周和这周对比一下
+  steps:
+  - skill: feishu_bitable_daily_sync
+    output: 库最新状态（同步日期、记录数）
+    passes: 库状态 → five_store_weekly_comparison
+  - skill: five_store_weekly_comparison
+    output: 周对比结果（对齐天数、曝光、退款、净额）
+    passes: 对比结果 → 回答
+  - action: 全盘口径回答
+    output: 曝光、自然单、退款、净额一起说的结论
+    passes: 结论 → 交付
+  notes:
+  - 先报同步日期和记录数
+  - 缺失天数先说明再下结论
+  - 退款是滞后的，不等于当周卖的券
+  - PARTYKING 只有抖音
+- name: 短视频营销
+  trigger:
+  - 短视频怎么做营销
+  - 这条视频怎么涨粉
+  - 短视频打法是什么
+  - 视频变现怎么做
+  steps:
+  - skill: video-marketer
+    output: 打法（平台策略、短视频、视频广告、转化路径）
+    passes: 打法 → short-form-video-script
+  - skill: short-form-video-script
+    output: 拍摄脚本
+    passes: 脚本 → muse-video-prompt-skill
+  - skill: muse-video-prompt-skill
+    output: 分段生成计划与提示词
+    passes: 计划 → 出片
+  notes:
+  - 先定打法再写脚本
+  - 脚本开场 3 秒必须留人
+  - 出片后按 muse-video-prompt-skill 的抽帧检查验收
+- name: 直播执行
+  trigger:
+  - 排一下直播
+  - 这周直播怎么播
+  - 直播预热怎么写
+  - 把直播剪成短视频
+  - 直播集锦剪一下
+  steps:
+  - skill: content-calendar
+    output: 直播排期（哪天几点、什么主题）
+    passes: 排期 → livestream-and-realtime
+  - skill: livestream-and-realtime
+    output: 直播执行方案（策划、预热、执行、复用）
+    passes: 执行记录 → video-highlights
+  - skill: video-highlights
+    output: 集锦切片（竖版、指定时长）
+    passes: 集锦 → social-media-posts
+  - skill: social-media-posts
+    output: 复盘分发帖
+    passes: 成稿 → 交付
+  notes:
+  - 海屿季 28 场/周、江南公社 22 场/周、芝小官 54 场/周按确认单执行
+  - 午夜场不排
+  - 先拿用户确认的排班再动手
+- name: 播客音频
+  trigger:
+  - 做期播客
+  - 播客怎么做
+  - 帮我做个播客节目
+  - 做个播客节目
+  - 录个播客
+  - 音频节目出一下
+  - 做个有声节目
+  steps:
+  - skill: podcast-production
+    output: 节目形态与单集方案
+    passes: 方案 → audio-mixing-mastering
+  - skill: audio-mixing-mastering
+    output: 混音母带后的成品音频
+    passes: 成品 → social-media-posts
+  - skill: social-media-posts
+    output: 分发帖
+    passes: 成稿 → 交付
+  notes:
+  - 先定节目形态再录
+  - 成品音质过母带再发
+- name: 门店数据看板
+  trigger:
+  - 做个门店数据看板
+  - 数据大屏做一个
+  - 每周数据做成网页
+  - 五家店数据可视化
+  steps:
+  - skill: feishu_bitable_daily_sync
+    output: 库最新状态（同步日期、记录数）
+    passes: 库状态 → five_store_weekly_comparison
+  - skill: five_store_weekly_comparison
+    output: 周对比结果与口径
+    passes: 结果 → frontend-design
+  - skill: frontend-design
+    output: 看板视觉方向
+    passes: 方向 → landing-page
+  - skill: landing-page
+    output: 单文件 HTML 看板页
+    passes: 页面 → 交付
+  notes:
+  - 数字只认库里口径，注明同步日期
+  - 缺失天数标出来
+  - 不编没有的指标
+uninstalled:
+- name: guizang-social-card-skill
+  status: pending
+  reason_zh: 2026-11-27 已复核通过（小红书 3:4 组图、公众号封面、Live Photo 动态卡，不要 API），用户未回。
+  needs: 用户确认后安装：核查 SKILL.md、assets/、references/ 齐全并跑校验脚本。
+  intents:
+  - 小红书组图怎么做
+  - 公众号封面做一个
+  - Live Photo 动态卡
+- name: xiaohongshu-ops-skill（方法论文档）
+  status: pending
+  reason_zh: 只取方法论文档作参考，不装自动化（自动化要登录+自动发布）；仓库最后更新 2026-03-19，玩法细节可能过期。
+  needs: 用户确认取文档（SKILL.md + references/ 9 篇 + knowledge-base/）。
+  intents:
+  - 小红书运营方法论
+  - 小红书怎么做
+  - 小红书账号诊断
+- name: muse-skills-collection 另 5 个分包（130 个技能）
+  status: pending
+  reason_zh: 未下载：coding、data、knowledge、muse-adaptations、agent-autonomy 五包；其中有 9 个 CC-BY-SA、1 个 AGPL、1 个非商业、36 个无协议，须逐个核协议。
+  needs: 用户确认取哪几个包，逐个核协议后装子集。
+  intents:
+  - 还要更多技能
+  - 分包里有没有做代码的技能
+  - 再装点别的技能
+- name: ui-ux-pro-max-skill
+  status: pending
+  reason_zh: 协议未核实，下一轮单独核查安装；17 个 UI/UX 仓库里唯一的 skill。
+  needs: 核查协议后安装。
+  intents:
+  - 网页设计提升一下
+  - PPT 设计感不够
+  - UI 审美升级
+- name: zmcutskill
+  status: blocked
+  reason_zh: 暂存副本含 .git/hooks 与脚本，复制被安全检查拦下；协议允许装在自己设备上、商用做视频。
+  needs: 用户定夺处理方式：只装文字版（SKILL.md+文档，不含脚本，渲染功能用不了）/ 整份复制（用户确认风险）/ 不装删暂存。
+  intents:
+  - 剪个宣传片
+  - 口播视频配画面
+  - 238 个镜头零件做视频
+- name: OpenMontage
+  status: blocked
+  reason_zh: 暂存副本在同一被拦下的目录；核心管线要多家付费 Key，帖子称 700+ 技能未复现（实测 141 个）。
+  needs: 用户定夺处理方式（同 zmcutskill）。
+  intents:
+  - 视频生产系统搭一个
+  - 批量做视频
+  - 自动剪辑系统
+- name: Concat
+  status: mac
+  reason_zh: Mac 桌面剪辑应用，云端装不了 Mac 版。
+  needs: 用户在 Mac 上装 Releases 的 Mac 版 v0.2.13（未签名，首次打开需去隔离）。
+  intents:
+  - 免费剪辑软件装一个
+  - 剪映替代品
+  - Mac 上剪视频用什么
+- name: Editroom
+  status: mac
+  reason_zh: Mac 剪辑软件，仅 Apple Silicon + macOS 14+；项目很新（2026-11-16 建库）。
+  needs: 用户在 Mac 上装；Magic AI 另需自有 Claude/ChatGPT 订阅或本机 Apple Intelligence（macOS 26+）。
+  intents:
+  - Mac 上剪视频
+  - 免费剪辑软件
+  - Editroom 装一下
+- name: 麦田 mdldm-maitian
+  status: mac
+  reason_zh: 常驻系统，需常开 Mac/Win + Node ≥22.5 + Chrome + 各平台扫码登录；一行远程脚本不跑，只能手动安装。
+  needs: 用户在 Mac 上手动安装，L1 只看数据（30 分钟）先验证数据准不准，再谈 L2 分发。
+  intents:
+  - 多平台发布管理一下
+  - 数据大屏看一下
+  - 各平台数据汇总到一起
+- name: Scrapling
+  status: held
+  reason_zh: 反爬定向，用于美团/点评/抖音有 ToS 与店铺账号处罚风险；帖子“0 成本无限次”不实（推付费代理与 CAPTCHA 求解）。
+  needs: 用户单点 override 并明确用途与目标站，才装。
+  intents:
+  - 抓一下这个网站数据
+  - 绕过反爬
+  - 批量抓取
+- name: Lieflat Less AI Tone
+  status: held
+  reason_zh: 协议是 CC BY-NC 4.0 非商业；用户餐厅营销文案属商业用途，直接用违反协议。
+  needs: 作者商业授权，或改用 MIT 替代（wshobson avoid-ai-writing，英文向）。
+  intents:
+  - 去 AI 味
+  - 文案写得像人话
+  - 别那么 AI 腔
+- name: Cobalt
+  status: held
+  reason_zh: 全网视频下载器，需 Docker 自托管部署；下载行为有平台 ToS 风险。
+  needs: 用户单点 override 并部署 Docker 实例。
+  intents:
+  - 下载这个视频
+  - 视频下载工具
+- name: Postiz
+  status: held
+  reason_zh: 部署成本最高（PostgreSQL + Redis + VPS/域名，开发者应用过审可达数周），且不支持小红书/抖音/视频号/公众号。
+  needs: 用户明确要做海外社媒定时发布再部署。
+  intents:
+  - 社媒定时发布
+  - 多平台一起发
+- name: OpenPost
+  status: held
+  reason_zh: 部署最轻（单容器 + SQLite），但同样不支持抖音/小红书/微信。
+  needs: 用户明确要做海外社媒再部署。
+  intents:
+  - 轻量社媒发布工具
+  - 定时发帖
+- name: useapi/muse-api
+  status: held
+  reason_zh: 第三方 API 中转，每调一次都要 Token + 底层平台订阅，违反无 API 规则。
+  needs: 不装。
+  intents:
+  - 接一下这个 API
+  - 用 API 调模型
+- name: Fable 5.2 + Higgsfield MCP
+  status: held
+  reason_zh: 付费订阅（Starter 约 $19/月起，免费档 0 额度，72 小时试用后自动续 Ultra）。
+  needs: 付费订阅。
+  intents:
+  - 电影感视频生成
+  - Higgsfield 做视频
+- name: xiaohongshu-mcp
+  status: held
+  reason_zh: 登录 + 自动发布，封号风险；既定不装。
+  needs: 不装。
+  intents:
+  - 小红书自动发布
+  - 自动发笔记
+- name: Postiz Agent
+  status: held
+  reason_zh: 无 Postiz 实例则无用，需 POSTIZ_API_KEY 或 OAuth。
+  needs: 先有 Postiz 实例与凭证。
+  intents:
+  - 接 Postiz 发帖
