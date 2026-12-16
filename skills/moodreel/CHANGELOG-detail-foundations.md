@@ -1,0 +1,172 @@
+# Changelog detail — packs, measurement foundations, and v0.1.0
+
+Exact entries, newest first, for: the distilled packs in the repository, shot-by-shot probing, a film's own sung score, beat-sync fingerprints and tracked cameras, reading shots as code, `compare` and `kit/gl.js`, films that follow their song, and v0.1.0 (2026-10-24, pre-alpha). Entries stand as written; two things in the v0.1.0 entry are superseded — the repository was private then and is now public (MIT), and its still-to-do list is as of that date, not a current statement. This is the oldest of the three detail files; `CHANGELOG-detail-latest.md` and `CHANGELOG-detail-remake-rounds.md` supersede it where they overlap, and every `compare` score here predates the frame-sampling fix in the latest file, so it is not comparable with a score computed after that fix. The condensed current state is in `CHANGELOG-detail.md`.
+
+## Unreleased: the distilled packs in the repository
+
+- `styles/README.md` is the one index of every style: the distilled packs are listed in their categories beside
+  the imported lemo-opuscar styles (which stay where they are), with a Source column. Both
+  `scripts/import_lemo_styles.py` and `scripts/packs.py export` write it; `packs/` folders take the library's eleven
+  categories.
+- `packs/`: Signal Plates (graphic and type) and ASCII Glitch Launch (information and keynote), each a complete pack
+  in the layout the tools read, with a README that sorts its contents by kind (rules, evidence, the style's own
+  modules, measured tokens, shared kit, fonts, demo source); `packs/README.md` lists them by the library's categories.
+  Demo films and kit/vendor stay out (rebuilt from source; GitHub refuses files over 100 MB).
+- `scripts/packs.py export|install`: the library's packs into `packs/<category>/<slug>/` and back, registering them,
+  deleting nothing (an installed pack keeps its rendered demo.mp4).
+
+## Unreleased: remakes measured shot by shot
+
+- `moodreel probe <reference> --at t1,t2 [--against <remake>]`: a shot's numbers off full-size frames, the
+  reference's beside a remake's (a video, or a film folder rendered as stills): mean colour, lit share and the box the
+  light fills, detail, whether the grain holds still, the period, phase and strength of a cell grid, and the angle,
+  length and width of a bar. `--region`, `--lit`, `--sheet` (a contact sheet, reference above remake), `--json`.
+- `moodreel probe` also reads the light as 16 x 9 cells of grey (a vignette, an ellipse of light, a ground to draw
+  back), the strength and phase of a 4 px scan-line rhythm, and a 3 x 3 optical-flow grid with where a turn's
+  horizontal speed crosses zero.
+- `moodreel probe --region` round a line of type reads its weight: the ink's box and height, the stroke width and
+  their ratio.
+- `moodreel compare` reads each window's grain (the least change between neighbouring frames) and says when a
+  remake's grain boils where the reference's holds still: it reads as motion going another way.
+- The skill: `references/distill/remaking.md`, the remake loop (cut to the frame, score, probe, fix the lowest
+  window) and what it fixed on a 16 s ASCII-glitch teaser: a cylinder camera fitted to measured cards, particles
+  matched on lit share, a frame of cells read for its grid and glyph ramp, a slow turn read every tenth of a second,
+  a fixed grain.
+
+## Unreleased: a film's own score, sung
+
+- `moodreel sync` reads frame rates ffprobe prints with a trailing field (`60/1,` for a stream with side data).
+- `moodreel pack` reads the demo for what films in the style need: its frame rate (`demo/film.json`), `3d` when the
+  style's kit or demo draws with kit/gl.js or kit/three.js (a new film then gets three.js), `music-led` when the demo
+  is cut to its own score (a new film then starts with one). It no longer copies the demo's renders (its delivered
+  .mp4 and out/) into the pack: `demo.mp4` is the film.
+- `moodreel film new` takes the style's frame rate unless `--fps` says otherwise, and lists the typefaces a style ships
+  in `kit/fonts` (with their OFL.txt) in the film's CREDITS.
+- `moodreel score`: a section can write its lead out (`"melody"`: notes by bar, beat, length and chord tone), and a
+  note may carry a word: the timeline lists the words and lines as sung, `lyrics.json` holds them, and a score with a
+  band writes `music-data.js` for kit/music.js itself, the beats, bars and drum hits exactly as written (analysing the
+  rendered synth track read it at half tempo, a beat off).
+- `moodreel sketch` no longer rewrites the project's kit: tokens and motion set by the director at gate 1 stay.
+- `moodreel motion-check`: when the references stagger different groups differently, a film's stagger passes if it
+  matches any of them (it used to be compared with the upper one only).
+- `kit/gl.js` post: `edge: 1` shows black where a shake or whip pulls the picture in from outside the frame, instead
+  of stretching its border across it.
+
+## Unreleased: beat-sync fingerprints and tracked cameras
+
+Both checked against the source of pdoom-video, whose plates' own post settings and cameras were recorded frame by
+frame as the ground truth ([docs/research/VISION-TO-CODE.md](docs/research/VISION-TO-CODE.md) §5-6).
+
+- `moodreel sync <video>`: what the picture does after each kind of musical event (beat, downbeat, kick, snare, hat,
+  vocal, sung word, line): its cuts, motion energy, zoom rate, shake and flashes, averaged around the events with the
+  peak, latency, half-life and z against chance; where cuts, surges, punches and flashes land and how far a cut leads a
+  line. Written as a recipe with `kit/music.js` settings. `--against` lists what a remake misses, adds, sizes or times
+  differently, with a similarity. On the source: 16 of 17 visible plate changes, shake to a frame at 0.94 of its size;
+  a remake built from the source's plates scores 0.969, one drawn from stills 0.716, for the reasons it names.
+- `moodreel pose <video> --track t0,t1 --at t --points ...`: the camera through a whole shot, tracking the rectangle
+  read on one frame (LK with a forward-backward check, RANSAC homography, reseeding) and solving each frame;
+  `--module cam.js` exports `cameraAt(t)`. On the source: pitch within 3.5 deg, yaw 4.2, roll 1.0, distance 0.8 % with
+  the lens fixed.
+- `moodreel pose --up wall|floor` gives the camera in the rectangle's world (position, forward, up, pitch, yaw, roll as
+  three.js's `rotateZ`); `--fov shape` solves the lens from the rectangle's known aspect.
+- A blind rebuild of one plate with the tracked camera: motion direction 0.15 to 0.48, structure 0.41 to 0.48; the
+  score holds at 0.69 because detail (0.68x) is now what's missing.
+- skills: `reading-shots.md` gains the sync and tracking steps and what they can't read.
+
+## Unreleased: reading shots as code
+
+Learned by setting a remake drawn from stills beside the source code of the same film
+([docs/research/VISION-TO-CODE.md](docs/research/VISION-TO-CODE.md)): reading by eye ran darker (0.82 of the light),
+more saturated (1.25x the accent), sparser (0.79x the line), with less glow (0.63x), slower (0.63x), and moved in
+directions unrelated to the reference; it also missed which technique a shot needs.
+
+- `moodreel dossier <video>`: each shot read as code. Motion from the flow of the picture's own lines (pan, zoom, roll,
+  spin, surges, a perspective fit for a 3D camera, the frame-by-frame track and its chart), linework at 1280 wide
+  (share of line, width, hatching, orientations), finish (glow, colour fringe, grain), colour, and technique hints
+  calibrated against the source (hatching 4 of 9 plates found, no false alarms; 3D camera 6 of 10, 1 false of 12).
+- `moodreel pose <frame>`: the 3D camera from a rectangle in the picture (pitch, yaw, roll, distance, field of view,
+  the rectangle's aspect), with `--grid` to read corners off a frame.
+- `moodreel measure` reads every video reference's shots and adds "Shots read as code" to MEASURE.md: which techniques
+  the style needs and its camera vocabulary.
+- skills: `references/distill/reading-shots.md`, what each hint means, what a picture usually is in code, and the
+  rebuild loop; SKILL.md and the distill guides point to it.
+- A blind rebuild of one plate from the video alone, with these tools, rose from the stills-built 0.61 to 0.69
+  (`moodreel compare`); the source scores 0.94.
+
+## Unreleased: remakes that match
+
+A remake whose stills matched still moved wrong: shot by shot, its optical flow agreed with the reference's at a median
+of 0.1 and ran at 0.6 of its speed. See [docs/GPU.md](docs/GPU.md).
+
+- `moodreel compare <reference> <remake>`: window by window (the reference's own shots by default), structure (SSIM),
+  detail, tone, motion direction (optical flow, cell by cell) and speed, the worst windows first with what is wrong.
+- `kit/gl.js`: a GPU layer for pages. Full-screen shader passes into HDR targets (several outputs for a G-buffer),
+  Canvas layers as textures, tens of thousands of anti-aliased hairlines a frame (2D or 3D), a GLSL library (noise,
+  signed distances, smooth union, engraving hatch, a heat ramp) and a film post (bloom pyramid, halation, chromatic
+  fringe, tone shoulder, vignette). Adapted from pdoom-video's engine (MIT).
+- `kit/outline.js`: glyph outlines from TrueType files (simple and composite glyphs), for type broken into strokes or
+  particles. `kit/anim.js`: pulse, spring, keyframes, frame-stable seeds, paths walked by length.
+- `stage({ faces, prepare })`: font files registered by family name; a step after fonts and images load and before the
+  first frame, for what measures text.
+- `moodreel music` keeps an aligner's syllable timings, and `kit/music.js` `progress` follows them.
+- `film deliver` brings three.js for a film that uses `kit/gl.js`.
+
+## Unreleased: films that follow their song
+
+Learned from the source of [mexicat/pdoom-video](https://github.com/mexicat/pdoom-video) (MIT) while remaking it shot by
+shot: a music video lands on its song because every motion is computed from the song's data, not timed by hand. See
+[docs/MUSIC-SYNC.md](docs/MUSIC-SYNC.md).
+
+- `moodreel music`: a song as data (beat grid fitted over the whole song, bars from the backbeat, kick, snare and hat
+  hits, 100 fps envelopes, word-level lyrics from any aligner) or another tool's analysis imported, written as
+  `music-data.js`. On pdoom-video's song against its stem-separated data: 132.002 BPM (132.007), every beat within 15 ms,
+  every bar right, kicks found with recall 0.88 and precision 0.97, snares 0.89 and 0.83.
+- `kit/music.js`: drum hits, envelopes, a camera clock that surges on the beat, words looked up by text at the time they
+  are sung, the word slam, the letter pop.
+- Motion blur: `render.mjs --samples N --shutter s` and `stage({ finish })`: each frame the average of sub-frames over
+  the shutter, finish run once on the result.
+- `kit/texture.js`: `bloom`, `halation` and `aberrate` for a finish.
+- `NOTICE`: the MIT notice for what is adapted from pdoom-video.
+- `render.mjs --from s --to s`: render part of a film.
+- `sfx.json`: a film's sound effects at seconds (a film cut to a song has its events in seconds, not bars), panned,
+  rendered by `moodreel/score/sfx.py` and mixed under the music by `film deliver` before the loudness pass. Thirteen
+  new foley sounds: slam, key, glitch, tear, stamp, crackle, boom, tick, rewind, swish, click, zap, thud.
+- `film.json` `"motion_blur": {"samples", "shutter"}`: `film deliver` renders with motion blur.
+- Fixed: a mix a little longer than the film came out of the loudness pass 0.1 s short (loudnorm's timestamps ran
+  ahead of its samples), so the film lost its last six frames at 60 fps and the fade-out began early.
+
+## v0.1.0: the MVP (2026-10-24, pre-alpha)
+
+The whole design in [docs/MVP-DESIGN.md](docs/MVP-DESIGN.md) is built: milestones W1-W6 and every V1 item.
+
+**Distil a style** from style-consistent pictures and code-made videos: `intake` (normalised references, a unity
+check), `measure` (palette and colour roles, surface, layout, type, motion grammar, rhythm, counters, loops and
+particles, a beat grid, pixel art, brush marks, CSD style embeddings), `frame-check` and `motion-check`, `kit` and
+`scaffold`, `sketch`, and `pack` into the style library.
+
+**Make films** in any of the 59 library styles or your own: `film new | check | deliver`, a kit of drawing primitives
+(stage, eases, texture, type, pixel art, brushwork, three.js 3D, footage), a score written first (`score.json`,
+synthesised or sampled instruments, cues the picture lands on), narration (`voice`), real material with its source and
+licence (`media`), variants, and export to HyperFrames or Remotion. A puppeteer renderer that makes every frame
+bit-identical, run to run.
+
+**Measured against the plan's acceptance lines (§8):**
+
+| Layer | Target | Result |
+|---|---|---|
+| Motion measurement | recall ≥ 0.9, t50 within a frame ≥ 0.85, direction ≥ 0.8, eases named wrongly ≤ 5 % | clean 0.96 / 0.853 / 0.958 / 0 %; stress 0.919 / 0.868 / 0.824 / 0 % |
+| Round trip (5 library styles) | the measured sections hold | 23 of 25 |
+| Blind distillation (5 styles) | ≥ 8 of 11 sections judged the same | 5 of 5 pass (10, 8, 8, 8, 10) |
+| Style frames | ≥ 70 % through gate 2 in two rounds, frame-check agreeing with people | not run: needs human judgement |
+| End to end | 3 topics in one style, ≥ 2 judged the same style blind | not run |
+
+**Still to do, with the user:** calibrate the measurements on real reference sets (the plan's W2 and W3 asked for one
+or two), run the two human-judged evaluations above, and settle the plan's open questions (§14: default aspect,
+reference sources, the first real reference set, which agents to support). The repository is private.
+
+**Examples:** eleven films, in [examples/](examples/README.md): five for the round trip, five for the later
+capabilities (score, pixel art, brushwork, 3D, footage) and one played by the sampled band.
+
+**Optional downloads**, each asked for by name: `moodreel csd setup` (the CSD weights, CC BY 4.0, 2.4 GB fetched, 0.6 GB
+kept) and `moodreel samples fetch` (272 MB of CC0 instrument recordings). Remotion is not a dependency; an exported
+project installs it, under Remotion's own licence.
