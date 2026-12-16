@@ -1,0 +1,22 @@
+{
+ "run": "lg_run01",
+ "missing": {
+  "C467_back": "front refused not attempted",
+  "C467_diag": "front refused not attempted",
+  "C467_front": "a1 refused by generator with full template (black satin garter set, lined opaque, ghost mannequin); a2 refused by generator using catalogue hosiery wording; a3 refused by generator in this session using sleepwear-and-hosiery wording as specified for this wave: Product photograph of a women's black s",
+  "C467_side": "front refused not attempted",
+  "C468_back": "front refused not attempted",
+  "C468_diag": "front refused not attempted",
+  "C468_front": "a1 full template refused; a2 catalogue hosiery refused; a3 sleepwear-and-hosiery wording refused by generator - no retry per instruction",
+  "C468_side": "front refused not attempted",
+  "C470_back": "front refused not attempted",
+  "C470_diag": "front refused not attempted",
+  "C470_front": "a1/a2 full template refused in earlier run02 sessions; a3 pyjama-catalogue wording refused this session - last attempt allowed",
+  "C470_side": "front refused not attempted",
+  "C485_back": "a1 refused by generator in earlier session on back transfer; a2 refused by generator in this session using reworded transfer prompt (front reference, straight back view, round white tail centred at back waist, back closed, same bodysuit/collar/cuffs/tights/pumps/headband); no file saved; no retry - ",
+  "C485_diag": "generated from front only because back and side were refused so prescribed front+side refs unavailable; three-quarter view preserves bodysuit, collar+bow tie, cuffs, tights, pumps and headband; tail not visible from front three-quarter as expected Parent review: same leg-line defect as front - bodys",
+  "C485_front": "front attempt 3 was a local edit to shorten shorts-length bodysuit legs (extending to mid-thigh / romper) into a moderate leg line at the hip crease; edit refused by generator - no image produced; backup restored so the shorts-leg version stands; strapless top / white collar+black bow tie / white cu",
+  "C485_side": "a1 refused; a2 refused with reworded front+diag refs (substitution: front+diag used instead of front+back - back being redone in parallel and refused before); no file saved; attempt limit reached",
+  "C486_back": "a1 refused by generator (back transfer from approved front); a2 refused by generator with reworded prompt (straight back view, round white tail centred at back waist, closed back, garment cuffs wording); attempt limit 2/2 reached, no file saved"
+ }
+}

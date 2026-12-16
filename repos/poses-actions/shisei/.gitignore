@@ -1,0 +1,14 @@
+.DS_Store
+/dist/
+/Reviews/
+# local Claude state; only the shared agent definitions are tracked
+/.claude/*
+!/.claude/agents/
+# full-size originals live in Release assets, never in git (docs/DECISIONS.md D-02)
+/images/*/full/
+/site/
+# share-card render cache (tools/og_cards.py)
+/build/
+/.wrangler/
+__pycache__/
+site-media/

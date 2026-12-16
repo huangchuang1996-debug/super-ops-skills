@@ -1,0 +1,437 @@
+# Public changelog: tools/build_site.py turns this into /changelog/ (+ /ja/ /en/ /ko/), an Atom feed per language and
+# sitemap rows. CHANGELOG.md stays the maintainer log; this file is written for readers: what they can see or try now.
+# Every entry carries title / desc / cta in English plus _zh, _ja and _ko; the build stops if one is missing or too long.
+# tag: new | improve | announce | removed. link: an in-site path without language prefix (/, /changelog/, /pose/P001/),
+# optionally with ?query and #hash; the build prefixes the reader's language. Newest first.
+entries:
+  - date: 2026-11-14
+    tag: new
+    title: Try the plugin right on the home page
+    desc: The plugin window on the home page now works: pick segments and takes, circle a frame, talk to the director. Real runs play as short clips, and a new section shows series with fixed voices.
+    link: /#studio
+    cta: Try the demo
+    title_zh: 在首页直接试插件
+    desc_zh: 首页的插件窗口可以直接点：选段、换条、在画面上画圈、跟导演说话。实测案例变成会动的短片，新增「拍成系列」一段，能听角色的固定声音。
+    cta_zh: 去试一试
+    title_ja: トップページでプラグインを試せます
+    desc_ja: トップのプラグイン画面が操作できるようになりました。パートやテイクを選び、画面に丸を描き、監督と話せます。作例は動く短い映像に、シリーズと固定ボイスの紹介も追加。
+    cta_ja: 試してみる
+    title_ko: 첫 화면에서 플러그인을 바로 체험
+    desc_ko: 첫 화면의 플러그인 창을 직접 눌러 볼 수 있습니다. 구간과 테이크를 고르고, 화면에 동그라미를 그리고, 감독과 대화하세요. 사례는 움직이는 짧은 영상이 되었고 시리즈와 고정 목소리 소개도 추가했습니다.
+    cta_ko: 체험하기
+
+  - date: 2026-11-13
+    tag: improve
+    title: All poses on their own page
+    desc: The pose grid with its filters now has a page of its own. The home page keeps the library intro and the moving tiles; old links to a pose still open it.
+    link: /poses/
+    cta: Browse all poses
+    title_zh: 全部姿势有了自己的页面
+    desc_zh: 姿势网格和筛选搬到了单独的页面，首页保留素材库介绍和滚动方块；以前分享的姿势链接照样能打开。
+    cta_zh: 浏览全部姿势
+    title_ja: すべてのポーズを専用ページに
+    desc_ja: ポーズの一覧と絞り込みは専用ページに移りました。トップページには素材ライブラリの紹介と流れるタイルが残り、以前のポーズのリンクもそのまま開けます。
+    cta_ja: すべてのポーズを見る
+    title_ko: 모든 포즈를 전용 페이지로
+    desc_ko: 포즈 목록과 필터가 전용 페이지로 옮겨졌습니다. 첫 화면에는 소재 라이브러리 소개와 흐르는 타일이 남고, 예전에 공유한 포즈 링크도 그대로 열립니다.
+    cta_ko: 모든 포즈 보기
+
+  - date: 2026-11-13
+    tag: announce
+    title: Shisei now leads with its video studio
+    desc: The home page opens with dsh-shisei, the open-source DeepSeek Harness plugin for short dramas and dance remakes on your own GPU. The pose library and the other libraries are right below.
+    link: /#studio
+    cta: See the studio
+    title_zh: 首页先讲拾戏视频工作台
+    desc_zh: 首页先介绍 dsh-shisei：开源、自托管的 DeepSeek Harness 插件，用你自己的云 GPU 拍短剧、做翻拍。姿势和各个素材库就在下面。
+    cta_zh: 看看拾戏
+    title_ja: トップページは動画スタジオから
+    desc_ja: トップページの最初は dsh-shisei。自分の GPU でショートドラマとダンスのリメイクを作る、オープンソースの DeepSeek Harness プラグインです。ポーズと素材ライブラリはそのすぐ下に。
+    cta_ja: スタジオを見る
+    title_ko: 첫 화면은 영상 스튜디오부터
+    desc_ko: 첫 화면에서 dsh-shisei를 먼저 소개합니다. 내 GPU로 숏드라마와 댄스 리메이크를 만드는 오픈소스 DeepSeek Harness 플러그인입니다. 포즈와 소재 라이브러리는 바로 아래에 있습니다.
+    cta_ko: 스튜디오 보기
+
+  - date: 2026-11-12
+    tag: improve
+    title: See which items work in dsh-shisei
+    desc: Scenes, props, furniture and clothes that dsh-shisei can use now say so on their page and in the viewer. The plugin reads the library online, so there is nothing to download.
+    link: /scene/
+    cta: Browse scenes
+    title_zh: 一眼看出哪些素材能在 dsh-shisei 里用
+    desc_zh: dsh-shisei 能用的场景、道具、家具和衣服，在大图和条目页上会标出来。插件在线读取素材库，不用下载。
+    cta_zh: 看看场景
+    title_ja: dsh-shisei で使える素材がひと目で
+    desc_ja: dsh-shisei で使える背景・小物・家具・衣装は、拡大表示と詳細ページにそう表示されます。プラグインはライブラリをオンラインで読むので、ダウンロードは不要です。
+    cta_ja: 背景を見る
+    title_ko: dsh-shisei에서 쓸 수 있는 소재 표시
+    desc_ko: dsh-shisei에서 쓸 수 있는 배경·소품·가구·옷은 크게 보기와 상세 페이지에 표시됩니다. 플러그인이 라이브러리를 온라인으로 읽어서 따로 받을 필요가 없습니다.
+    cta_ko: 배경 보기
+
+  - date: 2026-11-11
+    tag: announce
+    title: Shoot short dramas with the library
+    desc: dsh-shisei, a free plugin for DeepSeek Harness, turns a one-line story into a 9:16 short with dialogue and subtitles, using scenes, props and clothes from this library on your own cloud GPU.
+    link: /#studio
+    cta: See how it works
+    title_zh: 用素材库拍短剧
+    desc_zh: dsh-shisei 是 DeepSeek Harness 的免费插件：写一句话故事，用这里的场景、道具和衣服，在你自己的云 GPU 上拍成带对白和字幕的 9:16 竖屏短剧。
+    cta_zh: 看看怎么拍
+    title_ja: 素材でショートドラマを撮る
+    desc_ja: DeepSeek Harness の無料プラグイン dsh-shisei。一文のストーリーから、このライブラリの背景・小物・衣装を使い、自分のクラウド GPU で台詞と字幕つきの 9:16 縦型動画を作ります。
+    cta_ja: 仕組みを見る
+    title_ko: 소재로 숏드라마 찍기
+    desc_ko: DeepSeek Harness용 무료 플러그인 dsh-shisei. 한 줄 이야기와 이 라이브러리의 배경·소품·옷으로, 내 클라우드 GPU에서 대사와 자막이 있는 9:16 세로 숏폼을 만듭니다.
+    cta_ko: 어떻게 찍는지 보기
+
+  - date: 2026-11-02
+    tag: improve
+    title: Share any costume, prop or scene
+    desc: Every library item now has its own page and share card. Open one and tap Share; the link preview shows the item from three views.
+    link: /costume/
+    cta: Try it on a costume
+    title_zh: 服装、道具、场景也能分享了
+    desc_zh: 每件素材都有自己的页面和分享卡片。打开大图点「分享」，链接预览会显示这件素材的三个视角。
+    cta_zh: 打开一件服装试试
+    title_ja: 衣装・小物・背景も共有できます
+    desc_ja: 素材ごとに専用ページと共有カードができました。拡大表示で「共有」を押すと、リンクのプレビューに 3 アングルが出ます。
+    cta_ja: 衣装で試す
+    title_ko: 의상·소품·배경도 공유할 수 있습니다
+    desc_ko: 소재마다 전용 페이지와 공유 카드가 생겼습니다. 크게 보기에서 「공유」를 누르면 링크 미리보기에 세 앵글이 나옵니다.
+    cta_ko: 의상으로 해 보기
+
+  - date: 2026-11-01
+    tag: new
+    title: Props, furniture, animals, scenes and light
+    desc: Five more libraries to build around a pose, 287 items in all, and a menu on phones. The tray keeps a pose with one pick from each library.
+    link: /scene/
+    cta: Browse scenes
+    title_zh: 新增道具、家具、动物、场景、光线
+    desc_zh: 又多五个素材库，共 287 件，都能配到姿势上；手机上多了菜单。托盘里一个姿势，每个库各配一件。
+    cta_zh: 浏览场景
+    title_ja: 小物・家具・動物・背景・ライティング
+    desc_ja: ポーズに合わせる素材ライブラリが 5 つ増え、計 287 点。スマホにメニューも。トレイにポーズ 1 つと各ライブラリから 1 点ずつ。
+    cta_ja: 背景を見る
+    title_ko: 소품·가구·동물·배경·조명 추가
+    desc_ko: 포즈에 맞추는 소재 라이브러리 다섯 개, 모두 287개. 휴대폰 메뉴도 생겼습니다. 트레이에 포즈 하나와 라이브러리별 하나씩.
+    cta_ko: 배경 보기
+
+  - date: 2026-11-01
+    tag: new
+    title: Costumes to pair with your pose
+    desc: 484 ghost-mannequin outfits, each from four views. Pick a costume for any pose; a tray keeps the pair and gives both images with a combined prompt.
+    link: /costume/
+    cta: Browse costumes
+    title_zh: 新增服装，给姿势配上
+    desc_zh: 484 件隐形人台服装，每件四个视角。给任意姿势配一件，底部托盘记住这一组，给出两张图和合成描述。
+    cta_zh: 浏览服装
+    title_ja: ポーズに衣装を合わせる
+    desc_ja: ゴーストマネキンの衣装 484 点、各 4 アングル。好きなポーズに合わせると、トレイが組み合わせを保持し、2 枚の画像と合成プロンプトを出します。
+    cta_ja: 衣装を見る
+    title_ko: 포즈에 의상 입히기
+    desc_ko: 고스트 마네킹 의상 484벌, 각 4앵글. 원하는 포즈에 맞추면 트레이가 조합을 기억하고 두 이미지와 합성 프롬프트를 줍니다.
+    cta_ko: 의상 보기
+
+  - date: 2026-10-31
+    tag: improve
+    title: Clearer downloads
+    desc: Each zip now says what it holds. Line art stays the recommended one; every format can come in one zip, and clay, depth and normal each have their own.
+    link: /
+    cta: Open the gallery
+    title_zh: 下载更清楚了
+    desc_zh: 每个压缩包都写明装了什么。推荐的仍是线稿包；也可以一次下完全部格式，白模、深度、法线各有单独的包。
+    cta_zh: 打开图库
+    title_ja: ダウンロードをわかりやすく
+    desc_ja: 各 zip に中身を明記しました。おすすめは引き続き線画。すべての形式をまとめた zip と、クレイ・深度・法線それぞれの zip もあります。
+    cta_ja: ギャラリーを開く
+    title_ko: 다운로드를 알기 쉽게
+    desc_ko: 각 zip에 무엇이 들어 있는지 적었습니다. 추천은 여전히 선화이고, 모든 형식을 한 번에 받는 zip과 클레이·깊이·노멀 각각의 zip도 있습니다.
+    cta_ko: 갤러리 열기
+
+  - date: 2026-10-31
+    tag: new
+    title: Clay, depth and normal maps
+    desc: "Most angles now have three formats aligned with the line art: a shaded grey clay mannequin, plus depth and normal maps for ControlNet. Switch in the lightbox; a slider overlays the line art."
+    link: /poses/#P001-front-clay
+    cta: Try it on P001
+    title_zh: 新增白模、深度图、法线图
+    desc_zh: 大部分机位多了三种格式，都按线稿做成、和线稿逐像素对齐：带体积明暗的灰色白模，以及给 ControlNet 用的深度图和法线图。打开一套姿势就能切换，底部滑杆可以把线稿叠上去对照。
+    cta_zh: 在 P001 上试试
+    title_ja: クレイ・深度・法線マップを追加
+    desc_ja: ほとんどのアングルに、線画とぴったり重なる 3 形式を追加。陰影のあるグレーのクレイと、ControlNet 用の深度・法線マップです。ポーズを開いて切り替え、スライダーで線画を重ねて比べられます。
+    cta_ja: P001 で試す
+    title_ko: 클레이·깊이·노멀 맵 추가
+    desc_ko: 대부분의 앵글에 선화와 정확히 겹치는 세 가지 형식이 추가되었습니다. 명암이 있는 회색 클레이, ControlNet용 깊이·노멀 맵입니다. 포즈를 열어 바꾸고 슬라이더로 선화를 겹쳐 비교할 수 있습니다.
+    cta_ko: P001에서 해 보기
+
+  - date: 2026-10-30
+    tag: improve
+    title: 79 missing angles filled in
+    desc: Blank or rejected angles in all four series were redrawn one by one by the generator that drew the rest of each set. Every new drawing passed the same review.
+    link: /
+    cta: Open the gallery
+    title_zh: 补齐 79 个缺失机位
+    desc_zh: 原本空着或没通过质检的机位，由画出同套其他机位的生成器逐格补画，新图都过了同样的质检，覆盖标准、上半身、性感和双人四个系列。
+    cta_zh: 打开图库
+    title_ja: 欠けていた 79 アングルを追加
+    desc_ja: 空いていたり審査を通らなかったアングルを、同じセットを描いた生成器で 1 枚ずつ描き直しました。新しい線画はすべて同じ審査を通過しています。標準・上半身・セクシー・2人の 4 シリーズが対象です。
+    cta_ja: ギャラリーを開く
+    title_ko: 빠진 79개 앵글 보충
+    desc_ko: 비어 있거나 검수를 통과하지 못한 앵글을 같은 세트를 그린 생성기로 한 장씩 다시 그렸습니다. 새 선화는 모두 같은 검수를 통과했으며 표준·상반신·섹시·2인 네 시리즈에 걸쳐 있습니다.
+    cta_ko: 갤러리 열기
+
+  - date: 2026-10-30
+    tag: improve
+    title: Save straight to your photos
+    desc: On a phone, the button under a pose now saves the image to your photo album through the system share sheet. Where a browser can't do that, it shows how to save by pressing and holding the image.
+    link: /
+    cta: Open the gallery
+    title_zh: 手机上直接存到相册
+    desc_zh: 在手机上打开大图，底部按钮改成「保存到相册」，通过系统分享面板一步存进相册；浏览器不支持时会提示长按图片保存。
+    cta_zh: 打开图库
+    title_ja: 写真アプリに直接保存
+    desc_ja: スマートフォンでは拡大表示の下のボタンから、共有シートを通して画像を写真に保存できるようになりました。対応していないブラウザでは長押しで保存する方法を表示します。
+    cta_ja: ギャラリーを開く
+    title_ko: 사진 앱에 바로 저장
+    desc_ko: 휴대폰에서는 크게 보기 아래 버튼으로 공유 시트를 통해 이미지를 사진 앱에 바로 저장할 수 있습니다. 지원하지 않는 브라우저에서는 길게 눌러 저장하는 방법을 알려 줍니다.
+    cta_ko: 갤러리 열기
+
+  - date: 2026-10-30
+    tag: improve
+    title: A prompt for every pose
+    desc: Upper-body, suggestive and two-figure poses now show a copyable English pose description in the viewer, the same one their drawings were generated from.
+    link: /
+    cta: Open the gallery
+    title_zh: 每个姿势都有提示词了
+    desc_zh: 上半身、性感和双人系列的姿势，打开大图后也能复制英文姿势描述了，就是当初生成这些线稿时用的那一段。
+    cta_zh: 打开图库
+    title_ja: すべてのポーズにプロンプト
+    desc_ja: 上半身・セクシー・2人のポーズでも、拡大表示から英語のポーズ説明をコピーできるようになりました。線画の生成に使った文そのものです。
+    cta_ja: ギャラリーを開く
+    title_ko: 모든 포즈에 프롬프트
+    desc_ko: 상반신·섹시·2인 포즈도 크게 보기에서 영어 포즈 설명을 복사할 수 있습니다. 선화를 생성할 때 쓴 바로 그 문장입니다.
+    cta_ko: 갤러리 열기
+
+  - date: 2026-10-29
+    tag: announce
+    title: How Shisei was made
+    desc: A link above the title on the home page opens the making-of article on X (in Chinese) on how the whole library was built in 21 hours.
+    link: /
+    cta: Open the gallery
+    title_zh: 这套图库是怎么做出来的
+    desc_zh: 首页标题上方新增入口，点开就是 X 上的制作长文：21 小时从零做出整套图库的完整方法。
+    cta_zh: 打开图库
+    title_ja: Shisei のメイキング
+    desc_ja: トップページのタイトル上に、ポーズ集全体を 21 時間で作った方法をまとめた X の記事（中国語）へのリンクを追加しました。
+    cta_ja: ギャラリーを開く
+    title_ko: Shisei 제작기
+    desc_ko: 홈 제목 위에 21시간 만에 자료 전체를 만든 과정을 정리한 X 글(중국어)로 가는 링크를 추가했습니다.
+    cta_ko: 갤러리 열기
+
+  - date: 2026-10-29
+    tag: announce
+    title: New downloads with every pose
+    desc: The download zips now hold all 280 poses, the 43 redrawn ones included, about 1,200 images. Grab one series or everything from the download button.
+    link: /
+    cta: Open the gallery
+    title_zh: 下载包更新，收齐全部姿势
+    desc_zh: 下载包现在收齐了全部 280 套姿势，包括重画的 43 套，约 1,200 张图。点下载按钮，可以只下一个系列，也可以全部下载。
+    cta_zh: 打开图库
+    title_ja: ダウンロードを全ポーズに更新
+    desc_ja: ダウンロード用の zip に、描き直した 43 セットを含む全 280 ポーズ、約 1,200 枚が入りました。ダウンロードボタンからシリーズごとでもまとめてでも取得できます。
+    cta_ja: ギャラリーを開く
+    title_ko: 모든 포즈를 담은 새 다운로드
+    desc_ko: 다운로드 zip에 다시 그린 43세트를 포함해 280가지 포즈 전부, 약 1,200장을 담았습니다. 다운로드 버튼에서 시리즈별로 또는 한꺼번에 받을 수 있습니다.
+    cta_ko: 갤러리 열기
+
+  - date: 2026-10-29
+    tag: improve
+    title: GitHub on phones
+    desc: The top bar on phones now keeps the GitHub button as an icon next to language and dark mode.
+    link: /
+    cta: Open the gallery
+    title_zh: 手机上也能找到 GitHub
+    desc_zh: 手机顶栏现在保留 GitHub 按钮，以图标形式放在语言和深色模式旁边。
+    cta_zh: 打开图库
+    title_ja: スマホでも GitHub へ
+    desc_ja: スマホの上部バーに GitHub ボタンを残しました。言語・ダークモードの隣にアイコンで並びます。
+    cta_ja: ギャラリーを開く
+    title_ko: 휴대폰에서도 GitHub
+    desc_ko: 휴대폰 상단 바에 GitHub 버튼을 아이콘으로 남겨 언어・다크 모드 옆에 두었습니다.
+    cta_ko: 갤러리 열기
+
+  - date: 2026-10-29
+    tag: removed
+    title: Simpler filters
+    desc: The NEW badges and the NEW and all-five-angles chips are gone; pick a series to filter by category, or pick an angle above the grid.
+    link: /
+    cta: Open the gallery
+    title_zh: 筛选更简洁
+    desc_zh: 去掉了卡片上的 NEW 角标，以及 NEW 和「五机位齐全」两个筛选。选一个系列就能按分类筛，机位可以在网格上方切换。
+    cta_zh: 打开图库
+    title_ja: 絞り込みをシンプルに
+    desc_ja: カードの NEW バッジと、NEW・「5 アングル揃い」の絞り込みをなくしました。シリーズを選ぶと分類で絞り込め、アングルはグリッドの上で切り替えられます。
+    cta_ja: ギャラリーを開く
+    title_ko: 더 간단한 필터
+    desc_ko: 카드의 NEW 배지와 NEW・「5앵글 모두」 필터를 없앴습니다. 시리즈를 고르면 분류로 좁힐 수 있고, 앵글은 그리드 위에서 바꿀 수 있습니다.
+    cta_ko: 갤러리 열기
+
+  - date: 2026-10-29
+    tag: improve
+    title: Sexy poses are blurred, not hidden
+    desc: The sexy and duo series now sit in the gallery blurred instead of hidden. Tap one to see it, or flip the switch above the grid to show them all.
+    link: /poses/?series=sexy
+    cta: See the series
+    title_zh: 性感姿势改为模糊，不再隐藏
+    desc_zh: 全身・性感和双人系列现在直接出现在图库里，只是先模糊。点一张就能单独看，或者拨一下网格上方的开关全部显示。
+    cta_zh: 看看这个系列
+    title_ja: セクシー系は非表示からぼかしに
+    desc_ja: 全身・セクシーとふたりのシリーズは、隠さずにぼかしてギャラリーに並べました。1 枚タップでそのポーズだけ、グリッド上のスイッチでまとめて表示できます。
+    cta_ja: シリーズを見る
+    title_ko: 섹시 포즈는 숨기지 않고 흐리게
+    desc_ko: 전신・섹시와 2인 시리즈를 숨기지 않고 흐리게 갤러리에 보여 줍니다. 하나를 탭하면 그 포즈만, 그리드 위 스위치로 모두 볼 수 있습니다.
+    cta_ko: 시리즈 보기
+
+  - date: 2026-10-29
+    tag: improve
+    title: Missing angles point you somewhere
+    desc: An angle that is not drawn yet now says so in a word and offers a button to the closest angle that is. Hollow dots under each card show the missing ones at a glance.
+    link: /
+    cta: Open the gallery
+    title_zh: 缺机位时直接带你去别的机位
+    desc_zh: 还没画好的机位现在只写一句「正在补画」，旁边一个按钮直接跳到最近有图的机位。卡片下的空心圆点一眼就能看出缺哪几个。
+    cta_zh: 打开画廊
+    title_ja: 足りないアングルから別のアングルへ
+    desc_ja: まだ描けていないアングルは「ただいま描き足し中」とひと言だけ表示し、いちばん近いアングルへ移るボタンを出します。カード下の白抜きの点で、足りないアングルがひと目で分かります。
+    cta_ja: ギャラリーを開く
+    title_ko: 없는 앵글에서 바로 다른 앵글로
+    desc_ko: 아직 그리지 않은 앵글은 「지금 그리는 중이에요」라고만 쓰고, 가장 가까운 앵글로 가는 버튼을 보여 줍니다. 카드 아래 속이 빈 점으로 없는 앵글을 한눈에 알 수 있습니다.
+    cta_ko: 갤러리 열기
+
+  - date: 2026-10-29
+    tag: new
+    title: 43 pose sets redrawn, 25 back on show
+    desc: Sets with at most two usable angles or the wrong pose were redrawn whole and checked again. Standard now shows 71 of 73 sets, upper body all 80. The new mannequin looks a little different.
+    link: /
+    cta: Open the gallery
+    title_zh: 重画 43 套姿势，25 套重新上架
+    desc_zh: 原来只有两个以下可用机位、或画错姿势的套，整套重画并重新质检。标准系现在显示 73 套里的 71 套，上半身 80 套全部显示。新画的素体略有不同。
+    cta_zh: 打开画廊
+    title_ja: 43 セットを描き直し、25 セットが復活
+    desc_ja: 使えるアングルが 2 つ以下、またはポーズが違っていたセットをセットごと描き直し、改めて品質チェックしました。標準は 73 セット中 71、上半身は 80 セットすべてを表示します。新しい絵はマネキンが少し違います。
+    cta_ja: ギャラリーを開く
+    title_ko: 43개 세트를 다시 그려 25개 세트 복귀
+    desc_ko: 쓸 수 있는 앵글이 2개 이하이거나 포즈가 틀렸던 세트를 세트 단위로 다시 그리고 품질 검사를 다시 했습니다. 표준은 73개 중 71개, 상반신은 80개 모두 표시합니다. 새 그림은 마네킹이 조금 다릅니다.
+    cta_ko: 갤러리 열기
+
+  - date: 2026-10-29
+    tag: improve
+    title: More poses per screen on phones
+    desc: Phones get three columns, about 11 poses per screen, with the angle switch in the top bar instead of a filter panel. The large view fills the screen, with download and next pose in reach.
+    link: /
+    cta: Open the gallery
+    title_zh: 手机上一屏能看更多姿势
+    desc_zh: 手机上画廊改成三列，一屏大约 11 套，机位切换放在顶部吸顶条，不用再打开筛选面板。大图全屏显示，下载和下一套按钮都在手边，不用滚动。
+    cta_zh: 打开画廊
+    title_ja: スマホで一画面に多くのポーズを
+    desc_ja: スマホではギャラリーが 3 列になり、一画面に約 11 ポーズ。アングル切り替えは上部のバーにあり、絞り込みパネルは不要になりました。拡大表示は全画面で、ダウンロードと次のポーズにすぐ手が届きます。
+    cta_ja: ギャラリーを開く
+    title_ko: 휴대폰에서 한 화면에 더 많은 포즈를
+    desc_ko: 휴대폰에서 갤러리가 3열로 바뀌어 한 화면에 약 11개 포즈가 보입니다. 앵글 전환은 상단 바에 있어 필터 패널이 필요 없습니다. 크게 보기는 전체 화면이고 다운로드와 다음 포즈 버튼이 바로 손 닿는 곳에 있습니다.
+    cta_ko: 갤러리 열기
+
+  - date: 2026-10-29
+    tag: new
+    title: Line art and photo side by side
+    desc: Poses with photos get a Compare option in the large view and a side-by-side section on their pose page, to see how the line art becomes a body at the same angle. L cycles line art, photo and compare.
+    link: /pose/P001/
+    cta: See P001 compared
+    title_zh: 线稿和实拍可以并排对比了
+    desc_zh: 有实拍的姿势，大图里多了「对比」，姿势页也加了一节并排对照，同一机位下线稿怎么变成真人一眼就能看清。按 L 在线稿、实拍、对比之间切换。
+    cta_zh: 看 P001 的对比
+    title_ja: 線画と実写を並べて比較
+    desc_ja: 実写のあるポーズは、拡大表示に「比較」が加わり、ポーズページにも並べて見る欄ができました。同じアングルで線画がどう人体になるかがすぐ分かります。L キーで線画・実写・比較を切り替えます。
+    cta_ja: P001 の比較を見る
+    title_ko: 선화와 실사를 나란히 비교
+    desc_ko: 실사가 있는 포즈는 크게 보기에 '비교'가 생겼고, 포즈 페이지에도 나란히 보는 섹션이 추가됐습니다. 같은 앵글에서 선화가 실제 몸으로 어떻게 바뀌는지 바로 보입니다. L 키로 선화, 실사, 비교를 오갑니다.
+    cta_ko: P001 비교 보기
+
+  - date: 2026-10-29
+    tag: improve
+    title: Angle arrows that always respond
+    desc: In the large view, the ← → keys now keep switching angles after you click a thumbnail or the image. On poses with a single angle the arrows grey out instead of doing nothing.
+    link: /
+    cta: Open the gallery
+    title_zh: 切换机位的左右箭头不再失灵
+    desc_zh: 大图里点过缩略图或图片之后，← → 键依然能切换机位。只有一个机位的姿势，箭头会变灰，不再按了没反应。
+    cta_zh: 打开画廊
+    title_ja: 左右の矢印が確実に反応するように
+    desc_ja: 拡大表示でサムネイルや画像をクリックしたあとも、← → キーでアングルを切り替えられます。アングルが 1 つだけのポーズでは矢印がグレーになります。
+    cta_ja: ギャラリーを開く
+    title_ko: 좌우 화살표가 항상 반응해요
+    desc_ko: 크게 보기에서 썸네일이나 이미지를 클릭한 뒤에도 ← → 키로 앵글을 바꿀 수 있습니다. 앵글이 하나뿐인 포즈에서는 화살표가 회색으로 바뀝니다.
+    cta_ko: 갤러리 열기
+
+  - date: 2026-10-29
+    tag: improve
+    title: Download a whole series in one small zip
+    desc: The download button now offers one zip per series or all of them, at a size that is quick on a phone. Originals are still there for tracing or print.
+    link: /
+    cta: Open the gallery
+    title_zh: 一个压缩包下载整个系列
+    desc_zh: 下载按钮现在可以按系列或一次下载全部，体积小，手机上也很快。需要描线或打印时，原图包依然可以下载。
+    cta_zh: 打开画廊
+    title_ja: シリーズ単位で軽い zip をダウンロード
+    desc_ja: ダウンロードボタンからシリーズごと、またはすべてをまとめて取得できます。スマホでもすぐ終わるサイズです。原寸パックも引き続き用意しています。
+    cta_ja: ギャラリーを開く
+    title_ko: 시리즈 전체를 가벼운 zip 하나로
+    desc_ko: 다운로드 버튼에서 시리즈별 또는 전체를 한 번에 받을 수 있습니다. 휴대폰에서도 금방 받는 크기이며, 원본 묶음도 그대로 받을 수 있습니다.
+    cta_ko: 갤러리 열기
+
+  - date: 2026-10-28
+    tag: new
+    title: Share any pose, with its own preview card
+    desc: Every pose now has its own page with all five angles and its names in four languages. Share it and the link preview shows that pose.
+    link: /pose/P064/
+    cta: Open a pose page
+    title_zh: 每套姿势都能单独分享
+    desc_zh: 每套姿势都有自己的页面，五个机位和四种语言的名称都在上面。分享到微博、X 或 Pinterest 时，预览图就是这套姿势。
+    cta_zh: 打开一套姿势
+    title_ja: ポーズごとに共有できるように
+    desc_ja: すべてのポーズに専用ページができました。5 アングルと 4 言語の名前を掲載。X・LINE・Pinterest に共有するとプレビューにそのポーズが表示されます。
+    cta_ja: ポーズページを開く
+    title_ko: 포즈마다 따로 공유할 수 있어요
+    desc_ko: 모든 포즈에 전용 페이지가 생겼습니다. 5개 앵글과 4개 언어 이름을 담았고, X·LINE·Pinterest에 공유하면 미리보기에 그 포즈가 나옵니다.
+    cta_ko: 포즈 페이지 열기
+
+  - date: 2026-10-28
+    tag: new
+    title: 23 new lying, squatting, leaning, arching and twisting poses
+    desc: Five lying, six squatting, six leaning forward, three arching back and three twisting poses, each drawn from five angles.
+    link: /poses/?new=1
+    cta: See the new poses
+    title_zh: 新增 23 套：躺、蹲、前倾、后仰、扭转
+    desc_zh: 躺姿 5 套、蹲姿 6 套、前倾 6 套、后仰 3 套、扭转 3 套，每套都有五个机位。
+    cta_zh: 看新增的姿势
+    title_ja: 寝そべり・しゃがみ・前かがみ・反り・ひねりの 23 ポーズを追加
+    desc_ja: 寝そべり 5、しゃがみ 6、前かがみ 6、反り 3、ひねり 3。どれも 5 アングルで描いています。
+    cta_ja: 新しいポーズを見る
+    title_ko: 눕기·쪼그려 앉기·숙이기·젖히기·비틀기 23개 추가
+    desc_ko: 눕기 5개, 쪼그려 앉기 6개, 숙이기 6개, 젖히기 3개, 비틀기 3개. 모두 5개 앵글로 그렸습니다.
+    cta_ko: 새 포즈 보기
+
+  - date: 2026-10-28
+    tag: announce
+    title: The Shisei gallery is open
+    desc: Browse 73 faceless mannequin poses, switch every card between five angles, search in four languages and download any view at 900×1200.
+    link: /
+    cta: Browse the gallery
+    title_zh: Shisei 画廊上线
+    desc_zh: 浏览 73 套无脸素体姿势，每张卡片都能在五个机位间切换，支持四种语言搜索，任意机位都能下载 900×1200 的图。
+    cta_zh: 浏览画廊
+    title_ja: Shisei ギャラリーを公開しました
+    desc_ja: 顔なし素体の 73 ポーズを閲覧できます。カードごとに 5 アングルを切り替え、4 言語で検索し、どのアングルも 900×1200 でダウンロードできます。
+    cta_ja: ギャラリーを見る
+    title_ko: Shisei 갤러리를 열었습니다
+    desc_ko: 얼굴 없는 마네킹 포즈 73가지를 둘러보세요. 카드마다 5개 앵글을 바꿔 보고, 4개 언어로 검색하고, 900×1200으로 내려받을 수 있습니다.
+    cta_ko: 갤러리 둘러보기
