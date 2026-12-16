@@ -1,0 +1,6 @@
+来源 tartinerlabs/skills plugins/design/skills/ux-psychology，MIT（Copyright (c) 2026 Tartiner Labs），交叉并行线1ni视觉十九轮安装。
+- 纯 Markdown：SKILL.md + references 8 件 + rules 21 件，无脚本、无 API、无账号、无付费；allowed-tools 仅 Read/Glob/Grep。
+- 视觉样式（配色/字阶/间距）与动效时序不在本件范围，须与 visual-design / 动效技能并用；本件只判“要不要反馈、怎么分组、怎么排序”。
+- 规则内引用的研究效应数字（如目标梯度 19% vs 34%、各规则百分比）为学术引用，不作五店参数；目标梯度效应在奖励兑现后会重置，不得当作复购保证。
+- deceptive-patterns 规则优先于一切说服规则：默认值/互惠/承诺/社会证明不得做成对用户不利的暗模式；真实改价、改规则、发券、对外承诺须批准。
+- 平台指南（web/mobile/Apple/Android）与落地页/仪表盘/付费墙分册为境外 UI 惯例，须按五店实际页面（小程序/团购页/会员页）复核，不平移境外阈值。

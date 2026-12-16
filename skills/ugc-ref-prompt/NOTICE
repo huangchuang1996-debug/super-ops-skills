@@ -1,0 +1,6 @@
+NOTICE — ugc-ref-prompt
+来源：machina-exm/machinas-ugc-studio（https://github.com/machina-exm/machinas-ugc-studio），创建 2026-12-07，MIT License（Copyright (c) 2026 Machina），LICENSE 随装。
+安装：2026-12-11，交叉并行线 1ny（GitHub 新仓猎取 created:>2026-12-01，二十轮）。
+内容：SKILL.md（67 行，原 134 行经 API 段剔除）+ references/prompt-craft.md（72 行，原 85 行经 §5 剔除），纯 Markdown，无脚本。
+剔除：scripts/ref_to_prompt.py（355 行，需 VIDLAB_API_KEY）未随装；SKILL.md Step 4 VidLab 生成段与 Step 3 可选自动化脚本段已整段删除；prompt-craft.md §5 产品图上传 API 段已整段删除。
+方法：只学视觉 DNA 提取与反塑料提示词写法（1200–1800 字纯文本提示词、原创人物、禁抄参考人脸/穿搭原文）；生成走本库现有生图能力，真实产品用实拍图。

@@ -1,0 +1,6 @@
+# NOTICE — write-my-script（口述答案写口播稿）
+
+- 来源：kyle-chalmers/script-to-screen 之 skills/write-my-script（GitHub），许可 MIT（LICENSE 文件随附，Copyright (c) 2026 Kyle Chalmers）。
+- 安装范围：仅 SKILL.md 纯 Markdown 文档；同仓其余技能（plan-my-video、review-my-script 除外）未随装。
+- 方法红线：只用 1-brief.md 与 voice.md 里的用户原话写稿；缺失事实标 [ask] 不编造；只改用户点名的行；每条 take 约 30–40 字，全稿 120–170 字约 1 分钟。
+- 本技能不作 API 调用、不做自动发布、不做代运营。

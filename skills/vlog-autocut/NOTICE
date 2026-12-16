@@ -1,0 +1,9 @@
+# NOTICE — vlog-autocut（vlog/旅行素材故事粗剪）
+
+- 来源：siliconhiker/vlog-autocut（GitHub），许可 MIT（LICENSE 文件随附，Copyright (c) 2026 siliconhiker）；vendor/video-script-refs/creative-editing-playbook.md 另有 MIT 许可（Copyright (c) 2026 PiteChen，LICENSE-video-recap-skills 随附于 vendor/）。
+- 安装范围：SKILL.md + references/ 7 件 + scripts/ 24 件 + assets/fx_catalog.json；docs/、promo-v2/、.github/ 不随装。
+- 脚本已审：24 件 Python 均为本地 stdlib + subprocess（ffmpeg/ffprobe）+ pyJianYingDraft + numpy + faster-whisper，无网络请求、无凭证读取、无 API 调用；已审未运行。首次转写需下载 faster-whisper 模型（small 约 500MB），由用户自行决定是否运行；音频不离机、不收费。
+- 目标环境：macOS 剪映专业版 11.6 草稿；云电脑无 GPU、无剪映，仅方法与脚本可复用，成片渲染须用户本机执行。
+- TTS 配音选项未实现（SKILL.md 原文），不作配音调用；BGM 须用用户自有授权曲库。
+- 外部数字禁用：脚本内实测阈值（如幻听判定参数、响度目标）为作者实测值，须自家校准；不承诺效果；MiMo 只在 references/pitfalls.md 中作转写对照提及，非依赖。
+- 本技能不作 API 调用、不做自动发布、不做代运营。

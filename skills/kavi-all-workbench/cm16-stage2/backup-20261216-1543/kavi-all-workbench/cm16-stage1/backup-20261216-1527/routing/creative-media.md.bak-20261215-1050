@@ -1,0 +1,37 @@
+# 视频、图片与媒体生产路由
+
+适用：短视频、图文、宣传片、商业片、随拍、vlog、时尚/科普/知识/人设/IP/信息流等垂类；菜品 GIF、产品图、海报、舞蹈与参考复刻。内容创作重点只在短视频、图文、笔记，不扩到播客与长销售信（用户明确要求除外）。
+
+## 通用顺序
+
+先定观众看完要知道什么、行动与情绪，再定脚本与镜头；已有方案与素材优先，策划时不制作。需要新图先定文案与保留项。系列先一条样本，用户点头再批量。
+
+## 图片
+
+- 大白话先 `layman-prompt-library` 翻结构化提示词，再 `ai-image-prompting` 细化、`canvas-design` 定版式，Muse 自身作图，`gpt-taste` 校验。
+- 产品替换双锁：场景、机位、动作抄参考并删去参考产品；产品身份只认用户底图与目录编号。无文字水印、不编造招牌价格电话二维码，画幅与参考一致。
+- 轻改只改被指部分（例如只改价格），其余锁定；改后核改动区与周边，漂移不能当保真成品。
+- 海报文案标题＋主文案＋副文案三级并融入版式；正式官网图片主导、用真实素材。
+
+## 视频
+
+- 入口先 `media-production-router` 写交付口径，再按新镜头、参考复刻、剪原片、动效演示分流；`muse-video-prompt-skill` 分段、`video-shotcraft` 选镜头、`ffmpeg-skill` 拼接校验、`moodreel` 对照参考、`media-video-qc` 完整解码验收。
+- 硬上限先说清：单段约 10 秒、720p、24fps，不是 1080p/60fps，也不能一镜 15 秒；首尾帧不能同时指定。长片分段拼接，文字后期加，不靠生成端写字。
+- 人物一致性：`character-refs`＋`identity-elements-ledger` 绑参考与身份要素，无锁脸保证；用户要求保留长相时不改长相，失败先说瑕疵再重做。
+- 动作：跳舞不是走位，先写支撑脚、移动脚、重心、上身与结束姿势，读 `media-dance-choreography`；`media-motion-reference` 判断能否沿用真实运动轨迹。无动作迁移专名技能，静帧不能冒充视频驱动；口型无独立技能，只散见于提示词约束。
+- 分镜白模无现成专名技能：`storyboard-animatic`＋`storyboard-previsualization` 是替代组合，未验证等效三维白模。
+- 菜品 GIF 按参考风格：深色背景、蒸汽、食材自上而下迸落、定格标注线与菜名、底部抖音生活服务版式；食材拆到最小粒度。
+
+## 验收
+
+抽帧看动态、听声音，核版本、画幅、帧率、颜色、字幕、时间码；未听未看标未知。导出不等于验收，样片不等于成片。素材商用先 `material-license-check`。
+
+## AI短剧制作组（2026-12-14 融入，链 ai-short-drama）
+
+同一角色多镜头时按序调：`character-anchor`（选角师，人物锚点素材库与黄金参考，真人素材先确认授权）→ `character-consistency`（造型师，三联设定图）→ `character-continuity`（场记，锁定身份块、逐镜连贯性表、漂移诊断与 contact-sheet 审计）→ `video-prompt-director`（分镜导演法，只取参考映射与分段脚本方法）＋`muse-video-prompt-skill`（Muse 原生分段）→ 生成 → 审计 → `media-video-qc`。与既有 `character-refs`＋`identity-elements-ledger` 互补不替代；无锁脸保证，不接 Seedance、Muse4AI 等外部付费 API。dichenxiang/muse-video-prompt 因仓库无 LICENSE 未安装，只登记为已读候选。
+
+### 2026-12-14 针对性检索补强
+- 人脸/角色：`universal-ai-filmmaker`（版本化 canon、15 项 QC、漂移检测脚本，evals 6/6）、`seedance-characters`（多人物身份分离，只取方法）。
+- 动作：`seedance-motion`（动作契约）、`seedance-continuation`（跨段续接）；姿态量化候选 MediaPipe 已登记未装（pip+模型，需求时装）。
+- 拼装/口型/色彩：`director-3d-for-agent`（对白时长与口型预算）、`lut-match`（跨段色彩匹配）、`ffmpeg-skill` 原已装（拼接字幕响度质检）；faster-whisper 字幕候选已登记未装。
+- 真正动作迁移、锁脸模型仍无 no-API 解，付费 API/GPU 方案不启用。

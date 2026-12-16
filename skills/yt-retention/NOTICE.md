@@ -1,0 +1,2 @@
+# NOTICE
+Source: Jakeschincariol/youtube-agent-skill (MIT, Copyright (c) 2026 Jake Schincariol). SKILL.md only; retention.py tool not installed, not run — read the user's YouTube Studio audience-retention export (CSV/chart) by hand. The "under 25% lost in the first 30 seconds is healthy" hook-leak figure is the author's own threshold, unverified, banned as evidence or as a store parameter. Nothing publishes; every output is a draft the user publishes. Store data reference only.

@@ -1,0 +1,100 @@
+#!/usr/bin/env python3
+"""只读检索 Kavi 全技能目录。默认只查已安装索引；--all 查 8,942 条全量登记。
+
+用法:
+  search_catalog.py 微距 横移
+  search_catalog.py --all --status 仅检索 动作迁移
+  search_catalog.py --limit 5 海报 价格
+不联网、不执行目录里的任何条目；仅检索条目只是线索，未读未装。
+"""
+import argparse
+import csv
+import os
+import sys
+
+BASE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+
+
+def load(path):
+    with open(path, encoding="utf-8", newline="") as f:
+        return list(csv.DictReader(f, delimiter="\t"))
+
+
+def main():
+    ap = argparse.ArgumentParser(description="只读检索技能目录")
+    ap.add_argument("terms", nargs="+", help="关键词，全部命中才返回")
+    ap.add_argument("--all", action="store_true", help="查全量 8,942 条登记（默认只查已安装）")
+    ap.add_argument("--routing", action="store_true", help="查逐条分团表 routing-catalog.tsv（含团/链/启用层级）")
+    ap.add_argument("--team", default="", help="按团过滤，如 ai-film/ops-marketing（配合 --routing）")
+    ap.add_argument("--activation", default="", help="按启用层级过滤，如 A-直接启用/D-候选线索（配合 --routing）")
+    ap.add_argument("--status", default="", help="按状态过滤，如 实际跑通/已安装/已读/仅检索")
+    ap.add_argument("--limit", type=int, default=10)
+    args = ap.parse_args()
+
+    fname = "routing-catalog.tsv" if args.routing else "all-catalog.tsv" if args.all else "installed.tsv"
+    path = os.path.join(BASE, "catalog", fname)
+    rows = load(path)
+    # 口语词到目录用词的同义扩展（组内任一命中即可）
+    aliases = {
+        "酥皮": ["酥皮", "拿破仑", "甜品", "微距", "菜品"],
+        "端盘": ["端盘", "端持", "餐盘", "上菜", "动作"],
+        "缺数": ["缺数", "缺失", "空值", "数据质量"],
+        "海报": ["海报", "poster"],
+        "门店": ["门店", "五家店", "五店", "经营"],
+    }
+    groups = [aliases.get(t, [t]) for t in args.terms]
+    groups = [[t.lower() for t in g] for g in groups]
+    hits = []
+    for r in rows:
+        if args.status and r.get("status") != args.status:
+            continue
+        if args.team and r.get("team") != args.team:
+            continue
+        if args.activation and r.get("activation") != args.activation:
+            continue
+        fields = {
+            "name": (r.get("dir", "") + " " + r.get("name", "")).lower(),
+            "intents": (r.get("intents") or "").lower(),
+            "purpose": (r.get("purpose") or r.get("description") or "").lower(),
+            "domain": (r.get("domain") or "").lower(),
+            "rest": " ".join(str(v) for v in r.values()).lower(),
+        }
+        score = 0
+        ok = True
+        for group in groups:
+            best = 0
+            for t in group:
+                if t in fields["name"]:
+                    best = max(best, 5)
+                elif t in fields["intents"]:
+                    best = max(best, 3)
+                elif t in fields["purpose"]:
+                    best = max(best, 2)
+                elif t in fields["domain"]:
+                    best = max(best, 1)
+                elif t in fields["rest"]:
+                    best = max(best, 1)
+            if best == 0:
+                ok = False
+                break
+            score += best
+        if ok:
+            hits.append((score, r))
+    # 相关度优先，同分实际跑通优先
+    rank = {"实际跑通": 0, "已安装": 1, "已保存": 2, "已读": 3, "依赖外部服务": 4, "仅检索": 5}
+    hits.sort(key=lambda x: (-x[0], rank.get(x[1].get("status", ""), 9), x[1].get("name", "")))
+    hits = [r for _, r in hits]
+    scope = "逐条分团表" if args.routing else "全量登记" if args.all else "已安装索引"
+    print(f"命中 {len(hits)} 条（{scope}），显示前 {min(args.limit, len(hits))} 条")
+    for r in hits[: args.limit]:
+        loc = r.get("relative_path") or r.get("source") or "地址未登记"
+        extra = f" | {r.get('team_name','')}/{r.get('chain','')} | {r.get('activation','')}" if r.get("team") else ""
+        print(f"- [{r.get('status','')}] {r.get('name','')} | {r.get('kind','')} | {loc}{extra}")
+        purpose = (r.get("purpose") or r.get("description") or "").strip()
+        if purpose:
+            print(f"  {purpose[:160]}")
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

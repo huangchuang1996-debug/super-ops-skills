@@ -1,0 +1,5 @@
+# Arquivos de texto com quebra de linha LF em qualquer sistema (como foram testados nos programas)
+* text=auto eol=lf
+
+# Modelo de nós do DaVinci: entregar exatamente como o Resolve exportou
+*.drx -text

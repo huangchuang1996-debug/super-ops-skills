@@ -1,0 +1,5 @@
+{
+  "ffmpeg": "/absolute/path/to/ffmpeg",
+  "ffprobe": "/absolute/path/to/ffprobe",
+  "library_dir": "/absolute/path/to/codec/libraries"
+}

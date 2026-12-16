@@ -1,0 +1,8 @@
+# NOTICE — website-testimonials
+
+- 来源：karero/croftweaver（skills/website-testimonials），许可 MIT（LICENSE 随附，Copyright (c) 2026 Daniel Melter）。
+- 安装内容：仅纯 Markdown 技能文档（SKILL.md，156 行），无脚本、无 API、无抓取、无 MCP。文档内 TypeScript / Astro 代码片段仅为方法说明模板，不随装可执行脚本。
+- 依赖标注：原文方法依赖 Astro new-website kit（src/data/testimonials.ts、Base 布局 schemas、npm test）；五店无此套件时，仅取其证言单源真值、逐字引用、同意发布、自托管 AggregateRating 警告的方法论，按自有站点实际结构改写。
+- 内容：证言单源真值 UI + schema.org Review JSON-LD；引语必须逐字、真实评分、逐人取得发布同意，未经同意不上线。
+- 纪律：外部数字禁用，只用用户自有导出；真实改页面、发布须经用户批准。
+- 与已装 schema、testimonial-video 部分重叠。

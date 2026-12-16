@@ -1,0 +1,2 @@
+Source: https://github.com/obra/superpowers (MIT, Copyright (c) 2025 Jesse Vincent)
+Installed 2026-12-10 with user explicit confirmation. Scripts reviewed: local-only (brainstorm companion server binds 127.0.0.1 by default; render-graphs calls local graphviz dot). No credentials, no exfiltration.

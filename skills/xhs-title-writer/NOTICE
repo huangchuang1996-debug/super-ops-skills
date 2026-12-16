@@ -1,0 +1,3 @@
+Source: https://github.com/atian-create/lingzao-skill (skills/xhs-title-writer)
+License: MIT-0 (see LICENSE). Lightweight single skill only; main Lingzao skill and paid API setup NOT installed. Core workflow usable without API; live search/comment/link extraction features referenced in SKILL.md require the paid Lingzao API and are out of scope.
+Installed: 2026-12-10 with user approval.

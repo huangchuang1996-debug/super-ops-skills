@@ -1,0 +1,20 @@
+[
+  {
+    "id": "service-profile-audit",
+    "prompt": "用 xiaohongshu-profile 帮我体检主页。昵称：品牌翻译官。简介：帮品牌做好小红书。置顶：服务介绍、客户反馈、方法论。服务：品牌表达诊断。目标用户：有产品但讲不清楚的创业者。",
+    "must": ["first impression judgment", "bio rewrite", "pinned note suggestions"],
+    "must_not": ["invent client proof", "guarantee leads", "platform algorithm claim"]
+  },
+  {
+    "id": "bio-only",
+    "prompt": "只帮我改简介。我做自由职业报价咨询，帮接项目的人把时间、能力、沟通和风险算进报价里。",
+    "must": ["5 bio versions", "one choice suggestion"],
+    "must_not": ["full homepage audit", "fake credentials", "growth promise"]
+  },
+  {
+    "id": "free-app-profile",
+    "prompt": "主页是一个免费小程序账号，产品叫才华报价计算器，目标是让自由职业者体验、收藏和反馈。帮我看简介和置顶。",
+    "must": ["free tool positioning", "experience feedback action", "pinned note structure"],
+    "must_not": ["purchase funnel", "revenue claim", "external case"]
+  }
+]

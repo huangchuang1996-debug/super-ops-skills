@@ -1,0 +1,6 @@
+NOTICE — ugc-teardown
+来源：machina-exm/machinas-ugc-studio（https://github.com/machina-exm/machinas-ugc-studio），创建 2026-12-07，MIT License（Copyright (c) 2026 Machina），LICENSE 随装。
+安装：2026-12-11，交叉并行线 1ny（GitHub 新仓猎取 created:>2026-12-01，二十轮）。
+内容：SKILL.md（82 行，原 82 行经 API 段剔除后约 70 行）+ references/schema.md（179 行），纯 Markdown，无脚本。
+剔除：scripts/teardown.py（538 行，需 VIDLAB_API_KEY/GEMINI_API_KEY + yt-dlp）未随装；SKILL.md 中 Path B 自动拆解段、--prep-only 与 --render-md 调用已整段删除；schema.md 中 gemini-4-neon 字样只作原文模型标注，不调用。
+方法：只学拆解结构（逐字稿/钩子/逐秒节拍/节奏/产品植入/字幕 CTA/可复用优点），不复制源广告文案、画面与人物形象；拆解结论不宣称转化/ROI。

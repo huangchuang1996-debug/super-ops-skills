@@ -1,0 +1,6 @@
+{
+  "ffmpeg": "/absolute/path/to/ffmpeg",
+  "whisper_cli": "/absolute/path/to/whisper-cli",
+  "model": "/absolute/path/to/ggml-base.bin",
+  "library_dirs": []
+}

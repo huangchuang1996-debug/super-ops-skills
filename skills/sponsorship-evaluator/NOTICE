@@ -1,0 +1,7 @@
+# NOTICE — sponsorship-evaluator
+
+- 来源：slatehq-repo/marketing-skills（skills/sponsorship-evaluator），许可 MIT（LICENSE 随附，Copyright (c) 2026 Slate）。
+- 安装内容：仅纯 Markdown 技能文档（SKILL.md + references/sponsor-scorecard.md），无脚本、无 API、无抓取。
+- 已剔除：原文 Slate MCP 面（slate-tools / get_brand_context / web_research scrape / import_csv_to_sheet / query_pages）、Slate 注册链接与厂商 CTA；工具面已改为通用人工方式（网页搜索与页面阅读、表格、用户自有分析数据）。
+- 内容：newsletter / podcast / YouTube 赞助位评估——受众适配、后台截图证据、单位经济判读、先测试再承诺。
+- 纪律：外部数字禁用，只用用户自有导出；文档内 $2,000 等算例数字仅为方法示例，不得当作真实报价或五店数据引用。真实签约、付款须经用户批准。

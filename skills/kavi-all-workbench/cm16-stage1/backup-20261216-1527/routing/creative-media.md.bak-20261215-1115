@@ -1,0 +1,54 @@
+# 视频、图片与媒体生产路由
+
+适用：短视频、图文、宣传片、商业片、随拍、vlog、时尚/科普/知识/人设/IP/信息流等垂类；菜品 GIF、产品图、海报、舞蹈与参考复刻。内容创作重点只在短视频、图文、笔记，不扩到播客与长销售信（用户明确要求除外）。
+
+## 通用顺序
+
+先定观众看完要知道什么、行动与情绪，再定脚本与镜头；已有方案与素材优先，策划时不制作。需要新图先定文案与保留项。系列先一条样本，用户点头再批量。
+
+## 图片
+
+- 大白话先 `layman-prompt-library` 翻结构化提示词，再 `ai-image-prompting` 细化、`canvas-design` 定版式，Muse 自身作图，`gpt-taste` 校验。
+- 产品替换双锁：场景、机位、动作抄参考并删去参考产品；产品身份只认用户底图与目录编号。无文字水印、不编造招牌价格电话二维码，画幅与参考一致。
+- 轻改只改被指部分（例如只改价格），其余锁定；改后核改动区与周边，漂移不能当保真成品。
+- 海报文案标题＋主文案＋副文案三级并融入版式；正式官网图片主导、用真实素材。
+- 品牌海报光学法（方法7，MrLarus 2132579064573804724，参考非已装，仅图片与视觉设计团）：选择性虚化、颗粒、折射只作光学层次，保护商品本体、图内文字与标志清晰可辨、不漂移；不用于视频与网页。
+
+## 视频
+
+- 入口先 `media-production-router` 写交付口径，再按新镜头、参考复刻、剪原片、动效演示分流；`muse-video-prompt-skill` 分段、`video-shotcraft` 选镜头、`ffmpeg-skill` 拼接校验、`moodreel` 对照参考、`media-video-qc` 完整解码验收。
+- 硬上限先说清：单段约 10 秒、720p、24fps，不是 1080p/60fps，也不能一镜 15 秒；首尾帧不能同时指定。长片分段拼接，文字后期加，不靠生成端写字。
+- 人物一致性：`character-refs`＋`identity-elements-ledger` 绑参考与身份要素，无锁脸保证；用户要求保留长相时不改长相，失败先说瑕疵再重做。
+- 动作：跳舞不是走位，先写支撑脚、移动脚、重心、上身与结束姿势，读 `media-dance-choreography`；`media-motion-reference` 判断能否沿用真实运动轨迹。无动作迁移专名技能，静帧不能冒充视频驱动；口型无独立技能，只散见于提示词约束。
+- 分镜白模无现成专名技能：`storyboard-animatic`＋`storyboard-previsualization` 是替代组合，未验证等效三维白模。
+- 菜品 GIF 按参考风格：深色背景、蒸汽、食材自上而下迸落、定格标注线与菜名、底部抖音生活服务版式；食材拆到最小粒度。
+
+### 复刻与指定真人门槛（2026-12-15 增量，优先于上表普通视频链）
+
+- **触发分流**：双人舞／宣传片只要带「按原片复刻」或「指定真人」，先走媒体生产／参考复刻链并挂 AI短剧角色链（`character-anchor`→`character-consistency`→`character-continuity`），不走普通视频链直接生成；纯新编、无指定真人才走普通视频链。`better-muse-vid-gen`、`OpenMontage`、`Astra`、无后缀的 `muse-video-prompt` 在云电脑无有效技能入口，不作路由目标（等效只用已装的 `muse-video-prompt-skill` 等）。
+- **复刻先保留**：先盘点原片可用部分（已通过的段、原配乐、可用画面），优先保留复用，只补缺口，不整片重生。
+- **指定真人先绑定同框**：每位角色用已有脸图＋全身图按角色绑定（角色 ID、左右位、服装），先核同框定妆（人数、左右不串、脸、服装）；同框未过，不进生成。
+- **再核双输入，缺口如实停**：核当前工具能否同时输入原动作（视频驱动）与独立人物参考。不能同时输入时停下报缺口、等用户选路线；不默认改白模，不用提示词模拟冒充动作迁移。白模或提示词模拟只在用户明确选时用，并标明不是一比一复刻。
+- **长片续接与切镜**：续接只用已验尾帧（抽帧核过脸、人数、左右、服装、场景），未验尾帧不用；每次切镜重挂原定妆（脸图＋全身图＋身份块），逐个检查接缝，并查累计漂移（与原定妆比，不只与上一段比）；漂移超限停该段重做，不带病拼接。
+- **只改字幕**：跳过全部生成链，只走后期字幕（`ffmpeg-skill` 等剪辑手段），原画面与音轨不动，改后核时间码与逐字文本。
+
+### 第二轮方法融合（2026-12-15，方法索引非已装技能，不执行外部代码）
+
+- 方法1（zhenbai123/GPT-code-video-skills）：复用已有拆镜（`media-reference-video`／`video-shotcraft`），只借四件——逐镜时码表、保留层与替换层分列、每镜动作落点（接触点与结束姿势）、验收时与原片逐项差异清单；不新增拆镜流程，前轮分人、同框、动作证据与续镜门槛不变。
+- 方法2（liangdabiao/realistic-portrait-video＋xiaoan13joy/realistic-video-prompts）：已有角色图时禁止无依据重塑五官与穿搭，文字只补可见动作、视线、重心与时序；用户明确要求改的部位除外，且只改被指部位。
+- 方法3（museaigen/awesome-muse-prompts，参考非已装）：只在缺案例时按主题索引，不批量加载；按需路径 `github.com/museaigen/awesome-muse-prompts/blob/main/topics/dance-choreography.md`（舞蹈）、`selfie-vlog-video.md`（自拍）、`fashion-closeup-video.md`（肖像特写），用前仍核来源与许可。
+- 方法5（FACS）：仅表情精调时用动作单元描述，如 AU6+AU12＝脸颊上提、嘴角上扬；这是描述语言不是硬控制，不保证生成端执行，不杜撰「80组」之类成套清单，不确定的 AU 编号不编。
+
+## 验收
+
+抽帧看动态、听声音，核版本、画幅、帧率、颜色、字幕、时间码；未听未看标未知。导出不等于验收，样片不等于成片。素材商用先 `material-license-check`。
+
+## AI短剧制作组（2026-12-14 融入，链 ai-short-drama）
+
+同一角色多镜头时按序调：`character-anchor`（选角师，人物锚点素材库与黄金参考，真人素材先确认授权）→ `character-consistency`（造型师，三联设定图）→ `character-continuity`（场记，锁定身份块、逐镜连贯性表、漂移诊断与 contact-sheet 审计）→ `video-prompt-director`（分镜导演法，只取参考映射与分段脚本方法）＋`muse-video-prompt-skill`（Muse 原生分段）→ 生成 → 审计 → `media-video-qc`。与既有 `character-refs`＋`identity-elements-ledger` 互补不替代；无锁脸保证，不接 Seedance、Muse4AI 等外部付费 API。dichenxiang/muse-video-prompt 因仓库无 LICENSE 未安装，只登记为已读候选。
+
+### 2026-12-14 针对性检索补强
+- 人脸/角色：`universal-ai-filmmaker`（版本化 canon、15 项 QC、漂移检测脚本，evals 6/6）、`seedance-characters`（多人物身份分离，只取方法）。
+- 动作：`seedance-motion`（动作契约）、`seedance-continuation`（跨段续接）；姿态量化候选 MediaPipe 已登记未装（pip+模型，需求时装）。
+- 拼装/口型/色彩：`director-3d-for-agent`（对白时长与口型预算）、`lut-match`（跨段色彩匹配）、`ffmpeg-skill` 原已装（拼接字幕响度质检）；faster-whisper 字幕候选已登记未装。
+- 真正动作迁移、锁脸模型仍无 no-API 解，付费 API/GPU 方案不启用。

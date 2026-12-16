@@ -1,0 +1,110 @@
+#!/usr/bin/env python3
+"""cooking-config — video-recipe 配置读写（自写，标准库）。
+
+SKILL.md 原指 ${CLAUDE_PLUGIN_ROOT}/scripts/cooking-config；本技能独立安装时
+脚本随技能 scripts/ 提供，配置存 ~/.config/claude-cooking/config.json
+（可用 COOKING_CONFIG 环境变量改路径）。环境变量同名键优先于配置文件。
+
+用法:
+  cooking-config setup-status video-recipe   # 打印 ready / pending
+  cooking-config show [--json]               # 打印全部设置
+  cooking-config get <KEY>
+  cooking-config set <KEY> <value>
+  cooking-config unset <KEY>
+键: RECIPES_DIR RECIPE_LANGUAGE RECIPE_UNITS RECIPE_STYLE_EXAMPLE
+    COOKING_SCRATCH_DIR YTDLP_COOKIES_FROM_BROWSER WHISPER_MODEL
+setup-status: RECIPES_DIR 已设置（配置或环境）即 ready，否则 pending（走 common.md §3 首次检查）。
+"""
+import json
+import os
+import sys
+
+KEYS = ["RECIPES_DIR", "RECIPE_LANGUAGE", "RECIPE_UNITS", "RECIPE_STYLE_EXAMPLE",
+        "COOKING_SCRATCH_DIR", "YTDLP_COOKIES_FROM_BROWSER", "WHISPER_MODEL"]
+DEFAULTS = {"COOKING_SCRATCH_DIR": os.path.join(os.environ.get("TMPDIR", "/tmp"), "claude-cooking"),
+            "WHISPER_MODEL": "large-v3-turbo"}
+
+
+def config_path():
+    if os.environ.get("COOKING_CONFIG"):
+        return os.environ["COOKING_CONFIG"]
+    base = os.environ.get("XDG_CONFIG_HOME") or os.path.expanduser("~/.config")
+    return os.path.join(base, "claude-cooking", "config.json")
+
+
+def load():
+    p = config_path()
+    if os.path.exists(p):
+        try:
+            with open(p, encoding="utf-8") as f:
+                return json.load(f)
+        except (OSError, json.JSONDecodeError) as e:
+            print(f"ERROR: 配置文件损坏 {p}: {e}", file=sys.stderr)
+            sys.exit(1)
+    return {}
+
+
+def save(cfg):
+    p = config_path()
+    os.makedirs(os.path.dirname(p), exist_ok=True)
+    with open(p, "w", encoding="utf-8") as f:
+        json.dump(cfg, f, ensure_ascii=False, indent=2)
+        f.write("\n")
+
+
+def effective(cfg):
+    out = {}
+    for k in KEYS:
+        if os.environ.get(k):
+            out[k] = os.environ[k]
+        elif cfg.get(k):
+            out[k] = cfg[k]
+        elif k in DEFAULTS:
+            out[k] = DEFAULTS[k]
+        else:
+            out[k] = ""
+    return out
+
+
+def main(argv):
+    if not argv or argv[0] in ("-h", "--help"):
+        print(__doc__)
+        return 0
+    cmd, cfg = argv[0], load()
+    if cmd == "setup-status":
+        print("ready" if effective(cfg)["RECIPES_DIR"] else "pending")
+        return 0
+    if cmd == "show":
+        eff = effective(cfg)
+        if "--json" in argv:
+            print(json.dumps(eff, ensure_ascii=False, indent=2))
+        else:
+            for k in KEYS:
+                print(f"{k}={eff[k]}")
+        return 0
+    if cmd == "get" and len(argv) == 2:
+        if argv[1] not in KEYS:
+            print(f"ERROR: 未知键 {argv[1]}，可选: {' '.join(KEYS)}", file=sys.stderr)
+            return 2
+        print(effective(cfg)[argv[1]])
+        return 0
+    if cmd == "set" and len(argv) == 3:
+        if argv[1] not in KEYS:
+            print(f"ERROR: 未知键 {argv[1]}，可选: {' '.join(KEYS)}", file=sys.stderr)
+            return 2
+        cfg[argv[1]] = argv[2]
+        save(cfg)
+        print(f"{argv[1]}={argv[2]}")
+        print(f"# saved to {config_path()}", file=sys.stderr)
+        return 0
+    if cmd == "unset" and len(argv) == 2:
+        cfg.pop(argv[1], None)
+        save(cfg)
+        print(f"{argv[1]} unset")
+        return 0
+    print(__doc__, file=sys.stderr)
+    return 2
+
+
+if __name__ == "__main__":
+    sys.exit(main(sys.argv[1:]))

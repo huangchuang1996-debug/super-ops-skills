@@ -1,0 +1,259 @@
+--- search_catalog.py.before-CM16.3
++++ search_catalog.py.after-CM16.3
+@@ -41,12 +41,12 @@
+     "cine-motion-preview": [("姿势白模", "cine-motion-workbench", "motion-v1白模预演"), ("动作证据", "media-motion-reference", "动作数据来源核查")],
+     "poster-image": [("产品保真", "reference_faithful_still_image", "商品文字标志保护")],
+-    "website-design": [("导演", "frontend-design", "首屏层级与小屏可达"), ("导演", "ui-ux-pro-max", "界面评审")],
+-    "xhs-carousel": [("导演", "hook-writer", "标题钩子"), ("导演", "xhs-visual-director", "图文结构")],
+-    "store-dashboard": [("剪辑", "five_store_weekly_comparison", "门店口径与周期对照"), ("剪辑", "data-quality-auditor", "缺数与口径核查")],
+-    "ppt-plan": [("导演", "ppt-master", "演示结构"), ("导演", "content-strategy", "大纲叙事")],
+-    "engineering": [("剪辑", "reliability-validity-testing", "幂等与可靠性验证"), ("剪辑", "runbook-writer", "故障与回退记录")],
+-    "copy-deai": [("剪辑", "humanizer-zh", "口语化且保事实"), ("剪辑", "copy-editing", "局部改稿")],
+-    "research-teardown": [("导演", "fact-checker", "原始证据追溯"), ("导演", "x-post-reader", "原帖核读")],
+-    "store-data-qa": [("剪辑", "five_store_weekly_comparison", "门店数据口径")],
++    "website-design": [("界面设计", "frontend-design", "首屏层级与小屏可达"), ("界面评审", "ui-ux-pro-max", "界面评审")],
++    "xhs-carousel": [("标题策划", "hook-writer", "标题钩子"), ("图文结构", "xhs-visual-director", "图文结构")],
++    "store-dashboard": [("数据对账", "method:metric-reconciliation", "差额优先：口径/粒度/时区/退款对齐"), ("数据核对", "five_store_weekly_comparison", "门店口径与周期对照")],
++    "ppt-plan": [("演示结构", "ppt-master", "演示结构"), ("大纲叙事", "content-strategy", "大纲叙事")],
++    "engineering": [("工程可靠性", "reliability-validity-testing", "幂等与可靠性验证"), ("故障回退", "runbook-writer", "故障与回退记录")],
++    "copy-deai": [("文案编辑", "humanizer-zh", "口语化且保事实"), ("局部改稿", "copy-editing", "局部改稿")],
++    "research-teardown": [("证据核查", "fact-checker", "原始证据追溯"), ("原帖核读", "x-post-reader", "原帖核读")],
++    "store-data-qa": [("数据对账", "method:metric-reconciliation", "差额优先对账"), ("数据核对", "five_store_weekly_comparison", "门店数据口径")],
+ }
+ 
+@@ -76,5 +76,33 @@
+     }
+     out = []
+-    for cat, name, use in RESOURCE_MAP.get(main, []):
++    resources = list(RESOURCE_MAP.get(main, []))
++    simulate_missing = [x for x in os.environ.get("CM16_SIMULATE_MISSING", "").split(",") if x]
++    # 12条补位表真实触发：主用缺失(文件不存在或内存模拟)时取 overlay 补位
++    assoc_path = os.path.join(BASE, "cm16", "chain-associations.tsv")
++    overlay = []
++    if os.path.exists(assoc_path):
++        for r in load(assoc_path):
++            if r.get("chain_id") == main:
++                overlay = [x for x in (r.get("backup_overlay_existing_skills") or "").split(",") if x]
++    expanded = []
++    for cat, name, use in resources:
++        if name in simulate_missing:
++            expanded.append((cat, name, use + " [内存模拟缺项]"))
++            for b in overlay[:1]:
++                expanded.append(("补位触发", b, "主用缺失时 overlay 补位（内存模拟缺项测试）"))
++        else:
++            expanded.append((cat, name, use))
++    resources = expanded
++    for cat, name, use in resources:
++        if name.startswith("method:"):
++            mname = name.split(":", 1)[1]
++            path = os.path.join(os.path.dirname(BASE), "codex-workbench", "methods", mname + ".md")
++            if not os.path.exists(path):
++                out.append(f"[{cat}] {mname} | 缺资源: 方法文件不存在 | 用于:{use}")
++                continue
++            lines = open(path, encoding="utf-8", errors="ignore").read().splitlines()
++            picked = [l.strip() for l in lines if any(w in l for w in ("口径", "粒度", "时区", "退款", "分歧", "对账"))][:2]
++            out.append(f"[{cat}] {mname} | 出处:codex-workbench/methods/{mname}.md | 用于:{use} | 采用:{' '.join(picked)[:200]}")
++            continue
+         path = os.path.join(os.path.dirname(BASE), name, "SKILL.md")
+         if not os.path.exists(path):
+@@ -120,5 +148,5 @@
+     "xhs-carousel": [("小红书",3),("三张图",1),("标题",1),("笔记",2),("图文",2)],
+     "store-dashboard": [("看板",3),("对不上",2),("销售额",1),("口径",2),("周期",1)],
+-    "store-data-qa": [("周报",3),("门店数据",2),("核销",1)],
++    "store-data-qa": [("周报",3),("门店数据",2),("核销",1),("差额",3),("对不上",2),("收款",1)],
+     "website-design": [("官网",3),("首屏",2),("小屏",2),("点不到",2),("网页",2),("网站",2),("落地页",2)],
+     "ppt-plan": [("PPT",3),("ppt",3),("大纲",2),("演示",2),("董事会",1),("幻灯",2)],
+@@ -203,73 +231,126 @@
+     return f"[提示卡正文] {lib_row['id']}->{cid} {card['title']} | 适用段:{'。'.join(picked)[:220]} | 验收:{checks[:140]}"
+ 
++def _bigrams(text):
++    t = re.sub(r"[^\u4e00-\u9fffA-Za-z0-9]", "", str(text))
++    return {t[i:i+2] for i in range(len(t)-1)}
++
++def _index_entries():
++    path = os.path.join(BASE, "cm16", "index.jsonl")
++    if not os.path.exists(path):
++        return []
++    with open(path, encoding="utf-8") as f:
++        return [json.loads(l) for l in f if l.strip()]
++
++def _entry_body(e, query):
++    """按类别读命中正文，摘取按本题词义评分的句子；保留来源与限制。"""
++    ref = e.get("ref", "")
++    qbg = _bigrams(query)
++    def pick_sentences(text, n=2):
++        sents = [x.strip() for x in re.split(r"[。\n；]", str(text)) if len(x.strip()) >= 6]
++        scored = sorted(sents, key=lambda x: -len(qbg & _bigrams(x)))
++        return "。".join(scored[:n])[:220]
++    if ref.startswith("cards#"):
++        cid = ref.split("#", 1)[1]
++        path = os.path.join(os.path.dirname(BASE), "codex-workbench", "creative", "cards.jsonl")
++        for line in open(path, encoding="utf-8"):
++            if line.strip():
++                c = json.loads(line)
++                if c.get("id") == cid:
++                    return f"适用段:{pick_sentences(c.get('prompt',''))} | 验收:{'；'.join(c.get('acceptance_checks',[])[:2])[:130]}"
++    if ref.startswith("x#"):
++        for c in _cm16_rows("x-cards.jsonl"):
++            if c["id"] == e["id"]:
++                return f"apply:{c['apply'][:110]} | check:{c['check'][:110]}"
++    if ref.startswith("assets#"):
++        note = "仅技术参考，不能替代连续动作证据" if e["title"] == "Dance_Loop" else "Mac清单，本端无文件不报可用"
++        return f"mac_check:{e['output']} | {note}"
++    if ref.startswith("camera#"):
++        for c in _cm16_rows("camera.jsonl"):
++            if c["id"] == e["id"] and c.get("samples"):
++                return f"fields:{','.join(c['fields'])} | 首样点:{c['samples'][0]} | 末样点:{c['samples'][-1]}"
++    if ref.startswith("atlas#"):
++        return f"colors:{e['output']}"
++    if ref.startswith("method#"):
++        path = os.path.join(os.path.dirname(BASE), "codex-workbench", "methods", e["id"] + ".md")
++        if os.path.exists(path):
++            return pick_sentences(open(path, encoding="utf-8", errors="ignore").read())
++    return f"{e.get('terms','')[:130]}"
++
++def cm16_search(query, main="", limit=3):
++    """通用按需检索：精确名/ID优先，字段/中文词组/别名/领域/排除/阶段排序，多意图分段取项，可空。"""
++    intent = _intent(query)
++    entries = _index_entries()
++    segments = [x for x in re.split(r"[，、；]|再给|再|和|并", query) if len(x.strip()) >= 2] or [query]
++    picked, seen, all_scored = [], set(), []
++    for seg in segments:
++        if seg.strip().startswith(("别", "不要", "不生成", "不发", "不改")):
++            continue  # 否定段是排除项，不作检索意图
++        qbg = _bigrams(seg)
++        scored = []
++        for e in entries:
++            if _banned(e["title"] + e["terms"]):
++                continue
++            if intent["subtitle_only"] and "转场" in e["title"]:
++                continue
++            if not intent["web"] and any(w in e["title"] for w in ("网页审美", "字体灵感")):
++                continue
++            if intent["unit_test"] and any(w in e["title"] for w in ("三维", "代码视频")):
++                continue
++            score = 0
++            if e["id"].lower() == seg.strip().lower() or e["id"] in seg:
++                score += 100
++            if e["title"] and e["title"] in seg:
++                score += 80
++            # 字段词组：terms 中 >=2字词组出现在查询
++            for w in re.split(r"[\s/·,，、]+", e["terms"]):
++                if len(w) >= 2 and w in seg:
++                    score += 6
++            for w in re.split(r"[\s/·,，、]+", e["title"]):
++                if len(w) >= 2 and w in seg:
++                    score += 10
++            score += min(15, 3 * len(qbg & _bigrams(e["title"] + e["terms"])))
++            cat = e["cat"]
++            if cat in ("X卡", "提示卡"):
++                score += 8
++            elif cat.startswith("资产") or cat in ("运镜", "色板"):
++                score += 6
++            elif cat.startswith("外部"):
++                score -= 6
++            elif cat in ("方法", "技能", "能力对照"):
++                score -= 4
++            if "白模" in seg and "白模" in cat:
++                score += 10
++            if cat in ("音效", "服装", "姿势") and cat not in seg:
++                score -= 8
++            if main and e.get("domain") == main:
++                score += 3
++            if e["cat"].split(":")[-1] in seg or e["cat"] in seg:
++                score += 6
++            if score >= 9:
++                scored.append((-score, e["id"], e))
++        all_scored += scored
++        for _, _, e in sorted(scored, key=lambda x:(x[0],x[1]))[:1]:
++            key = e["cat"] + "#" + e["id"]
++            if key not in seen and len(picked) < limit:
++                # 同类只取最相关一项，避免凑数（多意图时不同段可取不同类）
++                if any(p["cat"] == e["cat"] for p in picked):
++                    continue
++                seen.add(key); picked.append(e)
++    for neg, _, e in sorted(all_scored, key=lambda x:(x[0],x[1])):
++        if -neg < 18:
++            continue
++        if len(picked) >= limit:
++            break
++        key = e["cat"] + "#" + e["id"]
++        if key in seen or any(p["cat"] == e["cat"] for p in picked):
++            continue
++        seen.add(key); picked.append(e)
++    return picked[:limit]
++
+ def cm16_resources(main, query):
+-    """CM16.2: 意图限定、强匹配、总共1-3项可空；去掉凑数/仅同链/单字弱匹配。"""
+-    intent = _intent(query)
+     out = []
+-    # --- X卡：强重叠(>=2个意图词)或同链+明确重叠；意图排除 ---
+-    xs = [c for c in _cm16_rows("x-cards.jsonl") if not _banned(c.get("title","")+c.get("terms",""))]
+-    def x_score(c):
+-        text = c.get("terms","") + c.get("title","") + c.get("apply","")
+-        return _overlap(query, text)
+-    cand = []
+-    for c in xs:
+-        if intent["subtitle_only"] and any(w in c.get("title","")+c.get("terms","") for w in ("转场", "剪辑思路")):
+-            continue
+-        if not intent["web"] and any(w in c.get("title","") for w in ("网页", "字体")):
+-            continue
+-        if intent["unit_test"] and any(w in c.get("title","")+c.get("apply","") for w in ("三维", "代码视频", "仓库合集")):
+-            continue
+-        sc = x_score(c)
+-        text = c.get("terms","") + c.get("title","") + c.get("apply","")
+-        if intent["glass_product"] and not any(w in text for w in ("玻璃", "包装", "产品视频")):
+-            continue
+-        if intent["tail_frame"] and any(w in text for w in ("尾帧", "拼接", "接戏")):
+-            sc += 2
+-        if sc >= 2 or (c.get("chain") == main and sc >= 1 and main in ("media-replica","ai-short-drama","footage-edit","product-replacement","copy-deai","research-teardown")):
+-            cand.append((-(sc + (1 if c.get("chain")==main else 0)), c["id"], c))
+-    for _, _, c in sorted(cand)[:1]:
+-        out.append(f"[X卡] {c['id']} {c['title']} | chain:{c['chain']} | apply:{c['apply'][:110]} | check:{c['check'][:110]}")
+-    # --- 提示卡：标题强匹配才选，读完整正文 ---
+-    lib = [r for r in _cm16_rows("library.jsonl") if r.get("group") == "提示卡" and not _banned(r.get("name","")+r.get("terms",""))]
+-    def lib_ok(r):
+-        name = r.get("name","")
+-        if intent["glass_product"]:
+-            return "玻璃" in name
+-        if intent["title_stage"]:
+-            return "标题" in name
+-        if intent["white"]:
+-            return "白模" in name or "导演台" in name
+-        if intent["subtitle_only"]:
+-            return "字幕" in name
+-        return False
+-    for r in [r for r in lib if lib_ok(r)][:1]:
+-        ex = _prompt_card_excerpt(r, query)
+-        if ex:
+-            out.append(ex)
+-    # --- 资产：舞蹈/白模按用途分模型与动作；Dance_Loop 只作技术参考 ---
+-    if intent["dance"] or intent["white"]:
+-        assets = [a for a in _cm16_rows("assets.jsonl") if not _banned(a.get("name",""))]
+-        if intent["white"]:
+-            models = [a for a in assets if a.get("kind") == "人体白模"]
+-            if models:
+-                a = models[0]
+-                out.append(f"[资产:模型] {a['id']} {a['kind']} {a['name']} | mac_check:{a['mac_check']} | Mac清单，本端无文件不报可用")
+-        if intent["dance"]:
+-            dances = [a for a in assets if a.get("name") == "Dance_Loop"]
+-            if dances:
+-                a = dances[0]
+-                out.append(f"[资产:动作] {a['id']} {a['name']} tags:{a['tags']} | mac_check:{a['mac_check']} | 仅技术参考(1s循环)，不能替代原舞/连续动作证据")
+-    # --- 色板+运镜（明确意图才给，各1项） ---
+-    if "色板" in query or "水粉" in query:
+-        for a in _cm16_rows("atlas.jsonl"):
+-            if "水粉" in a["name"]:
+-                out.append(f"[色板] {a['id']} {a['name']} | colors:{' '.join(a['colors'])}")
+-                break
+-    if "推近" in query:
+-        for c in _cm16_rows("camera.jsonl"):
+-            if c.get("name") == "推近" and c.get("samples"):
+-                out.append(f"[运镜] {c['id']} {c['name']} ({c['group']}) | fields:{','.join(c['fields'])} | 首样点:{c['samples'][0]} | 末样点:{c['samples'][-1]}")
+-                break
+-    return out[:3]
++    for e in cm16_search(query, main, limit=3):
++        out.append(f"[{e['cat']}] {e['id']} {e['title'][:50]} | 来源:{e['source']} | 限制:{e['limit']} | {_entry_body(e, query)}")
++    return out
+ 
+ def deliverable_route(q):

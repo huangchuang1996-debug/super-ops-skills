@@ -1,0 +1,123 @@
+--- before-CM16.4
++++ after-CM16.4
+@@ -87,8 +87,15 @@
+     expanded = []
+     for cat, name, use in resources:
+-        if name in simulate_missing:
+-            expanded.append((cat, name, use + " [内存模拟缺项]"))
+-            for b in overlay[:1]:
+-                expanded.append(("补位触发", b, "主用缺失时 overlay 补位（内存模拟缺项测试）"))
++        real_missing = (not name.startswith("method:")) and not os.path.exists(
++            os.path.join(os.path.dirname(BASE), name, "SKILL.md"))
++        if name in simulate_missing or real_missing:
++            flag = "内存模拟缺项" if name in simulate_missing else "实缺"
++            expanded.append((cat, name, use + f" [{flag}]"))
++            for b in overlay:
++                if b == name:
++                    continue
++                if os.path.exists(os.path.join(os.path.dirname(BASE), b, "SKILL.md")):
++                    expanded.append(("补位触发", b, f"主用缺失时 overlay 补位（{flag}）"))
++                    break
+         else:
+             expanded.append((cat, name, use))
+@@ -281,4 +288,35 @@
+     intent = _intent(query)
+     entries = _index_entries()
++    # 业务/阶段限定候选：跨域须明确第二意图(类别词)
++    DOMAIN_CATS = {
++        "store": ("方法", "技能", "能力对照", "X卡", "分工"),
++        "copy": ("提示卡", "X卡", "方法", "技能"),
++        "engineering": ("方法", "技能", "能力对照"),
++        "research": ("方法", "技能", "X卡", "案例来源"),
++        "website": ("提示卡", "X卡", "技能", "方法"),
++        "ppt": ("提示卡", "技能", "方法", "X卡"),
++        "poster": ("色板", "提示卡", "X卡", "服装", "案例来源"),
++        "video": ("X卡", "提示卡", "运镜", "色板", "音效", "姿势", "服装", "案例来源", "分镜案例"),
++    }
++    def domain_key(m):
++        if m.startswith("store") or m in ("platform-ops", "livestream", "xunhuanjia"):
++            return "store"
++        if m in ("copy-deai", "xhs-carousel", "short-video-marketing", "creative-training"):
++            return "copy"
++        if m in ("engineering", "automation-team"):
++            return "engineering"
++        if m == "research-teardown":
++            return "research"
++        if m in ("website-design", "brand-delivery"):
++            return "website"
++        if m in ("ppt-plan", "office-doc"):
++            return "ppt"
++        if m in ("poster-image", "product-replacement", "dish-gif"):
++            return "poster"
++        return "video" if m else ""
++    allowed = DOMAIN_CATS.get(domain_key(main), ()) if main else ()
++    CAT_WORDS = {"色板": "色板", "配色": "色板", "运镜": "运镜", "镜头": "运镜", "音效": "音效",
++                 "服装": "服装", "姿势": "姿势", "案例": "案例来源", "白模": "资产", "动作": "资产", "模型": "资产"}
++    STOP = {"方法", "参考", "使用", "需要", "可以", "进行", "通过", "相关", "内容", "原方法文档摘编", "仅供任务内参考"}
+     segments = [x for x in re.split(r"[，、；]|再给|再|和|并", query) if len(x.strip()) >= 2] or [query]
+     picked, seen, all_scored = [], set(), []
+@@ -286,8 +324,16 @@
+         if seg.strip().startswith(("别", "不要", "不生成", "不发", "不改")):
+             continue  # 否定段是排除项，不作检索意图
+-        qbg = _bigrams(seg)
++        seg_lex = re.sub(r"[0-9]+", "", seg)
++        qbg = _bigrams(seg_lex)
+         scored = []
++        explicit_cats = {v for w, v in CAT_WORDS.items() if w in seg}
+         for e in entries:
+-            if _banned(e["title"] + e["terms"]):
++            if _banned(e["id"] + " " + e["title"]):
++                continue
++            if e["cat"] == "X卡" and e.get("domain") and domain_key(e["domain"]) != domain_key(main) and not explicit_cats:
++                continue
++            if allowed and not (e["cat"] in allowed or e["cat"].startswith("资产") and "video" == domain_key(main)
++                                or e["cat"] in explicit_cats or e["cat"].startswith("资产") and "资产" in explicit_cats
++                                or e.get("domain") == main):
+                 continue
+             if intent["subtitle_only"] and "转场" in e["title"]:
+@@ -298,16 +344,28 @@
+                 continue
+             score = 0
+-            if e["id"].lower() == seg.strip().lower() or e["id"] in seg:
+-                score += 100
+-            if e["title"] and e["title"] in seg:
+-                score += 80
++            lexical = 0
++            eid = e["id"]
++            if eid.isdigit():
++                # 纯数字ID仅明确索要该类编号时采用，金额/日期不可匹配
++                if re.search(r"(色板|编号|ID|id|号)\s*" + eid + r"(?![0-9])", seg) or re.search(eid + r"\s*(号|色板)", seg):
++                    score += 100; lexical += 100
++            elif re.search(r"(?<![A-Za-z0-9])" + re.escape(eid) + r"(?![A-Za-z0-9])", seg, re.I):
++                score += 100; lexical += 100
++            if e["title"] and len(e["title"]) >= 3 and e["title"] in seg:
++                score += 80; lexical += 80
+             # 字段词组：terms 中 >=2字词组出现在查询
++            seen_w = set()
+             for w in re.split(r"[\s/·,，、]+", e["terms"]):
+-                if len(w) >= 2 and w in seg:
+-                    score += 6
++                if w.isdigit():
++                    continue
++                if len(w) >= 2 and w in seg_lex and w not in STOP and w not in seen_w:
++                    seen_w.add(w); score += 6; lexical += 6
+             for w in re.split(r"[\s/·,，、]+", e["title"]):
+-                if len(w) >= 2 and w in seg:
+-                    score += 10
+-            score += min(15, 3 * len(qbg & _bigrams(e["title"] + e["terms"])))
++                if w.isdigit():
++                    continue
++                if len(w) >= 2 and w in seg_lex and w not in STOP and w not in seen_w:
++                    seen_w.add(w); score += 10; lexical += 10
++            bg = min(15, 3 * len(qbg & _bigrams(e["title"] + e["terms"])))
++            score += bg; lexical += bg
+             cat = e["cat"]
+             if cat in ("X卡", "提示卡"):
+@@ -327,5 +385,6 @@
+             if e["cat"].split(":")[-1] in seg or e["cat"] in seg:
+                 score += 6
+-            if score >= 9:
++            need = 21 if cat in ("技能", "分工", "能力对照") or cat.startswith("外部") else (3 if cat in ("X卡", "提示卡") and domain_key(e.get("domain","")) == domain_key(main) else 6)
++            if lexical >= need and score >= 9:  # 类别加权不能代替有效命中
+                 scored.append((-score, e["id"], e))
+         all_scored += scored

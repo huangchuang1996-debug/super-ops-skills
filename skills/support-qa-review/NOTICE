@@ -1,0 +1,6 @@
+NOTICE — support-qa-review（blocked-release B10，2026-12-11）
+来源：bromso/singularskills（MIT，Copyright (c) 2026 Jonas Broms），skills/support-qa-review 下纯 Markdown 技能文档（SKILL.md + references/service-recovery.md），无脚本、无 MCP、无 API；同仓 adapters 命令文件未随装。
+使用纪律：
+- 文中研究引述与评分维仅作方法参考；外部数字禁用，一切评分只用用户自有导出对话记录，不得把示例数字当作本店事实。
+- 评审只做质检与改进建议；真实补偿/退款/承诺/对外回复须用户逐项批准；客户姓名、电话、账号、订单号等个人信息须脱敏占位，不得原文外传。
+- 技能内 .singularskills/ 本地项目文件夹与 log.jsonl 为本地工作区约定，不联网、不读凭证。

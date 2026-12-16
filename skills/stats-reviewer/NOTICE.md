@@ -1,0 +1,2 @@
+Source: WilliamWJHuang/ab-test-causal-inference-skills skills/stats-reviewer (MIT, LICENSE verified 2026-12-11, Copyright (c) 2026 William Huang). Pure Markdown, no scripts/API/account/payment.
+Local rules: external benchmark/threshold/effect-size numbers are banned as five-store parameters; store data is reference only, never blindly follow; cite KC/claims only with definition, denominator, window and composition; a non-significant result is not proof of no effect.

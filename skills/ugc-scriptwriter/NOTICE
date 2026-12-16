@@ -1,0 +1,6 @@
+NOTICE — ugc-scriptwriter
+来源：machina-exm/machinas-ugc-studio（https://github.com/machina-exm/machinas-ugc-studio），创建 2026-12-07，MIT License（Copyright (c) 2026 Machina），LICENSE 随装。
+安装：2026-12-11，交叉并行线 1ny（GitHub 新仓猎取 created:>2026-12-01，二十轮）。
+内容：SKILL.md（145 行）+ references/ 四件（hooks 141 行、story-structures 150 行、ctas-and-proof 109 行、spoken-ugc-rules 109 行），纯 Markdown，无脚本。
+剔除：原文中 Apify/TikTok 抓取、VidLab/Seedance/Kling 生成面未随装——竞品情报只取用户自供素材或公开页手动实读，不绕反爬；VidLab/Vidra/Kling 型号名只作文案字数校准参考（10s≈20–25 词、30s≈65–75 词），生成走本库现有生图/剪辑流程。
+本地化：钩子/故事脊/证据/CTA 方法须按餐饮本地生活改写，禁编造口感、疗效与未验证销量宣称；AI 创作者口播涉及真实菜品口感/试吃时须走真实素材。

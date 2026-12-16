@@ -1,0 +1,209 @@
+--- search_catalog.py.before-CM16.2
++++ search_catalog.py.after-CM16.2
+@@ -13,4 +13,5 @@
+ import json
+ import os
++import re
+ import sys
+ 
+@@ -40,5 +41,12 @@
+     "cine-motion-preview": [("姿势白模", "cine-motion-workbench", "motion-v1白模预演"), ("动作证据", "media-motion-reference", "动作数据来源核查")],
+     "poster-image": [("产品保真", "reference_faithful_still_image", "商品文字标志保护")],
+-    "website-design": [("导演", "director-3d-for-agent", "空间机位预演(已装未跑通)")],
++    "website-design": [("导演", "frontend-design", "首屏层级与小屏可达"), ("导演", "ui-ux-pro-max", "界面评审")],
++    "xhs-carousel": [("导演", "hook-writer", "标题钩子"), ("导演", "xhs-visual-director", "图文结构")],
++    "store-dashboard": [("剪辑", "five_store_weekly_comparison", "门店口径与周期对照"), ("剪辑", "data-quality-auditor", "缺数与口径核查")],
++    "ppt-plan": [("导演", "ppt-master", "演示结构"), ("导演", "content-strategy", "大纲叙事")],
++    "engineering": [("剪辑", "reliability-validity-testing", "幂等与可靠性验证"), ("剪辑", "runbook-writer", "故障与回退记录")],
++    "copy-deai": [("剪辑", "humanizer-zh", "口语化且保事实"), ("剪辑", "copy-editing", "局部改稿")],
++    "research-teardown": [("导演", "fact-checker", "原始证据追溯"), ("导演", "x-post-reader", "原帖核读")],
++    "store-data-qa": [("剪辑", "five_store_weekly_comparison", "门店数据口径")],
+ }
+ 
+@@ -50,5 +58,5 @@
+         for r in load(inst):
+             status[r.get("dir") or r.get("name")] = r.get("status", "")
+-    terms = [t for t in ("背身","背对","朝镜头","转正","回正","转背","相向","导演稿","双人","舞","揭","贴纸","前盘","后盘","原盘","原菜","菜品","盘子","字幕","复刻","原片","动作","重心","脚步","身份","服装","衣服","脸","遮挡","交换","站位","骨架","白模","预演","漂移","接缝","尾帧","规格","锁定","不变","校验","检查","核对") if t in query]
++    terms = [t for t in ("背身","背对","朝镜头","转正","回正","转背","相向","导演稿","双人","舞","揭","贴纸","前盘","后盘","原盘","原菜","菜品","盘子","字幕","复刻","原片","动作","重心","脚步","身份","服装","衣服","脸","遮挡","交换","站位","骨架","白模","预演","漂移","接缝","尾帧","规格","锁定","不变","校验","检查","核对","标题","小红书","看板","销售额","口径","周期","大纲","单测","重复提交","幂等","口语","数字","出处","转载","首屏","小屏","证据","来源") if t in query]
+     syn = {"转正": ["回正", "面向镜头"], "背身": ["背对", "转背"], "导演稿": ["动作", "结束姿势"], "揭": ["揭起", "锁定"], "贴纸": ["整体", "锁定"]}
+     for k, vs in syn.items():
+@@ -63,6 +71,6 @@
+         "表演": ["action","foot","weight","gaze","expression","动作","重心","脚步","眼神","结束姿势"],
+         "产品保真": ["lock","unchanged","product","dish","plate","锁定","不变","盘","菜","整体","静止"],
+-        "剪辑": ["subtitle","cue","timing","check","字幕","校验","时间"],
+-        "导演": ["prompt","shot","camera","reference","镜头","参考","分镜"],
++        "剪辑": ["subtitle","cue","timing","check","字幕","校验","时间","口径","周期","缺失","零","idempot","duplicate","数字","事实","口语","windows","days","compare","test","submit","source","evidence"],
++        "导演": ["prompt","shot","camera","reference","镜头","参考","分镜","标题","hook","大纲","outline","首屏","小屏","mobile","证据","source","出处","presentation","deck","structure","claim","original","authoritative","verify","factual"],
+         "提示词": ["prompt","shot","frame","镜头","分段","抽帧"],
+     }
+@@ -91,5 +99,5 @@
+             if any(k in low for k in ("先", "必须", "不要", "只", "核", "检查", "锁定", "保留", "never", "must", "verify", "keep")):
+                 score += 1
+-            if score >= 4 and (best is None or score > best[0]):
++            if score >= 3 and (best is None or score > best[0]):
+                 best = (score, i, s)
+         if best is None:
+@@ -116,5 +124,5 @@
+     "ppt-plan": [("PPT",3),("ppt",3),("大纲",2),("演示",2),("董事会",1),("幻灯",2)],
+     "engineering": [("单测",3),("重复提交",3),("幂等",3),("bug",2),("报错",2),("接口",1)],
+-    "copy-deai": [("改口语",3),("口语点",3),("去AI味",3),("改文案",2),("这句话",1)],
++    "copy-deai": [("改口语",3),("口语点",3),("口语些",3),("口语",2),("去AI味",3),("改文案",2),("这句话",1)],
+     "research-teardown": [("出处",3),("转载",2),("原始证据",3),("拆解",2),("来源",1)],
+     "video-film": [("推近镜头",2),("运镜",2),("宣传片",3),("分镜",2)],
+@@ -154,52 +162,114 @@
+     return sum(1 for w in words if w in text)
+ 
++BANNED_TERMS = ("jev", "typesafe", "moneyprinterturbo")  # 用户已撤销，技能/市场/回退均排除，不恢复不安装
++
++def _banned(text):
++    low = str(text).lower().replace("-", "").replace("_", "").replace(" ", "")
++    return any(b in low for b in BANNED_TERMS)
++
++def _intent(query):
++    q = query
++    return {
++        "dance": any(w in q for w in ("跳舞", "双人舞", "舞蹈", "转背", "换位")),
++        "white": any(w in q for w in ("白模", "预演", "骨架")),
++        "subtitle_only": "字幕" in q and any(w in q for w in ("仅", "只改", "只修", "改为", "改成")),
++        "glass_product": any(w in q for w in ("玻璃瓶", "玻璃", "瓶")) and any(w in q for w in ("换产品", "只换", "包装")),
++        "title_stage": "标题" in q,
++        "colloquial": any(w in q for w in ("口语", "去AI味")),
++        "unit_test": any(w in q for w in ("单测", "重复提交", "幂等")),
++        "web": any(w in q for w in ("官网", "网页", "首屏", "小屏", "网站")),
++        "palette_camera": any(w in q for w in ("色板", "推近", "运镜")),
++        "tail_frame": any(w in q for w in ("尾帧", "续拍", "接戏")),
++    }
++
++def _prompt_card_excerpt(lib_row, query):
++    """library V6-P- 后缀关联 codex cards.jsonl 完整正文，取与意图细节相关的句子。"""
++    cid = lib_row["id"].split("V6-P-")[-1]
++    path = os.path.join(os.path.dirname(BASE), "codex-workbench", "creative", "cards.jsonl")
++    if not os.path.exists(path):
++        return None
++    card = None
++    for line in open(path, encoding="utf-8"):
++        if line.strip():
++            c = json.loads(line)
++            if c.get("id") == cid:
++                card = c; break
++    if not card:
++        return None
++    detail_words = [w for w in ("液面", "背光", "瓶肩", "瓶口", "厚底", "折射", "标签", "高光", "标题", "副标题", "白模", "预演", "字幕", "时间", "音轨", "锁定") if w in card.get("prompt", "")]
++    sentences = [x.strip() for x in re.split(r"[。\n]", card.get("prompt", "")) if x.strip()]
++    picked = [x for x in sentences if any(w in x for w in detail_words)][:2]
++    checks = "；".join(card.get("acceptance_checks", [])[:2])
++    return f"[提示卡正文] {lib_row['id']}->{cid} {card['title']} | 适用段:{'。'.join(picked)[:220]} | 验收:{checks[:140]}"
++
+ def cm16_resources(main, query):
+-    """读 cm16 数据正文选 1-3 项：X卡/提示卡案例/动作资产/运镜/色板/能力对照。字段实际输出供判断。"""
++    """CM16.2: 意图限定、强匹配、总共1-3项可空；去掉凑数/仅同链/单字弱匹配。"""
++    intent = _intent(query)
+     out = []
+-    # X 卡：同链优先 + 词重叠
+-    xs = _cm16_rows("x-cards.jsonl")
+-    scored = sorted(xs, key=lambda c: (-(1 if c.get("chain")==main else 0) - 2*_overlap(query, c.get("terms","")+c.get("title","")) - _overlap(query, c.get("apply","")+c.get("check","")), c.get("id","")))
+-    for c in scored[:2]:
+-        if c.get("chain")==main or _overlap(query, c.get("terms","")+c.get("title","")+c.get("apply","")):
+-            out.append(f"[X卡] {c['id']} {c['title']} | chain:{c['chain']} | apply:{c['apply'][:110]} | check:{c['check'][:110]}")
+-    # library 提示卡/案例/分镜
+-    lib = [r for r in _cm16_rows("library.jsonl") if r.get("group") in ("提示卡","案例来源","分镜案例","Muse案例","角色定妆","视频复刻","网页设计","平面设计","表演指导")]
+-    scored = sorted(lib, key=lambda r: (-_overlap(query, r.get("name","")+r.get("terms","")), r.get("id","")))
+-    for r in scored[:2]:
+-        if _overlap(query, r.get("name","")+r.get("terms","")) >= 1:
+-            out.append(f"[库:{r['group']}] {r['id']} {r['name'][:60]} | terms:{r['terms'][:110]}")
+-    # 动作/白模资产（Mac 清单，本端须核文件存在）
+-    if any(w in query for w in ("白模","动作","姿势","预演","骨架","跳舞","转背","换位")):
+-        assets = [a for a in _cm16_rows("assets.jsonl") if a.get("kind") in ("动作与姿势","人体白模","动作载体","角色")]
+-        def _asset_score(a):
+-            sc = _overlap(query, a.get("name","")+a.get("tags",""))
+-            if "白模" in query and a.get("kind")=="人体白模": sc += 5
+-            if a.get("kind")=="动作与姿势" and "已读动作轨" in a.get("mac_check",""): sc += 2
+-            return -sc
+-        scored = sorted(assets, key=lambda a: (_asset_score(a), a.get("id","")))
+-        for a in scored[:2]:
+-            out.append(f"[资产清单] {a['id']} {a['kind']} {a['name'][:50]} | mac_check:{a['mac_check']} | 注:Mac端清单，本端无此文件不报可用")
+-    # 色板
+-    if any(w in query for w in ("色板","配色","水粉","颜色")):
++    # --- X卡：强重叠(>=2个意图词)或同链+明确重叠；意图排除 ---
++    xs = [c for c in _cm16_rows("x-cards.jsonl") if not _banned(c.get("title","")+c.get("terms",""))]
++    def x_score(c):
++        text = c.get("terms","") + c.get("title","") + c.get("apply","")
++        return _overlap(query, text)
++    cand = []
++    for c in xs:
++        if intent["subtitle_only"] and any(w in c.get("title","")+c.get("terms","") for w in ("转场", "剪辑思路")):
++            continue
++        if not intent["web"] and any(w in c.get("title","") for w in ("网页", "字体")):
++            continue
++        if intent["unit_test"] and any(w in c.get("title","")+c.get("apply","") for w in ("三维", "代码视频", "仓库合集")):
++            continue
++        sc = x_score(c)
++        text = c.get("terms","") + c.get("title","") + c.get("apply","")
++        if intent["glass_product"] and not any(w in text for w in ("玻璃", "包装", "产品视频")):
++            continue
++        if intent["tail_frame"] and any(w in text for w in ("尾帧", "拼接", "接戏")):
++            sc += 2
++        if sc >= 2 or (c.get("chain") == main and sc >= 1 and main in ("media-replica","ai-short-drama","footage-edit","product-replacement","copy-deai","research-teardown")):
++            cand.append((-(sc + (1 if c.get("chain")==main else 0)), c["id"], c))
++    for _, _, c in sorted(cand)[:1]:
++        out.append(f"[X卡] {c['id']} {c['title']} | chain:{c['chain']} | apply:{c['apply'][:110]} | check:{c['check'][:110]}")
++    # --- 提示卡：标题强匹配才选，读完整正文 ---
++    lib = [r for r in _cm16_rows("library.jsonl") if r.get("group") == "提示卡" and not _banned(r.get("name","")+r.get("terms",""))]
++    def lib_ok(r):
++        name = r.get("name","")
++        if intent["glass_product"]:
++            return "玻璃" in name
++        if intent["title_stage"]:
++            return "标题" in name
++        if intent["white"]:
++            return "白模" in name or "导演台" in name
++        if intent["subtitle_only"]:
++            return "字幕" in name
++        return False
++    for r in [r for r in lib if lib_ok(r)][:1]:
++        ex = _prompt_card_excerpt(r, query)
++        if ex:
++            out.append(ex)
++    # --- 资产：舞蹈/白模按用途分模型与动作；Dance_Loop 只作技术参考 ---
++    if intent["dance"] or intent["white"]:
++        assets = [a for a in _cm16_rows("assets.jsonl") if not _banned(a.get("name",""))]
++        if intent["white"]:
++            models = [a for a in assets if a.get("kind") == "人体白模"]
++            if models:
++                a = models[0]
++                out.append(f"[资产:模型] {a['id']} {a['kind']} {a['name']} | mac_check:{a['mac_check']} | Mac清单，本端无文件不报可用")
++        if intent["dance"]:
++            dances = [a for a in assets if a.get("name") == "Dance_Loop"]
++            if dances:
++                a = dances[0]
++                out.append(f"[资产:动作] {a['id']} {a['name']} tags:{a['tags']} | mac_check:{a['mac_check']} | 仅技术参考(1s循环)，不能替代原舞/连续动作证据")
++    # --- 色板+运镜（明确意图才给，各1项） ---
++    if "色板" in query or "水粉" in query:
+         for a in _cm16_rows("atlas.jsonl"):
+-            if any(w in a["name"] for w in ("水粉","插画")) and "水粉" in query or _overlap(query, a["name"])>=2:
++            if "水粉" in a["name"]:
+                 out.append(f"[色板] {a['id']} {a['name']} | colors:{' '.join(a['colors'])}")
+                 break
+-    # 运镜参数首末样点
+-    if any(w in query for w in ("推近","运镜","镜头参数","机位")):
+-        cams = _cm16_rows("camera.jsonl")
+-        scored = sorted(cams, key=lambda c: (-(5 if "推近" in query and c.get("name")=="推近" else 0) - _overlap(query, c.get("name","")+c.get("group","")), c.get("id","")))
+-        for c in scored[:1]:
+-            if c.get("samples"):
++    if "推近" in query:
++        for c in _cm16_rows("camera.jsonl"):
++            if c.get("name") == "推近" and c.get("samples"):
+                 out.append(f"[运镜] {c['id']} {c['name']} ({c['group']}) | fields:{','.join(c['fields'])} | 首样点:{c['samples'][0]} | 末样点:{c['samples'][-1]}")
+-    # capabilities 候补对照（同链 1 项）
+-    cap_path = os.path.join(os.path.dirname(BASE), "codex-workbench", "cm16", "capabilities.jsonl")
+-    if os.path.exists(cap_path):
+-        caps = [json.loads(l) for l in open(cap_path, encoding="utf-8") if l.strip()]
+-        same = [c for c in caps if c.get("chain")==main]
+-        if same:
+-            c = same[0]
+-            out.append(f"[能力对照] {c['name']} | chain:{c['chain']} | mode:{c['mode']} | resident:{c.get('resident_method') or '无'} | 同链候补共{len(same)}项")
+-    return out
++                break
++    return out[:3]
+ 
+ def deliverable_route(q):

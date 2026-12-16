@@ -1,0 +1,74 @@
+#!/usr/bin/env python3
+"""env_detect — video-recipe 环境探测（自写，标准库，不联网不安装）。
+
+查 yt-dlp（PATH / YTDLP_CMD / ~/workspace/tools/ytdlp-venv）、ffmpeg、ffprobe、uv、python3。
+用法: env_detect [--json]   退出码: yt-dlp 与 ffmpeg 都在=0，否则 1。
+旧版 yt-dlp 是 extractor 报错的常见原因；更新前先问用户（SKILL.md §0）。
+"""
+import json
+import os
+import shutil
+import subprocess
+import sys
+
+
+def run_version(cmd):
+    try:
+        r = subprocess.run(cmd, capture_output=True, text=True, timeout=20)
+        first = (r.stdout or r.stderr).strip().splitlines()
+        return first[0].strip() if first else ""
+    except (OSError, subprocess.TimeoutExpired):
+        return None
+
+
+def find_ytdlp():
+    """返回 (命令列表, 来源) 或 (None, None)。fetch_video/frames 用同一顺序。"""
+    env = os.environ.get("YTDLP_CMD")
+    if env:
+        return env.split(), "YTDLP_CMD"
+    exe = shutil.which("yt-dlp")
+    if exe:
+        return [exe], "PATH"
+    venv_py = os.path.expanduser("~/workspace/tools/ytdlp-venv/bin/python")
+    if os.path.exists(venv_py):
+        v = run_version([venv_py, "-m", "yt_dlp", "--version"])
+        if v:
+            return [venv_py, "-m", "yt_dlp"], "~/workspace/tools/ytdlp-venv"
+    return None, None
+
+
+def main():
+    ytdlp_cmd, ytdlp_src = find_ytdlp()
+    tools = {}
+    tools["yt-dlp"] = {"available": bool(ytdlp_cmd), "source": ytdlp_src,
+                       "version": run_version(ytdlp_cmd + ["--version"]) if ytdlp_cmd else None,
+                       "command": " ".join(ytdlp_cmd) if ytdlp_cmd else None}
+    for name, args in [("ffmpeg", ["-version"]), ("ffprobe", ["-version"]),
+                       ("uv", ["--version"]), ("python3", ["--version"])]:
+        exe = shutil.which(name)
+        tools[name] = {"available": bool(exe), "path": exe,
+                       "version": run_version([exe] + args) if exe else None}
+    ok = tools["yt-dlp"]["available"] and tools["ffmpeg"]["available"]
+    hints = []
+    if not tools["yt-dlp"]["available"]:
+        hints.append("yt-dlp 未安装：先问用户再安装/更新（旧版是 extractor 报错常见原因）")
+    if not tools["ffmpeg"]["available"]:
+        hints.append("ffmpeg 未安装：抽帧/音频提取需要它")
+    if not tools["uv"]["available"]:
+        hints.append("uv 未安装：无字幕时本地转写（transcribe_audio.py）需要 uv，见 common.md §3")
+    report = {"ok": ok, "tools": tools, "hints": hints}
+    if "--json" in sys.argv:
+        print(json.dumps(report, ensure_ascii=False, indent=2))
+    else:
+        for name, t in tools.items():
+            mark = "✅" if t["available"] else "❌"
+            extra = t.get("version") or ""
+            src = f" [{t['source']}]" if t.get("source") else ""
+            print(f"{mark} {name}{src} {extra}")
+        for h in hints:
+            print(f"· {h}")
+    return 0 if ok else 1
+
+
+if __name__ == "__main__":
+    sys.exit(main())

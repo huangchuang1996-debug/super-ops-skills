@@ -1,0 +1,2 @@
+Source: https://github.com/nevertoday/zhongguo-traditional-colors (skills/xxd-print-packaging)
+LICENSE CONFLICT: repo LICENSE file is GPL-3.0 text and GitHub metadata shows GPL-3.0, while README claims MIT. Installed 2026-12-10 for INTERNAL USE with explicit user approval knowing the conflict. Treat as GPL-3.0 copyleft: do not redistribute this skill or derivatives without GPL-3.0 compliance. Color data references included as-is.

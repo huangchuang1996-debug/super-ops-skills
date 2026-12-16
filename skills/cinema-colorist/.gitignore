@@ -1,0 +1,13 @@
+# ambiente e cache
+.venv/
+__pycache__/
+*.pyc
+
+# ferramentas e segredos locais (assinador do Premiere, certificado e senha) — cada pessoa gera os seus
+tools/
+
+# arquivos de trabalho que nunca devem ir para o repositório
+*.prproj
+_cc_cmd.*
+_cc_out.txt
+cinemacolorist_log.txt

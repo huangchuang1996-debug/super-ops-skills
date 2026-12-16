@@ -1,0 +1,2 @@
+# NOTICE
+Source: Jakeschincariol/youtube-agent-skill (MIT, Copyright (c) 2026 Jake Schincariol). SKILL.md only; chapters.py tool not installed, not run — find chapter boundaries manually from transcript pauses and vocabulary shifts. Chapter rules (first entry 00:00, at least three entries, each at least 10 seconds) are YouTube's documented rules; re-check current YouTube Help before citing. Nothing publishes; every output is a draft the user publishes. Store data reference only.

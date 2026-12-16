@@ -1,0 +1,9 @@
+# NOTICE — still-image-retouching-finishing
+
+- 来源：calesthio/generative-media-skills（MIT License，Copyright (c) 2026 generative-media-skills contributors），取 `skills/production/post-production/still-image-retouching-finishing/SKILL.md` + `EVAL.md` 纯 Markdown 两件 + 仓根 LICENSE。
+- 内容：RAW/ICC 色彩管理、修图、元数据 C2PA、真实性修图分级、生成式披露、输出 QA。库内此前无此窄口。
+- 约束：
+  - 外部数字禁用：境外色彩/输出参数等数字不得直接平移五店；只用用户导出数据。
+  - 不含 API / MCP / 自动发布 / 代运营面；不含脚本；本件为工具中立的工艺决策文档，不绑定任何厂商软件。
+  - 真实改价、改页面、发布、签约、付款，须经用户批准后方可执行；修图不得虚构菜品、改动实物，不得伪造元数据。
+- 许可：MIT，见同目录 LICENSE。

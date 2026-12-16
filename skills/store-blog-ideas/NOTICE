@@ -1,0 +1,7 @@
+NOTICE — store-blog-ideas
+来源：Kitful/seo-skills（https://github.com/Kitful/seo-skills），创建 2026-12-04，MIT License，LICENSE 随装。
+安装：2026-12-11，交叉并行线 1ny（GitHub 新仓猎取 created:>2026-12-01，二十轮）。
+内容：SKILL.md（85 行，原 85 行经 Credit 段剔除后约 79 行），纯 Markdown，无脚本。
+剔除：文末 ## Credit 厂商导流段已整段删除。
+限制：输入只取用户粘贴的商品数据或公开商品页手动实读；Shopify/WooCommerce 公开 products.json 端点只作方法说明，不自动拉取、不登录、不调需密钥接口；禁编价格/折扣/库存/评分/销量/奖项。
+方法：按购物者提问规划博客选题（listicle/how-to/guide/对比），每选题配搜索词、标题与 featured 产品；电商内容规划窄口，与本地生活笔记/团购件分工。

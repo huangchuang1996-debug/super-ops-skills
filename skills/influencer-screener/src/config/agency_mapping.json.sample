@@ -1,0 +1,46 @@
+{
+  "agencies": [
+    {
+      "name": "AgencyA",
+      "sheetToken": "【替换为你的飞书 Sheet Token】",
+      "sheetId": "【替换为你的 Sheet ID】",
+      "sheetTitle": "提报名单",
+      "fieldMapping": {
+        "提报日期": "提报日期",
+        "达人名称": "达人名称",
+        "平台": "平台",
+        "主页链接": "主页链接",
+        "报价": "报价"
+      },
+      "round1Field": "一轮筛选",
+      "round1Col": "J",
+      "feedbackField": "一轮反馈",
+      "feedbackCol": "K",
+      "reportDateFormat": "excel_serial"
+    },
+    {
+      "name": "AgencyB",
+      "sheetToken": "【替换为你的飞书 Sheet Token】",
+      "sheetId": "【替换为你的 Sheet ID】",
+      "sheetTitle": "提报List",
+      "fieldMapping": {
+        "提报日期": "提报日期",
+        "达人名称": "达人名称",
+        "平台": "平台",
+        "主页链接": "主页链接",
+        "报价": "报价(USD)"
+      },
+      "round1Field": "品牌意见",
+      "round1Col": "M",
+      "feedbackField": "品牌留评",
+      "feedbackCol": "N",
+      "reportDateFormat": "excel_serial"
+    }
+  ],
+  "summaryConfig": {
+    "appToken": "【Bitable appToken - 如使用 Sheet 则留空】",
+    "tableId": "【Bitable tableId - 如使用 Sheet 则留空】",
+    "sheetToken": "【Sheet token - 如使用 Bitable 则留空】",
+    "sheetId": "【Sheet id - 如使用 Bitable 则留空】"
+  }
+}

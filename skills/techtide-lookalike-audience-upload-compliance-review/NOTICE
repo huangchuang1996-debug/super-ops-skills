@@ -1,0 +1,10 @@
+NOTICE — techtide-lookalike-audience-upload-compliance-review
+来源仓：TechTideOhio/techtide-harness-kit（skills/marketing/techtide-lookalike-audience-upload-compliance-review），许可：Apache License 2.0（安装时实读 LICENSE 首行确认，见 LICENSE）
+安装：2026-12-11 被拦仓全部放行批次 B11（队列 L185）
+
+使用约束（与五店运营营销本体一致）：
+- 只审规格：只审查字段映射规格、哈希充分性、同意依据与用途范围；不上传名单、不经手原始标识符、不索要平台 API 凭证。
+- 外部数字禁用：文档内阈值等外部数字一律不得作为五店自身指标；只用用户导出的门店数据。
+- 禁 API/MCP/抓取/自动发布：不调用任何 API、MCP 或厂商连接器；真实建包投放触达须经用户批准。
+- 境外法域不平移：文档内 GDPR/CCPA 条文不平移国内个保法，非法律意见。
+- 门店数据只做参考，决策前须交叉核验。

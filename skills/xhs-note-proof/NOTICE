@@ -1,0 +1,7 @@
+NOTICE — xhs-note-proof
+来源：Wendy-Q-W/xhs-note-proof（https://github.com/Wendy-Q-W/xhs-note-proof），创建 2026-12-10，MIT License，LICENSE 随装；上游 NOTICE.md 存为 NOTICE-upstream.md。
+安装：2026-12-11，交叉并行线 1ny（GitHub 新仓猎取 created:>2026-12-01，二十轮）。
+内容：SKILL.md（75 行）+ scripts/ 六件（note_proof 97 行、common 128 行、engine 249 行、facts 227 行、repair 215 行、report 88 行）+ references/ 七件（model-protocol 39 行、rewrite-guide 24 行、audit-guide 32 行、evidence-guide 20 行、sources 22 行、rules.json 18 行、category-guide 14 行）+ templates/note.json + examples/cases.json（合成案例）+ tests/test_regression.py（338 行）+ VALIDATION.json。
+脚本审查：六脚本与测试全文已读，Python 标准库-only，无网络请求、无 API Key、无凭据、无回传；facts.py 明确标注 no network requests；测试仅以 subprocess 运行本地 note_proof.py。脚本未运行。
+方法：小红书笔记发布前审校——三层六类（A1 交易引导/A2 夸大承诺/B1 主张材料/B2 专业表达/C1 叙事/C2 模板）+ 材料四态（supported/insufficient/contradicted/not_applicable）+ 保真改写 + 独立复检；规则来源为广告法等官方文件（2026-11-29 核对），A1 平台原文仍待核实，不冒充平台规则。
+本地化：食品类目按 category-guide 核对；不验证材料真伪/备案/资质，不预测限流封号；与已装 xhs-note-writer/xhs-note-breakdown 分工，本件专做发布前证据审校。

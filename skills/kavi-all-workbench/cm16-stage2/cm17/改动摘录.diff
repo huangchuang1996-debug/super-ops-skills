@@ -1,0 +1,49 @@
+--- before-CM17
++++ after-CM17
+@@ -282,4 +282,6 @@
+         if os.path.exists(path):
+             return pick_sentences(open(path, encoding="utf-8", errors="ignore").read())
++    if ref.startswith("record#"):
++        return f"采纳字段:{e['output'][:220]}"
+     return f"{e.get('terms','')[:130]}"
+ 
+@@ -331,7 +333,18 @@
+             if _banned(e["id"] + " " + e["title"]):
+                 continue
++            if "status=rejected" in e.get("limit", "") or "status=isolated" in e.get("limit", ""):
++                continue  # 拒绝版不复用，失败隔离
++            if e.get("ref", "").startswith("record#") and e.get("domain") not in ("global", "anonymous", ""):
++                if e["domain"] not in query:
++                    continue  # 项目隔离：跨项目反馈不泄漏
++            if "draft" in e["id"] and "草稿" not in query:
++                continue  # 金额查账不命中草稿核对
++            if e["cat"] == "运镜" and not any(w in query for w in ("运镜", "机位参数", "推近", "推远", "环绕", "横移", "拉远", "镜头参数")):
++                continue  # 无明确镜头意图不加运镜
++            if intent["title_stage"] and "标题" not in e["title"]:
++                continue  # 只要标题不走正文
+             if e["cat"] == "X卡" and e.get("domain") and domain_key(e["domain"]) != domain_key(main) and not explicit_cats:
+                 continue
+-            if allowed and not (e["cat"] in allowed or e["cat"].startswith("资产") and "video" == domain_key(main)
++            if allowed and not (e["cat"] in allowed or e.get("ref", "").startswith("record#") or e["cat"].startswith("资产") and "video" == domain_key(main)
+                                 or e["cat"] in explicit_cats or e["cat"].startswith("资产") and "资产" in explicit_cats
+                                 or e.get("domain") == main):
+@@ -385,5 +398,5 @@
+             if e["cat"].split(":")[-1] in seg or e["cat"] in seg:
+                 score += 6
+-            need = 21 if cat in ("技能", "分工", "能力对照") or cat.startswith("外部") else (3 if cat in ("X卡", "提示卡") and domain_key(e.get("domain","")) == domain_key(main) else 6)
++            need = 21 if cat in ("技能", "分工", "能力对照") or cat.startswith("外部") else (3 if cat in ("X卡", "提示卡") and (domain_key(e.get("domain","")) == domain_key(main) or intent["title_stage"]) else 6)
+             if lexical >= need and score >= 9:  # 类别加权不能代替有效命中
+                 scored.append((-score, e["id"], e))
+@@ -501,4 +514,6 @@
+     if not main:
+         print("唯一主链: 无（未裁决，普通任务保持原样，走原目录检索）")
++        for r in cm16_resources("", query):
++            print("CM16资源: " + r)
+         return 0
+     c = by_id[main]
+@@ -509,4 +524,5 @@
+     print("停点/门槛: " + "；".join(c.get("gates", [])))
+     print("专家团: " + (", ".join(t["id"] for t in teams if main in t.get("chains", [])) or "无"))
++    print("分工: 选型=主链裁决 | 执行=选中资源正文 | 复核=验收/反例核对（分开取用）")
+     for m in methods:
+         print("方法索引: " + m)

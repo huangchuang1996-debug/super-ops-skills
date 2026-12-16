@@ -1,0 +1,297 @@
+# Kit API
+
+Everything is in `kit/iso-kit.ts`, with the same API in `kit/iso-kit.mjs`. World coordinates are `[x, y, z]`, with x and y on the floor and z up, in units of about 1 px. Screen coordinates are `[sx, sy]` in the SVG viewBox. Paths come back as SVG `d` strings, rounded to 0.1.
+
+## Contents
+1. Types
+2. Camera
+3. Solids
+4. Lines on faces
+5. Parts library
+6. Moving things
+7. SVG strings (framework-free)
+8. Card and page
+9. React components
+10. Round parts on any axis (`kit/lathe.mjs`)
+11. Pipes, tubes and cables (`kit/tube.mjs`)
+12. The audit (`kit/audit.mjs`)
+13. The WebGL layer (`kit/gl.mjs`)
+14. Tools
+15. Turning groups (`kit/turn.mjs`, `turn-build.mjs`, `turn-audit.mjs`)
+
+## 1. Types
+```ts
+type Flat = [number, number];            // screen point
+type Point3 = [number, number, number];  // world point
+type Plane = [number, number];           // floor point (x, y)
+interface Plan { x: number; y: number; w: number; d: number; r: number }   // rounded rectangle on the floor
+interface Projection { origin: Flat; scale: number; azimuth?: number; elevation?: number }
+interface SolidPaths { fill; outline; crease; top; shades: string[4]; bevel?; seamless? }
+type Tone = "hi" | "mid" | "lo" | "faint";
+type LineTone = Tone | "lit" | "red" | "green" | "blue";
+```
+
+## 2. Camera
+| Function | What it does |
+|---|---|
+| `fitProjection(points: Point3[], width, height, { pad = 24, headroom = 0, azimuth = 45, elevation = 30 })` | A projection that centres and fits these points in the viewBox. Pass every extreme point, such as `boxCorners(plan, z0, z1)` and the tallest tip. |
+| `iso(point, P)` | World to screen. |
+| `depthOf(point, P)` | Larger means nearer the viewer. Sort ascending to paint back to front. |
+| `towardViewer(P)` | The floor direction pointing at the viewer, `[cos a, sin a]`. Faces whose normal points this way are visible. |
+| `screenRise(h, P)` | How many screen px a height of `h` covers. |
+| `cameraOf(P)` | The raw sines and cosines. |
+
+## 3. Solids
+All solids are prisms: a floor outline extruded straight up.
+
+| Function | What it does |
+|---|---|
+| `slabOf(plan, z, h, P, steps = 8, bevel = 0)` | A rounded box. `steps` is the points per corner (2–4 for small parts, 8–10 for large rounded ones). `bevel` (0.3–1.6) adds a highlight line inset on the top along the visible edges, running into the silhouette corners. |
+| `cylinder(cx, cy, r, z, h, P, steps = 32, bevel = 0)` | A round post, puck, foot, knob or pad. Use 16–20 steps for small ones and 56–72 for big discs. |
+| `extrude(ring: Plane[], z, h, P, { convex = true, bevel })` | Any floor outline. For concave outlines pass `convex: false` (the fill becomes faces rather than a hull). |
+| `ringOf(plan, steps)` | A rounded-rectangle outline as points. |
+| `roundedPlan(plan, steps)` | The same thing. |
+| `circleRing(cx, cy, r, steps)` | A circle outline as points. |
+| `insetPlan(plan, by)` | Shrinks a plan (use a negative `by` to grow it). Keeps the radius sensible. |
+| `corners(plan, inset)` | Four floor points inset from the corners, for feet and screws. |
+| `boxCorners(plan, z0, z1)` | The eight corners, for `fitProjection`. |
+| `haloOf(plan, z, h, P)` | A fill path for a soft shadow: `<path class="iso-halo" d=…>`. |
+
+What a `SolidPaths` contains:
+- `fill`: paper-coloured, it hides whatever is behind.
+- `shades[0..3]`: visible sides, bucketed by how they face the light.
+- `top`: the top face, lighter.
+- `crease`: where top meets the visible sides.
+- `bevel`: optional.
+- `outline`: the silhouette.
+
+`solidSvg` and `<Solid>` paint them in that order.
+
+## 4. Lines on faces
+| Function | What it draws |
+|---|---|
+| `onTop(points: Plane[], z, P, closed?)` | A polyline on a horizontal face. |
+| `lineOnTop(a, b, z, P)` | One segment on a horizontal face. |
+| `planOutline(plan, z, P, steps)` | A rounded-rectangle outline on a face, used for grooves and inlays (`insetPlan`). |
+| `ring(cx, cy, r, z, P, steps)` | A circle on a face, used for screw rings, bezels and seats. |
+| `segment(a, b, P)` | Any 3D segment. |
+| `rise(at, z0, z1, P)` | A vertical segment. |
+| `pointsAt(points, P)` | Projects a list of points, for screw and rivet dots. |
+| `dotGrid(x, y, cols, rows, gap, z, P)` | Projected perforations. |
+| `topMatrix(at, z, P, along = "x")` | A transform that lays text flat on a top face, for `faceTextSvg`/`FaceText`. |
+| `sideMatrix(at, z, P, "left" \| "right")` | The same, on a vertical face. |
+
+## 5. Parts library
+| Function | Returns |
+|---|---|
+| `knurl(cx, cy, r, z0, z1, count, P, inset = 0.4)` | Vertical lines on the visible half of a cylinder. |
+| `sideArc(cx, cy, r, z, P, steps)` | The visible front half of a horizontal circle on a cylinder side: seams and bands. |
+| `sideSeam(plan, z, P, steps = 8)` | The visible near half of the rounded plan at height `z`, wrapping its corners and ending exactly on the slab's vertical silhouette edges. Pass the slab's own `steps`, and draw it as the slab's `inner`. For weld beads, bands, lid seams or trim lines on a box: never a `segment` inset from the corners. |
+| `ringSeam(ring, z, P)` | `sideSeam` for any floor outline (the ring you gave `extrude`). |
+| `sideRing(center: Point3, r, "x" \| "y", P)` | A circle on a vertical face: bores, rod ends, lenses. |
+| `coil(from, to, [cy, cz], r, turns, "x" \| "y", P)` | `{ back, front }` spring halves, so you can paint back → rod → front. |
+| `topTicks(from, to, step, every, edge, z, [minor, major], P, axis)` | `{ minor, major }` ruler ticks on a top face, growing from the line `edge` in +y (or +x). |
+| `sideTicks(from, to, step, every, face, top, [minor, major], P, axis)` | Ticks hanging down a vertical face. |
+| `radialTicks(cx, cy, r, count, every, z, [minor, major], P, from = 0, span = 2π)` | Dial and turntable ticks. Angle 0 points to −y, increasing clockwise as seen from above. |
+
+## 6. Moving things
+| Function | What it does |
+|---|---|
+| `translateAlong(P, [dx, dy, dz])` | A `"translate(x y)"` string that moves a pre-built group by a world offset. Use it for carriages, drawers, plungers and lifts. |
+| `holdStill(element, [dx, dy])` | Gives every `[data-hold]` element inside `element` the opposite translate, so a clip stays put while the group moves. Call with the same offset whenever you move an item holding a `G.rodOut` clip. |
+| `axisVector(P, [1, 0, 0])` | The screen vector of one world unit. Use it to turn pointer movement into world movement. |
+
+Rotations about z can't be done with a screen transform: rebuild the rotating paths for each frame or step. That is cheap for a needle, a pointer or a small part.
+
+## 7. SVG strings (framework-free)
+| Function | Notes |
+|---|---|
+| `solidSvg(paths, { tone = "hi", crease = "faint", halo, lit, flat, className, inner })` | When `paths.seamless` is set (smooth lathe shading, `sphereOf`), the group gets `data-seamless` and `ISO_CSS` strokes each tone region in its own colour, 0.4 wide, so abutting tone sheets show no hairline seams. `inner` is extra line markup placed just before the outline (`iso-edge`), for seams, weld lines and band lines that must sit under the silhouette stroke. |
+| `lineSvg(d, { tone = "lo", dotted, dashed, flow, className, free })` | `flow` animates dashes; use it for things moving along a path. `free: true` (or `"start"`, `"end"`) writes `data-free`, telling `scripts/lines.mjs` an end is meant to stop on a bare face (printed-text rules, needle tails, pointer tips). Every other line end must land on something. |
+| `dotsSvg(points, { size = 0.5, tone = "mid", pulse })` | A point may carry a third value, its opacity (`[x, y, 0.4]`), which is how `dotsOf(..., { fade })` fades a bolt circle out instead of stopping it. |
+| `fadedSvg(list, style)` | Draws a set of lines that each carry an opacity, `[{ d, alpha }]` or `[d, alpha]`, as returned by `ribsOf(..., { fade })`. Lines are grouped by opacity in steps of 0.05, each group in one `<g opacity>`, and lines under 0.02 are dropped. Use it for any texture whose members fade one by one toward a limb: ribs, fins, knurls, rule lines. |
+| `fadeLineSvg(points, { fade = [start, end], tone = "lo", className, stops = 6 })` | One line (screen points) that fades out over its first `start` and last `end` px instead of stopping (each ramp carries `data-free` on its faded end). Each ramp uses a `userSpaceOnUse` linear gradient along its chord (smoothstep in `stops` steps, colour from `var(--anatomy-<tone>)`); the middle is plain `lineSvg`. Use for texture lines ending mid-face: grooves running out, weld lines stopping short of a corner, rules on curved plates. Keep a ramp shorter than a quarter turn (gradient follows the chord). Gradient ids are a hash of the path, so the same line drawn twice shares one. |
+| `wireSvg(from, to, { via = [], tone = "lo", dotted, dashed, flow, ends: "both" \| "from" \| "to" \| "none", size = 1.2 })` | A connector with terminal dots. |
+| `faceTextSvg(transform, text, { size = 3, tone = "mid", anchor })` | |
+| `groupSvg(children, { class, transform, "data-part": … })` | |
+| `figureSvg({ width, height, label, body, standalone: false \| "dark" \| "light", className })` | The `<svg>`. `label` is the accessible description: say what the object is and what it shows. `className` is added to its class, which helps when you stack it under a canvas (`rt-back`, `rp-back`). |
+
+## 8. Card and page
+| Function | Notes |
+|---|---|
+| `plateHtml({ fig, title, hint, readout, keys: [{ mark, label }], caption, body })` | The card. `mark` is one of `raised`, `flat`, `lit`, `edge`, `dim`, `dotted`, `dashed`, `red`, `green`, `blue`. The readout element carries `data-readout`, so live code writes to it. |
+| `pageHtml({ title, theme = "dark", body, script, width = 650 })` | A standalone document with `ISO_CSS` inlined. |
+| `kitScript()` | From `scripts/inline-kit.mjs`. Prepend it to `script` so the page can call kit functions such as `lineOnTop` and `translateAlong` while animating. |
+| `glScript()` | From `scripts/inline-kit.mjs`. The source of `kit/gl.mjs` (`GLSL_ISO`, `glCamera`, `glLayer`, `smooth`, `burst`, `settle`), to inline after `kitScript()` on a page with a shader: `script: kitScript() + glScript() + live`. It doesn't depend on the kit, so a page calling no kit function can inline it alone (the Raptor uses `glScript() + LIVE`). Everything is one module script, so live code must not redeclare `smooth`, `burst` or `settle`. |
+| `turnScript()` | From `scripts/inline-kit.mjs`. The 3D runtime (`TURN`, `TURN_CSS`) with `export` stripped, for a page with live parts: `script: turnScript() + glScript() + live`. Internals are prefixed `t3`/`T3_`, so it inlines beside the kit and the WebGL layer. |
+| `ISO_CSS` | All the styles. `kit/iso.css` is the same text. |
+
+## 9. React components
+From `kit/react/draw.tsx`, which is server-safe:
+
+- `<Solid paths tone crease halo lit flat className inner />` (`inner` is line markup placed under the outline, as for `solidSvg`)
+- `<Line d tone dotted dashed flow free />`
+- `<Wire from to via tone dotted dashed flow ends size />`
+- `<Dots points size tone pulse />` (a point may carry opacity as `[x, y, alpha]`, as for `dotsSvg`)
+- `<FaceText transform size tone anchor>text</FaceText>`
+- `<IsoFigure width height label>` …svg children… `</IsoFigure>`
+- `<Plate fig title hint readout keys caption>` …figure… `</Plate>`
+
+From `kit/react/live.tsx`, which is `"use client"`:
+
+- `useReadout()` returns `{ anchor, say }`. Put `anchor` on your root element; `say(text)` writes the card's readout.
+- `useLoop(tick: (dt, calm) => keepGoing, running)` runs a frame loop while `running` and while `tick` returns true. It returns `kick()` to restart it.
+- `follow(current, target, dt, seconds, calm)` is exponential easing.
+- `spring(state, target, dt, stiffness, damping, calm)` is a sub-stepped spring. It returns true when settled.
+- `useEased(target, seconds)` returns an eased number as React state. Fine for small figures.
+- `useInView(ref)`, `useStillness()`, `asksForStillness()`.
+- `Stage` is the wrapper `IsoFigure` uses. It adds `data-inview` for CSS animations.
+
+## 10. Round parts on any axis (`kit/lathe.mjs`)
+`kit/lathe.mjs` turns a profile around **any** axis, for bells, chambers, flanges, valve bodies, pump volutes, pipe fittings, actuators lying at an angle, and connectors on a vertical face. It returns the same `SolidPaths` as `slabOf`, so `solidSvg` paints them. Import it as `import * as G from "../../kit/lathe.mjs"`.
+
+A frame is `{ o, a, u, v }`: origin, unit axis, two unit radial directions. A point on the part is `(s, r, angle)`: `s` along the axis from `o`, `r` from the axis, `angle` from `u` toward `v`. `frameAlong(o, a)` chooses `u` and `v`; `frameOf(o, a, u, v)` makes angles mean something. `pointOf(F, s, r, angle)` is the world point; `radialOf(F, angle)`, `tangentOf(F, angle)`, `angleToward(F, direction)` are directions in the frame.
+
+A meridian is a list of `[s, r]` points along the axis. Add a third element (`[s, r, 1]`) to mark a smooth ring (no crease line) — use that for curved profiles such as a bell or a dome. A meridian with any smooth vertex is shaded smoothly on its own (`smooth` defaults to `"auto"`, which is `softOf(meridian)`); pass `smooth: false` to opt out, `true` or `{ rows }` to force it, and `{ slope }` or `{ slope, radius }` for an analytic curve. Mark every curved knot smooth and the shading follows on its own; a profile of hard knots that still describes a curve needs `smooth: true`. Smooth shading is heavier (a small turned ball with `smooth` costs about 9 KB; `sphereOf` costs under 3 KB) — use `sphereOf` for balls and keep `rows` low on small parts. Any curved body larger than a fitting gets an analytic profile and `smooth: { slope }` (the Raptor throat is `r = √(24.2² + (c·(s − 146))²)`, the flame cone `r = 48·(1 − x)^0.8` closed to `r = 0` at the tip, the valve bulge an ellipse, the gimbal puck `18.4 − a·|s − 297.5|⁴`); the audit's `wobble` lists every profile smoothed without a `slope` whose `dr/ds` turns between its ends. Full smooth-shading rules in `kit-lathe-details.md`.
+
+- `lathe(meridian, F, P, { steps, fill = "auto", hole, bevel, rims = "all", smooth = "auto", waist = 0.5 })` — the general solid of revolution. `fill`: `"auto"` (hull unless the true silhouette lies more than `waist` px inside it), `"surface"`, `"hull"`, `"facets"` (no outline, for concave or open shapes seen from inside). `hole: [s, r]` cuts a round hole for a tube end. `bevel` insets a highlight from a closed cap. `rims`: `"all"`, `"none"`, `"first"`, `"last"` or `"ends"`.
+- `solidOf(profile, F, P, options)` — closes a profile to the axis at both ends; the usual way to make a turned part.
+- `bandOfProfile(profile, F, P, options)` — an open band with no caps. Prefer `bandsOf`.
+- `bandsOf(profile, cuts, F, P, { slope, radius, steps, rows = 6, rims = "none", fill = "auto", samples = 72 })` — one curved body cut into depth-sortable bands sharing one normal field, one surface and one facet count. Returns `{ bands, sidesOf, radius, slope, steps, s0, s1 }`; each band is `{ s0, s1, profile, paths, outline, seam }` (`paths` ready for `solidSvg` with outline cleared, `seam` for `inner`, `profile` to record for the audit). `sidesOf(from, to, { ends, count })` returns `{ d, points }`: the body's two analytic side edges as one path — draw it as one item with a small depth bias over the bands, so the outline is one continuous curve.
+- `profileCurve(profile, { slope, radius })` — `{ s0, s1, radius(s), slope(s) }` for a profile whose `s` rises; throws if `s` doesn't rise (a step in a profile is a crease and belongs to a separate solid).
+- `outlineOf(meridian, F, P, { steps, fill, hole, rims, smooth, waist })` — only the `fill` and `outline` of `lathe`, for a body whose outline you draw separately.
+- `softOf(meridian)` — true when any vertex is marked smooth.
+- `disc(s0, s1, r, F, P, options)` — a short cylinder on the axis: pucks, flanges, bosses, pins, plugs.
+- `ringBand(s0, s1, rIn, rOut, F, P, options)` — an annulus with thickness: a flange or collar around something.
+- `stepsFor(radius, least = 16, most = 112, scale = 0)` — a facet count; with `scale` (screen px per unit) it keeps every facet about 3 px long on screen. Facets only set the tone fills: outlines, rims, creases and bevels are sampled from the true circle at about 1.5 px and end exactly where the faces turn away.
+- `saddleOf(F, a, start, s1, P, { steps })` — a saddle pad: a cylinder of radius `a` along `F.a` from a curved host surface to a flat face at `s1`. Seat flanges on it wherever a flat flange on a curved body would leave a rim gap.
+- `prismOf(F, polygon, s0, s1, P)` and `stadium(r0, r1, offset)` — a prism of any convex polygon in the frame's `u`, `v` plane extruded along `F.a`; `stadium` is the hull of two circles, for a gearbox plate joining a motor to an actuator.
+- `sphereOf(centre, r, P, { steps = 48 })` — a ball with exact smooth tones (four small polygons, `seamless`); use it for rod-end bearings, tee fittings and knobs.
+- `silhouetteOf(profile, F, P, { samples = 72, slope, radius })` and `silhouettePoints(...)` — the two analytic side edges of the surface of revolution, as one path (or 3D point lists to record for the audit). Pass the same `slope` the bands are shaded with so the edge doesn't kink at every profile point.
+
+**Lines and dots on round surfaces.** These draw only what faces the viewer. `slope` is `dr/ds` of the surface at that ring, so a line on a cone or bell hides where the real surface turns away.
+
+- `arcOf(F, s, r, P, { slope = 0, steps, least = 0.02, inward = false, from = 0, to = 2π, trim = 0.3 })` — the visible arc of a ring: seams, bands, weld lines, a lip. Draw seams *under* the outline: `solidSvg(paths, { inner: lineSvg(arcOf(…), { tone: "faint" }) })`. `inward: true` draws an inner surface; `least: -1` gives the whole ring.
+- `circleOf(F, s, r, P, steps)` — a full closed circle, such as a face ring, a bore or a void you fill.
+- `ribsOf(F, s0, s1, r, count, P, { phase, twist, least = 0.12, r1 = r, fade, seams })` — visible axial lines: a knurl, ribs or fins along any axis. `twist` makes them helical, `r1` lets them run along a cone; with `fade: [lo, hi]` it returns `[{ d, alpha }]` for `fadedSvg`. `seams: true` (or `"first"`, `"last"`) adds the seam arcs so a rib row and the seams it ends on always share one `s`.
+- `rodOut(F, from, to, r, P, { stroke, ...latheOptions })` — a rod that slides out of a gland at `s = from`, its tip at `to` at rest, travelling up to `stroke` further out. Returns `{ paths, clip, from, to, stroke, reach }`: draw `<clipPath id><path data-hold d=clip/></clipPath><g clip-path=url(#id)>solidSvg(paths)</g>`, move the item, call `holdStill`, and record `A.slide(F, from, to, r)` (`craft.md`, section 3).
+- `spokesOf(F, s, r0, r1, count, P, { phase, sweep, from, to })` — radial lines on a face, for vanes and turbine blades.
+- `dotsOf(F, s, r, count, P, { phase, slope, least = 0.08, all = false, fade })` — screen points of a bolt circle on the visible side, for `dotsSvg`. Use `all: true` for a face you see head-on; prefer `fade: [0.04, 0.42]` over a large `least`.
+- `fadeOf(value, [lo, hi])` — the smoothstep both fades use.
+- `facingOf(F, angle, P, slope)` — how much a surface at that angle faces the viewer. Positive means visible.
+
+**Paths in 3D**, for pipes and cables. `fillet(points, radius, perArc = 7, { P, tube, margin = 1.3 })` rounds every corner of a polyline (clamped to 0.48 of the shorter leg; with `P` and `tube` each bend grows to `margin · tube / (0.7 · f²)` so a bend seen edge-on doesn't fold back on itself — a turn next to a port facing you needs long legs or an elbow fitting). `resample(points, spacing)`, `pathLength(points)`, `cut(points, from, to)`; `pointAlong(points, at)`, `tangentAlong(points, at)` (place flanges, bands, valves and clamps on a route); `spiral(F, s, r0, r1, a0, a1, steps = 28)` (a widening spiral, e.g. a pump volute — feed to `tubePieces`); `arcPoints(F, s, r, a0, a1, steps = 24)` (points around a ring, e.g. a manifold).
+
+**Camera and vectors.** `viewOf(P)` is the unit direction to the viewer, so `dot3(p, viewOf(P))` equals `depthOf(p, P)`. `lightOf(P)` is the kit's light. `scaleOf(P)` is the screen units per world unit. `toneOf(normal, P)` and `bandOf(score)` give the four-tone bucket. `hullOf(points)` and `runsOf(flags)` are the hull and run helpers. The vector helpers are `dot3`, `add3`, `sub3`, `mul3`, `len3`, `unit3`, `cross3` and `lerp3`.
+
+**A long curved body in bands.** Cut it with `bandsOf` so each band depth-sorts against the pipes that wrap it; every band shares one normal field, one surface and one facet count, and the outline comes from `sidesOf` as one curve. Don't build bands by hand from separate `bandOfProfile` calls: each band then has its own end slopes, its tones step at every joint, and its chord outline kinks. Worked example in `kit-lathe-details.md`.
+
+## 11. Pipes, tubes and cables (`kit/tube.mjs`)
+```js
+import { tubePieces, tubeSvg, runsOf, crossingsOf } from "../../kit/tube.mjs";
+```
+
+- `tubePieces(points3, radius, P, { maxLength = 30, spacing = 2.2, closed = false, breaks = [], gaps = [], caps = true, stripes = "auto", rings })` — splits a 3D route into chunks of at most `maxLength` world units, each drawn as a 2D ribbon with a paper body, a shine band toward the light, a shade band away from it, and two edge lines. Neighbouring pieces overlap by 0.5 units so no seam or notch shows at a joint. `radius` is a number or a function of `t` (0 to 1 along the route), for tapers and volutes. `breaks` are arc lengths where a chunk must end (at a crossing, or where the pipe turns back past a part). `gaps` are `[from, to]` spans not drawn because a collar, clamp, valve or fitting covers them; the pipe ends flat on each side of a gap, with elliptical caps at every gap and real end unless `caps: false` (or `[start, end]`). Returns `[{ mid, body, shine, shade, edges, wide, points, radii, ends, from, to }]`: `mid` is the chunk's centre in world space, to depth-sort it; `wide` says the route is wide enough on screen for its shine and shade bands (decided once for the whole route); `points` and `radii` are the chunk's 3D centreline and radii (record them for the audit); `ends` says which ends are real ends rather than joints.
+- `tubeSvg(piece, { tone = "hi" })` — one piece as `<g class="tb">`. Shine and shade appear only on `wide` pieces, then the piece's rings (`.tb-ring`), then the edges.
+- `tubePieces(…, { rings: { pitch = 3, twist = 0, cross = false, fade = [0.1, 0.55], phase = 0, steps = 16, tone = "lo" } })` — a texture that follows the pipe's cross-section: a braid, corrugation, tape wrap or armour. Stations sit every `pitch` units of 3D arc length from the route's start, so the pattern is continuous through every chunk joint; each ring fades toward both limbs instead of ending on a hard line. `twist` (in radii) turns each ring into a helix, and `cross: true` adds the other hand, for a braid. Each piece carries `rings: [{ d, alpha }]`; `ringsSvg(rings, tone)` draws them alone.
+- `runsOf(total, gaps)` — the drawn `[from, to]` spans of a route of length `total` once `gaps` are taken out. Record each run as its own tube for the audit.
+- `crossingsOf(points, centre, axis, radius)` — arc lengths where a route crosses the disc of a clamp or collar (the plane through `centre` normal to `axis`, within `radius`). Turn each into a gap of the clamp's thickness.
+
+The fills for `.tb-body`, `.tb-shine` and `.tb-shade` are part of `ISO_CSS` (and `kit/iso.css`), so `tubeSvg` works on any kit page with no extra CSS. Override them in page CSS only to restyle tubes, as the Raptor does for selected parts (`.it[data-on] .tb-body`).
+
+**Depth-sorting tubes.** Draw each piece at its own depth: put it in your item list with key `G.dot3(piece.mid, G.viewOf(P))`, next to the solids it passes. Use short pieces (`maxLength` 6–18) where a pipe weaves between neighbours, and long ones (400) for a ring that lies flat on the floor. In a dense figure, don't tune these keys by eye: record the pieces and let `orderKeys` (section 12) settle them. Layer-splitting examples in `kit-tubes-details.md`.
+
+**Anything that wraps a pipe splits it.** A collar, band, bellows disc, clamp or valve body is wider than the pipe it sits on. If the pipe runs through it as one chunk, the chunk is both behind and in front of the collar and no key can order them: the collar either hides the pipe's near side or the pipe paints over the collar's face. Gap the pipe at the collar (`gaps: [[at - t/2, at + t/2]]`): the far piece ends at the collar's back face, the near piece starts at its front face, and both order cleanly. The Raptor's `pipe()` does this for its own end flanges, bands, bellows and valve, and `cable()` for the harness clamps via `crossingsOf`.
+
+The Raptor's `pipe()` and `cable()` helpers are a good pattern: fillet first (a valve or bellows needs a straight leg at least as long as its body plus both fillet cuts), work out the collars first and pass their spans as `gaps`, `tubePieces` the route recording each chunk and each drawn run, then draw the collars owned by the pipe so the audit doesn't count a pipe's own flange as a collision. `cable()` adds a terminal dot or connector shell so every cable ends on something when the figure comes apart. Full pattern in `kit-tubes-details.md`.
+
+## 12. The audit (`kit/audit.mjs`)
+```js
+import * as A from "../../kit/audit.mjs";
+```
+**The one-line hook.** Make a recorder, let every drawing helper put its items and record its shapes into it, settle the keys, and end the build with `auditOrExit`:
+```js
+const R = A.recorder(P, { order: STAGGER, spring: SPRING });
+R.put({ piece: "base", at: centre, bias: 0.1, svg, shapes: [R.solid(A.slab(plan, 0, 6, { name: "base.plate" }))] });
+R.route("base.cable", route, 0.6, { piece: "base", gaps, limp: true });
+A.settle(R, P);
+R.items.sort((a, b) => a.key - b.key);
+A.auditOrExit(R, P, { crowd: [] });
+```
+`node build.mjs --audit` then prints the report and exits non-zero on any failing line; without the flag `auditOrExit` returns at once. A figure that doesn't come apart passes no `order` and every explode check reduces to the rest pose.
+
+- `recorder(P, { order = [], spring = {}, ground = grounded })` returns `{ items, solids, tubes, routes, put, solid, route, nameFor }`. `put({ at, bias, key, name, piece, move, ride, shapes, ...rest })` adds a drawn item (its key is `dot3(at, V) + bias` unless you pass `key`) and stamps its shapes with the item's `move`, `ride` and `piece`. `solid(shape)` records a shape and returns it. `route(name, points, radius, { owner, touch, bundle, limp, gaps, closed, ends, rims, free, piece, move, ride })` records a pipe or cable: one tube per drawn run between `gaps`, with its `tips`, `tipAxes`, `tipRims` and `free` ends. `nameFor(base)` numbers repeated names (`base`, `base#2`, …). `order` and `spring` are the live page's stagger and spring.
+- `explodeStates(order, spring, { uniform = 10, stride = 4 })` returns `{ depth, frames, apart }`: the depth-solver states and the clearance frames. `{ depth: [0], frames: [] }` when nothing comes apart.
+- `settle(R, P, { states, skip = sameRun, ...overlapOptions })` runs `overlapsOf` and `orderKeys` and writes the keys onto the items. Run it on every build.
+- `audit(R, P, { allow, crowd, cover, ground, frames, apart })` runs every check as one result for `report` and `failures`: clearance at rest, apart and in every frame, solid clearance, crowding at rest and apart (against slender solids too), stand-in shapes, terminals, loose ends, folds, self-overlaps, wobble, seats, supports and depth order. `allow` excuses depth pairs, `crowd` crowding pairs, `cover` stand-in items. It never sees line markup: run `scripts/lines.mjs` on the page for that.
+- `auditOrExit(R, P, { flag = "--audit", argv, ...auditOptions })` — with the flag: `audit`, print the report and a summary line, and set `process.exitCode = 1` on any failure.
+- `sameRun(a, b)`, `grounded(shape)` — neighbouring chunks of one route (skipped by the overlap pass), and the default ground (a shape with `ground: true` in its meta or a name starting `stand.`).
+- `keyAt(item, state, V)`, `labelOf(state)`, `cameraBasis(P)` — an item's sort key in an explode state, a state's printable label, and the camera's screen-right, screen-down and toward-viewer unit vectors `{ R, D, V }`.
+
+The audit measures what the eye misses at 1×: a pipe or cable through something in any explode frame, a flange floating off its mount, a part hanging in the air or sunk into its neighbour, a route doubling back or pinching on screen, a bend or end landing on another line's outline, a cable end dangling apart, and two things drawn in the wrong order where they overlap. On the Raptor (478 items, 1,119 depth states) the keys take about a minute per build and a full `--audit` about three minutes, most of it per-frame clearance. Full state and check mechanics in `kit-audit-details.md`.
+
+**Shapes.** Record a shape for everything you draw, in world units, as you build it: `solid(F, profile, { radius, ...meta })` (a turned part, traced along the same Hermite curve or `radius(s)` the drawing uses), `lathe(F, meridian, { radius, ...meta })`, `body(F, polygon, meta)`, `disc(F, s0, s1, r, meta)` and `ring(F, s0, s1, rIn, rOut, meta)`, `box(min, max, meta)` and `orientedBox(centre, axes, half, meta)`, `slab(plan, z, height, meta, steps = 8)`, `extruded(ring, z, height, meta)` and `cylinder(cx, cy, r, z, height, meta)`, `prism(F, polygon, s0, s1, meta)`, `traced(meridian, { radius, error = 0.02, depth = 6 })`, `ball(at, r, meta)` (with `meta.flats` cutting flats; `sdf` is `max(\|p − c\| − r, n·(p − c) − d …)`, `boundsOf` unchanged), `tube(points, radius, meta)`, `slide(F, from, to, r, meta)` (a rod sliding out of a gland; posed in an explode state it stretches from the gland face instead of translating — put it on the moving item), and the helpers `moved(shape, offset)`, `sdf(shape, p)`, `boundsOf(shape)`. Full table in `kit-audit-details.md`.
+
+`meta` carries `name` (used in reports, and matched by prefix: `"nozzle.bell*"`), `owner` (a pipe's own flanges, bands and valve), `touch` (names a tube may touch on purpose, such as the clamps round a harness), `bundle` (cables in one harness may lie side by side, and a clamp carries its harness's bundle), `joined` (runs of one gapped pipe), `limp` (a cable: it holds nothing up), `anchor: false` (a clamp: an end may not count it as its mount), `fitting` (a clamp or collar whose centre `crowding` checks against other lines), `seated` (a pad or rim-on-sphere joint sunk into its host by design), `cut` (a shape or list of shapes subtracted from this one: a saddle pad is a disc cut by its host) and `curve` (the smoothed profile of a turned part with no analytic slope, for `wobble`). Tube runs also carry `tips` (the route's true end points, or `null` for an end that merges into a body, like a volute's start), `tipAxes`, `tipRims` (the flange or connector radius at each end), `free` (ends that are meant to come off their mount apart), `offset` and `total` (where the run sits on its route). Every shape carries the `move`, `ride` and `piece` of the item that draws it, so it can be posed in any explode state.
+
+**States.** An explode state is a number (every assembly at that share) or `{ label, shares }`, one share per assembly. `springStates(order, …)` replays the live page's own springs with their stagger, opening from rest and closing from apart; `reversalsOf(order, stagger)` adds a reversal 8 ms either side of every stagger boundary, which is where the bad windows are; `prefixStates(order, …)` adds the static states behind the prefix rule. Shares along the stagger are always non-increasing, so every reachable frame lies between these states. Full mechanics in `kit-audit-details.md`.
+
+**Depth order.** `overlapsOf` ray-casts every overlapping pair on a grid and measures which surface is nearer, in every state; `orderKeys` turns each one-sided pair into a rule (`keyFront − keyBack ≥ gap + shareBack · liftBack − shareFront · liftFront`) and settles all states at once by longest-path relaxation; `depthOrder` then checks the final order in every state. Loops that can't be met drop their weakest rule (`dropped`); pairs in front in different places are `cycles`. Full mechanics in `kit-audit-details.md`.
+
+**Clearance and mounts.** `clearances` lists every place a tube comes closer than `max(least, ratio · r)` to a solid or another tube (end-ring measurement near flat ends; only an end's own mount and its pipe are excused near the end). `mountsOf`/`terminals` list every tube end whose rim isn't within 0.15 of its mount. `looseEnds` lists every end that in the apart state touches no solid of another owner that moves with it (its own fitting doesn't count; `free` ends are reported separately). Full mechanics in `kit-audit-details.md`.
+
+**Structure.** `supports` builds a contact graph and lists every solid not connected to the ground plus every pair sunk more than `sunk` into each other (a `seated` pad is excused against its host only). `solidClearances` tests solids against each other's `sdf` in every state, for parts sweeping through other bodies. `seats` lists every `seated` shape cut to a host that moves with another assembly: a saddle belongs to its host's assembly. Full mechanics in `kit-audit-details.md`.
+
+**Screen-shape checks.** `selfOverlaps` fails when a tube chunk's ribbon crosses itself on screen. `wobble` lists the `s` values where a smoothed profile's `dr/ds` turns between its ends. `folds` lists routes whose screen direction turns sharply while their real turn is small, and bends that pinch on screen. `crowding` lists every bend or end landing on another route's outline on screen (fittings checked too; `linksOf(tubes, mounts)` excuses lines that really meet). `slenderOf` turns slender solids into pseudo-routes so tubes are checked against them. `coverage` compares each item's drawn screen box with its recorded shapes' footprint and lists stand-ins. Full mechanics in `kit-audit-details.md`.
+
+**`report(result)`** formats everything; **`failures(result)`** counts what should fail the build.
+
+The Raptor wires it like this (`examples/raptor-engine/build.mjs`): its `put`, `tubeItems` and `record` are thin wrappers over `R.put`, `R.route` and `R.solid`, and the end of the build is
+```js
+A.settle(R, P);
+items.sort((a, b) => a.key - b.key);
+A.auditOrExit(R, P, { crowd: CROWD_OK });
+```
+The live page reads the same `STAGGER` and `SPRING` from its data, so the audit and the page can't drift apart. Every helper records its shape as it puts its item, and the static stand is recorded as fixed shapes owned by `stand.frame`, so an explode vector that drove a part into the stand would fail too. Nothing escapes the check.
+
+## 13. The WebGL layer (`kit/gl.mjs`)
+Exports: `GLSL_ISO` (the GLSL prelude `glLayer` prepends, with the camera uniforms `uCanvas`, `uView`, `uOrigin`, `uK`, `uCam`, `uTime` and the functions `viewOf`, `project`, `towardViewer`, `rayOf`, `pixelOf`, `lightDir`, `onFloor`, `onWallX`, `onWallY`, `hash12`, `hash13`, `noise2`, `noise3`, `fbm2`, `fbm3`, `window`, `tonemap` — don't redefine any of them in your fragment: GLSL rejects a second `rayOf`), `rayOf(vb)` (the world point under viewBox point `vb` on the vertical plane through the origin facing the camera; `rayOf(vb) + t·towardViewer()` is that pixel's whole ray, larger `t` nearer the viewer), `pixelOf()` (world units per canvas pixel, `(uView.x / uCanvas.x) / uK`; divide by `uCam.z` for the floor's depth direction, or by `uCam.w` up a wall), `glCamera(P)` (`{ origin, k, cam }` for a projection; works in Node, so put it in the page `DATA`), `glLayer({ canvas, fragment, view, camera, uniforms = [], fixed = {}, extensions = [], maxRatio = 1.5, onError })` (returns `{ gl, extensions, set(values), draw(values, time), clear() }`, or `null` without WebGL or on a compile error; `uniforms` names the uniforms sent per frame, `fixed` is `{ name: value }` set once at creation, `extensions` lists GLSL extensions such as `"GL_OES_standard_derivatives"` — each one the context supports is enabled and prepended as `#extension … : enable`, and the returned `extensions` lists those that were), `set(values)` (sets uniforms without drawing), `draw(values, time)` (fits the canvas, sets the camera uniforms and `uTime`, then `values`, and draws), `clear()` (clears to transparent, only if something was drawn), `smooth(a, b, x)` (smoothstep in JS), `burst(age, rise, fall)` (an event envelope: a smoothstep attack over `rise` seconds, then exponential decay with time constant `fall`; 0 for `age ≤ 0`), `settle(state, target, dt, seconds, calm = false)` (a critically damped spring on `state = { x, v }` with time constant `seconds`, four sub-steps; snaps to the target once both error and velocity are below 1e-4; returns true while still moving; `calm` jumps straight to the target).
+
+`GLSL_TURN` is opt-in GLSL for 3D figures, prepended by the figure to its fragment: `uGroupX/Y/Z/T`, `toGroup(p)`, `toWorld(g)`, `dirToGroup(d)`, `dirToWorld(d)`, and the cover masks `uCoverEdge[60]`, `uCoverCount[6]`, `coverOf(vb, soft)` (1 inside a part painted after the effect). It defines `toWorld`: don't prepend it to a fragment that declares its own. The chunk uses 70 uniform vectors. `glslPose(Name, prefix = "uName")` is the same four functions for any group (`toName`, `fromName`, `dirToName`, `dirFromName` over `prefixX/Y/Z/T`), so one shader follows several groups; feed it `TURN.poseUniforms(controller, group, prefix)`.
+
+Uniform values are numbers, `vec2`–`vec4` arrays, or longer arrays/`Float32Array` for uniform arrays; there are no ints, matrices or samplers through these calls (a `sampler2D` defaults to texture unit 0, bind with `layer.gl`). Full encoding rules and the full export table are in `kit-gl-details.md`. `smooth`, `burst` and `settle` are plain JS: import them from `kit/gl.mjs` in a module, or get them for free on a page that inlines `glScript()`. `references/webgl.md` has the full contract, a minimal page and the craft rules.
+
+## 14. Tools
+- `scripts/capture.mjs` — one-shot screenshots: desktop, phone, hover, keys, timed shots, 4× zooms, reduced motion, console check. Chrome starts with WebGL on (SwiftShader allowed), so shaders show. `--times` delays are measured from the first shot; `--key` sends the same key codes as `drive.mjs` (`7` is `Digit7`, `Comma` sends `,`).
+- `scripts/drive.mjs` — scripted sessions in headless Chrome with WebGL on: scroll, move, click, key, slow, until, eval, shots and contact sheets. `--no-webgl` checks the SVG fallback and `--preload file.js` runs a script before the page's own. Use it for shader transitions and anything with a sequence. See `references/verify.md`.
+- `scripts/lines.mjs` — the line-end check: every texture line in the card must end on a stroke, a dot or an outline, or under a later fill. `--out` rings the failures; exits 1 on any. The same check is the `["lines"]` action of `drive.mjs`. See `references/verify.md`, "Line ends".
+- `scripts/inline-kit.mjs` — `kitScript()`, `glScript()` and `turnScript()` return the kit, the WebGL layer and the 3D runtime as plain script, to inline into a standalone page.
+- `scripts/drive.mjs` `["turn", value, group?]` — 3D figures: sets the first turn group (or `group`, or a values object) through `window.__isoTurn` and waits two frames.
+- `scripts/drive.mjs` `["orbit", out.png, from, to, step, sel?, scale?, [x,y,w,h]?, columns?]` — 3D figures: a contact sheet across angles, each frame labelled θ°. 15° over a full turn; 0.1° across an order change; 1° across a fold-prone bend.
+- `scripts/turn-check.mjs` — 3D figures. `build.mjs --fidelity` (Node: prisms, rounds, lathes and tubes against the kit builders at P′(θ)); `page.html --order` (needs a `--verify` build), `--pops`, `--lines`, `--perf`, `--states file.json`, `--part name`, `--out dir`. Every check runs its planted control first. `references/3d.md`, section 14.
+- `scripts/turn-bench.mjs` — 3D figures: `emit` and `order` CPU time in Node over 360 angles, per part kind (median of 7).
+
+Full table in `kit-tools-details.md`.
+
+## 15. Turning groups (`kit/turn.mjs`, `turn-build.mjs`, `turn-audit.mjs`)
+The optional 3D mode. `references/3d.md` is the guide; this is the reference.
+```js
+import { turning, separate, gjk } from "../../kit/turn-build.mjs";
+import { TURN, TURN_CSS } from "../../kit/turn.mjs";
+import * as TA from "../../kit/turn-audit.mjs";
+```
+
+**`turning(P, { recorder, scale = 1 })` → `T`.** `T.group(name, { parent?, turn: { pivot } | slide: { direction, travel } | hinge: { point, axis, range } | free: { origin } })` — a rigid group; values are degrees (turn, hinge), world units (slide), `{ R | q | axis+angle, t, world? }` or `null` (free). `T.layer(name)`, `T.stack(names)` — live layers and the full back-to-front stack. `T.prism`, `T.round`, `T.lathe`, `T.ball`, `T.tube`, `T.fixed`, `T.plane`, `T.billboard`, `T.split` — parts, in world coordinates at rest; common options `{ name, group, layer, tone, crease, lit, material, owner, details }` (signatures in `3d.md`, section 4). `T.build({ statics, poses, verify, strict })` returns `{ svg, data, css, report, layerSvg(name, { width, height }), verify, planesByName }`. `T.parts`, `T.groups`, `T.layers`, `T.routes`, `T.data`, `T.built` — the scene, for the audit and the checks. `details`: `seams`, `ribs: { s0, s1, count, phase, twist, fade, seams, tone }`, `bolts: [{ s, r, count, phase, size, tone, fade }]`, `dots: [{ at, normal, size, tone }]`, `rings: [{ at, normal, r, tone }]`, `rules: [{ points, tone, free }]`, `bevel` — each constructor takes its own subset in its own frame (a ball's `s` runs along its first flat's normal; a prism takes dots, seams and bevel only). Materials: `gold`, `chrome`, `steel`, `gunmetal`, `rubber`, `brass`, `copper`. `separate(A, B, hints)` and `gjk(A, B, warm)` return `{ n, d, margin }` for two point sets (the build's plane solver). Full tables in `kit-turn-details.md`.
+
+**`TURN` (runtime).** `TURN.mount(stage, data, { onHold, onFrame, follow })` — the controller: `set(values | θ, { detail })`, `render()`, `angleAt(x, y, z, group)`, `values`, `pose(name)`, `detach(name)`, `anchor(group, restPoint, restDir?)`, `cover(names, options)`, `order(layer)`, `orderIndex(layer)`, `events()`, `stats()`, `frames()`, `cams()`, `scene()`, `destroy()`; installs `window.__isoTurn`. `TURN.cover(controller, names | [names…], { polygons = 6, edges = 10, pad = 0.3, layers })` returns `{ uCoverEdge, uCoverCount, dropped, parts }` for `coverOf`. `TURN.poseUniforms(controller, group, prefix = "uGroup")` — four `vec3` for `GLSL_TURN` or `glslPose`. `TURN.anchor(scene, cams, group, point, dir)`, `TURN.floorOf(scene, group, R)` — anchors outside a controller; the lowest z of a group under a rotation. `TURN.rotation(axis, deg)`, `TURN.quat(q)`, `TURN.compose(A, B)` — rotations as `[9]`, for free poses. `TURN.materials`, `TURN.materialCss()`, `TURN.css()`, `TURN_CSS` — material names; the CSS. `TURN.camera`, `TURN.poses`, `TURN.cams`, `TURN.prepare`, `TURN.emit`, `TURN.order`, `TURN.frame`, `TURN.gjk`, `TURN.disjoint`, `TURN.q`, `TURN.levels` — the pipeline, for tools: cameras per group, a prepared scene, one part's frame, a layer's order. Full table in `kit-turn-details.md`.
+
+**Orbit audit (`kit/turn-audit.mjs`).** `orbitOrExit(T, R, P, { flag = "--audit", argv, sweep, clips, poses, crowd, cover, fittings, quick, only, log })` runs `orbit` when the flag is present, prints the report, sets exit code 1 on any failure; ends `turn audit passed` only for a full run, `turn audit partial` with `only`, `turn audit quick` with `quick`. `orbit(T, R, P, options)`, `orbitReport(result)`, `orbitFailures(result)` — the checks, the text, the count; `result.skipped` lists the lines `only` left out, `result.quick` is set for a quick run. `posed(shape, pose)`, `eventsOf(T, layer)` — a recorded shape moved by a group pose; a layer's edge-on angles. Full table in `kit-turn-details.md`.
+
+## Detail Files
+
+- `kit-lathe-details.md` — smooth-shading rules (Hermite slopes, analytic profiles, row splitting, the hand-typed-knot warning), the worked `bandsOf` example with the Raptor bell, and the full function tables for solids, lines/dots, paths and camera/vectors. Open it with `muse.read` when a turned part shows a staircase of tone blocks, a kinked outline at band joints, a `wobble` warning, or you need a full lathe signature.
+- `kit-tubes-details.md` — full `tubePieces` chunk mechanics (stripe overhangs, cap stripes, closed-route wrap), depth-sorting by `piece.mid` with layer-splitting examples, and the Raptor `pipe()`/`cable()` patterns. Open it when a tube seam or notch shows at a joint, when a pipe weaves between parts and won't depth-sort, or when you build those helpers.
+- `kit-audit-details.md` — audit internals: explode-state construction, `overlapsOf`/`orderKeys`/`depthOrder` mechanics, the exact rule behind every check (`clearances`, `mountsOf`, `looseEnds`, `supports`, `solidClearances`, `seats`, `selfOverlaps`, `wobble`, `folds`, `crowding`, `slenderOf`, `coverage`), the full recorder/shapes tables and the Raptor wiring. Open it when an audit check fails and you need to know exactly what it measures.
+- `kit-gl-details.md` — the full WebGL export table and uniform value encoding for `fixed`/`set`/`draw` (numbers, vec arrays, uniform arrays, the sampler2D/texture-unit-0 rule). Open it when you write a shader or a uniform value doesn't reach it.
+- `kit-tools-details.md` — the full tools table with flags and actions. Open it when you run a capture, drive, line-check or turn-check script and need its flags.
+- `kit-turn-details.md` — full tables for `turning()`/`T`, `TURN` and the orbit audit. Open it when you build or audit a 3D turning figure and need the full member signatures.

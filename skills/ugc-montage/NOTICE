@@ -1,0 +1,7 @@
+NOTICE — ugc-montage
+来源：machina-exm/machinas-ugc-studio（https://github.com/machina-exm/machinas-ugc-studio），创建 2026-12-07，MIT License（Copyright (c) 2026 Machina），LICENSE 随装。
+安装：2026-12-11，交叉并行线 1ny（GitHub 新仓猎取 created:>2026-12-01，二十轮）。
+内容：SKILL.md（82 行，原 90 行经 Step 2 剔除）+ references/editing-guide.md（97 行，原 159 行经 §3 剔除）+ scripts/analyze_ref.py（219 行）+ scripts/montage.py（740 行）+ scripts/render_overlay.mjs（90 行）+ templates/ 两件。
+脚本审查：三脚本全文已读。analyze_ref.py 与 montage.py 为 Python 标准库 + ffmpeg/ffprobe 本地调用，无网络、无凭据、无回传（montage.py 可选本地 mlx_whisper/whisper 词级时间戳，未装不影响，自动回退包络对齐）；render_overlay.mjs 为本地 Playwright + 本地 file:// 模板渲染，无网络。脚本未运行。
+剔除：SKILL.md Step 2 与 editing-guide.md §3 的 VidLab 配音（MiniMax Speech）/配乐（Suno）API 调用已整段删除；配音与配乐只用本地已有音频文件。
+本地化：字幕安全区/字号按 1080x1920 竖版；中文口播须按中文语速重校字数（原文 2.5 词/秒为英文口播）；模板字体 SF Pro Rounded 在本机缺失时回退系统字体。
