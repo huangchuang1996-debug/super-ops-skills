@@ -1,0 +1,158 @@
+{
+  "Metadata": {
+    "title": "IMGPrompt — Ücretsiz Görsel AI Prompt Oluşturucu (Midjourney, FLUX, Veo)",
+    "description": "Midjourney, FLUX, Nano Banana, Veo, Kling için ücretsiz açık kaynaklı görsel prompt oluşturucu. İki dilli etiketler — giriş gerekmez.",
+    "ogTitle": "IMGPrompt — Tek tıkla AI prompt üret",
+    "ogDescription": "İki dilli etiketleri tıklayarak Midjourney, FLUX, Nano Banana, Veo, Kling için AI prompt oluştur. Ücretsiz, yerel, açık kaynak."
+  },
+  "ToolPage": {
+    "backToTop": "Yukarı dön",
+    "section1": "Konu",
+    "section2": "Kategori",
+    "section3": "Etiketler",
+    "currentSelection": "Seçili",
+    "fallback-other": "Diğer",
+    "tagsLoading": "Etiketler yükleniyor…",
+    "tagsError": "Etiketler yüklenemedi",
+    "retry": "Yeniden dene",
+    "customTags": "Özel etiketler",
+    "localLibrary": {
+      "import": "Yerel etiket arşivini içe aktar",
+      "clear": "Yerel etiket arşivini kaldır",
+      "imported": "Arşiv içe aktarıldı.",
+      "cleared": "Yerel arşiv kaldırıldı.",
+      "invalid": "Geçerli bir etiket arşivi JSON dosyası seçin.",
+      "tooLarge": "En fazla 2 MB boyutunda bir JSON dosyası seçin.",
+      "storageError": "Arşiv bu cihaza kaydedilemedi."
+    },
+    "searchPlaceholder": "5.000+ etiket içinde ara…",
+    "searchResults": "{count} eşleşen etiket",
+    "searchEmpty": "Eşleşen etiket bulunamadı",
+    "clearSearch": "Aramayı temizle",
+    "tagView-compact": "Etiketler",
+    "tagView-visual": "Görsel",
+    "previewImage": "Görseli önizle",
+    "selectedEmpty": "İstem oluşturmak için etiket seçin veya yukarıya yazın",
+    "viewPrompt": "İstemi gör"
+  },
+  "ResultSection": {
+    "tooltip-light": "Portre aydınlatma promptları ekle (film ışığı, alacakaranlık vb.)",
+    "prompt-light": "Aydınlatma",
+    "tooltip-polish": "Kalite promptları ekle (çözünürlük/detay/stil)",
+    "prompt-polish": "Kalite",
+    "insertSuccess": "Eklendi",
+    "tooltip-negative": "Negatif promptları panoya kopyala (kusurlardan kaçın)",
+    "prompt-negative": "Negatif",
+    "prompt": "Prompt",
+    "button-copy": "Kopyala",
+    "clearSuccess": "Temizlendi",
+    "promptLengthHint": "≤ 380 karakter önerilir — daha uzun istemler modelde daha kararsız sonuçlanır",
+    "undo": "Geri al",
+    "button-clear": "Temizle",
+    "tooltip-translate": "Herhangi bir dilde yazın, otomatik olarak İngilizceye çevrilip eklenir",
+    "button-translate": "Çevir",
+    "translateSuccess": "Çevrildi ve eklendi",
+    "translateEmptyError": "İçerik girin",
+    "translateFailError": "Çeviri başarısız",
+    "tooltip-randomColor": "Renkleri rastgele değiştir",
+    "button-randomcolor": "Rastgele renk",
+    "prompt-translation": "İngilizce",
+    "translating": "Çevriliyor…",
+    "randomColor-success": "{count} renk kelimesi değiştirildi",
+    "randomColor-noMatch": "Değiştirilecek renk kelimesi yok",
+    "translateLabel": "Çevir ve ekle",
+    "placeholder-prompt": "Etiket seçin, prompt kendiliğinden oluşsun; ya da kendiniz yazın",
+    "placeholder-translate": "örn. gün batımında bir kedi",
+    "autoTranslate": "Otomatik çeviriyi aç",
+    "translationPrivacy": "Otomatik çeviri varsayılan olarak kapalıdır. Çevir düğmesine basmak veya otomatik çeviriyi açmak metni Google, Microsoft Edge, Youdao veya MyMemory hizmetine gönderir.",
+    "quickPresets": "Hızlı şablonlar",
+    "localLibraryLabel": "Yerel etiket kitaplığı"
+  },
+  "CopyToClipboard": {
+    "empty": "İçerik boş, kopyalanacak bir şey yok",
+    "unsupported": "Tarayıcınız pano işlemlerini desteklemiyor, lütfen manuel olarak kopyalamayı deneyin veya farklı bir tarayıcı kullanın",
+    "success": "Başarıyla kopyalandı, artık AI görsel oluşturma aracına yapıştırabilirsiniz",
+    "failure": "Kopyalama başarısız oldu, lütfen manuel olarak kopyalayın"
+  },
+  "feedback": {
+    "feedback1": "Geri Bildirim ve Öneriler",
+    "feedback2": "Kullanım sırasında herhangi bir sorunla karşılaşırsanız veya herhangi bir öneriniz ve fikriniz varsa, lütfen bana bildirmekten çekinmeyin! Geri bildirimleriniz, gelecekteki özelliklerin geliştirilmesini ve iyileştirilmesini doğrudan etkileyecek ve herkesin ihtiyaçlarını daha iyi karşılayan bir araç oluşturmamıza yardımcı olacaktır.",
+    "feedback3": "Lütfen kullanım senaryonuzu veya karşılaştığınız sorunu ayrıntılı olarak açıklayın veya yaratıcı fikirlerinizi paylaşın. Her geri bildirimi dikkatlice değerlendirip en kısa sürede ayarlamalar ve iyileştirmeler yapacağım.",
+    "reaction0": "Beğendim",
+    "reaction1": "Destek",
+    "reaction2": "Havalı",
+    "reaction3": "Bu da ne?",
+    "reaction4": "Anlamadım",
+    "placeholder": "Lütfen bir mesaj bırakın, giriş yapmanıza gerek yok (cevap bildirimleri almak için e-postanızı girin)"
+  },
+  "Home": {
+    "h1": "IMGPrompt · Yapay zeka istemlerini <hl>görsel</hl> olarak oluşturun",
+    "tagline": "5.000+ görselli iki dilli etiket · Midjourney / FLUX / GPT-Image / Veo / Kling"
+  },
+  "FAQ": {
+    "title": "Yapay zekâ istem düzenleyicisi hakkında sorular",
+    "q1": {
+      "question": "IMGPrompt nedir ve görsel istemleri nasıl hazırlanır?",
+      "answer": "IMGPrompt görsel ve video istemleri için ücretsiz bir düzenleyicidir. İki dilli görsel kartları arayıp seçin, İngilizce metni düzenleyin ve Midjourney, FLUX, GPT Image veya başka bir görsel üreticiye yapıştırın."
+    },
+    "q2": {
+      "question": "IMGPrompt ücretsiz mi ve istemler dışarıya gönderiliyor mu?",
+      "answer": "Web düzenleyicisi ücretsizdir ve hesap gerektirmez. Düzenleme ve içe aktarma tarayıcıda yürütülür. Otomatik çeviri başlangıçta kapalıdır. Her iki çeviri modu da çevrilecek metni üçüncü taraf bir hizmete gönderir."
+    },
+    "q7": {
+      "question": "Kendi etiket kütüphanemi içe aktarabilir miyim?",
+      "answer": "Evet. Düzenleyicinin altında yerel etiket kütüphanesini açıp en fazla 2 MB boyutunda bir JSON dosyası seçin. Etiketler kategorilerde, aramada ve önerilerde görünür. Kütüphane tarayıcıda saklanır."
+    },
+    "q8": {
+      "question": "Veo, Kling veya Runway için video istemi yazabilir miyim?",
+      "answer": "Evet. Açılış karesini, konunun eylemini ve kamera hareketini tanımlayın. İstemi video üreticisine yapıştırın ve parametreleri kullandığınız modele göre ayarlayın."
+    },
+    "q9": {
+      "question": "İngilizce bilmeden istem yazabilir miyim?",
+      "answer": "Evet. Arayüz dilinde iki dilli etiketleri arayıp seçtiğinizde düzenleyici İngilizce karşılığını ekler. Tam bir açıklamayı İngilizce eklemek için çeviriyi kullanın."
+    }
+  },
+  "Schema": {
+    "featureList": [
+      "Ücretsiz + açık kaynak (MIT) — giriş gerekmez",
+      "Görüntü modelleri: Midjourney, FLUX, Nano Banana, GPT-image-2, Stable Diffusion, DALL·E",
+      "Video modelleri: Veo, Kling, Runway, Hailuo, Seedance",
+      "İki dilli görsel etiketlerle 18 dilli arayüz — İngilizce bilmek gerekmez",
+      "Tıklanabilir etiketlerle prompt oluşturma",
+      "Yerleşik aydınlatma ve kalite presetleri",
+      "Seçilmiş negatif prompt kütüphanesi",
+      "Tek tıkla İngilizceye çeviri",
+      "Akıllı etiket önerileri",
+      "Canlı 380 karakter sayacı",
+      "Özel etiketler",
+      "GitHub'da açık kaynak",
+      "Windows, macOS, Linux için masaüstü uygulamaları"
+    ]
+  },
+  "Nav": {
+    "guide": "Kılavuz",
+    "otherTools": "Daha Fazla Araç",
+    "legendtalk": "AI Düşünürler Yuvarlak Masası",
+    "aishort": "AI Short",
+    "tools": "AI Araç Kutusu",
+    "community": "Topluluk",
+    "github": "GitHub'da görüntüle",
+    "theme": "Açık veya koyu temayı değiştir",
+    "language": "Dil seç",
+    "languageSearch": "Dil ara",
+    "languageEmpty": "Eşleşen dil yok",
+    "languagePerLocaleNote": "İstemler dile göre ayrı ayrı saklanır — dil değiştirmek, o dilin son düzenleme durumuna geri döner",
+    "skipToPrompt": "Ana içeriğe geç",
+    "qq": "QQ Grubu",
+    "learndata": "LearnData Açık Kaynak Notları",
+    "primary": "Ana gezinme",
+    "close": "Kapat",
+    "hub365": "365 Açık Kaynak"
+  },
+  "Guide": {
+    "fallbackNotice": "Bu sayfa henüz dilinize çevrilmedi; İngilizce sürüm gösteriliyor."
+  },
+  "Footer": {
+    "signature": "Ücretsiz ve açık kaynak · Giriş gerekmez · Tarayıcınızda çalışır"
+  }
+}

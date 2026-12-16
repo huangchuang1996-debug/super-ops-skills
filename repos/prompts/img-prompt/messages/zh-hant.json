@@ -1,0 +1,158 @@
+{
+  "Metadata": {
+    "title": "IMGPrompt — 免費視覺化 AI 繪畫提示詞詞典（Midjourney/FLUX/Veo）",
+    "description": "免費開源 AI 提示詞詞典。點選中英雙語標籤，秒出 Midjourney、FLUX、Nano Banana、Veo、Kling 等模型的圖像/影片提示詞。瀏覽器本機執行，無需登入。",
+    "ogTitle": "IMGPrompt — 中文 AI 繪畫提示詞詞典",
+    "ogDescription": "點選雙語標籤，秒出 Midjourney、FLUX、Nano Banana、Veo、Kling 等 AI 圖像/影片提示詞。免費、本機執行、無需登入。"
+  },
+  "ToolPage": {
+    "backToTop": "返回頂部",
+    "section1": "主體",
+    "section2": "類別",
+    "section3": "標籤",
+    "currentSelection": "已選",
+    "fallback-other": "其他",
+    "tagsLoading": "正在載入標籤…",
+    "tagsError": "標籤沒能載入",
+    "retry": "重試",
+    "customTags": "自訂標籤",
+    "localLibrary": {
+      "import": "匯入本機詞庫",
+      "clear": "移除本機詞庫",
+      "imported": "詞庫已匯入。",
+      "cleared": "本機詞庫已移除。",
+      "invalid": "請選擇格式正確的詞庫 JSON 檔案。",
+      "tooLarge": "請選擇不超過 2 MB 的 JSON 檔案。",
+      "storageError": "無法在此裝置上儲存詞庫。"
+    },
+    "searchPlaceholder": "搜尋 5000+ 中英文標籤…",
+    "searchResults": "找到 {count} 個相符標籤",
+    "searchEmpty": "找不到相符的標籤",
+    "clearSearch": "清除搜尋",
+    "tagView-compact": "標籤",
+    "tagView-visual": "圖卡",
+    "previewImage": "檢視大圖",
+    "selectedEmpty": "點選左側標籤組合，或直接在上方輸入",
+    "viewPrompt": "檢視提示詞"
+  },
+  "ResultSection": {
+    "tooltip-light": "插入人像打光提示詞（電影光效、暮光光束等）",
+    "prompt-light": "人像打光",
+    "tooltip-polish": "插入畫質增強提示詞（解析度增強/細節銳化/藝術風格強化）",
+    "prompt-polish": "畫質優化",
+    "insertSuccess": "已插入提示詞",
+    "tooltip-negative": "複製負面提示詞到剪貼簿（避免常見瑕疵）",
+    "prompt-negative": "負面詞",
+    "prompt": "提示詞",
+    "button-copy": "複製",
+    "clearSuccess": "已清空",
+    "promptLengthHint": "建議 ≤ 380 字元：超長會降低模型重現的穩定性",
+    "undo": "復原",
+    "button-clear": "清空",
+    "tooltip-translate": "輸入任意語言，自動翻譯為英文並插入",
+    "button-translate": "翻譯",
+    "translateSuccess": "已翻譯並插入",
+    "translateEmptyError": "請輸入內容",
+    "translateFailError": "翻譯失敗",
+    "tooltip-randomColor": "隨機替換顏色詞",
+    "button-randomcolor": "隨機換色",
+    "prompt-translation": "提示詞譯文",
+    "translating": "翻譯中…",
+    "randomColor-success": "已替換 {count} 處顏色詞",
+    "randomColor-noMatch": "沒有可替換的顏色詞",
+    "translateLabel": "翻譯並插入",
+    "placeholder-prompt": "點標籤自動拼好，也可以直接在這裡寫",
+    "placeholder-translate": "例：夕陽下的貓",
+    "autoTranslate": "開啟自動譯文",
+    "translationPrivacy": "自動譯文預設關閉。點選翻譯或開啟自動譯文後，待譯文字會傳送給 Google、微軟 Edge、有道或 MyMemory。",
+    "quickPresets": "快捷增強",
+    "localLibraryLabel": "本機詞庫"
+  },
+  "CopyToClipboard": {
+    "empty": "內容為空，無需複製",
+    "unsupported": "目前的瀏覽器不支援剪貼簿操作，請嘗試手動複製或改用其他瀏覽器",
+    "success": "已複製，可貼上至 AI 繪畫工具",
+    "failure": "複製失敗，請手動複製"
+  },
+  "feedback": {
+    "feedback1": "意見回饋與建議",
+    "feedback2": "如果你在使用過程中遇到了問題，或者有任何建議和想法，歡迎隨時告訴我！你的回饋將直接影響到未來功能的開發和改進，幫助我們一起打造更符合大家需求的工具。",
+    "feedback3": "請詳細描述一下你的使用情境或遇到的問題，或者分享你的創意想法。我會認真看每一則回饋，並盡快做出調整和優化。",
+    "reaction0": "讚一個",
+    "reaction1": "支持一下",
+    "reaction2": "有點酷",
+    "reaction3": "這是啥",
+    "reaction4": "看不懂",
+    "placeholder": "請留言，無需登入（填寫電子信箱可收到回覆提醒）"
+  },
+  "Home": {
+    "h1": "IMGPrompt · 看圖<hl>點選</hl>，組合 AI 提示詞",
+    "tagline": "5000+ 附圖雙語標籤 · 適用 Midjourney / FLUX / GPT-Image / Veo / Kling"
+  },
+  "FAQ": {
+    "title": "AI 提示詞編輯器常見問題",
+    "q1": {
+      "question": "IMGPrompt 是什麼？能用來寫 AI 繪圖提示詞嗎？",
+      "answer": "IMGPrompt 是免費的圖像和影片提示詞編輯器。搜尋雙語圖卡、點選標籤，再編輯英文提示詞，即可複製到 Midjourney、FLUX、GPT Image 或其他圖像生成工具。"
+    },
+    "q2": {
+      "question": "IMGPrompt 免費嗎？提示詞會上傳嗎？",
+      "answer": "網頁編輯器免費，無須登入。提示詞編輯與詞庫匯入在瀏覽器本機處理。自動譯文預設關閉。點選翻譯或開啟自動譯文會把待譯文字傳給第三方翻譯服務。"
+    },
+    "q7": {
+      "question": "可以匯入自己的提示詞詞庫嗎？",
+      "answer": "可以。在編輯器底部展開「本機詞庫」，匯入不超過 2 MB 的 JSON 檔。匯入的標籤會出現在對應類別、搜尋結果和聯想詞中，詞庫會保存在目前的瀏覽器。"
+    },
+    "q8": {
+      "question": "可以為 Veo、Kling 或 Runway 寫影片提示詞嗎？",
+      "answer": "可以。先描述起始畫面，再寫主體動作和運鏡。將完成的提示詞貼到影片生成工具，依所用模型的要求調整參數。"
+    },
+    "q9": {
+      "question": "不會英文也能寫提示詞嗎？",
+      "answer": "可以用目前介面的語言搜尋和點選雙語標籤，編輯器會插入對應的英文。已有完整描述時，開啟「翻譯並插入」，就能把描述翻成英文並加到提示詞。"
+    }
+  },
+  "Schema": {
+    "featureList": [
+      "完全免費 + 開源（MIT），無需登入",
+      "圖像模型：Midjourney、FLUX、Nano Banana、GPT-image-2、Stable Diffusion、DALL·E",
+      "影片模型：Veo、Kling、Runway、Hailuo、Seedance",
+      "18 種語言介面 + 中英雙語標籤，無需英文基礎",
+      "點選式標籤組合提示詞",
+      "內建打光與畫質增強預設",
+      "精選負面提示詞庫",
+      "一鍵翻譯為英文",
+      "智慧標籤推薦",
+      "即時 380 字元計數",
+      "自訂標籤",
+      "GitHub 開源",
+      "Windows / macOS / Linux 桌面用戶端"
+    ]
+  },
+  "Nav": {
+    "guide": "指南",
+    "otherTools": "更多工具",
+    "legendtalk": "AI 思想家圓桌",
+    "aishort": "AI Short",
+    "tools": "AI 工具箱",
+    "community": "社群與交流群",
+    "github": "在 GitHub 上檢視",
+    "theme": "切換明暗主題",
+    "language": "選擇語言",
+    "languageSearch": "搜尋語言",
+    "languageEmpty": "沒有符合的語言",
+    "languagePerLocaleNote": "提示詞按語言分別儲存：切換語言會切到該語言上次的編輯現場",
+    "skipToPrompt": "跳至主要內容",
+    "qq": "QQ 群組",
+    "learndata": "LearnData 開源筆記",
+    "primary": "主導航",
+    "close": "關閉",
+    "hub365": "365 開源計畫"
+  },
+  "Guide": {
+    "fallbackNotice": "此頁面尚未提供繁體中文版，目前顯示簡體中文版。"
+  },
+  "Footer": {
+    "signature": "免費開源 · 無需登入 · 全程在你的瀏覽器裡執行"
+  }
+}

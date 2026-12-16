@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>详情 · 水仙的AI提示词</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://r2.qqsrc.com" crossorigin>
+<link rel="dns-prefetch" href="https://r2.qqsrc.com">
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@500;900&family=Noto+Sans+SC:wght@400;700&family=DM+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@500;900&family=Noto+Sans+SC:wght@400;700&family=DM+Mono:wght@400;500&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@500;900&family=Noto+Sans+SC:wght@400;700&family=DM+Mono:wght@400;500&display=swap"></noscript>
+<link rel="stylesheet" href="css/base.css?v=85">
+<link rel="stylesheet" href="css/features.css?v=85">
+<style>
+.detail-panel{display:grid;grid-template-columns:1.05fr .95fr;gap:0;background:var(--surface);
+  border:1px solid var(--line);border-radius:var(--radius-lg);overflow:hidden;box-shadow:var(--shadow);margin-top:8px}
+/* 图片保持原始比例、由内容撑高（与线上版本一致，勿加 aspect-ratio：横图会把列宽挤变形） */
+.detail-img{position:relative;background:var(--surface-2);min-height:460px;display:grid;place-items:center;
+  overflow:auto;max-height:88vh;padding:18px;align-self:start}   /* start：不被右侧长正文拉高 */
+.detail-img .ph{position:absolute;inset:0}
+.detail-img .ph-img{position:static;inset:auto;width:auto;max-width:100%;max-height:calc(88vh - 36px);
+  height:auto;object-fit:contain;display:block;border-radius:14px;box-shadow:var(--shadow)}
+.detail-img .wm{position:absolute;font-family:var(--serif);font-weight:900;font-size:130px;color:rgba(255,255,255,.35);mix-blend-mode:overlay}
+/* 正文列：高度由 JS 跟图片列同步（不高于图片）。
+   滚动条收进「提示词框」内部，标题/按钮/提示文字固定不动 —— 按钮永不被滚动内容遮住。 */
+.detail-body{padding:34px 36px;display:flex;flex-direction:column;gap:16px;
+  min-height:0;overflow-y:auto;overscroll-behavior:contain}
+.detail-body > *{flex:none}
+.detail-body > .lb-prompt{flex:1 1 auto;min-height:110px;overflow-y:auto;
+  overscroll-behavior:contain;scrollbar-gutter:stable}
+@media(max-width:780px){.detail-panel{grid-template-columns:1fr}.detail-img{min-height:260px}
+  /* 窄屏是上下堆叠，正文按自然高度展开，提示词框也不再内层滚动 */
+  .detail-body{max-height:none!important;overflow:visible}
+  .detail-body > .lb-prompt{min-height:0;overflow:visible}}
+</style>
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="images/icon-32.png?v=1">
+<link rel="apple-touch-icon" href="images/apple-touch-icon.png?v=1">
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="theme-color" content="#2C8CAB">
+<meta name="description" content="AI 图像提示词详情：查看完整提示词、多图与原图。">
+<link rel="canonical" href="https://prompt.qqsrc.com/detail.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="水仙的AI提示词">
+<meta property="og:title" content="详情 · 水仙的AI提示词">
+<meta property="og:description" content="AI 图像提示词详情：查看完整提示词、多图与原图。">
+<meta property="og:image" content="https://prompt.qqsrc.com/images/og-cover.png">
+<meta property="og:url" content="https://prompt.qqsrc.com/detail.html">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="详情 · 水仙的AI提示词">
+<meta name="twitter:description" content="AI 图像提示词详情：查看完整提示词、多图与原图。">
+<meta name="twitter:image" content="https://prompt.qqsrc.com/images/og-cover.png">
+</head>
+<body data-page="detail">
+<div id="headerHost"></div>
+<main>
+  <div class="shell">
+    <div id="detailMount"></div>
+  </div>
+  <section class="sec" style="padding-top:30px"><div class="shell">
+    <div class="sec-head"><div><p class="eyebrow">Related</p><h2 data-i18n="de_related">同类推荐</h2></div>
+      <a data-i18n="de_more" class="link-more" id="moreCat" href="#">查看更多</a></div>
+    <div class="masonry" id="related"></div>
+  </div></section>
+</main>
+<div id="footerHost"></div>
+<script src="js/base.js?v=85"></script>
+<script src="js/i18n.js?v=85"></script>
+<script src="js/features.js?v=85"></script>
+<script>
+App.init({ page:'detail', onReady:function(){
+  const D = App.D;
+  const rawId = new URLSearchParams(location.search).get('id');
+  // seed：回画廊时带上同一个随机种子，列表顺序与进去前完全一致
+  const seedParam = (new URLSearchParams(location.search).get('seed') || '').replace(/\D/g, '').slice(0, 10);
+  const seedQ = seedParam ? '&seed=' + encodeURIComponent(seedParam) : '';
+  // 先按对外连续编号解析，再回退内部 id（老链接继续可用）
+  const hit = rawId ? App.resolveId(rawId) : null;
+  const esc = t => (t == null ? '' : String(t)).replace(/[&<>"]/g, c => ({ '&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;' }[c]));
+  const T = (k, d) => (window.FX && FX.t) ? FX.t(k) : d;
+
+  // 链接里的 id 不存在时，不再静默显示第一条（会让人误以为那就是该 ID 的内容）
+  if (rawId !== null && rawId !== '' && !hit){
+    $('#detailMount').innerHTML = `
+      <a class="link-more" href="gallery.html" style="margin-bottom:14px;display:inline-flex">${esc(T('de_back', '← 返回画廊'))}</a>
+      <div class="detail-panel" style="grid-template-columns:1fr">
+        <div class="detail-body" style="align-items:flex-start;padding:56px 44px">
+          <p class="eyebrow" style="margin:0">Not found</p>
+          <h1 class="lb-title" style="margin:0">${esc(T('de_nf_title', '没有找到这条提示词'))}</h1>
+          <p style="color:var(--muted);margin:0;max-width:560px">
+            ID #${esc(rawId)} ${esc(T('de_nf_sub', '在数据集里不存在，可能已被移除，或链接里的编号有误。回画廊重新找，或用搜索框按关键词 / ID 搜索。'))}
+          </p>
+          <a class="btn btn-primary" href="gallery.html">${esc(T('de_nf_back', '返回画廊'))}</a>
+        </div>
+      </div>`;
+    document.title = 'Not found · 水仙的AI提示词';
+    setTimeout(() => { document.title = 'Not found · 水仙的AI提示词'; }, 80);   // 覆盖 applyI18n 的标题
+    return;
+  }
+
+  let s = hit || D.samples[0];
+  const { bg, main } = App.catColor(s.category);
+  const wm = (s.category || '图').slice(0, 1);
+
+  /* ---- 详情页 SEO：标题/描述/canonical/og 跟着条目走（对搜索引擎有效；
+        微信等不执行 JS 的抓取仍读静态兜底） ---- */
+  window.__sxSeo = (function applySeo(){
+    const title = (s.title || '提示词') + ' · 水仙的AI提示词';
+    const url = location.origin + '/detail.html?id=' + App.seqOf(s);
+    const img = App.imgUrl(s.image || '');
+    // 正文按需加载，第一次只能拿标题+分类拼描述；全文到了再精修
+    const mkDesc = () => {
+      const p = String(s.prompt || '').replace(/\s+/g, ' ').trim();
+      const head = (s.title || '提示词') + ' · ' + (s.category || 'AI 提示词');
+      return (p ? head + '：' + p.slice(0, 92) : head + '：查看完整提示词、多图与原图').slice(0, 118);
+    };
+    const setMeta = (sel, val) => { const el = document.querySelector(sel); if (el && val) el.setAttribute('content', val); };
+    const apply = () => {
+      const desc = mkDesc();
+      document.title = title;
+      setMeta('meta[name="description"]', desc);
+      setMeta('meta[property="og:title"]', title);
+      setMeta('meta[property="og:description"]', desc);
+      setMeta('meta[property="og:image"]', img);
+      setMeta('meta[property="og:url"]', url);
+      setMeta('meta[property="og:type"]', 'article');
+      setMeta('meta[name="twitter:title"]', title);
+      setMeta('meta[name="twitter:description"]', desc);
+      setMeta('meta[name="twitter:image"]', img);
+      const can = document.querySelector('link[rel="canonical"]'); if (can) can.href = url;
+    };
+    apply();
+    // applyI18n 会按页面把 title 改回「详情 · …」，等它跑完再覆盖一次
+    setTimeout(apply, 60);
+    return { apply, title, url };
+  })();
+  const heart = `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 21s-7.5-4.6-10-9.3C.3 8.4 2 5 5.3 5c2 0 3.4 1.2 4.7 3 1.3-1.8 2.7-3 4.7-3C18 5 19.7 8.4 22 11.7 19.5 16.4 12 21 12 21z"/></svg>`;
+
+  function detailImgHTML(s){
+    const hint = '<span class="load-hint">原图加载中，首次打开请稍候…</span>';
+    return s.image
+      ? `${hint}<img class="ph-img" src="${esc(App.imgUrl(s.image))}" alt="${esc(s.category)}" onload="this.previousElementSibling?.remove()">`
+      : `<div class="ph" style="background:linear-gradient(140deg,${bg},${main})"></div><span class="wm">${esc(wm)}</span>`;
+  }
+  function tokPrompt(p){ return esc(p || FX.t('loading_dots')).replace(/(\{argument[^}]*\})/g, '<span class="tok">$1</span>'); }
+
+  function build(){
+    const tok = tokPrompt(s.prompt);
+    $('#detailMount').innerHTML = `
+      <a id="backToGallery" data-i18n="de_back" class="link-more" href="gallery.html?cat=${encodeURIComponent(s.category)}${seedQ}" style="margin-bottom:14px;display:inline-flex">← 返回画廊</a>
+      <div class="detail-panel">
+        <div class="detail-img" id="dImg">${detailImgHTML(s)}</div>
+        <div class="detail-body">
+          <div class="lb-crumb"><a data-i18n="nav_gallery" href="gallery.html${seedParam ? '?seed=' + encodeURIComponent(seedParam) : ''}">画廊</a> › <a href="gallery.html?cat=${encodeURIComponent(s.category)}${seedQ}" style="color:${main}">${esc(FX.catName(s.category))}</a></div>
+          <h1 class="lb-title">${esc(s.title)}</h1>
+          <div class="lb-tags"><span class="tag cc" style="background:${bg};color:${main}">${esc(FX.catName(s.category))}</span><span class="tag">ID #${App.seqOf(s)}</span></div>
+          <div class="lb-prompt" id="dPrompt">${tok}</div>
+          <div class="lb-actions">
+            <button class="btn btn-primary" id="copyBtn">${esc(FX.t('copy_prompt'))}</button>
+            <button class="btn btn-soft fav-btn" data-id="${s.id}">${heart} ${esc(FX.t('fav_add'))}</button>
+          </div>
+          <p data-i18n="tip_detail_page" style="color:var(--muted);font-size:12.5px;margin:6px 0 0">提示：本页为灯箱详情的页面版；在画廊里点卡片可直接唤起全屏灯箱。</p>
+        </div>
+      </div>`;
+    $('#copyBtn').addEventListener('click', () => App.copyText(s.prompt || ''));
+    // 返回：从画廊点进来的，直接退回去（连同分类和滚动位置）；直接打开链接的，落到该条目所属分类
+    const backEl = $('#backToGallery');
+    if (backEl) backEl.addEventListener('click', e => {
+      try {
+        const ref = document.referrer || '';
+        if (ref && ref.indexOf(location.host) > -1 && /gallery\.html/.test(ref)) {
+          e.preventDefault();
+          history.back();
+        }
+      } catch (err) { /* 退化为默认跳转 */ }
+    });
+    App.attachThumbs($('#dImg'), s, { nav: true });   // 多图：缩略条 + 左右循环切换
+    const di = $('#dImg').querySelector('img');
+    const showImgFallback = () => {
+      if (!$('#dImg img')) return;                       // 已经兜底过
+      const el = $('#dImg img'); if (el) el.remove();
+      if (!$('#dImg').querySelector('.ph')) $('#dImg').insertAdjacentHTML('afterbegin', `<div class="ph" style="background:linear-gradient(140deg,${bg},${main})"></div><span class="wm">${esc(wm)}</span>`);
+    };
+    if (di) {
+      di.addEventListener('error', showImgFallback);
+      // 图可能在本行绑定之前就已经加载失败（404），error 不会再触发 → 主动补一次
+      if (di.complete && di.naturalWidth === 0) setTimeout(showImgFallback, 0);
+    }
+    const fb = $('#detailMount').querySelector('.fav-btn');
+    if (App.isFav(s.id)) fb.classList.add('on'), fb.innerHTML = heart + ' ' + esc(FX.t('fav_added'));
+    fb.addEventListener('click', function(){ const on = App.toggleFav(s.id); this.classList.toggle('on', on); this.innerHTML = heart + ' ' + esc(on ? FX.t('fav_added') : FX.t('fav_add')); });
+    $('#moreCat').href = 'gallery.html?cat=' + encodeURIComponent(s.category) + seedQ;
+    // 同类推荐：同分类里随机抽 8 条（每次打开都重新洗牌，不再固定取列表前 8 条）
+    const relPool = D.samples.filter(x => x.category === s.category && x.id !== s.id);
+    for (let i = relPool.length - 1; i > 0; i--) {
+      const j = Math.floor(Math.random() * (i + 1));
+      [relPool[i], relPool[j]] = [relPool[j], relPool[i]];
+    }
+    const rel = relPool.slice(0, 8);
+    if (rel.length) App.renderCards(rel, $('#related')); else $('#related').innerHTML = '<div class="empty">' + esc(FX.t('empty_related')) + '</div>';
+  }
+
+  build();
+
+  /* 正文高度跟随图片列：永远不超过图片高度，超出部分在正文列内滚动 */
+  (function fitBodyToImage(){
+    const bodyCol = $('#detailMount .detail-body');
+    const imgCol = $('#dImg');
+    if (!bodyCol || !imgCol) return;
+    const sync = () => {
+      // 窄屏是上下堆叠，交给 CSS（max-height:none）处理
+      if (window.innerWidth <= 780){ bodyCol.style.maxHeight = ''; return; }
+      const h = Math.round(imgCol.getBoundingClientRect().height);
+      bodyCol.style.maxHeight = h > 0 ? h + 'px' : '';
+    };
+    sync();
+    window.addEventListener('resize', sync);
+    // 图片加载完 / 切换缩略图导致图片列高度变化时，重新对齐
+    if (window.ResizeObserver) new ResizeObserver(sync).observe(imgCol);
+    window.__syncDetailFit = sync;
+  })();
+
+  // 轻量数据无 prompt：按需补齐后刷新正文
+  if (!s.prompt){
+    App.ensureFull().then(() => {
+      if (window.FX) FX.clearTagCache();
+      const f = App.resolveId(rawId);
+      if (f && f.prompt){
+        s = f;
+        const p = $('#dPrompt'); if (p) p.innerHTML = tokPrompt(f.prompt);
+        if (window.__sxSeo) window.__sxSeo.apply();   // 描述从「标题+分类」升级为正文摘要
+      }
+    });
+  }
+}});
+</script>
+</body>
+</html>

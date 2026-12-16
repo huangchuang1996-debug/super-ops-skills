@@ -1,0 +1,158 @@
+{
+  "Metadata": {
+    "title": "IMGPrompt — 免费可视化 AI 绘画提示词词典（Midjourney/FLUX/Veo）",
+    "description": "免费开源 AI 提示词词典。点选中英双语标签，秒出 Midjourney、FLUX、Nano Banana、Veo、Kling 等模型的图像/视频提示词。浏览器本地运行，无需登录。",
+    "ogTitle": "IMGPrompt — 中文 AI 绘画提示词词典",
+    "ogDescription": "点选双语标签，秒出 Midjourney、FLUX、Nano Banana、Veo、Kling 等 AI 图像/视频提示词。免费、本地、无需登录。"
+  },
+  "ToolPage": {
+    "backToTop": "返回顶部",
+    "section1": "主体",
+    "section2": "类别",
+    "section3": "标签",
+    "currentSelection": "已选",
+    "fallback-other": "其他",
+    "tagsLoading": "正在载入标签…",
+    "tagsError": "标签没能载入",
+    "retry": "重试",
+    "customTags": "自定义标签",
+    "localLibrary": {
+      "import": "导入本地词库",
+      "clear": "移除本地词库",
+      "imported": "词库已导入。",
+      "cleared": "本地词库已移除。",
+      "invalid": "请选择格式正确的词库 JSON 文件。",
+      "tooLarge": "请选择不超过 2 MB 的 JSON 文件。",
+      "storageError": "无法在此设备上保存词库。"
+    },
+    "searchPlaceholder": "搜索 5000+ 中英文标签…",
+    "searchResults": "找到 {count} 个匹配标签",
+    "searchEmpty": "没有找到匹配的标签",
+    "clearSearch": "清除搜索",
+    "tagView-compact": "标签",
+    "tagView-visual": "图卡",
+    "previewImage": "查看大图",
+    "selectedEmpty": "点击左侧标签组合，或直接在上方输入",
+    "viewPrompt": "查看提示词"
+  },
+  "ResultSection": {
+    "tooltip-light": "插入人像布光提示词（电影光效、暮光光束等）",
+    "prompt-light": "人像布光",
+    "tooltip-polish": "插入画质增强提示词（分辨率增强/细节锐化/艺术风格强化）",
+    "prompt-polish": "画质优化",
+    "insertSuccess": "已插入提示词",
+    "tooltip-negative": "复制负面提示词到剪贴板（避免常见瑕疵）",
+    "prompt-negative": "负面词",
+    "prompt": "提示词",
+    "button-copy": "复制",
+    "clearSuccess": "已清空",
+    "promptLengthHint": "建议 ≤ 380 字符：超长会降低模型复现的稳定性",
+    "undo": "撤销",
+    "button-clear": "清空",
+    "tooltip-translate": "输入任意语言，自动翻译为英文并插入",
+    "button-translate": "翻译",
+    "translateSuccess": "已翻译并插入",
+    "translateEmptyError": "请输入内容",
+    "translateFailError": "翻译失败",
+    "tooltip-randomColor": "随机替换颜色词",
+    "button-randomcolor": "随机换色",
+    "prompt-translation": "提示词译文",
+    "translating": "翻译中…",
+    "randomColor-success": "已替换 {count} 处颜色词",
+    "randomColor-noMatch": "没有可替换的颜色词",
+    "translateLabel": "翻译并插入",
+    "placeholder-prompt": "点标签自动拼好，也可以直接在这里写",
+    "placeholder-translate": "例：夕阳下的猫",
+    "autoTranslate": "开启自动译文",
+    "translationPrivacy": "自动译文默认关闭。点击翻译或开启自动译文后，待译文本会发送给 Google、微软 Edge、有道或 MyMemory。",
+    "quickPresets": "快捷增强",
+    "localLibraryLabel": "本地词库"
+  },
+  "CopyToClipboard": {
+    "empty": "内容为空，无需复制",
+    "unsupported": "当前浏览器不支持剪贴板操作，请尝试手动复制或使用其他浏览器",
+    "success": "已复制，可粘贴至 AI 绘画工具",
+    "failure": "复制失败，请手动复制"
+  },
+  "feedback": {
+    "feedback1": "反馈与建议",
+    "feedback2": "如果你在使用过程中遇到了问题，或者有任何建议和想法，欢迎随时告诉我！你的反馈将直接影响到未来功能的开发和改进，帮助我们一起打造更符合大家需求的工具。",
+    "feedback3": "请详细描述一下你的使用场景或遇到的问题，或者分享你的创意想法。我会认真看每一条反馈，并尽快做出调整和优化。",
+    "reaction0": "赞一个",
+    "reaction1": "支持下",
+    "reaction2": "有点酷",
+    "reaction3": "啥玩意",
+    "reaction4": "看不懂",
+    "placeholder": "请留言，无需登录（填写邮箱可获得回复提醒）"
+  },
+  "Home": {
+    "h1": "IMGPrompt · 看图<hl>点选</hl>，组合 AI 提示词",
+    "tagline": "5000+ 带图双语标签 · 适配 Midjourney / FLUX / GPT-Image / Veo / Kling"
+  },
+  "FAQ": {
+    "title": "AI 提示词编辑器常见问题",
+    "q1": {
+      "question": "IMGPrompt 是什么？可以用来写 AI 绘图提示词吗？",
+      "answer": "IMGPrompt 是免费的图像和视频提示词编辑器。你可以搜索双语图卡、点选标签并编辑英文提示词，再复制到 Midjourney、FLUX、GPT Image 或其他图像生成工具。"
+    },
+    "q2": {
+      "question": "IMGPrompt 免费吗？提示词会上传吗？",
+      "answer": "网页编辑器免费，无需登录。提示词编辑和词库导入在浏览器本地处理。自动译文默认关闭。点击翻译或开启自动译文会把待译文字发给第三方翻译服务。"
+    },
+    "q7": {
+      "question": "可以导入自己的提示词词库吗？",
+      "answer": "可以。在编辑器底部展开「本地词库」，导入不超过 2 MB 的 JSON 文件。导入的标签会出现在相应分类、搜索结果和联想词里，词库保存在当前浏览器。"
+    },
+    "q8": {
+      "question": "可以为 Veo、Kling 或 Runway 写视频提示词吗？",
+      "answer": "可以。先描述起始画面，再写主体动作和镜头运动。把写好的提示词复制到视频生成工具，并按所用模型的要求调整参数。"
+    },
+    "q9": {
+      "question": "不会英文也能写提示词吗？",
+      "answer": "可以用当前界面语言搜索和点选双语标签，编辑器会插入对应的英文。已有完整描述时，展开「翻译并插入」，即可把描述翻成英文并加入提示词。"
+    }
+  },
+  "Schema": {
+    "featureList": [
+      "完全免费 + 开源（MIT），无需登录",
+      "图像模型：Midjourney、FLUX、Nano Banana、GPT-image-2、Stable Diffusion、DALL·E",
+      "视频模型：Veo、Kling、Runway、Hailuo、Seedance",
+      "18 种语言界面 + 中英双语标签，无需英文基础",
+      "点选式标签组合提示词",
+      "内置布光与画质增强预设",
+      "精选负面提示词库",
+      "一键翻译为英文",
+      "智能标签推荐",
+      "实时 380 字符计数",
+      "自定义标签",
+      "GitHub 开源",
+      "Windows / macOS / Linux 桌面客户端"
+    ]
+  },
+  "Nav": {
+    "guide": "指南",
+    "otherTools": "更多工具",
+    "legendtalk": "AI 思想家圆桌",
+    "aishort": "AI Short",
+    "tools": "AI 工具箱",
+    "community": "社区与交流群",
+    "github": "在 GitHub 上查看",
+    "theme": "切换明暗主题",
+    "language": "选择语言",
+    "languageSearch": "搜索语言",
+    "languageEmpty": "没有匹配的语言",
+    "languagePerLocaleNote": "提示词按语言分别保存：切换语言会切到该语言上次的编辑现场",
+    "skipToPrompt": "跳至主要内容",
+    "qq": "QQ 群",
+    "learndata": "LearnData 开源笔记",
+    "primary": "主导航",
+    "close": "关闭",
+    "hub365": "365 开源计划"
+  },
+  "Guide": {
+    "fallbackNotice": "本页暂未翻译成你的语言，当前显示可用版本。"
+  },
+  "Footer": {
+    "signature": "免费开源 · 无需登录 · 全程在你的浏览器里运行"
+  }
+}
