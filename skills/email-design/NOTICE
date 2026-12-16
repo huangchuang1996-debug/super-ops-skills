@@ -1,0 +1,5 @@
+来源 arnavpuri/designskills skills/email-design，MIT（Copyright (c) 2026 Arnav Puri），交叉并行线1cy视觉六轮安装。
+- Figma MCP 面已剔除，整类禁用；不调用任何 API/账号/付费服务，只产出本地 HTML 草稿。
+- design-context 文件缺失时用自店品牌契约/用户给定色值，不虚构品牌色。
+- 文中宽度/体积/客户端兼容数字为外部经验值，发送前须以目标邮箱客户端实测复核，不作五店参数。
+- 真实发送/订阅名单使用/ESP 配置须用户批准；退订与合规口径以现行规则原文为准。

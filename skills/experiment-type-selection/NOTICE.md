@@ -1,0 +1,5 @@
+# NOTICE
+
+Source: LVTD-LLC skills plugin (via hashgraph-online/awesome-codex-plugins) plugins/LVTD-LLC/skills/skills/experiment-type-selection (MIT, Copyright (c) 2026 LVTD LLC), distilled/paraphrased from Leemay Nassery, Practical A/B Testing — method reference only, no endorsement/impersonation, not a substitute for the book.
+
+Local rules: narrow use only — choosing superiority vs non-inferiority vs equivalence vs A/B/n vs holdback when the question is "not worse / roughly same / durable", which installed ab-testing/ab-test-analysis do not cover. General A/B design and readout stay with ab-testing/ab-test-analysis/stats-reviewer. Non-inferiority/equivalence margins must be set from five-store economics before seeing results, never copied from external examples; external numbers/benchmarks banned, not five-store parameters; store data reference only, cross-verify before decisions. Product/online-experiment population does not transfer directly to five stores; real price/package/page changes require approval.

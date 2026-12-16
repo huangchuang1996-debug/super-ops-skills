@@ -1,0 +1,3 @@
+# NOTICE
+Source: asgard-ai-platform/skills ecom-promo-roi, MIT (LICENSE included). Installed 2026-12-11, cross-parallel line 1lf price/promo round 16. Pure Markdown, no scripts/API/account/payment. Examples not copied.
+Rules: external numbers/benchmarks banned; baseline must be own-store comparable window/control, store data reference only, empty never zero; judge by redemption/sign-off net amount, unredeemed booked as liability, refund/expiry backfilled to original batch; attribution vs incrementality two columns, no control no credit; Taiwan e-commerce population does not transfer to five stores; real promo launch/price change/spending needs approval.

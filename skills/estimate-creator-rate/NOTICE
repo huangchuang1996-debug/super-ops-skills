@@ -1,0 +1,7 @@
+# NOTICE — estimate-creator-rate
+
+- 来源：swan-gtm/gtm-skills（skills/maxwell-nimmo/estimate-creator-rate），许可 MIT（LICENSE 随附，Copyright (c) 2026 Swan）。
+- 安装内容：仅纯 Markdown 技能文档（SKILL.md，92 行），无脚本、无 API、无抓取、无 MCP、无连接器。
+- 内容：加权互动 + CPM 锚双模型 initial / budget / max 报价带。
+- 纪律：外部 CPM / 权重数字禁用；权重与 CPM 锚须以用户自有已成交达人合作数据校准，未校准前只出结构、不出报价；B2B LinkedIn 总体不平移五店探店；真实报价、签约、付款须经用户批准。
+- 与 influencer-negotiation-playbook、creator-procurement-ledger 部分重叠，双模型报价带为窄增量。
