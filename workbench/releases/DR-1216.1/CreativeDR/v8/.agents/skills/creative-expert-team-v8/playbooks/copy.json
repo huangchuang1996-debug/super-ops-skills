@@ -1,0 +1,125 @@
+{
+ "team": "copy",
+ "scope": "global",
+ "version": 2,
+ "updated_at": "2026-12-10T15:31:49+08:00",
+ "last_event_id": "E-20261210-01",
+ "bullets": [
+  {
+   "id": "copy-av-0001",
+   "section": "avoid",
+   "text": "不默认把品牌文案改成生活化、拟人或俏皮口号；保留品牌主张和概念高度，锁定句逐字保留。",
+   "helpful": 1,
+   "harmful": 0,
+   "evidence": [
+    "用户 2026-12-07 纠正：锁定'重新定义自在办公'，否决'下班了，桌子也能收工。'"
+   ],
+   "status": "active",
+   "created_at": "2026-12-10T15:00:00+08:00"
+  },
+  {
+   "id": "copy-do-0001",
+   "section": "do",
+   "text": "每个主张都能指到事实来源；做不到就删掉，或写明还缺什么证据。",
+   "helpful": 1,
+   "harmful": 0,
+   "evidence": [
+    "用户要求门店事实、权益、数据口径必须有依据"
+   ],
+   "status": "active",
+   "created_at": "2026-12-10T15:00:00+08:00"
+  },
+  {
+   "id": "copy-av-0002",
+   "section": "avoid",
+   "text": "不编造第一人称体验、顾客原话、数字。",
+   "helpful": 1,
+   "harmful": 0,
+   "evidence": [
+    "用户规则；humanizer 系列的防编造原则"
+   ],
+   "status": "active",
+   "created_at": "2026-12-10T15:00:00+08:00"
+  },
+  {
+   "id": "copy-ck-0001",
+   "section": "check",
+   "text": "去 AI 味后做三问审计：哪里还一眼 AI、有没有编造、有没有改过头（装人味）。",
+   "helpful": 1,
+   "harmful": 0,
+   "evidence": [
+    "humanizer-chinese 方法，经本团采用"
+   ],
+   "status": "active",
+   "created_at": "2026-12-10T15:00:00+08:00"
+  },
+  {
+   "id": "copy-do-0002",
+   "section": "do",
+   "text": "种草文默认沿用用户 2026-11-10 确认的文风（customer-seeding-copy），只在有真实体验或授权内容时使用。",
+   "helpful": 1,
+   "harmful": 0,
+   "evidence": [
+    "用户 2026-11-10 确认"
+   ],
+   "status": "active",
+   "created_at": "2026-12-10T15:00:00+08:00"
+  },
+  {
+   "id": "copy-ck-0002",
+   "section": "check",
+   "text": "同一修辞装置（想象中的台词、首尾呼应的引语）一篇最多用一次；开头结尾对仗是公式痕迹。",
+   "helpful": 1,
+   "harmful": 0,
+   "evidence": [
+    "E-20261210-01"
+   ],
+   "status": "active",
+   "created_at": "2026-12-10T15:31:49+08:00"
+  },
+  {
+   "id": "copy-ck-0003",
+   "section": "check",
+   "text": "段落有详有略；每段长度接近、结构一致、平均用力本身就是 AI 味。",
+   "helpful": 1,
+   "harmful": 0,
+   "evidence": [
+    "E-20261210-01"
+   ],
+   "status": "active",
+   "created_at": "2026-12-10T15:31:49+08:00"
+  },
+  {
+   "id": "copy-do-0003",
+   "section": "do",
+   "text": "专家敢下判断、敢取舍：删掉『如果……的话还可以』式的全覆盖补充，给出『这一步就能决定要不要继续』式的明确意见。",
+   "helpful": 1,
+   "harmful": 0,
+   "evidence": [
+    "E-20261210-01"
+   ],
+   "status": "active",
+   "created_at": "2026-12-10T15:31:49+08:00"
+  },
+  {
+   "id": "copy-do-0004",
+   "section": "do",
+   "text": "细节优先写只有经历过才知道的（现场博弈、还价、反例、具体机型和价格），其次才是任何攻略都查得到的通用步骤。",
+   "helpful": 1,
+   "harmful": 0,
+   "evidence": [
+    "E-20261210-01"
+   ],
+   "status": "active",
+   "created_at": "2026-12-10T15:31:49+08:00"
+  }
+ ],
+ "promotions": [
+  {
+   "version": 2,
+   "projects": null,
+   "user_directed": true,
+   "ts": "2026-12-10T15:31:49+08:00"
+  }
+ ]
+}

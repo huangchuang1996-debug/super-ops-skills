@@ -1,0 +1,81 @@
+{
+ "team": "image",
+ "scope": "global",
+ "version": 1,
+ "updated_at": "2026-12-10T15:00:00+08:00",
+ "last_event_id": null,
+ "bullets": [
+  {
+   "id": "image-av-0001",
+   "section": "avoid",
+   "text": "不擅自重绘原菜品、Logo、已确认文字或主结构；局部修改保护原前景，不拉伸变形。",
+   "helpful": 1,
+   "harmful": 0,
+   "evidence": [
+    "用户多次最强烈的纠正（2026-10-15 梳理）"
+   ],
+   "status": "active",
+   "created_at": "2026-12-10T15:00:00+08:00"
+  },
+  {
+   "id": "image-av-0002",
+   "section": "avoid",
+   "text": "配图必须和本篇内容是同一个任务，只和行业泛泛相关的图不用。",
+   "helpful": 1,
+   "harmful": 0,
+   "evidence": [
+    "用户 2026-12-08 指出杯子图与聚餐准备笔记无关"
+   ],
+   "status": "active",
+   "created_at": "2026-12-10T15:00:00+08:00"
+  },
+  {
+   "id": "image-do-0001",
+   "section": "do",
+   "text": "参考要落实到构图、信息层级、字体、光影、质感、真实感和系列风格，不只是把素材摆上去。",
+   "helpful": 1,
+   "harmful": 0,
+   "evidence": [
+    "2026-10-15 梳理"
+   ],
+   "status": "active",
+   "created_at": "2026-12-10T15:00:00+08:00"
+  },
+  {
+   "id": "image-do-0002",
+   "section": "do",
+   "text": "普通作图先用原生生图出参考并展示；明确要求 PS 或 Pixelmator 才打开编辑器。",
+   "helpful": 1,
+   "harmful": 0,
+   "evidence": [
+    "用户 2026-10-15 偏好修正"
+   ],
+   "status": "active",
+   "created_at": "2026-12-10T15:00:00+08:00"
+  },
+  {
+   "id": "image-do-0003",
+   "section": "do",
+   "text": "一张张独立交图，除非明确要求拼接。",
+   "helpful": 1,
+   "harmful": 0,
+   "evidence": [
+    "2026-10-15、2026-10-19 记录"
+   ],
+   "status": "active",
+   "created_at": "2026-12-10T15:00:00+08:00"
+  },
+  {
+   "id": "image-ck-0001",
+   "section": "check",
+   "text": "检查裁切、Logo 完整、比例、出血、留白、中文、像素质量；标注 300ppi 不等于真清晰。",
+   "helpful": 1,
+   "harmful": 0,
+   "evidence": [
+    "2026-10-15 梳理"
+   ],
+   "status": "active",
+   "created_at": "2026-12-10T15:00:00+08:00"
+  }
+ ]
+}

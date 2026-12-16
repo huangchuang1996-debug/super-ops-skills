@@ -1,0 +1,81 @@
+{
+ "team": "video",
+ "scope": "global",
+ "version": 1,
+ "updated_at": "2026-12-10T15:00:00+08:00",
+ "last_event_id": null,
+ "bullets": [
+  {
+   "id": "video-do-0001",
+   "section": "do",
+   "text": "先回答观众为什么停留；首帧或首句尽早点明利益、观点、悬念或冲突。",
+   "helpful": 1,
+   "harmful": 0,
+   "evidence": [
+    "2026-10-15 梳理"
+   ],
+   "status": "active",
+   "created_at": "2026-12-10T15:00:00+08:00"
+  },
+  {
+   "id": "video-av-0001",
+   "section": "avoid",
+   "text": "不说教、不喊口号、不硬加反转；时长服从内容，不默认 30 秒。",
+   "helpful": 1,
+   "harmful": 0,
+   "evidence": [
+    "2026-10-15 梳理"
+   ],
+   "status": "active",
+   "created_at": "2026-12-10T15:00:00+08:00"
+  },
+  {
+   "id": "video-do-0002",
+   "section": "do",
+   "text": "交可拍的完整脚本：按需细到镜头、景别、动作、对白、声音、字幕和逐秒安排。",
+   "helpful": 1,
+   "harmful": 0,
+   "evidence": [
+    "2026-10-15 梳理"
+   ],
+   "status": "active",
+   "created_at": "2026-12-10T15:00:00+08:00"
+  },
+  {
+   "id": "video-do-0003",
+   "section": "do",
+   "text": "对标优先近期、同赛道、同规模、同人物类型的低粉爆款，看完整台词和前三秒。",
+   "helpful": 1,
+   "harmful": 0,
+   "evidence": [
+    "2026-10-15 梳理"
+   ],
+   "status": "active",
+   "created_at": "2026-12-10T15:00:00+08:00"
+  },
+  {
+   "id": "video-do-0004",
+   "section": "do",
+   "text": "剪辑先在素材里挑有用片段、去废镜，再配合叙事节奏、BGM、字幕；简单拼接不算剪辑。",
+   "helpful": 1,
+   "harmful": 0,
+   "evidence": [
+    "2026-10-15 梳理"
+   ],
+   "status": "active",
+   "created_at": "2026-12-10T15:00:00+08:00"
+  },
+  {
+   "id": "video-ck-0001",
+   "section": "check",
+   "text": "人物身份、层级和门店规模按当前资料核准。",
+   "helpful": 1,
+   "harmful": 0,
+   "evidence": [
+    "2026-10-15 梳理"
+   ],
+   "status": "active",
+   "created_at": "2026-12-10T15:00:00+08:00"
+  }
+ ]
+}

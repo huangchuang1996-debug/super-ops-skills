@@ -1,0 +1,22 @@
+loaded sr=22050 samples=88200 duration=4.000s max_amp=1.000
+tempo=117.454 beats=[0.5340589569160997, 1.0216780045351475, 1.5325170068027212, 2.020136054421769, 2.5309750566893423, 3.01859410430839, 3.5294331065759637]
+onsets=[0.09287981859410431, 0.5108390022675737, 1.0216780045351475, 1.509297052154195, 2.020136054421769, 2.507755102040816, 3.01859410430839, 3.5062131519274375]
+--- beats vs expected_all [0.0, 0.5, 1.0, 1.5, 2.0, 2.5, 3.0, 3.5] ---
+expected 0.0s nearest 0.534s err +0.534s within0.05=False
+expected 0.5s nearest 0.534s err +0.034s within0.05=True
+expected 1.0s nearest 1.022s err +0.022s within0.05=True
+expected 1.5s nearest 1.533s err +0.033s within0.05=True
+expected 2.0s nearest 2.020s err +0.020s within0.05=True
+expected 2.5s nearest 2.531s err +0.031s within0.05=True
+expected 3.0s nearest 3.019s err +0.019s within0.05=True
+expected 3.5s nearest 3.529s err +0.029s within0.05=True
+--- onsets vs expected_all [0.0, 0.5, 1.0, 1.5, 2.0, 2.5, 3.0, 3.5] ---
+expected 0.0s nearest 0.093s err +0.093s within0.05=False
+expected 0.5s nearest 0.511s err +0.011s within0.05=True
+expected 1.0s nearest 1.022s err +0.022s within0.05=True
+expected 1.5s nearest 1.509s err +0.009s within0.05=True
+expected 2.0s nearest 2.020s err +0.020s within0.05=True
+expected 2.5s nearest 2.508s err +0.008s within0.05=True
+expected 3.0s nearest 3.019s err +0.019s within0.05=True
+expected 3.5s nearest 3.506s err +0.006s within0.05=True
+{"tempo": 117.45383522727273, "beats": [0.5340589569160997, 1.0216780045351475, 1.5325170068027212, 2.020136054421769, 2.5309750566893423, 3.01859410430839, 3.5294331065759637], "onsets": [0.09287981859410431, 0.5108390022675737, 1.0216780045351475, 1.509297052154195, 2.020136054421769, 2.507755102040816, 3.01859410430839, 3.5062131519274375]}

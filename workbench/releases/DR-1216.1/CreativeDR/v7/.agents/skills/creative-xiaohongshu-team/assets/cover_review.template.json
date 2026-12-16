@@ -1,0 +1,94 @@
+{
+  "schema_version": "6.2",
+  "template_note": "For a 6.2 cover contract. Actual image/title and thumbnail observations are required. Internal review, explicit user feedback and measured performance are separate; unknown user direction and unmeasured performance may accompany a reviewed candidate. This template is not approval.",
+  "contract_sha256": "",
+  "reviewer": {
+    "role": "",
+    "mode": "self_review",
+    "method": "",
+    "run_ref": ""
+  },
+  "overall_decision": "not_reviewed",
+  "blocking_issues": [
+    "Final images have not been reviewed."
+  ],
+  "pages": [
+    {
+      "page_id": "p01",
+      "file_sha256": "",
+      "opened_final_file": false,
+      "observed_visual": "",
+      "checks": {
+        "image_text_relation": {
+          "status": "not_reviewed",
+          "reason": ""
+        },
+        "readability": {
+          "status": "not_reviewed",
+          "reason": ""
+        },
+        "brand_fit": {
+          "status": "not_reviewed",
+          "reason": ""
+        },
+        "factual_alignment": {
+          "status": "not_reviewed",
+          "reason": ""
+        },
+        "visual_quality": {
+          "status": "not_reviewed",
+          "reason": ""
+        }
+      },
+      "blocking_issues": [
+        "This final page has not been opened or reviewed."
+      ],
+      "decision": "not_reviewed"
+    }
+  ],
+  "cover_review": {
+    "cover_page_id": "p01",
+    "file_sha256": "",
+    "cover_and_title_observed": "",
+    "full_size_view": {
+      "opened": false,
+      "display_condition": "",
+      "observation": ""
+    },
+    "thumbnail_view": {
+      "opened": false,
+      "width_px": null,
+      "display_condition": "",
+      "observation": ""
+    },
+    "checks": {
+      "promise_fulfillment": {
+        "status": "not_reviewed",
+        "reason": ""
+      },
+      "appearance_suitability": {
+        "status": "not_reviewed",
+        "reason": ""
+      },
+      "content_type_fit": {
+        "status": "not_reviewed",
+        "reason": ""
+      }
+    },
+    "blocking_issues": [
+      "Actual cover and title have not been reviewed."
+    ],
+    "decision": "not_reviewed"
+  },
+  "user_direction": "unknown",
+  "user_direction_evidence": "",
+  "performance_evidence": {
+    "status": "unmeasured",
+    "scope": "This candidate has not been published or measured.",
+    "source_refs": [],
+    "observations": "",
+    "limitations": [
+      "No observed click performance; reference popularity is not this candidate performance."
+    ]
+  }
+}

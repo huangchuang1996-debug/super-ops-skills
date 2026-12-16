@@ -1,0 +1,69 @@
+{
+ "team": "cover",
+ "scope": "global",
+ "version": 1,
+ "updated_at": "2026-12-10T15:00:00+08:00",
+ "last_event_id": null,
+ "bullets": [
+  {
+   "id": "cover-av-0001",
+   "section": "avoid",
+   "text": "非广告内容不用理想化商业摄影语法：生成的整齐家人、摆满的菜、暖金侧光、木窗绿植加宋体大标题。",
+   "helpful": 1,
+   "harmful": 0,
+   "evidence": [
+    "用户 2026-12-08 否决家庭聚餐封面：一眼 AI 味、不适合小红书高点击封面"
+   ],
+   "status": "active",
+   "created_at": "2026-12-10T15:00:00+08:00"
+  },
+  {
+   "id": "cover-do-0001",
+   "section": "do",
+   "text": "动手前先看目标平台同类内容的真实封面，并把候选和它们一起放进信息流对比板盲审。",
+   "helpful": 1,
+   "harmful": 0,
+   "evidence": [
+    "V7 审计 2026-12-08：参考只有饭店宣传图和停车导视，没有小红书封面"
+   ],
+   "status": "active",
+   "created_at": "2026-12-10T15:00:00+08:00"
+  },
+  {
+   "id": "cover-do-0002",
+   "section": "do",
+   "text": "主标题说出这一篇独有的所得；品牌情绪句不压过读者要的实用信息。",
+   "helpful": 1,
+   "harmful": 0,
+   "evidence": [
+    "V7 审计 2026-12-08：主标题没有显示这篇的具体所得"
+   ],
+   "status": "active",
+   "created_at": "2026-12-10T15:00:00+08:00"
+  },
+  {
+   "id": "cover-av-0002",
+   "section": "avoid",
+   "text": "大色块、空模板、占位画面不当成品。",
+   "helpful": 1,
+   "harmful": 0,
+   "evidence": [
+    "用户 2026-12-07/08 明确不满大色块、缺乏美感的生图"
+   ],
+   "status": "active",
+   "created_at": "2026-12-10T15:00:00+08:00"
+  },
+  {
+   "id": "cover-ck-0001",
+   "section": "check",
+   "text": "约 240px 宽缩略图下，主标题能读出、锚点一眼可见；文字不超过三层。",
+   "helpful": 1,
+   "harmful": 0,
+   "evidence": [
+    "用户偏好：小屏减少文案、保证可读（2026-10-15 梳理）"
+   ],
+   "status": "active",
+   "created_at": "2026-12-10T15:00:00+08:00"
+  }
+ ]
+}

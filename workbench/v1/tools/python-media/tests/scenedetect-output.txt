@@ -1,0 +1,13 @@
+/home/hatch/workspace/media-production-runtime/v1/tools/python-media/tests/test_scenedetect.py:6: DeprecationWarning: get_seconds() is deprecated, use the `seconds` property instead.
+  print(f"scene {i}: start={s.get_seconds():.3f}s end={e.get_seconds():.3f}s start_frame={s.get_frames()} end_frame={e.get_frames()}")
+/home/hatch/workspace/media-production-runtime/v1/tools/python-media/tests/test_scenedetect.py:6: DeprecationWarning: get_frames() is deprecated, use the `frame_num` property instead.
+  print(f"scene {i}: start={s.get_seconds():.3f}s end={e.get_seconds():.3f}s start_frame={s.get_frames()} end_frame={e.get_frames()}")
+/home/hatch/workspace/media-production-runtime/v1/tools/python-media/tests/test_scenedetect.py:7: DeprecationWarning: get_seconds() is deprecated, use the `seconds` property instead.
+  cuts=[float(s.get_seconds()) for s,e in scenes[1:]] if len(scenes)>1 else []
+/home/hatch/workspace/media-production-runtime/v1/tools/python-media/tests/test_scenedetect.py:9: DeprecationWarning: get_seconds() is deprecated, use the `seconds` property instead.
+  print(json.dumps({"scenes": [[float(s.get_seconds()), float(e.get_seconds())] for s,e in scenes], "cuts": cuts}))
+scenes=2
+scene 0: start=0.000s end=3.000s start_frame=0 end_frame=90
+scene 1: start=3.000s end=6.000s start_frame=90 end_frame=180
+cuts=[3.0] expected=[3.0] errors=[0.0]
+{"scenes": [[0.0, 3.0], [3.0, 6.0]], "cuts": [3.0]}

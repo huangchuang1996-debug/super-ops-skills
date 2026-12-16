@@ -1,0 +1,69 @@
+{
+ "team": "copy",
+ "scope": "global",
+ "version": 1,
+ "updated_at": "2026-12-10T15:00:00+08:00",
+ "last_event_id": null,
+ "bullets": [
+  {
+   "id": "copy-av-0001",
+   "section": "avoid",
+   "text": "不默认把品牌文案改成生活化、拟人或俏皮口号；保留品牌主张和概念高度，锁定句逐字保留。",
+   "helpful": 1,
+   "harmful": 0,
+   "evidence": [
+    "用户 2026-12-07 纠正：锁定'重新定义自在办公'，否决'下班了，桌子也能收工。'"
+   ],
+   "status": "active",
+   "created_at": "2026-12-10T15:00:00+08:00"
+  },
+  {
+   "id": "copy-do-0001",
+   "section": "do",
+   "text": "每个主张都能指到事实来源；做不到就删掉，或写明还缺什么证据。",
+   "helpful": 1,
+   "harmful": 0,
+   "evidence": [
+    "用户要求门店事实、权益、数据口径必须有依据"
+   ],
+   "status": "active",
+   "created_at": "2026-12-10T15:00:00+08:00"
+  },
+  {
+   "id": "copy-av-0002",
+   "section": "avoid",
+   "text": "不编造第一人称体验、顾客原话、数字。",
+   "helpful": 1,
+   "harmful": 0,
+   "evidence": [
+    "用户规则；humanizer 系列的防编造原则"
+   ],
+   "status": "active",
+   "created_at": "2026-12-10T15:00:00+08:00"
+  },
+  {
+   "id": "copy-ck-0001",
+   "section": "check",
+   "text": "去 AI 味后做三问审计：哪里还一眼 AI、有没有编造、有没有改过头（装人味）。",
+   "helpful": 1,
+   "harmful": 0,
+   "evidence": [
+    "humanizer-chinese 方法，经本团采用"
+   ],
+   "status": "active",
+   "created_at": "2026-12-10T15:00:00+08:00"
+  },
+  {
+   "id": "copy-do-0002",
+   "section": "do",
+   "text": "种草文默认沿用用户 2026-11-10 确认的文风（customer-seeding-copy），只在有真实体验或授权内容时使用。",
+   "helpful": 1,
+   "harmful": 0,
+   "evidence": [
+    "用户 2026-11-10 确认"
+   ],
+   "status": "active",
+   "created_at": "2026-12-10T15:00:00+08:00"
+  }
+ ]
+}

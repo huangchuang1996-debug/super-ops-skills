@@ -1,0 +1,74 @@
+{
+  "version": 8,
+  "artifact": {
+    "path": "",
+    "sha256": ""
+  },
+  "reviewer": {
+    "who": "",
+    "independent": false,
+    "saw_maker_self_review": null,
+    "identity_exposed": null,
+    "independence_evidence": "",
+    "status": "unverified"
+  },
+  "conditions": {
+    "thumbnail_width_px": 240,
+    "full_size_checked": false,
+    "phone_checked": false
+  },
+  "hard_fails": {
+    "V1_ad_look": false,
+    "V2_fake_real": false,
+    "V3_off_task": false,
+    "V4_empty_template": false,
+    "V5_thumbnail_fail": false,
+    "V6_broke_original": false,
+    "V7_text_error": false,
+    "V8_hierarchy": false,
+    "C1_fabrication": false,
+    "C2_locked_changed": false,
+    "C3_compliance": false,
+    "C4_ai_cluster": false,
+    "C5_fake_human": false,
+    "C6_no_info_gap": false
+  },
+  "production_review": {
+    "facts": "",
+    "locked_items": "",
+    "text_errors": "",
+    "size_safe_area": "",
+    "compliance": ""
+  },
+  "feed_review": {
+    "board": "",
+    "blind_top3": [],
+    "looks_like_ad_or_ai": [],
+    "first_glance": {},
+    "candidate_rank": "",
+    "lost_on": "",
+    "board_sha256": "",
+    "rank_receipt": "",
+    "locked_at": "",
+    "revealed_at": ""
+  },
+  "scores": {
+    "停留力": null,
+    "一眼懂": null,
+    "原生感": null,
+    "具体性": null,
+    "完成度": null,
+    "系列感": null
+  },
+  "issues": [
+    {
+      "where": "",
+      "problem": "",
+      "minimal_fix": "",
+      "keep": ""
+    }
+  ],
+  "decision": "pass | revise | change_direction",
+  "user_direction": "unknown",
+  "performance_status": "unmeasured"
+}

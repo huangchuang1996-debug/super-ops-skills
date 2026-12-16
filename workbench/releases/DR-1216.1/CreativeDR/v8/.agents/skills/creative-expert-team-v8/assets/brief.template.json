@@ -1,0 +1,37 @@
+{
+  "version": 8,
+  "client": "",
+  "project": "",
+  "platform": "xiaohongshu",
+  "content_type": "探店实拍 | 清单攻略 | 单品种草 | 对比测评 | 情绪故事 | 节日活动 | 知识解释 | 品牌主张",
+  "deliverables": [],
+  "feed_test": {
+    "reader_situation": "目标读者在哪个信息流、什么情境下刷到",
+    "click_reason": "他会因为哪一个具体理由点开",
+    "why_believe": "真实对象、具体数字或可核实事实"
+  },
+  "reader_payoff": "",
+  "test_variable": {
+    "name": "cover_promise | hook | topic_angle",
+    "baseline_ref": "Devin 提供的本店同平台近 4 周基线",
+    "hypothesis": ""
+  },
+  "facts_ref": {"file": "", "version": ""},
+  "attribution_key": "",
+  "assets": {
+    "real": [{"path": "", "subject": "", "source": "实拍 | 授权UGC | 品牌素材", "rights": ""}],
+    "missing": [],
+    "shot_list_needed": false
+  },
+  "locked": {"copy": [], "logo": true, "original_dishes": true, "structure": []},
+  "references_file": "research/references.json",
+  "directions": [
+    {"id": "A", "click_reason": "", "anchor": "", "asset": "", "title_position": "", "type_and_color": ""},
+    {"id": "B", "click_reason": "", "anchor": "", "asset": "", "title_position": "", "type_and_color": ""},
+    {"id": "C", "click_reason": "", "anchor": "", "asset": "", "title_position": "", "type_and_color": ""}
+  ],
+  "budget": {"cover_directions": 3, "cover_edit_rounds": 2, "page_principal": 1, "page_edits": 1},
+  "brand_voice_ref": "",
+  "acceptance": ["没有一票否决项", "信息流盲审中没有被认出像广告或 AI", "事实清单全部可核实"],
+  "authorization": {"publish": false, "upload_cloud": false}
+}

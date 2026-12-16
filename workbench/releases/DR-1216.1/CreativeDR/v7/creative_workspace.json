@@ -1,0 +1,6 @@
+{
+  "suite_version": "7",
+  "memory_root": "memory",
+  "market_catalog": ".agents/skills/creative-expert-team/assets/market_catalog_v7.json",
+  "note": "新工作区可直接使用。升级已有工作区时保留其memory_root与数据库，用V6兼容导入接口合并本包preferences-export-v7.json，勿覆盖已有记录。"
+}

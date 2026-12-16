@@ -1,0 +1,114 @@
+{
+  "release": "1.0.0",
+  "zip_sha256": "e7d538c66465673c79dc5a3243e4d7f34331b7372f7d2d3a119df1772da0a6e8",
+  "installed": [
+    {
+      "slug": "media-audio-beats",
+      "path": "workspace/custom-skills/media-audio-beats/SKILL.md",
+      "bytes": 823,
+      "sha256": "49896ed5686b83ca9cf2e62ccc7177caee819e63270522824d56fc7b1454b6b8"
+    },
+    {
+      "slug": "media-audio-source-track",
+      "path": "workspace/custom-skills/media-audio-source-track/SKILL.md",
+      "bytes": 766,
+      "sha256": "7a59ccef65c3abd5bf21ff9cc4cc975bf05320561066463e5b8eeadff90e4bf5"
+    },
+    {
+      "slug": "media-dance-choreography",
+      "path": "workspace/custom-skills/media-dance-choreography/SKILL.md",
+      "bytes": 1738,
+      "sha256": "af7763a27dfccf3aacc94ede19de7f293cd34ae4faf94739c97b90e8430783f6"
+    },
+    {
+      "slug": "media-hyperframes-components",
+      "path": "workspace/custom-skills/media-hyperframes-components/SKILL.md",
+      "bytes": 714,
+      "sha256": "d383f18a13e9d4283b208bfec445c3c8e48b481a788d81343646cbcd2977180d"
+    },
+    {
+      "slug": "media-hyperframes-local",
+      "path": "workspace/custom-skills/media-hyperframes-local/SKILL.md",
+      "bytes": 942,
+      "sha256": "627fbec158036940fe7dd434c03d83fc1c832903a73f69e8f720cdebfa88d5d5"
+    },
+    {
+      "slug": "media-image-editing",
+      "path": "workspace/custom-skills/media-image-editing/SKILL.md",
+      "bytes": 742,
+      "sha256": "ff9e1c474d89492c3070106eb4d2e40e300699be5f0a4db47c9e7fd52d03059e"
+    },
+    {
+      "slug": "media-image-export",
+      "path": "workspace/custom-skills/media-image-export/SKILL.md",
+      "bytes": 755,
+      "sha256": "d630f38a3bee0bfb3ecbee74407982b2e2759ce6528d6bdb1a62cfb272ddb8fd"
+    },
+    {
+      "slug": "media-motion-graphics",
+      "path": "workspace/custom-skills/media-motion-graphics/SKILL.md",
+      "bytes": 1203,
+      "sha256": "668ad4b2d781d4d70c2165aeebf9a3c18f6e1abd33d5b2a12fb02f8ce3756f61"
+    },
+    {
+      "slug": "media-motion-reference",
+      "path": "workspace/custom-skills/media-motion-reference/SKILL.md",
+      "bytes": 1007,
+      "sha256": "8f7ca3098d914f92d72c0b1604f040724a9ab24114e132fb03f8e9150dff6d7f"
+    },
+    {
+      "slug": "media-native-video",
+      "path": "workspace/custom-skills/media-native-video/SKILL.md",
+      "bytes": 1241,
+      "sha256": "bf49a6e47ba06e3997eb3736d7fca358ac599e94f4a15f1a5bd661adabdba550"
+    },
+    {
+      "slug": "media-production-router",
+      "path": "workspace/custom-skills/media-production-router/SKILL.md",
+      "bytes": 2089,
+      "sha256": "17276d7b5b70493cc0da3b957f620afb1e58968582fcf896193adbaa586f5d2b"
+    },
+    {
+      "slug": "media-reference-video",
+      "path": "workspace/custom-skills/media-reference-video/SKILL.md",
+      "bytes": 1151,
+      "sha256": "7e2699d123e956c11956461d784262ae5785a327933fffb69fd5c5b8d4ee8cf0"
+    },
+    {
+      "slug": "media-shot-assembly",
+      "path": "workspace/custom-skills/media-shot-assembly/SKILL.md",
+      "bytes": 1022,
+      "sha256": "f57452e9095387f0da67a127f02f9c232ff0f750a9e7dd7c187b72e13b6eb7a9"
+    },
+    {
+      "slug": "media-shot-measurement",
+      "path": "workspace/custom-skills/media-shot-measurement/SKILL.md",
+      "bytes": 692,
+      "sha256": "2fcce29043b97938683db5621dca38c1b32a3c5e08426fa4402644a632594a7b"
+    },
+    {
+      "slug": "media-slide-video",
+      "path": "workspace/custom-skills/media-slide-video/SKILL.md",
+      "bytes": 664,
+      "sha256": "ff326f4efcb9ba5e6ee2f947f62e281893606c2d74cc1b715b37aa3f76d84e46"
+    },
+    {
+      "slug": "media-transcript-captions",
+      "path": "workspace/custom-skills/media-transcript-captions/SKILL.md",
+      "bytes": 788,
+      "sha256": "73418f48e582d7d1fa4e2c7d645473ed19855cb069c9165a33bc7d19a8500704"
+    },
+    {
+      "slug": "media-video-qc",
+      "path": "workspace/custom-skills/media-video-qc/SKILL.md",
+      "bytes": 1225,
+      "sha256": "c5812f385238b75810a6579da6cdad85f8100b8c976c7a86cf52cd58e635e088"
+    },
+    {
+      "slug": "media-video-style-analysis",
+      "path": "workspace/custom-skills/media-video-style-analysis/SKILL.md",
+      "bytes": 734,
+      "sha256": "ff613a560c81113858964e89ebbcbdd83d9a11ad0dd5f9e4d9af4ed8ac8b87f3"
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "schema_version": "6.1",
+  "template_note": "Instantiate as reviews/deck_qc.json. Open each actual final image before writing observations. Obtain identities with editorial_gate.py hash. A self-review is allowed if honestly labeled. The script checks records, not their truth or aesthetic quality. Historical/general 6.1 template. For new Xiaohongshu cover work use cover_contract.template.json and cover_review.template.json (6.2).",
+  "contract_sha256": "",
+  "reviewer": {
+    "role": "",
+    "mode": "self_review",
+    "method": "",
+    "run_ref": ""
+  },
+  "overall_decision": "not_reviewed",
+  "blocking_issues": [
+    "Final images have not been reviewed."
+  ],
+  "pages": [
+    {
+      "page_id": "p01",
+      "file_sha256": "",
+      "opened_final_file": false,
+      "observed_visual": "",
+      "checks": {
+        "image_text_relation": {
+          "status": "not_reviewed",
+          "reason": ""
+        },
+        "readability": {
+          "status": "not_reviewed",
+          "reason": ""
+        },
+        "brand_fit": {
+          "status": "not_reviewed",
+          "reason": ""
+        },
+        "factual_alignment": {
+          "status": "not_reviewed",
+          "reason": ""
+        },
+        "visual_quality": {
+          "status": "not_reviewed",
+          "reason": ""
+        }
+      },
+      "blocking_issues": [
+        "This final page has not been opened or reviewed."
+      ],
+      "decision": "not_reviewed"
+    }
+  ]
+}
