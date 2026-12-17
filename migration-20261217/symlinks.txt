@@ -1,0 +1,18 @@
+# Symlinks in scope, EXCLUDED from filelist (link body/target not followed or packed via this list).
+# Recreate manually after unpacking if needed. node_modules symlinks included here.
+# Symlinks inside excluded .venv/__pycache__ are not listed.
+# count=13
+# format: <relative-to-~ path> -> <stored target>
+workspace/custom-skills/bang-motion/node_modules -> /home/hatch/workspace/workflow-node-audit-20261216/lastmile-wave1/_toolchain/node_modules
+workspace/custom-skills/blog-illustration/node_modules -> /home/hatch/workspace/workflow-node-audit-20261216/lastmile-wave1/_toolchain/node_modules
+workspace/custom-skills/design-taste/node_modules -> /home/hatch/workspace/workflow-node-audit-20261216/lastmile-wave1/_toolchain/node_modules
+workspace/custom-skills/editable-design/font-kit/node_modules -> /home/hatch/workspace/workflow-node-audit-20261216/lastmile-wave1/_toolchain/node_modules
+workspace/custom-skills/editable-design/scripts/node_modules -> /home/hatch/workspace/workflow-node-audit-20261216/lastmile-wave1/_toolchain/node_modules
+workspace/custom-skills/every-frame-is-code/render/node_modules -> /home/hatch/workspace/workflow-node-audit-20261216/lastmile-wave1/_toolchain/node_modules
+workspace/custom-skills/guizang-ppt-skill/node_modules -> /home/hatch/workspace/workflow-node-audit-20261216/lastmile-wave1/_toolchain/node_modules
+workspace/custom-skills/huashu-design/node_modules -> /home/hatch/workspace/workflow-node-audit-20261216/lastmile-wave1/_toolchain/node_modules
+workspace/custom-skills/moodreel/node_modules -> /home/hatch/workspace/workflow-node-audit-20261216/lastmile-wave1/_toolchain/node_modules
+workspace/custom-skills/raster-to-svg/node_modules -> /home/hatch/workspace/workflow-node-audit-20261216/lastmile-wave1/_toolchain/node_modules
+workspace/custom-skills/take-one/node_modules -> /home/hatch/workspace/workflow-node-audit-20261216/lastmile-wave1/_toolchain/node_modules
+workspace/custom-skills/video-analyze/node_modules -> /home/hatch/workspace/workflow-node-audit-20261216/lastmile-wave1/_toolchain/node_modules
+workspace/custom-skills/video-shotcraft/workbench/demosrc -> ../demos
