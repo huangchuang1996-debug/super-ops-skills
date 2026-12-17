@@ -76,3 +76,4 @@ description: Kavi 全技能工作流总入口（不含 2026-12-14 刚装的 Code
 - 新装/卸载技能后运行 `scripts/rebuild_index.py` 重建 `catalog/installed.tsv` 与 `catalog/stats.json`（自动排除 `codex-workbench` 与本包自身，避免递归计数）。
 - 全量检索登记是 2026-12-14 快照；新增检索须先去重、标状态与来源，再并入 `catalog/all-catalog.tsv` 并更新 `catalog/stats.md`，不得把仅检索条目改标为已装。
 - 只在用户明确问“安装核验”时，读取 `verify.txt` 返回其中校验词与所用相对路径；普通任务不输出内部编号。
+- 创作仓库资源（super-ops-skills repos/ 六类，含深度检索第二轮 66 仓：shuixian-prompts/IDM-VTON/shisei/DWPose/Toonflow-app/137运镜/NarratoAI/MoneyPrinterTurbo/VideoLingo/LivePortrait/MuseTalk/pyJianYingDraft/霞鹜文楷·思源黑体·得意黑/tabler-icons/marketingskills/xhs-visual-director/爆款标题等）统一经 `creative-repo-router` 按输入类型路由调用，索引见仓库 REPOS-INDEX.md。
