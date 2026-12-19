@@ -1,0 +1,180 @@
+{
+  "created": "2026-12-19 Asia/Shanghai",
+  "scope": "V01身份记忆+V02全部技能+V03蒸馏大脑+V04工作台(DR-1217/1216.1/PRISM-1217)；项目素材/五店库/运行环境不打包",
+  "part_size": "85MB",
+  "volumes": [
+    {
+      "name": "V01-core-identity-memory",
+      "source_paths": [
+        "AGENTS.md",
+        "SOUL.md",
+        "IDENTITY.md",
+        "USER.md",
+        "MEMORY.md",
+        "TOOLS.md",
+        "memory",
+        "dreams",
+        "config/skills.yaml",
+        "config/recent-skills.json",
+        "workspace/cron.d",
+        "workspace/goals/01/crons/minutely/prism-role01-feishu-listener-recovery__interval@15m.md",
+        "workspace/goals/feishu-five-store-data-database/crons/runonce/larkcli-refresh-token-check__runonce@2026-12-08T09:47:19.md",
+        "workspace/goals/no-api-skills-and-agent-workflow/crons/hourly/super-ops-brain-public-research-writeback__interval@4h.md",
+        "workspace/goals/no-api-skills-and-agent-workflow/crons/minutely/prism-m01-intake__interval@10m.md",
+        "workspace/goals/no-api-skills-and-agent-workflow/crons/runonce/blocked-repos-10am-report__runonce@2026-12-11T10:00:00.md",
+        "workspace/goals/no-api-skills-and-agent-workflow/crons/runonce/muse-twitter-skills-report-2026-11-23__runonce@2026-11-23T09:00:00.md",
+        "workspace/goals/super-ops-skills/crons/runonce/super-ops-skills-repo-check__runonce@2026-12-17T10:54:39.md",
+        "workspace/goals/01/GOAL.md",
+        "workspace/goals/10-dish-gif-series/GOAL.md",
+        "workspace/goals/12-a-b/GOAL.md",
+        "workspace/goals/15-second-vertical-solo-dance-mv/GOAL.md",
+        "workspace/goals/19/GOAL.md",
+        "workspace/goals/236/GOAL.md",
+        "workspace/goals/24/GOAL.md",
+        "workspace/goals/42/GOAL.md",
+        "workspace/goals/48/GOAL.md",
+        "workspace/goals/ai/GOAL.md",
+        "workspace/goals/aws-quick-offer-claim/GOAL.md",
+        "workspace/goals/business-model-research/GOAL.md",
+        "workspace/goals/cm16/GOAL.md",
+        "workspace/goals/creativedr/GOAL.md",
+        "workspace/goals/data-processing-handover/GOAL.md",
+        "workspace/goals/devin-for-startups-credit-application/GOAL.md",
+        "workspace/goals/dify-content-marketing/GOAL.md",
+        "workspace/goals/douyin-qipao-car-replica-video/GOAL.md",
+        "workspace/goals/douyin-selfie-remake-a-and-b/GOAL.md",
+        "workspace/goals/feishu-five-store-data-database/GOAL.md",
+        "workspace/goals/feishu-muse-two-way-backup/GOAL.md",
+        "workspace/goals/freefall/GOAL.md",
+        "workspace/goals/goal-2/GOAL.md",
+        "workspace/goals/goal-3/GOAL.md",
+        "workspace/goals/goal-4/GOAL.md",
+        "workspace/goals/goal-5/GOAL.md",
+        "workspace/goals/goal-6/GOAL.md",
+        "workspace/goals/goal-7/GOAL.md",
+        "workspace/goals/goal/GOAL.md",
+        "workspace/goals/grassland-highway-60-second-film/GOAL.md",
+        "workspace/goals/hanfu-garden-portraits-fan-and-lakeside/GOAL.md",
+        "workspace/goals/ip/GOAL.md",
+        "workspace/goals/jiangnan-gong-she-soft-decoration-upgrade/GOAL.md",
+        "workspace/goals/libtv-cli/GOAL.md",
+        "workspace/goals/model-02/GOAL.md",
+        "workspace/goals/model-03-gd/GOAL.md",
+        "workspace/goals/modelscope-amd-100-hour-gpu-claim/GOAL.md",
+        "workspace/goals/molab-gpu/GOAL.md",
+        "workspace/goals/muse/GOAL.md",
+        "workspace/goals/muselink/GOAL.md",
+        "workspace/goals/napoleon-cake-commercial-promo-design/GOAL.md",
+        "workspace/goals/no-api-skills-and-agent-workflow/GOAL.md",
+        "workspace/goals/one-hit-fashion-mv/GOAL.md",
+        "workspace/goals/prism-1217-m01/GOAL.md",
+        "workspace/goals/product-replacement-frame-series/GOAL.md",
+        "workspace/goals/renchangshun-suhanghui-gift-box-ding-sheng-cake-plating-preview/GOAL.md",
+        "workspace/goals/siri/GOAL.md",
+        "workspace/goals/spring-to-winter-four-season-keyframes/GOAL.md",
+        "workspace/goals/stockings-comparison-stills-purple-hanfu/GOAL.md",
+        "workspace/goals/suhanghui-01/GOAL.md",
+        "workspace/goals/super-ops-skills/GOAL.md",
+        "workspace/goals/two-store-2027-marketing-plans/GOAL.md",
+        "workspace/goals/windows-codex/GOAL.md",
+        "workspace/goals/year-end-party-dual-dance-video/GOAL.md",
+        "workspace/your_files/gpt-migration-20261219/docs",
+        "workspace/your_files/gpt-migration-20261219/README-迁移复用说明.md"
+      ],
+      "tar_entries": 208,
+      "parts": [
+        {
+          "file": "V01-core-identity-memory.tar.zst.part-00",
+          "bytes": 459258,
+          "sha256": "f3358aeb521df3bba85ba9f5bb856fb5d1cbba9cbfdf293b9a1a3c19e4a2cd4f"
+        }
+      ],
+      "total_bytes": 459258
+    },
+    {
+      "name": "V02-all-custom-skills-connectors",
+      "source_paths": [
+        "workspace/custom-skills",
+        "workspace/custom-connectors",
+        "workspace/custom-skills-quarantine"
+      ],
+      "tar_entries": 47145,
+      "parts": [
+        {
+          "file": "V02-all-custom-skills-connectors.tar.zst.part-00",
+          "bytes": 89128960,
+          "sha256": "c760a7942269e4b524a936e97ac3395abcd67d807db82f5fb82ec0bed97af6fe"
+        },
+        {
+          "file": "V02-all-custom-skills-connectors.tar.zst.part-01",
+          "bytes": 89128960,
+          "sha256": "588dee8055b376687a979e452f3e9f32608fcb3b1d21ed5d2fdf7405340f48be"
+        },
+        {
+          "file": "V02-all-custom-skills-connectors.tar.zst.part-02",
+          "bytes": 89128960,
+          "sha256": "306c2448bf081bc8fd69deec7519f020beb60e29da20c6e30d579d5795b56abe"
+        },
+        {
+          "file": "V02-all-custom-skills-connectors.tar.zst.part-03",
+          "bytes": 89128960,
+          "sha256": "ed87e1bcc091b19e996dfed9012827135232872e6933137e64536237918e9023"
+        },
+        {
+          "file": "V02-all-custom-skills-connectors.tar.zst.part-04",
+          "bytes": 89128960,
+          "sha256": "71e9a5745bad19e3cfd5639a2aefe26c535d9591bf7952db888e69bccc6b74ed"
+        },
+        {
+          "file": "V02-all-custom-skills-connectors.tar.zst.part-05",
+          "bytes": 89128960,
+          "sha256": "44a59409311740926856512d84f46af5f1be06180f5f3c99d29ff9e237a50120"
+        },
+        {
+          "file": "V02-all-custom-skills-connectors.tar.zst.part-06",
+          "bytes": 58151450,
+          "sha256": "0599568c81e29de83f6ed0f59c805b075bad6b863f65b19edd5f1526bd7454ba"
+        }
+      ],
+      "total_bytes": 592925210
+    },
+    {
+      "name": "V03-brain-distilled",
+      "source_paths": [
+        "workspace/your_files/brain-distilled-20261218.zip"
+      ],
+      "tar_entries": 1,
+      "parts": [
+        {
+          "file": "V03-brain-distilled.tar.zst.part-00",
+          "bytes": 89128960,
+          "sha256": "dc87aecbdd2da9e9c071c3606794c787607ce516254c561bc2fc95c5f4547a14"
+        },
+        {
+          "file": "V03-brain-distilled.tar.zst.part-01",
+          "bytes": 43494627,
+          "sha256": "ffe26f8783551293045e51bc090949e586b82ecd7b77ae3ed1411c250f8cb547"
+        }
+      ],
+      "total_bytes": 132623587
+    },
+    {
+      "name": "V04-workbenches",
+      "source_paths": [
+        "workspace/media-production-runtime/releases/DR-1217",
+        "workspace/media-production-runtime/releases/DR-1216.1",
+        "workspace/media-production-runtime/AGENTS.md",
+        "workspace/prism-1217-m01"
+      ],
+      "tar_entries": 2265,
+      "parts": [
+        {
+          "file": "V04-workbenches.tar.zst.part-00",
+          "bytes": 11761419,
+          "sha256": "430990770582d358da9eb21539a840939af457bea4f657d1374030ad97c5f03c"
+        }
+      ],
+      "total_bytes": 11761419
+    }
+  ]
+}

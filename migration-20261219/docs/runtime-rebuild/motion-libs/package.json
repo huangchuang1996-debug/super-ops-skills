@@ -1,0 +1,24 @@
+{
+  "name": "motion-libs",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@motion-canvas/core": "^3.17.2",
+    "@remotion/cli": "^4.0.545",
+    "@theatre/core": "^0.7.2",
+    "flubber": "^0.4.2",
+    "hydra-synth": "^1.4.0",
+    "lottie-web": "^5.13.0",
+    "lygia": "^1.4.1",
+    "roughjs": "^4.6.6",
+    "tsparticles": "^4.6.0",
+    "zdog": "^1.1.3"
+  }
+}

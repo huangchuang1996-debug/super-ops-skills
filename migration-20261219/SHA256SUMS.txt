@@ -1,0 +1,11 @@
+f3358aeb521df3bba85ba9f5bb856fb5d1cbba9cbfdf293b9a1a3c19e4a2cd4f  V01-core-identity-memory.tar.zst.part-00
+c760a7942269e4b524a936e97ac3395abcd67d807db82f5fb82ec0bed97af6fe  V02-all-custom-skills-connectors.tar.zst.part-00
+588dee8055b376687a979e452f3e9f32608fcb3b1d21ed5d2fdf7405340f48be  V02-all-custom-skills-connectors.tar.zst.part-01
+306c2448bf081bc8fd69deec7519f020beb60e29da20c6e30d579d5795b56abe  V02-all-custom-skills-connectors.tar.zst.part-02
+ed87e1bcc091b19e996dfed9012827135232872e6933137e64536237918e9023  V02-all-custom-skills-connectors.tar.zst.part-03
+71e9a5745bad19e3cfd5639a2aefe26c535d9591bf7952db888e69bccc6b74ed  V02-all-custom-skills-connectors.tar.zst.part-04
+44a59409311740926856512d84f46af5f1be06180f5f3c99d29ff9e237a50120  V02-all-custom-skills-connectors.tar.zst.part-05
+0599568c81e29de83f6ed0f59c805b075bad6b863f65b19edd5f1526bd7454ba  V02-all-custom-skills-connectors.tar.zst.part-06
+dc87aecbdd2da9e9c071c3606794c787607ce516254c561bc2fc95c5f4547a14  V03-brain-distilled.tar.zst.part-00
+ffe26f8783551293045e51bc090949e586b82ecd7b77ae3ed1411c250f8cb547  V03-brain-distilled.tar.zst.part-01
+430990770582d358da9eb21539a840939af457bea4f657d1374030ad97c5f03c  V04-workbenches.tar.zst.part-00
