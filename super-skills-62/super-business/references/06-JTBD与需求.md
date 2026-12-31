@@ -1,0 +1,14 @@
+# JTBD 与需求（融合库）
+- J1 市场=一群人+他们要完成的任务，不是品类/人口；任务陈述三坑：用自己的话、假设客户懂你的方案、写方案不写情境（jtbd）。
+- J2 序列：按任务细分→焦点任务→任务步骤→结果陈述（方向+指标+对象+情境）→重要性×满意度排序；主张引用证据账编号（jtbd）。
+- J3 情境证据提取：原话摘录带源 ID、推断标 inferred、功能需求不升格为任务、投诉≠市场模式、非消费须有缺席/回避证据、矛盾保留、给最小下一步问题（jtbd-context-explorer）。
+- J4 转换四力 Push/Pull/Habit/Anxiety：不数值加总、就绪判断只是假设、大雇佣/小雇佣信号未知标未知（jtbd-forces-analyzer）。
+- J5 核心功能任务：动词+控制对象+情境限定，无方案无结果形容词，一次一个，未证标 candidate（jtbd-job-definer）。
+- J6 通用任务图八段 define/locate/prepare/confirm/execute/monitor/modify/conclude 与依赖边（jtbd-job-mapper）。
+- J7 任务图谱：小任务须是当事人能自述的有意识动作、关键路径 CJP、向上链接服务多上层者价值高、新知触发新任务、停在原子动作（jtbd-jobgraph）。
+- J8 机会分 ODI：重要性与满意度算机会分（脚本未审）、分类阈值、数据强度评级（jtbd-opportunity-calculator）。
+- J9 结果陈述工程：方向+指标+目标+情境，指标分时间/概率/努力/成本/产出，可转访谈与问卷题（jtbd-outcome-engineer）。
+- J10 风险卡：假设写成带数公式、P×I 排序、每风险2-5个快廉测试、输出5卡（jtbd-risks）。
+- J11 细分吸引力：TAM/SAM/SOM、客户价值、盈利性、可扩展四参，输出5个最优（jtbd-segment）。
+- J12 触发事件（super-research 同源）：只找可观察事件、先问事件前状态（见调研库）。
+- 检查表：□原话证据 □推断标注 □方案污染 □非消费证据 □下一步最小问题。
