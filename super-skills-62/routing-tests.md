@@ -1360,3 +1360,36 @@
 - 本类：官方14技能里captions和elements怎么串
 - 本类：remotion-markup子文件索引怎么查
 - 易混：官方技能和本地社区remotion技能冲突听谁的（期望 super-video-gen 先判分工，不应只命中生成式视频入口）
+
+## X帖新项目深融合轮（2026-12-31）
+### ffmpeg-skill多take（期望首选 super-video-assemble）
+- 本类：开场拍了三条答题拍了两条拼一条口播标题卡在答题第一词上
+- 本类：双人探店竖屏谁说话切谁
+- 易混：直播回放找所有报价格的句子切条（期望 super-video-assemble 主、subtitle 检索辅助，不应只命中 longform）
+### 词级同步字幕（期望首选 super-video-subtitle）
+- 本类：片子剪短了原来按原片计时的SRT怎么跟过去丢了哪几条
+- 本类：转写里菜名老写成同音字有词表帮我查
+- 弃权：只改字幕错字不动画面（仍唯一命中 subtitle，不应命中 assemble）
+### 新五件拆片动画（期望首选 super-video-gen）
+- 本类：竞品这条探店片是实拍还是AI做的怎么复刻
+- 本类：把团单规则做成解说动画价格要逐字准
+- 本类：画个墨线小人走过门店从早到晚的治愈循环
+- 本类：做一条60秒竖屏卡通故事被嘲笑最后证明是对的
+- 易混：学这个账号的打法练一条盲审（期望 super-learning，不应命中 video-gen）
+### IndexTTS与AI音乐（期望首选 super-audio）
+- 本类：探店口播想用店员声音克隆情绪再热情一点语速卡30秒
+- 本类：没有授权真人声音找个本地工具批量出配音
+- 本类：直播暖场要一段无版权风险的循环BGM
+- 易混：给这条成片改字幕时间轴（期望 super-video-subtitle，不应因声音误命中 audio）
+### 上游缺口五件
+- 本类：用Blender MCP边看边改门头模型安全上要注意什么（期望 super-3d）
+- 本类：3b1b原版manim代码能用我们08的命令跑吗（期望 super-3d 答不能）
+- 本类：ComfyUI批量锁菜品一致性出图要不要开Partner节点（期望 super-image-dish 答默认offline）
+- 本类：团单卡用HyperFrames怎么写lint过了就能渲吗（期望 super-video-gen）
+- 本类：Remotion升4.0.552有什么破坏性（期望 super-video-gen）
+### 每日刷帖进化（期望首选 super-skill-engineering）
+- 本类：每天刷X给我筛5张候选卡
+- 本类：这条新玩法建张候选卡我再点头
+- 本类：Keenable能不能用来搜公开干货
+- 易混：最近有什么热点本周拍什么（期望 super-competitor-hotspot）
+- 弃权：帮我把这个插件装上跑起来（须机主批+super-safety，不走本机制直接采用）

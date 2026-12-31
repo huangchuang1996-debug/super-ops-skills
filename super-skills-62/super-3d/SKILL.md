@@ -2,7 +2,7 @@
 name: super-3d
 description: 3D 动画影视：3D 场景与资产、2D 角色骨骼动画、动画原理调校、AI 影视多镜头制作、VFX 合成质检。用户要建 3D 场景/模型、做角色动画、动画手感不对要调、规划多镜头 AI 影片、合成镜头要整合时用。不管单张作图海报（那是 super-image-dish/super-image-poster），不管短视频剪辑字幕后期（那是 super-video-assemble），不管图生视频单镜头提示词（那是 super-video-gen），不管门店脚本分镜文案（那是 super-script）。
 ---
-# 3D 动画影视 建3D场景 做模型 角色动画 动画手感不对 Blender Manim Three
+# 3D 动画影视 建3D场景 做模型 角色动画 动画手感不对 Blender Manim Three Blender MCP 边看边改模型 manimgl原版 2D动画工具选型 OpenToonz Pencil2D Synfig Friction Natron Storyboarder OpenShot three.quarks粒子 Rapier物理 AnatomyReveal爆炸图 产品拆解动画 2D七件许可证钉死 Storyboarder专有EULA SynfigGPL3 OpenShot无头CLI
 
 管「三维与动画的制作质量」：场景资产、骨骼动画、运动原理、影视化多镜头、合成整合。先定规格与门禁，再逐段产出并质检。
 
@@ -68,3 +68,11 @@ description: 3D 动画影视：3D 场景与资产、2D 角色骨骼动画、动�
 | `references/07-blender深度库.md` | Blender无头渲染/Eevee-Cycles/Geometry Nodes/bpy/六店3D配方 | 6旧技能原子全并入 |
 | `references/08-manim深度库.md` | Manim场景动画类/ValueTracker/0.22迁移/价格科普动画配方 | 2旧技能原子全并入 |
 | `references/09-threejs深度库.md` | Three.js r188迁移/GLB规范/确定性逐帧/R3F关系 | 5旧技能原子全并入 |
+| `references/99-20261231上游缺口核查.md` | Blender MCP十四工具/safe mode安全红线/ManimGL与ManimCE分界（2026-12-31上游核查） | — |
+
+## 深挖融合D+E references（2026-12-31）
+- `references/10-2D动画工具链与3D特效选型.md`：D组7件2D工具选型登记（Storyboarder许可证不明只登记风险、GPL件只登记用途边界、OpenToonz摄影表机制）+three.quarks粒子/Rapier物理/Anatomy Reveal爆炸图机制（本体未装）。
+
+## 融合透第二轮 references（2026-12-31账本G3/G4）
+- `references/11-2D动画七件逐件执行与许可证.md`：七件流程/CLI参数/许可证钉死（Storyboarder专有EULA不进生产链）。
+- `references/12-quarks-rapier-anatomy子文件增量.md`：quarks MIT/Rapier双许可/Anatomy MIT。
