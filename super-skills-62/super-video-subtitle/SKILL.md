@@ -2,7 +2,7 @@
 name: super-video-subtitle
 description: 只改字幕时唯一命中本技能：转写、校对、分句、时间轴对齐、SRT/VTT/ASS字幕文件、花字样式与字幕质检；不粗剪不拼成片不调色不配乐（去super-video-assemble）、不写脚本台词本身（去super-script）、不做配音（去super-audio）。指令含「只改字幕/加字幕/校字幕/出SRT」且不涉及剪辑组装时，只用本技能。
 ---
-# 字幕后期
+# 字幕后期 只改字幕 字幕对齐 转写校对 SRT花字
 
 ## 子模块路由表
 | 子模块 | 何时进入 | 产出 |
@@ -54,3 +54,7 @@ description: 只改字幕时唯一命中本技能：转写、校对、分句、�
 
 ## 缺口融合轮3 references（2026-12-31）
 - `references/03-逐字稿SRT与karaoke字幕.md`：逐字稿SRT/karaoke字幕（B亲读）。
+
+## 纯代码视频10件第二轮深度融合 references（2026-12-31，融合透）
+- `references/04-whisperx-强制对齐支线.md`：第一轮支线判据（何时从faster-whisper升级）。
+- `references/05-whisperx深度库.md`：WhisperX参数全表/对齐模型/中文与价格词兜底/硬件门槛/六店字幕配方；分离需HF token机主本人。

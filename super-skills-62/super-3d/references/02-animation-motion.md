@@ -33,3 +33,13 @@
 - 先按本库方法做，再按需回源技能目录查细节；源目录不删不移。
 - 未装依赖/未接入工具/未核模型名一律明说，不自装、不登录、不付费、不外发数据。
 - 脚本仅登记未审：运行前审代码、确认输入输出与副作用，自动装依赖/联网/外发脚本禁止默认触发。
+
+## Manim 本体机制补强（2026-12-31 深挖 ManimCommunity/manim 45,230星 MIT，版本0.22.1）
+
+- 版本锁定：对齐 ManimCE 0.22.x、Python ≥3.11（旧 manim 技能登记 3.9+ 已过时作废）；与 3b1b 原版 manimgl 两条线，安装/教程不混用；上游大重构期 API 可能变动，锁版本不追新。本体未装，装前确认：pip manim 或 Docker 镜像，系统层需 FFmpeg/Cairo/Pango，LaTeX 可选（0.22 起可 manim[typst]），无 GPU 要求。
+- 三构件：Scene.construct() 编排、Mobject/VMobject 矢量对象、self.play(Animation) 播放。原语选用：Create（描绘生长）/Write（文字书写）/Transform 与 ReplacementTransform（形态/公式变形）/FadeIn-Out（进出场）；TransformMatchingTex 做公式逐项变形（价格拆解等式）。
+- 时间参数法：run_time 定时长、rate_func 定缓动、LaggedStart(lag_ratio) 错峰逐条揭示、wait 给讲解停顿——旁白说到哪动画演到哪，不抢话。
+- ValueTracker + always_redraw/updater：从属对象逐帧重算，计数器/占比条/曲线滑动点联动——门店价格计数、份量对比、一锅出几份的核心机制。
+- 文字双通道：Text/MarkupText 走 Pango（中文标签走这条，先验字体缺字）；Tex/MathTex 走 LaTeX（公式）；Typst 为可选后端。Axes.plot + c2p 做坐标换算；ThreeDScene 相机 phi/theta、MovingCameraScene 推镜。
+- 渲染验证环：-ql 低清全片→抽首/中/末帧→-s 只出末帧 PNG 验版式→-qh 交付（-qk 4K）；画幅/帧率 config 先于 Scene 构造；-n 跳到第 n 个动画定位问题。
+- 门店用法：辣度/份量/热量对比、食材配比面积图、套餐包含项逐条揭示、原价→团购价→人均等式变形（数字对回真实团单）、排队取号流程图。无食欲感不做菜品主体，只做科普/规则段与生成段拼接。

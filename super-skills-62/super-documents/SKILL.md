@@ -2,7 +2,7 @@
 name: super-documents
 description: 文档表格 PPT：Word/Excel/PDF/PPTX 的读写编辑、公式与回读校验、结构图与出版图、演示稿制作。用户要做或改文档/表格/演示稿、查公式对不对、把结构画成图时用。不管数据结论本身对不对（那是 super-data），不管飞书多维表写入（那是 super-feishu-write），不管品牌站页面（那是 super-web）。周报不用 PPT，用文字或表格汇报。
 ---
-# 文档表格 PPT
+# 文档表格 PPT 做个表格 改PPT 文档公式对不对 Excel Word PDF
 
 管「文件做得对、打开能用、数能回读」：文档、表格、PDF、演示稿与结构图的生产与校验。内容结论归对应业务入口，本入口保文件质量。
 

@@ -2,7 +2,7 @@
 name: super-hooks
 description: 为六店与半个同事做选题开采、前3秒钩子、标题与封面字测试、钩子留存诊断时使用；只定选题与开头一句，不写完整脚本（去super-script）、不写正文文案（去super-copy）、不做封面图（去super-image-poster）、不做竞品榜位追踪（去super-competitor-rank/super-competitor-hotspot）。区分：平台笔记的封面标题测试执行归平台入口（小红书去super-xiaohongshu-creator/super-xiaohongshu-store，如「写小红书封面」不来本件），钩子只管选题与前3秒开头一句及通用标题封面字机制。
 ---
-# 选题钩子
+# 选题钩子 开头怎么写 前3秒钩子 标题封面字 选题开采
 
 ## 子模块路由表
 | 子模块 | 何时进入 | 产出 |

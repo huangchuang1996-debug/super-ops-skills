@@ -2,7 +2,7 @@
 name: super-fiction-poetry
 description: 写虚构与韵文时使用：小说短篇、故事叙事、诗歌、歌词及角色与世界设定，含半个同事固定栏目化创作；只管虚构文本本身，不写品牌故事与文风蒸馏（去super-persona）、不写短剧剧本与小说改短剧（去super-script）、不写知乎头条情感文等真实文体（去super-zhihu-toutiao）、不做半个同事账号选题复盘（去super-creator）、不作曲编曲生成歌曲（去super-audio，付费另批）。首选区分：节气海报配短诗等配诗文字首选本入口，海报版式制作去super-image-poster，可多调（先诗后图或并行）。
 ---
-# 小说诗歌
+# 小说诗歌 写个小说 写首诗 写歌词 故事设定
 
 ## 子模块路由表
 | 子模块 | 何时进入 | 产出 |

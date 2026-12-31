@@ -2,7 +2,7 @@
 name: super-longform
 description: 做长内容本体时使用：3分钟以上长视频结构与章节、直播回放与长视频切片选片、播客单集结构与录制交付、有声书分章与一致性；只管长内容的骨架与分发切片规划，不剪短视频成片（去super-video-assemble）、不写短视频脚本分镜（去super-script）、不做配音选型混音母带本身（去super-audio）、不写知乎头条等图文长文（去super-zhihu-toutiao）、不生成长片画面（去super-video-gen）。
 ---
-# 长视频播客
+# 长视频播客 长视频结构 播客怎么做 直播回放切片 有声书
 
 ## 子模块路由表
 | 子模块 | 何时进入 | 产出 |

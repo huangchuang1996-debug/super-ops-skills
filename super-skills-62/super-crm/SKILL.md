@@ -3,7 +3,7 @@ name: super-crm
 description: 六店复购私域会员：企微与会员台账、标签分层、RFM 分组、流失预警与召回、社群与朋友圈节奏、会员权益与储值合规边界。老客怎么复购、会员怎么分层、沉睡客户怎么召回、社群朋友圈怎么排时用。只出方案、台账诊断与话术草稿：评价回复走 super-reviews-food 或 super-reviews-party；团单价格与会员价走 super-deals 并报批改价；经营诊断走 super-diagnosis-food 或 super-diagnosis-party；原始数采集走 super-data-collect。不群发、不加好友、不代管储值资金。
 ---
 
-# 复购私域会员
+# 复购私域会员 老客怎么复购 会员分层 沉睡客户召回 社群朋友圈怎么排
 
 ## 子模块路由表
 

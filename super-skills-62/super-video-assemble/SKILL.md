@@ -2,7 +2,7 @@
 name: super-video-assemble
 description: 把实拍素材/图片/口播剪成成片时使用：粗剪、精剪、卡点、动效包装、响度、多平台导出与交付质检；只改字幕去super-video-subtitle（唯一命中字幕技能）、生成新镜头去super-video-gen、写脚本去super-script、配音选曲去super-audio（本技能只做混排落地）。
 ---
-# 成片组装
+# 成片组装 剪成片 粗剪精剪 卡点导出 素材拼成视频
 
 ## 子模块路由表
 | 子模块 | 何时进入 | 产出 |
@@ -65,3 +65,6 @@ description: 把实拍素材/图片/口播剪成成片时使用：粗剪、精�
 
 ## 缺口融合轮3 references（2026-12-31）
 - `references/05-steal测量broll库与成片质检.md`：steal测量/broll库/10项质检（B亲读）。
+
+## 纯代码视频10件第二轮深度融合 references（2026-12-31，融合透）
+- `references/ffmpeg滤镜编码深度库.md`：FFmpeg滤镜链/xfade-concat/loudnorm两遍/编码参数/HDR/抽帧质检/平台导出/六店配方；构建探针先行。

@@ -2,7 +2,7 @@
 name: super-ugc
 description: 做UGC种草、达人探店协作、随拍、达人brief与台账、评论区承接时使用；只写探店脚本去super-script（脚本命中脚本技能不命中本技能）、门店自有账号内容去super-script/super-copy、拟真AI探店必须打AI标识不伪造顾客证言。
 ---
-# UGC种草探店
+# UGC种草探店 达人探店 UGC种草 达人brief 随拍协作 找达人来店里拍
 
 ## 子模块路由表
 | 子模块 | 何时进入 | 产出 |

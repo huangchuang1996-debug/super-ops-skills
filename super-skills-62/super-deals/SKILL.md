@@ -3,7 +3,7 @@ name: super-deals
 description: 六店团单商品与价格：团单三层架构、套餐设计、扣点佣金成本毛利测算、菜单工程与价格带、四价周检、售卖监测、核销退款治理、竞品团单采集。团单怎么组、套餐赚不赚钱、菜单怎么定价、核销率低退款高时用。默认只看售卖与算账：改价、上下架、改套餐内容须机主另行指定并确认；原始售卖数采集走 super-data-collect；经营诊断走 super-diagnosis-food 或 super-diagnosis-party；直播间上套餐的场控话术走 super-livestream-food 或 super-livestream-party；竞品榜位走 super-competitor-rank。成本扣点缺数标待确认，绝不编毛利。
 ---
 
-# 团单商品价格
+# 团单商品价格 团单怎么组 套餐赚不赚钱 菜单定价 核销率低 团购卖得不好改套餐
 
 ## 子模块路由表
 

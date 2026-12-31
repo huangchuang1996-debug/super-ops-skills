@@ -1,9 +1,9 @@
 ---
 name: super-xiaohongshu-store
-description: "小红书门店同城运营：六店探店与团购笔记的选题、关键词、标题封面、发前检查、发后复盘，服务同城搜索与到店转化。当笔记带门店、POI、团购或同城词时用。不用于独立创作账号半个同事的不带门店内容（走super-xiaohongshu-creator）、抖音账号内容（走super-douyin-content）、达人竞品全城市追踪（走super-competitor-rank/super-competitor-hotspot）、封面作图执行（走super-image-dish/super-image-poster）。"
+description: 小红书门店同城运营：六店探店与团购笔记的选题、关键词、标题封面、发前检查、发后复盘，服务同城搜索与到店转化。当笔记带门店、POI、团购或同城词时用。不用于独立创作账号半个同事的不带门店内容（走super-xiaohongshu-creator）、抖音账号内容（走super-douyin-content）、达人竞品全城市追踪（走super-competitor-rank/super-competitor-hotspot）、封面作图执行（走super-image-dish/super-image-poster）。
 ---
 
-# 小红书门店同城
+# 小红书门店同城 小红书探店笔记 门店团购笔记 同城笔记起号 苏杭汇小红书
 
 小红书对六店是同城决策搜索场：笔记像真人分享，同时为城市加品类搜索埋词，最终落到POI与团购承接。带门店的笔记归这里；不带门店的独立创作归super-xiaohongshu-creator，两边不混发、不互借数据。
 

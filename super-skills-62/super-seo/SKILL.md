@@ -3,7 +3,7 @@ name: super-seo
 description: 搜索与AI搜索优化：抖音/小红书/大众点评/微信搜一搜站内搜索词库与卡位、本地关键词簇、搜索词挖词否词、AI答案（ChatGPT/Perplexity/Gemini等）品牌提及与引用监测、餐饮本地搜索审计。当用户问怎么让客人搜到我们、搜索排名、买什么词、AI回答里有没有我们时用。不做付费投放出价预算（super-ads-benditui/super-ads-tuiguangtong，搜索广告的词可在此挖、投放决策归投放域）、不做笔记视频内容成稿（super-xiaohongshu-store/super-xiaohongshu-creator/super-douyin-content）、不做竞品榜位追踪（super-competitor-rank/super-competitor-hotspot）。只出词库与优化方案，付费动作经01报机主。
 ---
 
-# 搜索与AI搜索
+# 搜索与AI搜索 搜索词布局 搜不到我们 AI搜索提及 关键词卡位
 
 ## 子模块路由表
 

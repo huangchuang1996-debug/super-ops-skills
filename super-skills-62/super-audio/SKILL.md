@@ -2,7 +2,7 @@
 name: super-audio
 description: 做配音选型指导、BGM/音效/拟音、混音母带、节拍点、声音标识时使用；只管声音层，不剪画面成片（去super-video-assemble）、不改字幕（去super-video-subtitle）、不写口播稿（去super-script/super-copy）。
 ---
-# 音频配音音乐
+# 音频配音音乐 配音选哪个 BGM配什么 音效 混音 声音太小
 
 ## 子模块路由表
 | 子模块 | 何时进入 | 产出 |

@@ -3,7 +3,7 @@ name: super-ads-tuiguangtong
 description: 美团大众点评推广通与抖音千川（电商/直播带货侧）的投放诊断：推广通点击与订单诊断、千川计划与素材诊断、直播间投放漏斗定位。当用户问推广通点击贵不贵、订单从哪来、千川计划跑不动、直播间投流卡在哪时用。不做抖音本地推门店团购投放（super-ads-benditui）、不做投放素材制作（super-ads-creative）、不做跨渠道归因预算政策（super-ads-analytics）、不做美团经营宝星级榜位（super-meituan）、不做直播货盘话术场控（super-livestream-food/super-livestream-party）。只出诊断与建议，调投经01报机主。
 ---
 
-# 推广通与千川
+# 推广通与千川 推广通要不要加预算 点击贵不贵 千川跑不动 千川计划没量
 
 ## 子模块路由表
 

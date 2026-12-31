@@ -3,7 +3,7 @@ name: super-ads-analytics
 description: 跨渠道投放的归因、预算护栏与停损政策：归因口径审计、停损线设定与回测、获客成本上限与 LTV 经济账、渠道追踪配置、增量证据评估与 MMM 数据资格闸。当用户问这笔钱到底是谁带来的、预算该怎么分、什么时候该停、获客成本上限多少、能不能跑 MMM 时用。不做单渠道日常诊断（本地推 super-ads-benditui、推广通千川 super-ads-tuiguangtong）、不做素材制作测试（super-ads-creative）、不查原始成交数（super-data-collect）。只定政策与出建议，预算变动经01报机主。
 ---
 
-# 归因预算
+# 归因预算 投放钱花得值不值 谁带来的单 要不要停损 获客成本太高 预算怎么分
 
 ## 子模块路由表
 

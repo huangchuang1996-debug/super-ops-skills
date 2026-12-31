@@ -3,7 +3,7 @@ name: super-competitor-rank
 description: 竞品榜位追踪（全城市口径）：昆山、太仓、苏州全市范围内竞品名单、美团与点评榜位星级、团单价格带、声量份额与变化追踪，证据分级呈现。竞品排第几、谁上榜了、榜位变了、竞品团单什么价、全市谁最强时用。只做榜位与竞品结构追踪：同城热点选题与热榜雷达走 super-competitor-hotspot；自家门店诊断走 super-diagnosis-food 或 super-diagnosis-party；自家团单定价走 super-deals；原始数采集规范走 super-data-collect。商圈只作位置标注，不局限同商圈；不借榜、不合并美团点评。
 ---
 
-# 竞品榜位追踪
+# 竞品榜位追踪 竞品排第几 谁上榜了 榜位变了 竞品团单什么价
 
 ## 子模块路由表
 

@@ -2,7 +2,7 @@
 name: super-3d
 description: 3D 动画影视：3D 场景与资产、2D 角色骨骼动画、动画原理调校、AI 影视多镜头制作、VFX 合成质检。用户要建 3D 场景/模型、做角色动画、动画手感不对要调、规划多镜头 AI 影片、合成镜头要整合时用。不管单张作图海报（那是 super-image-dish/super-image-poster），不管短视频剪辑字幕后期（那是 super-video-assemble），不管图生视频单镜头提示词（那是 super-video-gen），不管门店脚本分镜文案（那是 super-script）。
 ---
-# 3D 动画影视
+# 3D 动画影视 建3D场景 做模型 角色动画 动画手感不对 Blender Manim Three
 
 管「三维与动画的制作质量」：场景资产、骨骼动画、运动原理、影视化多镜头、合成整合。先定规格与门禁，再逐段产出并质检。
 
@@ -63,3 +63,8 @@ description: 3D 动画影视：3D 场景与资产、2D 角色骨骼动画、动�
 - 账本：`fusion-parts/10-data-doc.tsv`（208行逐技能登记：读了哪些文件/原子/去向/脚本未审标注）。
 - 纪律：缺数不填零；推广凭据剔除；禁商用只登记；脚本未审不默认运行；不删移源技能。
 | `references/06-3D渲染图单张.md` | 单张3D渲染图材质光相机提示词与检查（第二轮） | — |
+
+## 纯代码视频10件第二轮深度融合 references（2026-12-31，融合透）
+| `references/07-blender深度库.md` | Blender无头渲染/Eevee-Cycles/Geometry Nodes/bpy/六店3D配方 | 6旧技能原子全并入 |
+| `references/08-manim深度库.md` | Manim场景动画类/ValueTracker/0.22迁移/价格科普动画配方 | 2旧技能原子全并入 |
+| `references/09-threejs深度库.md` | Three.js r188迁移/GLB规范/确定性逐帧/R3F关系 | 5旧技能原子全并入 |

@@ -3,7 +3,7 @@ name: super-ads-creative
 description: 为投放而做的素材全流程：投放素材选题、广告口播脚本、成片规格、创意矩阵与变体规划、测款分级、疲劳监测与迭代。当素材要进本地推/千川/推广通等付费计划、带投放指标与停损要求时用。边界：为投放而做、带投放指标与停损的归本入口；纯内容归内容域——自然流量选题钩子 super-hooks、门店短视频脚本分镜 super-script、剪辑字幕成片 super-video-subtitle/super-video-assemble、探店种草 super-ugc。不做计划诊断与调投（super-ads-benditui/super-ads-tuiguangtong）、不做归因预算（super-ads-analytics）。素材上线与预算经01报机主。
 ---
 
-# 投放素材
+# 投放素材 投放素材怎么做 广告口播脚本 素材跑疲劳了 测款素材
 
 ## 子模块路由表
 

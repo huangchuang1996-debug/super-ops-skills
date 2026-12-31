@@ -1,9 +1,9 @@
 ---
 name: super-meituan
-description: "美团大众点评经营宝运营：逐店核名只读采样、点评星级榜位诊断、门店页装修与图库、套餐笔记提交、推广通承接面判断，美团与点评数据分开不合并。当任务落在经营宝后台或点评决策面时用。不用于评价回复发送本身（走super-reviews-food/super-reviews-party）、推广通预算出价决策（走投放域）、团单组品定价（走super-deals）、竞品全城市榜位追踪（走super-competitor-rank/super-competitor-hotspot）、数据入飞书（走super-feishu-write）。首选区分：经营宝采集首选本入口（如「采经营宝昨日数据」先来这里，不去super-data-collect）。"
+description: 美团大众点评经营宝运营：逐店核名只读采样、点评星级榜位诊断、门店页装修与图库、套餐笔记提交、推广通承接面判断，美团与点评数据分开不合并。当任务落在经营宝后台或点评决策面时用。不用于评价回复发送本身（走super-reviews-food/super-reviews-party）、推广通预算出价决策（走投放域）、团单组品定价（走super-deals）、竞品全城市榜位追踪（走super-competitor-rank/super-competitor-hotspot）、数据入飞书（走super-feishu-write）。首选区分：经营宝采集首选本入口（如「采经营宝昨日数据」先来这里，不去super-data-collect）。
 ---
 
-# 美团点评经营宝
+# 美团点评经营宝 经营宝后台 点评星级掉了 门店页装修 美团点评分开看
 
 点评管信任与选择，美团管交易与履约，经营宝是共同后台但两边数据永不合并。先核店、只读采样、再诊断，写操作一项一确认。
 

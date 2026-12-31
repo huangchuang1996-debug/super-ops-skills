@@ -3,7 +3,7 @@ name: super-diagnosis-food
 description: 餐饮四店（苏杭汇、江南公社、海屿季、芝小官）经营诊断：营收缺口拆解、周简报、漏斗定位、预订桌台与爽约、异动连锁判断，给出按金额排序的先查什么与决策动作。餐饮店营收掉了、没达标差在哪、这周重点抓什么、播放高不成交时用。只做餐饮四店判断：PARTYKING 星悦里/钜潮荟的意向成交、核销预约走 super-diagnosis-party；原始数采集走 super-data-collect；写飞书走 super-feishu-write；团单定价改价走 super-deals；评价回复走 super-reviews-food；竞品榜位走 super-competitor-rank。不编价格、毛利与现场情况。
 ---
 
-# 餐饮四店诊断
+# 餐饮四店诊断 苏杭汇卖得不好 江南公社营收掉了 海屿季没达标 芝小官团购卖不动 餐饮店诊断 生意越来越差先查哪里
 
 ## 子模块路由表
 

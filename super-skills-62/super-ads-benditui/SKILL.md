@@ -3,7 +3,7 @@ name: super-ads-benditui
 description: 抖音巨量本地推的门店投放诊断与测试设计：消耗/成交/核销口径核对、账户浪费定位、单变量测试分组与阈值动作表、逐场归因缺失时的处理。当用户问本地推花了多少、值不值、哪条计划该停、怎么测才不浪费时用。不做投放素材的选题脚本成片（super-ads-creative）、不做美团推广通与千川电商（super-ads-tuiguangtong）、不做跨渠道归因与预算政策（super-ads-analytics）、不查昨日成交原始数（super-data-collect）、不改团单价格（super-deals）。只出诊断与建议，任何调投经01报机主。
 ---
 
-# 本地推
+# 本地推 本地推花了多少 本地推值不值 哪条计划该停 本地推没核销
 
 ## 子模块路由表
 

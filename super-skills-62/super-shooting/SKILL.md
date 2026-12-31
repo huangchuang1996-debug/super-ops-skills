@@ -2,7 +2,7 @@
 name: super-shooting
 description: 实拍现场执行时使用：机位参数、灯光三职责、现场收音、出镜表演、访谈人物片现场、延时摄影与航拍合规镜头表；只管「怎么拍得好、拍得合规」，不写脚本分镜本身（去super-script）、不剪辑调色成片（去super-video-assemble）、不生成延时/航拍感画面（去super-video-gen）、后期混音响度不归本技能（去super-audio）、达人探店招募与brief不归本技能（去super-ugc）。
 ---
-# 实拍现场
+# 实拍现场 怎么拍 机位灯光 现场收音 出镜表演 航拍
 
 ## 子模块路由表
 | 子模块 | 何时进入 | 产出 |

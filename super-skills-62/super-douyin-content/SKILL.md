@@ -1,9 +1,9 @@
 ---
 name: super-douyin-content
-description: "抖音账号内容运营：六店及职人账号定位、选题排期、搜索词布局、发布前自查与发布确认、作品数据复盘与限流排查。当任务落在抖音账号发什么、怎么发、发后怎么看时用。不用于来客POI团购核销后台（走super-douyin-laike）、单条脚本分镜精修（走super-script/super-hooks）、直播场控（走super-livestream-food/super-livestream-party）、DOU加本地推千川投放决策（走投放域）、小红书笔记（走小红书两个入口）。"
+description: 抖音账号内容运营：六店及职人账号定位、选题排期、搜索词布局、发布前自查与发布确认、作品数据复盘与限流排查。当任务落在抖音账号发什么、怎么发、发后怎么看时用。不用于来客POI团购核销后台（走super-douyin-laike）、单条脚本分镜精修（走super-script/super-hooks）、直播场控（走super-livestream-food/super-livestream-party）、DOU加本地推千川投放决策（走投放域）、小红书笔记（走小红书两个入口）。
 ---
 
-# 抖音账号内容
+# 抖音账号内容 抖音发什么 抖音选题排期 作品限流了 抖音账号复盘
 
 账号内容管把人带进来：定位、选题、发布、复盘是一个逐级测试的循环。承接面（POI/团单/核销）在super-douyin-laike，本件不碰后台结算。
 

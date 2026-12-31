@@ -1317,3 +1317,46 @@
 | super-fiction-poetry | 10 |  |  |  |  |
 
 注：以上为静态预检题集，未实测；记账四数待实测后填写，本表不预填任何命中数。入口总数 58→62。
+
+## 纯代码视频10件验路由题（第二轮融合透，2026-12-31，静态预检未实测）
+
+### Blender（期望首选 super-3d）
+- 本类：用Blender无头渲染一版门头字效动画
+- 本类：Geometry Nodes批量做价签翻转动画
+- 易混：Blender和生成式视频做菜品特写怎么分工（期望 super-3d 先判分工，不应只命中生成式视频入口）
+### Manim（期望首选 super-3d）
+- 本类：用Manim做价格构成科普动画
+- 本类：Manim的ValueTracker活值数字怎么绑
+- 易混：Manim和Remotion做价格动画选哪个（期望 super-3d 先判分工，不应只命中生成式视频入口）
+### GSAP（期望首选 super-video-gen）
+- 本类：GSAP timeline逐帧seek出团购图动效视频
+- 本类：ScrollTrigger和Flip插件现在免费吗
+- 易混：GSAP网页动效和Lottie轻动效怎么选（期望 super-video-gen 先判分工，不应只命中生成式视频入口）
+### WhisperX（期望首选 super-video-subtitle）
+- 本类：探店口播用WhisperX做词级对齐字幕
+- 本类：WhisperX中文对齐价格词错位怎么兜底
+- 易混：WhisperX和faster-whisper什么时候升级（期望 super-video-subtitle 先判分工，不应只命中生成式视频入口）
+### Motion Design（期望首选 super-video-gen）
+- 本类：给六店定动效人格和时长缓动规矩
+- 本类：这条片头动效过冲预算超了怎么判
+- 易混：动效规矩和GSAP实现谁先谁后（期望 super-video-gen 先判分工，不应只命中生成式视频入口）
+### FFmpeg（期望首选 super-video-assemble）
+- 本类：FFmpeg loudnorm两遍把切片响度拉齐导出
+- 本类：xfade转场和concat拼接怎么选
+- 易混：FFmpeg编码导出和Remotion渲染怎么分工（期望 super-video-assemble 先判分工，不应只命中生成式视频入口）
+### Three.js（期望首选 super-3d）
+- 本类：Three.js确定性逐帧渲染场馆漫游
+- 本类：GLB资产进Three.js的DRACO/KTX2规范
+- 易混：Three.js和Blender做3D菜品选哪个（期望 super-3d 先判分工，不应只命中生成式视频入口）
+### Remotion（期望首选 super-video-gen）
+- 本类：Remotion参数化批量出六店团购视频
+- 本类：Remotion商用许可证六店要不要买证
+- 易混：Remotion和HyperFrames批量出片怎么选（期望 super-video-gen 先判分工，不应只命中生成式视频入口）
+### Lottie（期望首选 super-video-gen）
+- 本类：logo动效导出Lottie入团购视频
+- 本类：Lottie segments多状态图标动画怎么做
+- 易混：Lottie和GIF/MP4轻动效怎么选（期望 super-video-gen 先判分工，不应只命中生成式视频入口）
+### Remotion Skills（期望首选 super-video-gen）
+- 本类：官方14技能里captions和elements怎么串
+- 本类：remotion-markup子文件索引怎么查
+- 易混：官方技能和本地社区remotion技能冲突听谁的（期望 super-video-gen 先判分工，不应只命中生成式视频入口）

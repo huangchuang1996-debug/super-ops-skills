@@ -2,7 +2,7 @@
 name: super-data
 description: 数据分析与可视化：数据质量审查、探索分析、异常判定、A/B 实验解读、社媒周度复盘、选图与交互报告。用户给数据问说明什么、某个数靠不靠谱、哪天异常、实验能不能上、图该怎么画时用。不管空间里放哪些指标什么口径（那是 super-space-dashboard），不管界面好不好读（那是 super-uiux），不管数据采集与飞书写入（那是 super-data-collect/super-feishu-write），不管投放归因预算决策（那是 super-ads-analytics），不管把结论排成 PPT（那是 super-documents）。
 ---
-# 数据分析可视化
+# 数据分析可视化 这个数靠不靠谱 数据说明什么 哪天异常 图怎么画
 
 管「数算得对不对、结论站不站得住」：质量闸、统计纪律、选图、实验判定。口径先于结论，缺数不填零。
 

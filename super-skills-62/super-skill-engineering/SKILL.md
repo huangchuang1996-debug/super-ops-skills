@@ -2,7 +2,7 @@
 name: super-skill-engineering
 description: 技能工程：新建、改写、拆分超技能与普通技能，写 description 与子模块路由表，做离线词面重叠预检，出验路由题集；机主或01说「建个超技能」「这技能老抢活」「改一下触发词」「出验路由题」时用。执行路由验收与记账走 super-review，装前安全审查与许可证登记走 super-safety，日常拆单派单走 super-orchestration，文案去AI味走 super-copy 不走本入口。
 ---
-# 技能工程
+# 技能工程 建个超技能 改触发词 技能老抢活 验路由题
 
 技能写得好不好，不看文采，看两件事：该触发时触发、不该触发时让路；触发后照着做能把活干对。本入口管写法与题集，验收执行归 super-review。
 

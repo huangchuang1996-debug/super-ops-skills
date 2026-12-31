@@ -3,7 +3,7 @@ name: super-ecommerce
 description: 电商带货经营：选品评分、保本定价与保本ROI测算、商品listing标题卖点详情、站内投放诊断（千川电商/万相台/京准通/拼多多推广）、店铺转化漏斗诊断。当用户问这个品能不能卖、保本价多少、listing怎么写、电商投放ROI低怎么办时用。不做门店团购经营（super-deals/super-douyin-laike，团购不套电商ROI）、不做本地推门店投放（super-ads-benditui）、不做直播场控话术（super-livestream-food/super-livestream-party）、不做带货视频成片（super-video-assemble）。定价与投放变动经01报机主。
 ---
 
-# 电商带货
+# 电商带货 这个品能不能卖 保本ROI 商品标题详情 电商转化低
 
 ## 子模块路由表
 

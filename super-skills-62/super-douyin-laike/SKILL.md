@@ -1,9 +1,9 @@
 ---
 name: super-douyin-laike
-description: "抖音来客商家后台运营：六店POI认领装修、团购货架上下架与售卖核销、达人分销设置、来客曝光成交核销三层复盘。当任务落在来客后台的门店承接与结算面时用。不用于抖音账号选题脚本发布（走super-douyin-content）、直播场控话术（走super-livestream-food/super-livestream-party）、本地推千川投放（走投放域）、团单组品定价本身（走super-deals）、逐日数据采集入飞书（走super-data-collect）。"
+description: 抖音来客商家后台运营：六店POI认领装修、团购货架上下架与售卖核销、达人分销设置、来客曝光成交核销三层复盘。当任务落在来客后台的门店承接与结算面时用。不用于抖音账号选题脚本发布（走super-douyin-content）、直播场控话术（走super-livestream-food/super-livestream-party）、本地推千川投放（走投放域）、团单组品定价本身（走super-deals）、逐日数据采集入飞书（走super-data-collect）。
 ---
 
-# 抖音来客
+# 抖音来客 来客后台 POI认领 团购上架下架 来客核销 达人分销设置
 
 来客管承接与结算：内容和投放把人带进来，POI、货架、核销接不住，流量就是往漏桶里灌。先修承接面，再谈加量。
 

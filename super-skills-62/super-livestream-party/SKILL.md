@@ -3,7 +3,7 @@ name: super-livestream-party
 description: PARTYKING 两馆（星悦里、钜潮荟）娱乐场直播运营：场次策划、门票时段与体验项目排品、场控检查点、话术循环、逐场漏斗与意向成交复盘、回放拆解、违规复盘。PARTYKING 今晚直播怎么播、意向多成交少、这场效果怎么样时用。只管 PARTYKING 双馆直播且双馆独立：苏杭汇、江南公社、海屿季、芝小官餐饮带货直播走 super-livestream-food；双馆经营诊断走 super-diagnosis-party；团单价格走 super-deals；投放调投走付费渠道入口并报批；原始场次数据走 super-data-collect。意向与实付分开，数字只认平台后台。
 ---
 
-# 娱乐场直播
+# 娱乐场直播 PARTYKING直播没人下单 话术怎么改 意向多成交少 今晚怎么播
 
 ## 子模块路由表
 

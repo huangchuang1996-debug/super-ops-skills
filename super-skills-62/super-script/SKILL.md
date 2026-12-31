@@ -2,7 +2,7 @@
 name: super-script
 description: 写门店短视频完整脚本、口播/剧情/带货稿、分镜表与拍摄清单、脚本盲审时使用，含写探店脚本（本技能命中，不去super-ugc）；只写稿与分镜，不招募达人不管UGC矩阵（去super-ugc）、不定选题钩子本身（去super-hooks）、不剪辑成片（去super-video-assemble）、不生成视频（去super-video-gen）。首选区分：抖音口播稿首选本入口（口播稿与分镜先来这里，不去super-copy）。
 ---
-# 脚本分镜
+# 脚本分镜 写探店脚本 口播稿 分镜表 短视频脚本怎么写
 
 ## 子模块路由表
 | 子模块 | 何时进入 | 产出 |

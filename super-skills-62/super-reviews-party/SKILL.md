@@ -3,7 +3,7 @@ name: super-reviews-party
 description: PARTYKING 两馆（星悦里、钜潮荟）口碑评价：双馆独立分级队列、场馆体验/预约意向主题打标、普通好评自动回复与复读、差评挽回、疑似虚假评价申诉、敏感争议报批闸。PARTYKING 新评价怎么回、差评怎么办、评分掉了时用。只管 PARTYKING 双馆评价：苏杭汇、江南公社、海屿季、芝小官餐饮评价走 super-reviews-food；双馆经营诊断走 super-diagnosis-party；原始数采集走 super-data-collect；回复记录写飞书走 super-feishu-write；会员私域走 super-crm。双馆评价永不合并，敏感争议先报批批准后再回。
 ---
 
-# PARTYKING 评价
+# PARTYKING 评价 PARTYKING差评怎么回 星悦里评价回复 钜潮荟差评 场馆评价
 
 ## 子模块路由表
 

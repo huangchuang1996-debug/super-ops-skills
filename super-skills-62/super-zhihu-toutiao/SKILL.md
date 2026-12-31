@@ -2,7 +2,7 @@
 name: super-zhihu-toutiao
 description: 写知乎回答、头条资讯、微博短文及同类泛平台图文（情感文/新闻稿的平台适配）时使用：问题驱动答题、推荐流资讯体、短文话题体与六店/半个同事分账；只管这几个平台的文体适配，不写门店日常文案与去AI味总闸（去super-copy）、不写公众号长文（去super-wechat）、不写小红书笔记（去super-xiaohongshu-store/super-xiaohongshu-creator）、不写小说诗歌（去super-fiction-poetry）、不做SEO/GEO站群长文（去super-seo/super-copy长文库）。
 ---
-# 知乎头条
+# 知乎头条 知乎回答 头条资讯 微博短文 怎么写
 
 ## 子模块路由表
 | 子模块 | 何时进入 | 产出 |

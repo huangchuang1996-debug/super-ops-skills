@@ -3,7 +3,7 @@ name: super-diagnosis-party
 description: PARTYKING 两馆（星悦里、钜潮荟）经营诊断：意向与成交分层、意向退款、核销、预约到店、双馆独立对比，给出先查什么与决策动作。PARTYKING 意向多成交少、退款升、预约不满、两馆谁好谁差时用。只做 PARTYKING 双馆判断：苏杭汇、江南公社、海屿季、芝小官餐饮四店营收诊断走 super-diagnosis-food；原始数采集走 super-data-collect；写飞书走 super-feishu-write；PARTYKING 评价走 super-reviews-party；娱乐场直播走 super-livestream-party。双馆永不合并成一个数，意向永不当实付。
 ---
 
-# PARTYKING 两馆经营
+# PARTYKING 两馆经营 PARTYKING意向多成交少 退款升了 预约不来 两馆经营诊断
 
 ## 子模块路由表
 

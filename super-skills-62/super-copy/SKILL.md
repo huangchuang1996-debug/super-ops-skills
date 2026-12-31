@@ -2,7 +2,7 @@
 name: super-copy
 description: 改六店门店已有文案并去AI味、保事实保分寸时使用（已有口播稿/探店文只顺句去味，不从零写）；只管文字本身，不定选题钩子（去super-hooks）、不排分镜镜头（去super-script）、半个同事独立创作的口述转文走super-creator（本技能只作其去味子步）。区分：不从零写口播脚本分镜（去super-script）、不写小红书笔记正文（半个同事去super-xiaohongshu-creator、门店探店带团购去super-xiaohongshu-store），本件只对已有文字去AI味顺句保真。
 ---
-# 文案去AI味
+# 文案去AI味 文案去AI味 这段话太AI了 改顺一点 保事实改文案
 
 ## 子模块路由表
 | 子模块 | 何时进入 | 产出 |

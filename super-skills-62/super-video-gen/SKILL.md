@@ -1,8 +1,8 @@
 ---
 name: super-video-gen
-description: 写图生视频/文生视频提示词、镜头设计、菜品动态镜头、多模型适配、长片连续性时使用；只产提示词与镜头方案，付费模型调用另批，不剪实拍素材（去super-video-assemble）、不写拍摄脚本分镜本身（去super-script）、拟真UGC生成另守super-ugc披露红线。
+description: 写图生视频/文生视频提示词、镜头设计、菜品动态镜头、多模型适配、长片连续性、纯代码视频（GSAP/Remotion/Lottie/Manim/Three.js/Blender动效与代码动画）时使用；只产提示词与镜头方案，付费模型调用另批，不剪实拍素材（去super-video-assemble）、不写拍摄脚本分镜本身（去super-script）、拟真UGC生成另守super-ugc披露红线。
 ---
-# 视频生成
+# 视频生成 纯代码视频 GSAP Remotion 数字滚动 菜单动效 图生视频提示词 菜品动起来
 
 ## 子模块路由表
 | 子模块 | 何时进入 | 产出 |
@@ -72,3 +72,12 @@ description: 写图生视频/文生视频提示词、镜头设计、菜品动态
 ## 挖穿融合round5 references（2026-12-31，分片4）
 - `references/13-round5-AI短剧漫剧模型2026与首尾帧.md`：AI漫剧/短剧管线与备案闸、2026模型现状登记（Seedance2.0/2.5/可灵4.0-4.5/Veo3.1/Runway Gen-4.5/Wan/H3/Sora停用）、三控一致性与首尾帧接段、AI标识国标口径。付费只登记不询价。
 - `references/14-round5-虚拟人互动空间与AI音乐MV.md`：数字人三形态与直播合规、VTuber/虚拟偶像、互动视频/影游、空间/沉浸视频、AI音乐MV管线。
+
+## 纯代码视频10件第二轮深度融合 references（2026-12-31，融合透）
+- `references/15-纯代码视频工具链10件.md`：10件选型总表与第一轮落点（总览，先读它定工具）。
+- `references/16-gsap深度库.md`：GSAP插件全清单/ScrollTrigger/Flip/SplitText/seek逐帧出视频/六店动效配方。
+- `references/17-motion-design动效规矩深度库.md`：动效人格/时长缓动/编排预算/情绪映射/六店人格卡，定规矩先读它再选引擎。
+- `references/18-lottie深度库.md`：Lottie/dotLottie导出链/segments多状态/入视频桥/轻动效配方。
+- `references/19-remotion深度库.md`：Remotion API/参数化批量/渲染与Lambda/许可证报批闸（六店商用前先判定）。
+- `references/20-remotion-skills官方14技能深度库.md`：官方14技能逐个用法与串联流水线。
+- 分流：Blender/Manim/Three.js去 super-3d 07/08/09；WhisperX去 super-video-subtitle 05；FFmpeg滤镜编码去 super-video-assemble。

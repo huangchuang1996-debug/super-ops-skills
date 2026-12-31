@@ -3,7 +3,7 @@ name: super-business
 description: 商业战略财务：通用层面的指标异常归因、13周现金流滚动预测、营销/增长计划骨架与战略文档（SWOT/精益计划/OKR/竞品分析框架），只用真实输入、不编毛利与KPI。何时用：问「这个指标为什么降」要归因树与验证路径、算现金能撑几周、排90天与12个月营销优先级、写战略文档时。何时不用：六店具体经营诊断走 super-diagnosis-food/super-diagnosis-party，查昨日成交等原始数据走 super-data-collect，团单定价毛利走 super-deals，投放归因预算走 super-ads-analytics，全城市竞品榜位星级走 super-competitor-rank/super-competitor-hotspot，改价/投放/付款一律先报批不在本入口执行。
 ---
 
-# 商业战略财务
+# 商业战略财务 现金流够不够 战略规划 SWOT OKR 指标异常
 
 结论先行：本入口给框架与算式，不给凭空结论。没有指标、时间范围、对比基准、真实余额，就先列缺口与假设树，不下判断。
 

@@ -26,3 +26,18 @@
 - 先按本库方法做，再按需回源技能目录查细节；源目录不删不移。
 - 未装依赖/未接入工具/未核模型名一律明说，不自装、不登录、不付费、不外发数据。
 - 脚本仅登记未审：运行前审代码、确认输入输出与副作用，自动装依赖/联网/外发脚本禁止默认触发。
+
+## 上游本体机制补强（2026-12-31 深挖 blender/blender 24,658星 GPL-3.0登记 / mrdoob/three.js 约123.5k星 MIT r188）
+
+### Blender 渲染器决策与参数带
+- 第一决策 Eevee vs Cycles：Eevee 实时光栅，快，适合动效/NPR卡通/价签转台；Cycles 路径追踪，写实但慢，采样 spp + OIDN 降噪 + 固定种子防闪烁。耗时预算法：先渲 3 帧计时再定全片采样档，不拍脑袋开全片。
+- 无头 CLI 契约：`blender -b file.blend -P script.py` 批量渲染，输出路径/帧范围写死，JSON 报告回读，断言清单（对象数/面数/材质槽/包围盒）开工前定；Collection/View Layer/AOV 分层出图再进 Compositor 合成。
+- 版本纪律：上游主干已 5.4 alpha、文件最低兼容 4.5，本地技能登记 4.2.9 且本体路径实查不在 ~/workspace/tools/——要用先确认本体位置与版本，新特性先探测再用，.blend 跨版本打开先备份。macOS 5.0 起仅 Apple Silicon，4.5 LTS 为 Intel 最后一版。
+- GPU 后端矩阵：NVIDIA CUDA/OptiX、AMD HIP、Intel oneAPI、Apple Metal；无 GPU 降级：CPU Cycles 低采样、Workbench 出缩略接触表、容器需 libEGL 才跑 Eevee/Workbench。pip bpy 路线（5.x 需 Python 3.13）只登记。
+- 未融合模块门店入口：Compositor（分层合成价签/字幕）、VSE（轻剪辑不替代 assemble）、运动跟踪（实拍贴 3D 价签）、Grease Pencil（2D 手绘风片头）。Geometry Nodes 做程序化散布/阵列，规则简单优先 Array/Mirror 修改器；实例化注意面数边界。资产往返：glTF/USD 导出→重导入→比例轴向核对。
+- 门店分工：生成式出食欲感菜品/人物，Blender 出 3D 价签翻转、套餐盒开盖、吉祥物转台、PARTYKING 空间漫游、logo sting；同一模板换六店店名/价格无头批量出图。写实菜品不靠 Blender 硬建。
+
+### Three.js 出片与资产规范
+- 确定性逐帧：固定步长时钟（t=frame/fps）步进动画与相机 + 画布捕获，不实时录屏；与 Remotion/ffmpeg 合成帧对齐。详见 super-video-gen references/15 §5。
+- 资产验收：GLB 单位米/Y 轴向上/面数/贴图尺寸/DRACO-KTX2 压缩；菜品模型标「示意」不冒充实拍；WebGPU 不可用回退 WebGL2；DPR≤2、dispose 释放。
+- 版本：rNNN 非 semver 月度一版，升级读 Migration Guide + 样片回归；addons 与主包同版不另装；旧 three.min.js 全局版已移除。
