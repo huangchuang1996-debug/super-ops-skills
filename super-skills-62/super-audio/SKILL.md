@@ -2,7 +2,7 @@
 name: super-audio
 description: 做配音选型指导、BGM/音效/拟音、混音母带、节拍点、声音标识时使用；只管声音层，不剪画面成片（去super-video-assemble）、不改字幕（去super-video-subtitle）、不写口播稿（去super-script/super-copy）。
 ---
-# 音频配音音乐 配音选哪个 BGM配什么 音效 混音 声音太小
+# 音频配音音乐 配音选哪个 BGM配什么 音效 混音 声音太小 IndexTTS 情绪配音 声音克隆授权 Voicebox ACE-Step AI生成BGM 本地TTS选型 角色语音聊天 十表情逐句同步 Librosa节拍分析 onset检测 音频特征 HPSS分离 角色语音引擎路由 librosa参数表
 
 ## 子模块路由表
 | 子模块 | 何时进入 | 产出 |
@@ -63,3 +63,16 @@ description: 做配音选型指导、BGM/音效/拟音、混音母带、节拍�
 
 ## 挖穿融合round5 references（2026-12-31，分片4）
 - `references/05-round5-AI音乐MV声音与原生音频.md`：AI作曲登记、MV卡点母带、原生音频取舍、AI音乐标识。
+
+## 深挖融合C+B音频 references（2026-12-31）
+- `references/06-IndexTTS情绪配音与AI音乐.md`：IndexTTS情绪/语速/拼音参数、Voicebox多引擎选型、ACE-Step BGM配方、授权红线与许可证登记（本体未装）。
+
+## C组denis深挖 references（2026-12-31）
+- `references/07-角色语音聊天表情句级同步登记.md`：逐句情绪标签/十表情底图派生/声音授权闸/迟到句降级/模型许可证分层（nyosegawa/muse-talk Apache-2.0亲读README，本体未装模型未下载）。
+
+## 深挖融合E references（2026-12-31）
+- `references/08-librosa音频分析与节拍特征.md`：Librosa节拍/onset/频谱特征/HPSS/段落分段机制与卡点时间表纪律（ISC，本体未装）。
+
+## 融合透第二轮 references（2026-12-31账本G2/G4）
+- `references/09-muse-talk子文件亲读增量.md`：语言引擎路由/十表情/模型许可证逐个登记。
+- `references/10-librosa子文件亲读增量.md`：librosa参数与卡点增量（ISC）。
