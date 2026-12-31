@@ -2,7 +2,7 @@
 name: super-script
 description: 写门店短视频完整脚本、口播/剧情/带货稿、分镜表与拍摄清单、脚本盲审时使用，含写探店脚本（本技能命中，不去super-ugc）；只写稿与分镜，不招募达人不管UGC矩阵（去super-ugc）、不定选题钩子本身（去super-hooks）、不剪辑成片（去super-video-assemble）、不生成视频（去super-video-gen）。首选区分：抖音口播稿首选本入口（口播稿与分镜先来这里，不去super-copy）。
 ---
-# 脚本分镜 写探店脚本 口播稿 分镜表 短视频脚本怎么写
+# 脚本分镜 写探店脚本 口播稿 分镜表 短视频脚本怎么写 虚拟剧组 导演DNA混合 四席评审 Animatic预演 虚拟剧组门禁链 131工艺原子 lint规则
 
 ## 子模块路由表
 | 子模块 | 何时进入 | 产出 |
@@ -66,3 +66,9 @@ description: 写门店短视频完整脚本、口播/剧情/带货稿、分镜�
 
 ## 挖穿融合round5 references（2026-12-31，分片4）
 - `references/08-round5-探店口播vlog带货切片矩阵.md`：探店四段动线、vlog/口播账号分工、带货切片矩阵与防同质。
+
+## C组denis深挖 references（2026-12-31）
+- `references/09-虚拟剧组前期管线与四席评审.md`：8角色/8+1阶段/五确认闸/Animatic终锁/四席评审/案例分级/DNA混合去名参数化/131技法/品牌包（LuoJiangYong/muse-video-skill MIT亲读README，下游付费key不摘不接）。
+
+## 融合透第二轮 references（2026-12-31账本G2）
+- `references/10-虚拟剧组子文件亲读增量.md`：门禁链/131工艺原子/CAP硬规则/lint18族，下游付费只登记。

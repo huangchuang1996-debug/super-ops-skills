@@ -2,7 +2,7 @@
 name: super-video-assemble
 description: 把实拍素材/图片/口播剪成成片时使用：粗剪、精剪、卡点、动效包装、响度、多平台导出与交付质检；只改字幕去super-video-subtitle（唯一命中字幕技能）、生成新镜头去super-video-gen、写脚本去super-script、配音选曲去super-audio（本技能只做混排落地）。
 ---
-# 成片组装 剪成片 粗剪精剪 卡点导出 素材拼成视频
+# 成片组装 剪成片 粗剪精剪 卡点导出 素材拼成视频 多take选条 同一句拍了几条选哪条 标题落词 图形卡词 双人切镜 说话人切镜 接点检查 参考视频复刻量数 10%网格读构图 定向返工只改一段 PySceneDetect切点检测 自动剪停顿 AutoEditor 人物抠像换背景 深度图视差 复刻量数参数表 换角只登记 切点抠像深度参数
 
 ## 子模块路由表
 | 子模块 | 何时进入 | 产出 |
@@ -68,3 +68,14 @@ description: 把实拍素材/图片/口播剪成成片时使用：粗剪、精�
 
 ## 纯代码视频10件第二轮深度融合 references（2026-12-31，融合透）
 - `references/ffmpeg滤镜编码深度库.md`：FFmpeg滤镜链/xfade-concat/loudnorm两遍/编码参数/HDR/抽帧质检/平台导出/六店配方；构建探针先行。
+- `references/06-ffmpeg-skill56多take与词级同步.md`：ffmpeg-skill 5.6深挖融合（Rust多take/land_on_word/访谈切镜/19专家操作/Remotion·HyperFrames集成/量化质检，本体未装只登记机制）。
+
+## C组denis深挖 references（2026-12-31）
+- `references/07-参考视频量数复刻与定向返工.md`：先量数再写提示词/10%网格读构图/抽象词翻译/双档模板/交付五件/定向返工只改1–2段（Jasper1277/muse-video-replica MIT亲读README）。
+
+## 深挖融合E references（2026-12-31）
+- `references/08-切点检测抠像深度与自动剪停顿.md`：PySceneDetect检测器选型/Auto-Editor标签模型与margin/RVM抠像只登记（GPL）/Video-Depth-Anything深度分档（Small Apache、Large NC只登记）（本体未装）。
+
+## 融合透第二轮 references（2026-12-31账本G2/G4）
+- `references/09-denis复刻换角子文件增量.md`：量数参数/5硬坑/终检8项，muse-swap无许可证只登记。
+- `references/10-切点抠像深度自动剪子文件增量.md`：PySceneDetect BSD-3/Auto-Editor Unlicense/RVM GPL/VDA权重分档。

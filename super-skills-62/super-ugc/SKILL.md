@@ -2,7 +2,7 @@
 name: super-ugc
 description: 做UGC种草、达人探店协作、随拍、达人brief与台账、评论区承接时使用；只写探店脚本去super-script（脚本命中脚本技能不命中本技能）、门店自有账号内容去super-script/super-copy、拟真AI探店必须打AI标识不伪造顾客证言。
 ---
-# UGC种草探店 达人探店 UGC种草 达人brief 随拍协作 找达人来店里拍
+# UGC种草探店 达人探店 UGC种草 达人brief 随拍协作 找达人来店里拍 拟真UGC七步 定妆母图 审片校准 照片反推提示词 UGC逐步参数 照片反推350词
 
 ## 子模块路由表
 | 子模块 | 何时进入 | 产出 |
@@ -69,3 +69,9 @@ description: 做UGC种草、达人探店协作、随拍、达人brief与台账�
 
 ## Round5-02 references（2026-12-31）
 - `references/round5-02-直播切片矩阵与团购达人内容.md`：切片三做法/分发号授权/挑段失效价/团购达人五段式与核销复盘。
+
+## C组denis深挖 references（2026-12-31）
+- `references/09-拟真UGC七步流水线与审片校准.md`：七步运行规则/手动自动双模式付费边界/逐步确认断点续跑/坑清单内嵌/审片校准/四模板与照片反推（Frio99/muse-ugc-skills MIT亲读README，自动模式未批不启用）。
+
+## 融合透第二轮 references（2026-12-31账本G2）
+- `references/10-UGC子文件亲读增量.md`：steps0-7参数避坑/照片反推/四模板槽位。

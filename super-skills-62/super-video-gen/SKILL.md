@@ -2,7 +2,7 @@
 name: super-video-gen
 description: 写图生视频/文生视频提示词、镜头设计、菜品动态镜头、多模型适配、长片连续性、纯代码视频（GSAP/Remotion/Lottie/Manim/Three.js/Blender动效与代码动画）时使用；只产提示词与镜头方案，付费模型调用另批，不剪实拍素材（去super-video-assemble）、不写拍摄脚本分镜本身（去super-script）、拟真UGC生成另守super-ugc披露红线。
 ---
-# 视频生成 纯代码视频 GSAP Remotion 数字滚动 菜单动效 图生视频提示词 菜品动起来
+# 视频生成 纯代码视频 GSAP Remotion 数字滚动 菜单动效 图生视频提示词 菜品动起来 拆竞品爆款 这条视频怎么做的 是不是AI做的 解说动画 团单解说 线条动画 墨线小人 竖屏故事短片 风格配方 HyperFrames 30种运镜 横移跟拍 前景揭示 螺旋运镜 Explainer133模板 readcheck文字重叠QA 热舞五锚点构图锁 真人感十配方 单次30秒明说时长 Wan2.2本地生视频 Motion动效库 FramerMotion迁移 运镜逐条执行表 Explainer133逐个选模板 edge-tts禁商用 热舞翻车阈值 Wan22五档权重
 
 ## 子模块路由表
 | 子模块 | 何时进入 | 产出 |
@@ -30,6 +30,8 @@ description: 写图生视频/文生视频提示词、镜头设计、菜品动态
 - 自建：六店菜品真实锁、付费模型报批闸。
 - 亲读证据口径：上列现有技能均已亲读 ~/workspace/custom-skills/<dir>/SKILL.md（frontmatter+正文关键段）后重写拼装，禁止整段复制原文；GitHub项目只摘机制不运行其代码、不安装、不接账号，推广/引流链接一律剔除。
 - 许可证只登记不淘汰（个人用途口径）：禁商用件恢复使用并在对应条目标注，如 lieflat-less-ai-tone、太上老君（CC BY-NC 4.0）、xxd-brand-system（GPL登记）、MMAudio权重（CC-BY-NC 4.0）。
+- 八戒30种AI视频运镜（无仓库、三图信息图，2026-12-31亲读任务转述清单；无许可证只登记）：只摘通用运镜术语与三档分级、按本队写法重写进 references/01 §3.1，不复制信息图版式与文案、不摘其商用表达；实拍运镜执行仍归 super-shooting。
+- doorlessai/explainer-video（MIT，2026-12-31亲读README复核，commit 204b6be、8,100星，与 references/21 §2已融合件为同一仓库同一版本）：133模板/物理世界导演法/双画幅readcheck此前已补透，本轮只补 edge-tts+FFmpeg本地混音链命名与H1触发词；不装本体、不运行代码，赞助段剔除。
 
 ## 验收标准
 - [ ] 主体身份与参考图一致，抽帧无明显变形/AI痕。
@@ -50,7 +52,7 @@ description: 写图生视频/文生视频提示词、镜头设计、菜品动态
 ## references 深度库（2026-12-30 分片3融合：133旧技能亲读）
 | 文件 | 何时读 |
 |---|---|
-| references/01-镜头语言库.md | 选景别/机位/运镜/动作节拍/光线构图，镜头 lint |
+| references/01-镜头语言库.md | 选景别/机位/运镜（含30种三档对照）/动作节拍/光线构图，镜头 lint |
 | references/02-提示词结构与模板库.md | 六段式、图生/文生/编号分镜结构、场景模板、LINT/FIX、案例库用法 |
 | references/03-角色与产品一致性.md | Brief展开、单张身份资产、canon、参考图分工、漂移防控 |
 | references/04-长片连续性与接缝质检.md | 分段规划、场记台账、接续类型、接缝/漂移审计、失败恢复 |
@@ -81,3 +83,15 @@ description: 写图生视频/文生视频提示词、镜头设计、菜品动态
 - `references/19-remotion深度库.md`：Remotion API/参数化批量/渲染与Lambda/许可证报批闸（六店商用前先判定）。
 - `references/20-remotion-skills官方14技能深度库.md`：官方14技能逐个用法与串联流水线。
 - 分流：Blender/Manim/Three.js去 super-3d 07/08/09；WhisperX去 super-video-subtitle 05；FFmpeg滤镜编码去 super-video-assemble。
+- `references/99-20261231上游缺口核查.md`：HyperFrames创作契约/CLI工作环/版本钉版与Remotion 4.0.551-552增量（2026-12-31上游核查）。
+- `references/21-新五件拆片动画风格短片.md`：新五件深挖融合（2026-12-31 B1）：Rea逐镜制作方式取证与VIDEO.md拆片包、Explainer 133模板物理世界导演法与双画幅readcheck、C++ 630风格配方与对照迁移、Line Art墨线步态昼夜场景、Shorts竖屏故事公式绿幕字幕与QA金牌环；拆竞品/团单解说/风格小样/治愈日常/竖屏故事先读它定件。
+
+## 五帖深挖融合 references（2026-12-31）
+- `references/22-C组denis-Muse热舞真人感与六段式增量.md`：热舞构图锁五锚点/真人感十配方/六段式v2增量（hot-dance-director、real-person-skill、video-prompt-skill 均 MIT 亲读README；muse-swap 无许可证只登记）。
+- `references/23-Wan22本地生成与Motion动效选型.md`：Wan2.2本地生视频选型/Motion动效库与GSAP分工（Wan-Video/Wan2.2 Apache-2.0、motiondivision/motion MIT，2026-12-31亲读）。
+
+## 融合透第二轮 references（2026-12-31亲读账本G1/G2/G4）
+- `references/24-运镜30种逐条执行表.md`：30种逐条槽位/参数/六店适用/失败返工/判例。
+- `references/25-Explainer133模板逐个分类登记.md`：133模板逐行分类（六店37/半个同事48/不用48），edge-tts按禁商用登记。
+- `references/26-denis八件子文件亲读增量.md`：热舞翻车阈值/真人感母版/六段式判例。
+- `references/27-kira新面孔生成与动效子文件增量.md`：Wan2.2五档Apache-2.0/Motion+价格钉死。
