@@ -1,0 +1,145 @@
+skill_dir|v2入口|融合去向超技能|读了哪些文件|独有能力原子|references文件|重复合并说明|处置|淘汰或参考理由|脚本登记
+2dg|super-image|域外参考/淘汰(不入两超技能)|SKILL.md|2d-generalist斜杠入口菜单模式|poster/references/05-海报提示词与检查表.md#域外参考索引|与本体重复无独立方法|淘汰|仅包装入口;许可证登记:MIT License|无脚本
+50-asset-resize-global|super-image|super-image-dish+super-image-poster(共用)|SKILL.md|尺寸矩阵;裁切/重排/重做三策略;安全区;命名|dish/references/01-04+poster/references/01-05(共用)|与media-image-export合并,本件最强|融合-模块|许可证登记:MIT License|无脚本
+a-philosophy-of-software-design|super-image|域外参考/淘汰(不入两超技能)|SKILL.md|模块边界接口深度评审|poster/references/05-海报提示词与检查表.md#域外参考索引|域外软件设计|淘汰|非作图;许可证登记:MIT License|无脚本
+a2a|super-image|super-image-poster|SKILL.md|文章隐喻;10编辑插画风格;三候选不同风格|super-image-poster/references/01-05|与article-visual合并,后者门店封面最强|融合-参考|许可证登记:MIT License|无脚本
+ai-image-prompting|super-image|super-image-dish+super-image-poster(共用)|SKILL.md|提示词解剖;风格词具体化;负面约束;种子一致性迭代|dish/references/01-04+poster/references/01-05(共用)|通用结构母版|融合-核心|—|无脚本
+ai-image-prompts|super-image|super-image-dish+super-image-poster(共用)|SKILL.md|五类案例库借光线构图负面逻辑|dish/references/01-04+poster/references/01-05(共用)|案例库不照抄,MIT登记|融合-参考|许可证登记:MIT License|无脚本
+algorithmic-art|super-image|super-image-poster|SKILL.md|p5种子随机流场粒子生成艺术|super-image-poster/references/01-05|作海报底纹参考|融合-参考|脚本未审;许可证登记:Apache License|未审:templates/generator_template.js
+alice-xiezhen-prompt|super-image|super-image-poster|SKILL.md|写真参考职责;共同DNA;三段骨架;抽卡6-8行;复拍工作流|super-image-poster/references/01-05|人物封面参考|融合-参考|许可证登记:MIT License|未审:tests/run_contract_tests.py
+anatomy|super-image|域外参考/淘汰(不入两超技能)|SKILL.md|等距SVG技术物四色调画家序|poster/references/05-海报提示词与检查表.md#域外参考索引|域外技术图解|参考归档|许可证登记:MIT License|未审:examples/arcade-cabinet/build.mjs,examples/arcade-cabinet/live.js,examples/arcade-cabinet/parts.mjs,examples/arcade-cabinet/screen.mjs,examples/arcade-cabinet/sheet.mjs,examples/desk-computer/build.mjs,examples/dial-indicator/build.mjs,examples/push-button/build.mjs等98个
+anatomy-reveal|super-image|域外参考/淘汰(不入两超技能)|SKILL.md|等距解剖拆解交互页|poster/references/05-海报提示词与检查表.md#域外参考索引|域外3D图解|参考归档|许可证登记:MIT License|未审:scripts/new-project.mjs,template/kit/audit.mjs,template/kit/iso-kit.mjs,template/kit/lathe.mjs,template/kit/tube.mjs,template/kit/turn-build.mjs,template/kit/turn.mjs,template/motion/build.mjs等23个
+anime-80s|super-image|super-image-poster|SKILL.md|80年代动画印刷;品牌锚;hero machine;假名回声;磨损|super-image-poster/references/01-05|独立风格族|融合-模块|许可证登记:MIT License|无脚本
+antiwebslop|super-image|super-image-poster|SKILL.md|反SaaS模板诊断;字体全名;表面类型定力度|super-image-poster/references/01-05|借诊断不搬web|融合-参考|许可证登记:MIT License|未审:scripts/slop-lint.mjs
+apple-design|super-image|域外参考/淘汰(不入两超技能)|SKILL.md|手势弹簧动效半透明材质|poster/references/05-海报提示词与检查表.md#域外参考索引|域外UI动效|参考归档|—|无脚本
+article-visual-director|super-image|super-image-poster|SKILL.md|文章封面配图多页;证据映射;保字比例截图;AI或精确排字分流|super-image-poster/references/01-05|封面最强版|融合-核心|外部生图脚本剔除未审;许可证登记:MIT License|未审:scripts/build_xiaohongshu_preview.py,scripts/check_xiaohongshu_copy.py,scripts/imagegen.py,scripts/render_html_pages.js,scripts/render_pages.py,scripts/scan_source_images.py,scripts/validate_prompt_contract.py,tests/test_regressions.py
+artisan-visual-audit|super-image|super-image-dish+super-image-poster(共用)|SKILL.md|眯眼测试;层级字色距一致审计CRITICAL分级|dish/references/01-04+poster/references/01-05(共用)|与design-review合并|融合-参考|许可证登记:Apache License|无脚本
+awesome-ai-image-prompts-cn|super-image|super-image-dish+super-image-poster(共用)|SKILL.md|48案例索引12类;结构层九要素|dish/references/01-04+poster/references/01-05(共用)|仅索引无正文,CC BY登记|融合-参考|—|无脚本
+baoyu-infographic|super-image|super-image-poster|SKILL.md|信息图21布局x21风格;结构化内容流程|super-image-poster/references/01-05|与infographic-designer合并本件最强|融合-模块|—|无脚本
+baoyu-xhs-images|super-image|super-image-poster|SKILL.md|图文卡12风格8布局3色板;锚链批量;元素库|super-image-poster/references/01-05|与xhs-director分工生成系统|融合-核心|—|无脚本
+before-chopsticks|super-image|super-image-dish|SKILL.md|美食摄影导演;造型瞬间机位光影;菜型14地域13;套图分镜;反推|super-image-dish/references/01-04|菜品摄影最强版|融合-核心|脚本未审;许可证登记:MIT License|未审:scripts/state.py
+blog-illustration|super-image|super-image-poster|SKILL.md|扁平SVG hero1200x630;硬阴影;假字条|super-image-poster/references/01-05|OG补充|融合-参考|脚本未审;许可证登记:MIT License|未审:scripts/check-and-render.mjs
+brand-contract-design-md|super-image|super-image-dish+super-image-poster(共用)|SKILL.md|DESIGN.md九段;传统色名HEX双标;漂移检查|dish/references/01-04+poster/references/01-05(共用)|品牌规范去super-brand,此处借色卡纪律|融合-参考|—|无脚本
+brand-redesign|super-image|域外参考/淘汰(不入两超技能)|SKILL.md|品牌演进革命决策权益保留改名十则|poster/references/05-海报提示词与检查表.md#域外参考索引|域外品牌决策|参考归档|许可证登记:MIT License|无脚本
+brandkit|super-image|super-image-poster|SKILL.md|品牌板3x3/2x3;logo五法|super-image-poster/references/01-05|只作板式参考不建规范|融合-参考|—|无脚本
+brush-cover-style|super-image|super-image-poster|SKILL.md|黑黄笔刷大字四行;7比例;边距8%/7%|super-image-poster/references/01-05|独立封面族|融合-模块|许可证登记:MIT License|无脚本
+build-minecraft-model-from-image|super-image|域外参考/淘汰(不入两超技能)|SKILL.md|图片转Minecraft方块3D GLB|poster/references/05-海报提示词与检查表.md#域外参考索引|域外3D|淘汰|许可证登记:MIT License|未审:examples/chair.py,examples/duck.py,examples/hydrant.py,examples/kettle.py,scripts/block_export.py,scripts/block_kit.py,scripts/build_model.py,scripts/read_image.py等10个
+candid-photography-direction|super-image|super-image-dish+super-image-poster(共用)|SKILL.md|单事件抓拍;朋友视角;身份锚;摄影不完美|dish/references/01-04+poster/references/01-05(共用)|真实感补充|融合-参考|—|无脚本
+canvas-design|super-image|super-image-poster|SKILL.md|视觉哲学先行;门店海报四锁骨架装饰分工验收;OFL字体包|super-image-poster/references/01-05|独立方法|融合-模块|许可证登记:Apache License|无脚本
+character-design-continuity|super-image|super-image-dish+super-image-poster(共用)|SKILL.md|角色圣经身份锁容差;多镜连续性QA|dish/references/01-04+poster/references/01-05(共用)|IP系列共用|融合-参考|许可证登记:MIT License|无脚本
+china-color-palette|super-image|super-image-dish+super-image-poster(共用)|SKILL.md|526传统色脚本取色;面积WCAG;文化边界|dish/references/01-04+poster/references/01-05(共用)|色卡最强版,xxd合并入|融合-模块|脚本未审;许可证登记:MIT License|未审:scripts/palette.mjs,scripts/validate.mjs
+chinese-font-selector|super-image|super-image-poster|SKILL.md|字体T0/T1/T2授权;场景气质矩阵;配对规则|super-image-poster/references/01-05|选字最强版|融合-核心|许可证登记:MIT License|无脚本
+chuge-prompt|super-image|super-image-poster|SKILL.md|32风格;五角色色彩;双语编译;混搭主从|super-image-poster/references/01-05|独立提示词族|融合-模块|许可证登记:MIT License|无脚本
+cinema-colorist|super-image|super-image-dish+super-image-poster(共用)|SKILL.md|场景调色14节点;LUT参考;色彩圣经|dish/references/01-04+poster/references/01-05(共用)|视频为主静帧借调色|融合-参考|脚本未审;许可证登记:MIT License|未审:scripts/capcut/capcut_colorist.py,scripts/cc_analyze.py,scripts/cc_core.py,scripts/cc_look.py,scripts/cc_plan.py,scripts/colorist.py,scripts/premiere/premiere_colorist.py,scripts/premiere/premiere_prproj.py等9个
+cinematic-production-director|super-image|域外参考/淘汰(不入两超技能)|SKILL.md|影视制片包分镜连续性|poster/references/05-海报提示词与检查表.md#域外参考索引|域外影视|参考归档|许可证登记:MIT License|未审:scripts/check_release.py,scripts/init_production_run.py,scripts/make_contact_sheet.py,scripts/palette_card.py,scripts/validate_project.py
+cionejr|super-image|super-image-poster|SKILL.md|构造体量动作先于细节;评审格式|super-image-poster/references/01-05|绘画参考|融合-参考|—|无脚本
+claude-design|super-image|super-image-poster|SKILL.md|事实验证;品牌资产;画布变体Tweaks|super-image-poster/references/01-05|与huashu合并参考|融合-参考|许可证登记:MIT License|无脚本
+collateral-design|super-image|super-image-poster|SKILL.md|固定版式物料;文案先行;家族连贯;真尺寸验收|super-image-poster/references/01-05|独立模块|融合-模块|许可证登记:MIT License|无脚本
+color-accessibility|super-image|super-image-dish+super-image-poster(共用)|SKILL.md|WCAG4.5/3/7对比;调明度修;色盲模拟|dish/references/01-04+poster/references/01-05(共用)|对比最强版|融合-模块|许可证登记:MIT License|无脚本
+color-grading-finishing|super-image|super-image-dish+super-image-poster(共用)|SKILL.md|校正调色收尾三分;肤色产品色保护;LUT HDR|dish/references/01-04+poster/references/01-05(共用)|与cinema合并参考|融合-参考|许可证登记:MIT License|无脚本
+color-palette-builder|super-image|super-image-dish+super-image-poster(共用)|SKILL.md|锚色角色9阶色阶60-30-10语义token|dish/references/01-04+poster/references/01-05(共用)|与china分工通用色板|融合-参考|许可证登记:MIT License|无脚本
+colormap-theory|super-image|域外参考/淘汰(不入两超技能)|SKILL.md|感知均匀色图色盲数据型|poster/references/05-海报提示词与检查表.md#域外参考索引|域外数据可视化|参考归档|许可证登记:MIT License|无脚本
+cover-specs|super-image|super-image-poster|SKILL.md|平台尺寸安全区坐标字号坑位|super-image-poster/references/01-05|规格最强版|融合-核心|许可证登记:MIT License|无脚本
+cover-template-system|super-image|super-image-poster|SKILL.md|七类模板;变量位;胜率48h测试;签名|super-image-poster/references/01-05|封面系统最强版|融合-核心|—|无脚本
+cutout-lite|super-image|super-image-dish|SKILL.md|均匀背景抠图thresh28 soft18 feather1.2 bg_spread判定|super-image-dish/references/01-04|抠图最强版|融合-核心|脚本未审|未审:scripts/cutout_lite.py
+deconstructed-duotone-poster|super-image|super-image-poster|SKILL.md|双色解构九宫格四联固定坐标五路由|super-image-poster/references/01-05|独立风格族|融合-模块|许可证登记:MIT License|无脚本
+design|super-image|super-image-poster|SKILL.md|banner22风格尺寸安全区;logo55 icon15 CIP50|super-image-poster/references/01-05|综合件拆借banner,其余域外|合并去重|付费生图API剔除|未审:scripts/cip/core.py,scripts/cip/generate.py,scripts/cip/render-html.py,scripts/cip/search.py,scripts/icon/generate.py,scripts/logo/core.py,scripts/logo/generate.py,scripts/logo/search.py等14个
+design-review|super-image|super-image-poster|SKILL.md|版式字色层级一致响应评审分级|super-image-poster/references/01-05|与artisan合并|融合-参考|—|无脚本
+design-sound|super-image|域外参考/淘汰(不入两超技能)|SKILL.md|音效音乐检索合成混音|poster/references/05-海报提示词与检查表.md#域外参考索引|域外音频|淘汰|许可证登记:MIT License|未审:scripts/ab_test.py,scripts/audio_tools.py,scripts/bank_samples.py,scripts/check_coverage.py,scripts/density.py,scripts/designs.py,scripts/eval.py,scripts/fal_foley.py等33个
+design-system|super-image|域外参考/淘汰(不入两超技能)|SKILL.md|单文件HTML设计系统色板字阶组件|poster/references/05-海报提示词与检查表.md#域外参考索引|域外UI系统|参考归档|许可证登记:MIT License|无脚本
+deterministic-design|super-image|super-image-poster|SKILL.md;design-spatial/SKILL.md;design-ux/SKILL.md|版式质心光学中心像素审计;空间构图|super-image-poster/references/01-05|借spatial审计,ux子技能域外|融合-参考|脚本未审;许可证登记:MIT License|未审:design-spatial/scripts/layout-audit.js
+diagram-design|super-image|super-image-poster|SKILL.md|54图表型语义先行;复杂度预算品味门|super-image-poster/references/01-05|信息图参考|融合-参考|许可证登记:MIT License|未审:scripts/drawio_extract.py,scripts/excalidraw_extract.py,scripts/export_pdf.py,scripts/export_png.py,scripts/export_svg.py,scripts/mcp_server.py,scripts/mermaid_extract.py,scripts/plantuml_extract.py等12个
+domain-driven-design|super-image|域外参考/淘汰(不入两超技能)|SKILL.md|DDD限界上下文聚合|poster/references/05-海报提示词与检查表.md#域外参考索引|域外软件|淘汰|许可证登记:MIT License|无脚本
+draw-and-paint-art|super-image|域外参考/淘汰(不入两超技能)|SKILL.md|人物绘画解剖姿势光色Krita|poster/references/05-海报提示词与检查表.md#域外参考索引|域外绘画|参考归档|许可证登记:MIT License|无脚本
+dreamy-motion-editorial|super-image|super-image-poster|SKILL.md|Keep/Fade/Remove;动感负空间35-55%主体25-40%三档|super-image-poster/references/01-05|独立风格族|融合-模块|脚本未审;许可证登记:MIT License|未审:scripts/analyze_photo.py
+early-access-designer|super-image|域外参考/淘汰(不入两超技能)|SKILL.md|waitlist beta阶段毕业标准|poster/references/05-海报提示词与检查表.md#域外参考索引|域外产品运营|淘汰|—|无脚本
+ecommerce-image-prompt-guide|super-image|super-image-dish+super-image-poster(共用)|SKILL.md|商品保真;场景路由;SKU批量;生成编辑公式;分辨率路由|dish/references/01-04+poster/references/01-05(共用)|保真最强版|融合-核心|许可证登记:MIT License|无脚本
+ecommerce-poster|super-image|super-image-poster|SKILL.md|购买动机海报三卖点默认3:4批量改稿保真路线|super-image-poster/references/01-05|电商海报最强版|融合-核心|脚本未审;许可证登记:MIT License|未审:scripts/batch.py
+editable-design|super-image|super-image-poster|SKILL.md|可编辑HTML海报图层爆炸Design Replay资产架构|super-image-poster/references/01-05|精确排版补充|融合-模块|脚本未审;许可证登记:Apache License|未审:assets/editor/layer-editor.js,assets/replay/replay-motion.js,assets/replay/replay.js,scripts/_browser.mjs,scripts/bake.mjs,scripts/build-replay.mjs,scripts/check-contract.mjs,scripts/check-fonts.sh等20个
+email-design|super-image|域外参考/淘汰(不入两超技能)|SKILL.md|邮件HTML Outlook响应按钮|poster/references/05-海报提示词与检查表.md#域外参考索引|域外邮件|参考归档|许可证登记:MIT License|无脚本
+exact-layout-poster|super-image|super-image-poster|SKILL.md|无字底图HTML真字层二维码解码验真可编辑源|super-image-poster/references/01-05|排版最强版|融合-核心|—|无脚本
+fantasy-qiqiguaiguai|super-image|super-image-poster|SKILL.md|碎片T1人像T2拼贴T3压字幽默机制|super-image-poster/references/01-05|独立社交族|融合-模块|许可证登记:MIT License|无脚本
+female-portrait-director|super-image|super-image-poster|SKILL.md|女性人像20风格参数锁路由注册表|super-image-poster/references/01-05|人物封面参考,敏感造型不入终稿|融合-参考|许可证登记:MIT License|无脚本
+folio|super-image|super-image-poster|SKILL.md|印刷分页跨页节奏12栅格母题Canva版|super-image-poster/references/01-05|印刷物料模块|融合-模块|脚本未审;许可证登记:Apache License|未审:scripts/preflight.py,scripts/render.py
+food-hero-visual|super-image|super-image-dish|SKILL.md|主视觉七项公式变量≤5 rubric登记表|super-image-dish/references/01-04|菜品主视觉最强版|融合-核心|—|无脚本
+free-for-creators|super-image|super-image-dish+super-image-poster(共用)|SKILL.md|232免费素材11类索引许可审计|dish/references/01-04+poster/references/01-05(共用)|只作线索逐项核|融合-参考|—|无脚本
+gc-minimal-zine-poster|super-image|super-image-poster|SKILL.md|极简zine纸纹大留白小拼贴变体引擎|super-image-poster/references/01-05|zine最强版|融合-模块|许可证登记:MIT License|无脚本
+gc-muted-zine-poster-v0-1|super-image|super-image-poster|SKILL.md|静音zine色彩引擎3:5字段序|super-image-poster/references/01-05|与minimal同族合并补色彩引擎|合并去重|许可证登记:MIT License|无脚本
+geospatial-and-cartographic-visualization|super-image|域外参考/淘汰(不入两超技能)|SKILL.md|地图投影底图分级符号|poster/references/05-海报提示词与检查表.md#域外参考索引|域外地图|参考归档|许可证登记:MIT in upstream plugin.json (no root LICENSE file upstream).|无脚本
+gpt-image-2-prompts|super-image|super-image-dish+super-image-poster(共用)|SKILL.md|955双语提示词库电商海报社媒|dish/references/01-04+poster/references/01-05(共用)|案例库CC BY登记|融合-参考|许可证登记:CC BY 4.0)|无脚本
+gpt-image-2-style-library|super-image|super-image-dish+super-image-poster(共用)|SKILL.md|风格模板分类标签场景坑位选型|dish/references/01-04+poster/references/01-05(共用)|模板选型主库|融合-模块|—|无脚本
+handdraw-good-deed-story|super-image|域外参考/淘汰(不入两超技能)|SKILL.md|手绘好人好事竖视频8拍线稿上色|poster/references/05-海报提示词与检查表.md#域外参考索引|域外视频|参考归档|脚本未审;许可证登记:MIT License|未审:scripts/build_story.py,scripts/make_lineart.py,scripts/one_click.py,tests/test_one_click_atlascloud.py
+handraw-style|super-image|super-image-poster|SKILL.md|300+画风图型主题色编码强激活规则|super-image-poster/references/01-05|画风库模块|融合-模块|许可证登记:MIT License (with Attribution Requirement)|无脚本
+high-end-visual-design|super-image|域外参考/淘汰(不入两超技能)|SKILL.md|高端UI方差引擎双边框动效|poster/references/05-海报提示词与检查表.md#域外参考索引|域外UI|参考归档|—|无脚本
+huashu-design|super-image|super-image-poster|SKILL.md|三方向门品牌资产打磨环Gate文件HTML|super-image-poster/references/01-05|借方向门不搬原型全套|融合-参考|脚本未审;许可证登记:MIT License|未审:assets/deck_stage.js,assets/style-specimens/xhs/_kit/birds.js,assets/style-specimens/xhs/_kit/xhs.js,assets/vendor/babel.min.js,assets/vendor/react-dom.development.js,assets/vendor/react-dom.production.min.js,assets/vendor/react.development.js,assets/vendor/react.production.min.js等55个
+icon-design|super-image|super-image-poster|SKILL.md|SVG图标24网格keyline光学校正四风格|super-image-poster/references/01-05|海报图标参考|融合-参考|许可证登记:MIT License|无脚本
+illustration-style|super-image|super-image-poster|SKILL.md|插画风格定义线条色角色应用|super-image-poster/references/01-05|风格指南参考|融合-参考|许可证登记:MIT License|无脚本
+image|super-image|super-image-dish+super-image-poster(共用)|SKILL.md|营销图目标生成设计摄影选型优化|dish/references/01-04+poster/references/01-05(共用)|与ai-image-prompting合并|融合-参考|—|无脚本
+image-de-ai-realism|super-image|super-image-dish|SKILL.md|六段真实感哑光瑕疵蒸汽三则产品锁负面|super-image-dish/references/01-04|去AI最强版|融合-核心|—|无脚本
+image-optimization|super-image|super-image-dish+super-image-poster(共用)|SKILL.md|WebP75-85 srcset alt文件名LCP|dish/references/01-04+poster/references/01-05(共用)|导出补充|融合-参考|许可证登记:MIT License|无脚本
+image-prompt-reverse|super-image|super-image-dish+super-image-poster(共用)|SKILL.md|反推拆维还原惊艳增强3变体平台适配|dish/references/01-04+poster/references/01-05(共用)|增强轨最强|融合-模块|许可证登记:MIT License|无脚本
+image-retoucher|super-image|super-image-dish|SKILL.md|频率分离加深减淡保纹理不可见标准|super-image-dish/references/01-04|修图模块|融合-模块|许可证登记:MIT License|无脚本
+image-rights-checker|super-image|super-image-dish+super-image-poster(共用)|SKILL.md|图片权利许可用途地域人物核查|dish/references/01-04+poster/references/01-05(共用)|权利最强版|融合-模块|许可证登记:MIT License|无脚本
+image-seo|super-image|域外参考/淘汰(不入两超技能)|SKILL.md|图片SEO工作流薄件链接失效|poster/references/05-海报提示词与检查表.md#域外参考索引|域外SEO,合并image-optimization|参考归档|许可证登记:MIT License|无脚本
+image-to-prompt|super-image|super-image-dish+super-image-poster(共用)|SKILL.md|忠实反推中英负面参数可编辑变量不猜参数|dish/references/01-04+poster/references/01-05(共用)|保真轨,与reverse双轨|融合-模块|许可证登记:MIT License|无脚本
+imgpipe|super-image|super-image-dish+super-image-poster(共用)|SKILL.md|透明合成阴影标题水印多尺寸manifest回读|dish/references/01-04+poster/references/01-05(共用)|批量合成最强版|融合-核心|脚本未审|未审:scripts/imgpipe.py
+implementing-domain-driven-design|super-image|域外参考/淘汰(不入两超技能)|SKILL.md|DDD聚合事件仓储实现|poster/references/05-海报提示词与检查表.md#域外参考索引|域外软件|淘汰|许可证登记:MIT License|无脚本
+inclusive-design|super-image|域外参考/淘汰(不入两超技能)|SKILL.md|包容i18n低端设备认知负荷|poster/references/05-海报提示词与检查表.md#域外参考索引|域外包容设计|参考归档|许可证登记:MIT License|无脚本
+infographic-designer|super-image|super-image-poster|SKILL.md|信息图诚实英雄数字标注|super-image-poster/references/01-05|与baoyu合并|融合-参考|许可证登记:MIT License|无脚本
+lighting-direction|super-image|super-image-dish+super-image-poster(共用)|SKILL.md|光源具名key/fill/rim硬软色温光比衰减套式QA|dish/references/01-04+poster/references/01-05(共用)|光线最强版|融合-核心|许可证登记:MIT License|无脚本
+listing-image-set|super-image|super-image-dish+super-image-poster(共用)|SKILL.md|套图1首图4-8副图风格锁文案确认门|dish/references/01-04+poster/references/01-05(共用)|套图策划最强|融合-模块|许可证登记:MIT License|无脚本
+live-room-visual|super-image|super-image-poster|SKILL.md|直播机位背景贴片货架诊断|super-image-poster/references/01-05|只借贴片,直播去对应技能|融合-参考|—|无脚本
+localization-design|super-image|域外参考/淘汰(不入两超技能)|SKILL.md|文本膨胀RTL非拉丁字体|poster/references/05-海报提示词与检查表.md#域外参考索引|域外本地化|参考归档|许可证登记:MIT License|无脚本
+luobo-design|super-image|super-image-poster|SKILL.md|商家物料三方向规格冻结小红书八结构行业包|super-image-poster/references/01-05|商家海报模块|融合-模块|脚本未审;许可证登记:MIT License|未审:scripts/aiposter.py,scripts/art.py,scripts/art_drinks.py,scripts/artstyle.py,scripts/brand.py,scripts/brandkit.py,scripts/brands.py,scripts/check.py等36个
+mc-sound-design|super-image|域外参考/淘汰(不入两超技能)|SKILL.md|音色四问合成滤波|poster/references/05-海报提示词与检查表.md#域外参考索引|域外音频|淘汰|—|无脚本
+media-image-editing|super-image|super-image-dish|SKILL.md|局部改换背景保商品人物查变形|super-image-dish/references/01-04|薄件合并修图收尾|合并去重|—|无脚本
+media-image-export|super-image|super-image-dish+super-image-poster(共用)|SKILL.md|尺寸压缩透明多份交付|dish/references/01-04+poster/references/01-05(共用)|薄件合并resize/imgpipe|合并去重|—|无脚本
+mermaid-visualizer|super-image|域外参考/淘汰(不入两超技能)|SKILL.md|Mermaid流程时序思维图语法|poster/references/05-海报提示词与检查表.md#域外参考索引|域外图表代码|参考归档|许可证登记:MIT License|无脚本
+met-open-access|super-image|super-image-dish+super-image-poster(共用)|SKILL.md|Met CC0公版艺术图检索|dish/references/01-04+poster/references/01-05(共用)|素材来源参考|融合-参考|—|无脚本
+mono-color|super-image|super-image-poster|SKILL.md|一色双色孔版底纸色值配方清单|super-image-poster/references/01-05|独立风格族|融合-模块|许可证登记:MIT License|无脚本
+moodboard-builder|super-image|super-image-dish+super-image-poster(共用)|SKILL.md|情绪板8-16反面版方向陈述|dish/references/01-04+poster/references/01-05(共用)|方向参考|融合-参考|许可证登记:MIT License|无脚本
+natural-food-photographer|super-image|super-image-dish|SKILL.md|物理转译预设AB禁用热词35-50mm侧窗光|super-image-dish/references/01-04|菜单图最强版|融合-核心|许可证登记:MIT License|无脚本
+og-images|super-image|super-image-poster|SKILL.md|OG1200x630分享1080方343缩略Satori约束|super-image-poster/references/01-05|分享卡模块|融合-模块|许可证登记:MIT License|无脚本
+oil-cover|super-image|super-image-poster|SKILL.md|真实帧2行3-5字小标三画幅独立构图|super-image-poster/references/01-05|视频封面最强版|融合-核心|许可证登记:MIT License|无脚本
+open-design|super-image|域外参考/淘汰(不入两超技能)|SKILL.md|仅存档说明无方法正文Apache登记|poster/references/05-海报提示词与检查表.md#域外参考索引|无可融合正文|淘汰|—|无脚本
+outfit-to-fashion-illustration|super-image|域外参考/淘汰(不入两超技能)|SKILL.md|穿搭转时装插画墨线水彩|poster/references/05-海报提示词与检查表.md#域外参考索引|域外服装|参考归档|许可证登记:MIT License|无脚本
+outfit-visual-skill|super-image|域外参考/淘汰(不入两超技能)|SKILL.md|穿搭六式平铺目录街头|poster/references/05-海报提示词与检查表.md#域外参考索引|域外服装|参考归档|许可证登记:MIT License|无脚本
+packaging-designer|super-image|super-image-poster|SKILL.md|包装3秒货架层级刀模宣称合规|super-image-poster/references/01-05|包装参考|融合-参考|许可证登记:MIT License|无脚本
+paint-stylized-backgrounds|super-image|super-image-poster|SKILL.md|风格化背景blockout涂绘昼夜视差|super-image-poster/references/01-05|背景参考|融合-参考|许可证登记:MIT License|无脚本
+photo-pop-vlog|super-image|域外参考/淘汰(不入两超技能)|SKILL.md|照片弹出旅行短片卡点字幕|poster/references/05-海报提示词与检查表.md#域外参考索引|域外视频|参考归档|脚本未审;许可证登记:MIT License|未审:scripts/make_music.py,scripts/prepare_photos.py,scripts/render.py
+photo-relic-editorial|super-image|super-image-poster|SKILL.md|真照片加抽象遗迹象牙纸签名色|super-image-poster/references/01-05|独立编辑族|融合-模块|许可证登记:MIT License|无脚本
+photo-slideshow|super-image|域外参考/淘汰(不入两超技能)|SKILL.md|照片幻灯KenBurns卡点视频|poster/references/05-海报提示词与检查表.md#域外参考索引|域外视频|参考归档|脚本未审;许可证登记:MIT License|未审:scripts/build-manifest.mjs,scripts/contact-sheet.sh,scripts/probe-mp4.sh,scripts/seek-shot.sh
+photo-to-zine-postcard|super-image|super-image-poster|SKILL.md|双面2:3明信片手绘母题三色卡|super-image-poster/references/01-05|独立物料族|融合-模块|许可证登记:MIT License|无脚本
+pick-design-tools|super-image|域外参考/淘汰(不入两超技能)|SKILL.md|AI设计工具选型114快照|poster/references/05-海报提示词与检查表.md#域外参考索引|域外选型|参考归档|—|无脚本
+pictogram-design|super-image|super-image-poster|SKILL.md|象形图ISO7010理解度67%远距构造|super-image-poster/references/01-05|标识参考|融合-参考|许可证登记:MIT License|无脚本
+pose-depot-skeleton|super-image|域外参考/淘汰(不入两超技能)|SKILL.md|1014骨骼图登记未下载Apache|poster/references/05-海报提示词与检查表.md#域外参考索引|无本地资产|参考归档|—|无脚本
+poster-generator|super-image|super-image-poster|SKILL.md|基因变量风格卡设计装置逐字文案QA|super-image-poster/references/01-05|风格卡模块|融合-模块|许可证登记:MIT License|无脚本
+poster-style-transfer|super-image|super-image-poster|SKILL.md|参考海报系统常量硬软锁必替换保真评分|super-image-poster/references/01-05|迁移模块|融合-模块|许可证登记:MIT License|无脚本
+prepress-technician|super-image|super-image-poster|SKILL.md|印前预检ICC点增益陷印打样签批|super-image-poster/references/01-05|与print-layout合并|融合-参考|许可证登记:MIT License|无脚本
+print-layout|super-image|super-image-poster|SKILL.md|出血3mm安全300dpi CMYK富黑PDF/X|super-image-poster/references/01-05|印刷最强版|融合-模块|许可证登记:MIT License|无脚本
+product-configurator-design|super-image|域外参考/淘汰(不入两超技能)|SKILL.md|产品配置器约束定价保存分享|poster/references/05-海报提示词与检查表.md#域外参考索引|域外电商产品|淘汰|许可证登记:MIT License|无脚本
+product-mockup|super-image|super-image-dish+super-image-poster(共用)|SKILL.md|实物布景样机CSS设备框3D透视标注对比|dish/references/01-04+poster/references/01-05(共用)|样机模块|融合-模块|许可证登记:MIT License|无脚本
+product-shots-main-image|super-image|super-image-dish+super-image-poster(共用)|SKILL.md|主图硬约束7副图型一致性自检|dish/references/01-04+poster/references/01-05(共用)|主图规范模块|融合-模块|付费后端剔除;许可证登记:MIT License|无脚本
+production-design-direction|super-image|super-image-dish+super-image-poster(共用)|SKILL.md|美术指导圣经布景道具色材连续性|dish/references/01-04+poster/references/01-05(共用)|方向参考|融合-参考|许可证登记:MIT License|无脚本
+prompt-library-image|super-image|super-image-dish+super-image-poster(共用)|SKILL.md;data/AKOR35TH__social-creator-toolkit/SKILL.md;data/CoderLim__awesome-ai-image-prompts/.claude/skills/collect-x-prompts/SKILL.md;data/Dvsx__xhs-product-cover/SKILL.md;data/Ethanxwang__tvc-director/SKILL.md;data/Marchfool__xhs-cover-prompt/xhs-cover-prompt/SKILL.md;data/YouMind-OpenLab__ai-image-prompts-skill/SKILL.md;data/admud__taste-index/skills/taste-index/SKILL.md;data/black-forest-labs__skills/skills/bfl-api/SKILL.md;data/black-forest-labs__skills/skills/flux-3-archival-formats/SKILL.md;data/black-forest-labs__skills/skills/flux-3-audio-dialogue/SKILL.md;data/black-forest-labs__skills/skills/flux-3-cinematic-inserts/SKILL.md;data/black-forest-labs__skills/skills/flux-3-generate/SKILL.md;data/black-forest-labs__skills/skills/flux-3-keyframes-continuation/SKILL.md;data/black-forest-labs__skills/skills/flux-3-product-ads/SKILL.md;data/black-forest-labs__skills/skills/flux-3-prompt-doctor/SKILL.md;data/black-forest-labs__skills/skills/flux-3-video/SKILL.md;data/black-forest-labs__skills/skills/flux-image-best-practices/SKILL.md;data/designrique__ai-graphic-design-skill/SKILL.md;data/feichanggege__ecommerce-visual-copywriting-skill/SKILL.md;data/freestylefly__awesome-gpt-image-2/agents/skills/gpt-image-2-style-library/SKILL.md;data/gaoren7716-lab__vibeshot-candid-gpt/SKILL.md;data/hongforge__image-prompt-atlas/skills/image-prompt-atlas/SKILL.md;data/hongforge__image-prompt-atlas/skills/img2prompt/SKILL.md;data/huimengshiyezi__ai-image-prompt/SKILL.md;data/rixivv__rixivv-xhs-cover/SKILL.md;data/sammyteng__illustration-studio/SKILL.md;data/sijingsun__the-art-director/SKILL.md;data/veryCoolTimo__imagegen-skills/skills/image-prompt/SKILL.md;data/wendysun718__my-codex-skills/skills/domestic-ecommerce-prompts/SKILL.md;data/wendysun718__my-codex-skills/skills/job-application-tracker/SKILL.md;data/wendysun718__my-codex-skills/skills/miaoshou-tiktok-operator/SKILL.md;data/wuyoscar__GPT-Image2-Skill/skills/get-prompt-from-image/SKILL.md;data/wuyoscar__GPT-Image2-Skill/skills/gpt-image/SKILL.md;data/xixi048__feeling-search-skill/distribution/craft-qq/SKILL.md;data/xixi048__feeling-search-skill/skills/feeling-search/SKILL.md;data/yokel1121__muyang-illustration-skills/skills/muyang-cinematic-narrative/SKILL.md;data/yokel1121__muyang-illustration-skills/skills/muyang-dark-fashion/SKILL.md;data/yokel1121__muyang-illustration-skills/skills/muyang-editorial-minimal/SKILL.md;data/yokel1121__muyang-illustration-skills/skills/muyang-fashion-colorblock/SKILL.md;data/yokel1121__muyang-illustration-skills/skills/muyang-illustration/SKILL.md;data/yokel1121__muyang-illustration-skills/skills/muyang-oriental-poetry/SKILL.md;data/yokel1121__muyang-illustration-skills/skills/muyang-print-poster/SKILL.md;data/yokel1121__muyang-illustration-skills/skills/muyang-soft-dream/SKILL.md;data/yokel1121__muyang-illustration-skills/skills/muyang-white-couture/SKILL.md|提示词全库类目树计数grep借手法署名;44子技能索引|dish/references/01-04+poster/references/01-05(共用)|全库索引,子件付费API账号运营剔除|融合-参考|无许可证件个人用登记|无脚本
+prompt-to-design|super-image|super-image-poster|SKILL.md|简报 interrogation三方向moodboard规格|super-image-poster/references/01-05|与moodboard合并|融合-参考|许可证登记:MIT License|无脚本
+raster-to-svg|super-image|super-image-dish+super-image-poster(共用)|SKILL.md|栅格矢量一色一路径30色stacked/cutout准确度|dish/references/01-04+poster/references/01-05(共用)|矢量参考|融合-参考|脚本未审|未审:scripts/trace.ts,scripts/zoom.ts
+redesign-existing-projects|super-image|域外参考/淘汰(不入两超技能)|SKILL.md|网站改版审计字体色布局动效|poster/references/05-海报提示词与检查表.md#域外参考索引|域外web|参考归档|—|无脚本
+reference-image-rebuild-cn|super-image|super-image-poster|SKILL.md|参考图量盒重建叠合比对20缺陷零缺陷|super-image-poster/references/01-05|借验收法,页面域外|融合-参考|—|无脚本
+reference_faithful_still_image|super-image|super-image-dish|SKILL.md|参考忠实不变清单样张先行视图单张GIF体积|super-image-dish/references/01-04|保真静帧模块|融合-模块|—|无脚本
+referral-incentive-design|super-image|域外参考/淘汰(不入两超技能)|SKILL.md|裂变奖励结构LTV CAC阶梯|poster/references/05-海报提示词与检查表.md#域外参考索引|域外增长|淘汰|许可证登记:MIT License|无脚本
+reimagine-it-infographic|super-image|super-image-poster|SKILL.md|信息图结构路由硬约束|super-image-poster/references/01-05|与baoyu合并|融合-参考|许可证登记:MIT License|无脚本
+restaurant-photos|super-image|super-image-dish|SKILL.md|菜品图盘点缺图审计拍摄清单机位速查简报|super-image-dish/references/01-04|审计模块,转化数字未核不引|融合-模块|许可证登记:MIT License|无脚本
+sign-md|super-image|super-image-poster|SKILL.md|打印标识距离字号主题镜像窗贴|super-image-poster/references/01-05|标识模块|融合-模块|引擎已剔除;许可证登记:MIT License|无脚本
+sketch-concept|super-image|super-image-poster|SKILL.md|手绘SVG机制图360宽标签色板|super-image-poster/references/01-05|解释图参考|融合-参考|脚本缺失登记|无脚本
+still-image-retouching-finishing|super-image|super-image-dish+super-image-poster(共用)|SKILL.md|静帧无损显影ICC品类修图披露导出QA|dish/references/01-04+poster/references/01-05(共用)|收尾最强版|融合-模块|许可证登记:MIT License|无脚本
+store-design|super-image|域外参考/淘汰(不入两超技能)|SKILL.md|电商店铺商品页结账机制|poster/references/05-海报提示词与检查表.md#域外参考索引|域外电商页|参考归档|许可证登记:MIT License|未审:scripts/audit-commerce.mjs
+template-library-design|super-image|super-image-poster|SKILL.md|模板库画廊定制采用度量|super-image-poster/references/01-05|模板治理参考|融合-参考|许可证登记:MIT License|无脚本
+thumbnail-design|super-image|super-image-poster|SKILL.md|CLICK承诺焦点情绪对比测试|super-image-poster/references/01-05|与factory合并双源|融合-模块|—|无脚本
+thumbnail-factory|super-image|super-image-poster|SKILL.md|封面4要素0.25秒眨眼钩子角度系列|super-image-poster/references/01-05|与CLICK合并|融合-模块|许可证登记:MIT License|无脚本
+visual-explainer|super-image|super-image-poster|SKILL.md|HTML视觉解释图表明细幻灯|super-image-poster/references/01-05|解释页参考|融合-参考|脚本未审;许可证登记:MIT License|未审:kit/ask.js,kit/ask.mjs,kit/files.mjs,kit/flow.mjs,kit/html.mjs,kit/kit.js,kit/look.mjs,kit/machine.mjs等17个
+visual-hierarchy|super-image|super-image-dish+super-image-poster(共用)|SKILL.md|一焦点三级杠杆序眯眼阅读路径|dish/references/01-04+poster/references/01-05(共用)|层级最强版|融合-模块|许可证登记:MIT License|无脚本
+visualize-in-3d|super-image|域外参考/淘汰(不入两超技能)|SKILL.md|3D场景系统可视化影片游戏|poster/references/05-海报提示词与检查表.md#域外参考索引|域外3D|参考归档|脚本未审;许可证登记:MIT License|未审:scripts/arm-audit.mjs,scripts/camera-smoothness.mjs,scripts/compare-look.py,scripts/contact-sheet.sh,scripts/coplanar-check.js,scripts/frame-guard.js,scripts/ground-share.py,scripts/human-arm.js等10个
+xhs-visual-director|super-image|super-image-poster|SKILL.md|小红书逐页导演母版确认图风格方案审查|super-image-poster/references/01-05|导演最强版|融合-核心|—|无脚本
+xxd-palette-builder|super-image|super-image-dish+super-image-poster(共用)|SKILL.md|742传统色和谐角色比例|dish/references/01-04+poster/references/01-05(共用)|与china合并,china脚本最强|合并去重|许可证登记:GPL protect your rights with two steps|无脚本
+xxd-print-packaging|super-image|super-image-poster|SKILL.md|传统色印刷包装CMYK基材货架|super-image-poster/references/01-05|与china/print合并|合并去重|许可证登记:GPL protect your rights with two steps|无脚本

@@ -1,0 +1,189 @@
+skill_dir	v2入口	融合去向超技能	读了哪些文件	独有能力原子	references文件	重复合并说明	处置(融合/合并/淘汰/参考)	淘汰或参考理由	脚本登记(路径/依赖/输入输出/已审或未审)
+38-community-seeding-global	super-ugc	super-ugc	SKILL.md	社群红线真名披露9比1不冒充顾客	super-ugc/references/03-评论承接与合规库.md	淘汰投放法只留红线	合并	—	无脚本
+adproof	super-copy	super-copy	SKILL.md	广告文案政策字符钩子CTA成组异角QA	super-copy/references/02-文案结构与场景库.md	场景模板保留，脚本群未审	合并	—	bin/adproof.js;src/brief.js;src/check.js;src/example.js;src/fix.js;src/hook.js;src/index.js;src/landing.js;src/parse.js;src/policy.js;src/report.js;src/rules.js;src/specs.js;src/text.js;test/adproof.test.js | 依赖:python3/node(按扩展名),本地文件输入输出(据SKILL.md) | 输入输出:见SKILL.md用法段 | 未审不推荐运行
+affiliate-commission-structure	super-ugc	super-ugc	SKILL.md	海外联盟佣金率模型单位经济	无	—	淘汰	B2B SaaS口径不贴六店	无脚本
+affiliate-link-tracker	super-ugc	super-ugc	SKILL.md	UTM五参命名台账只补缺不覆盖	super-ugc/references/02-达人brief台账库.md	核心候选保留	融合	—	无脚本
+affiliate-onboarding-sequence	super-ugc	super-ugc	SKILL.md	海外联盟入驻激活序列	无	—	淘汰	不贴达人合作流程	无脚本
+affiliate-recruitment-outreach	super-ugc	super-ugc	SKILL.md	海外联盟招募邮件序列	无	—	淘汰	不贴达人邀约	无脚本
+ai-content-collaboration	super-copy	super-copy	SKILL.md	人机分工判断声音事实伦理人owning	super-copy/references/03-长文博客与审校库.md	治理节保留	合并	—	无脚本
+ai-pose-gallery-reference	super-script	super-script	SKILL.md	姿势白模深度检索转文字描述版权界	super-script/references/02-分镜拍摄清单库.md	只借观察不下载	合并	—	无脚本
+ai-receptionist-script-writer	super-script	super-script	SKILL.md	电话接待流程永不说清单转人工	super-script/references/01-脚本结构库.md	参考节保留	合并	—	无脚本
+ai-tells	super-copy	super-copy	SKILL.md	AI痕迹只报告表格批准才改	super-copy/references/01-去AI味规则库.md	先报告后改合并	合并	—	无脚本
+altitude-depth-range	super-copy	super-copy	SKILL.md	拉高挖深跨界任务改写三版	super-copy/references/03-长文博客与审校库.md	—	参考	非文案核心登记	无脚本
+art-direction	super-copy	super-copy	SKILL.md	视觉五层故事外观执行变体标准	super-copy/references/03-长文博客与审校库.md	—	参考	视觉域登记不进文案核心	无脚本
+asd-ste100	super-copy	super-copy	SKILL.md	简化技术英语消歧同义轮换名化	super-copy/references/02-文案结构与场景库.md	通俗化合并，脚本未审	合并	—	scripts/ste-lint.py | 依赖:python3/node(按扩展名),本地文件输入输出(据SKILL.md) | 输入输出:见SKILL.md用法段 | 未审不推荐运行
+aussie-business-english	super-copy	super-copy	SKILL.md	澳洲商务英语拼写语气	无	—	淘汰	六店中文用不上	无脚本
+aws-wechat-article-topics	super-hooks	super-hooks	SKILL.md	公众号选题四模式A-D+五标题风格+摘要独立成立	super-hooks/references/01-钩子公式库.md	与titles公式合并，公众号流程不单独保留	合并	—	无脚本
+batch-content-plan	super-hooks	super-hooks	SKILL.md	批量排期参数先行+每格brief+产能现实主义	super-hooks/references/02-选题开采与排期库.md	并入排期节，与social-calendar去重	合并	—	无脚本
+behavior-diagnosis-east	super-copy	super-copy	SKILL.md	COM-B瓶颈EAST四格证据分级	super-copy/references/02-文案结构与场景库.md	行为文案保留	合并	—	无脚本
+blog	super-copy	super-copy	SKILL.md	博客六柱质量门编排入口	super-copy/references/03-长文博客与审校库.md	套件合并，脚本未审	合并	—	scripts/cognitive_load.py | 依赖:python3/node(按扩展名),本地文件输入输出(据SKILL.md) | 输入输出:见SKILL.md用法段 | 未审不推荐运行
+blog-analyze	super-copy	super-copy	SKILL.md	博客分类评分风格诊断优先队列	super-copy/references/03-长文博客与审校库.md	套件合并，脚本未审	合并	—	scripts/analyze_blog.py;scripts/cognitive_load.py | 依赖:python3/node(按扩展名),本地文件输入输出(据SKILL.md) | 输入输出:见SKILL.md用法段 | 未审不推荐运行
+blog-audit	super-copy	super-copy	SKILL.md	全站蚕食孤儿过期审计	super-copy/references/03-长文博客与审校库.md	套件合并，脚本未审	合并	—	scripts/analyze_blog.py | 依赖:python3/node(按扩展名),本地文件输入输出(据SKILL.md) | 输入输出:见SKILL.md用法段 | 未审不推荐运行
+blog-brief	super-copy	super-copy	SKILL.md	博客简报意图词问句信息增益	super-copy/references/03-长文博客与审校库.md	套件合并	合并	—	无脚本
+blog-cannibalization	super-copy	super-copy	SKILL.md	同题蚕食合并区分重定向	super-copy/references/03-长文博客与审校库.md	套件合并，付费API不走	合并	—	无脚本
+blog-cluster	super-copy	super-copy	SKILL.md	簇支柱子页内链矩阵记分卡	super-copy/references/03-长文博客与审校库.md	套件合并	合并	—	无脚本
+blog-flow	super-copy	super-copy	SKILL.md	FLOW找优化转化阶段提示词	super-copy/references/03-长文博客与审校库.md	套件合并，脚本未审	合并	—	scripts/sync_flow.py | 依赖:python3/node(按扩展名),本地文件输入输出(据SKILL.md) | 输入输出:见SKILL.md用法段 | 未审不推荐运行
+blog-geo	super-copy	super-copy	SKILL.md	AI引用五维可引用实体抽取	super-copy/references/03-长文博客与审校库.md	套件合并，脚本未审	合并	—	scripts/ai_citation_score.py | 依赖:python3/node(按扩展名),本地文件输入输出(据SKILL.md) | 输入输出:见SKILL.md用法段 | 未审不推荐运行
+blog-localize	super-copy	super-copy	SKILL.md	文化深适配审计	super-copy/references/03-长文博客与审校库.md	转创节合并	合并	—	无脚本
+blog-multilingual	super-copy	super-copy	SKILL.md	多语发布翻译适配国际SEO	super-copy/references/03-长文博客与审校库.md	转创节合并	合并	—	无脚本
+blog-outline	super-copy	super-copy	SKILL.md	SERP大纲缺口FAQ真问题	super-copy/references/03-长文博客与审校库.md	套件合并	合并	—	无脚本
+blog-rewrite	super-copy	super-copy	SKILL.md	博客只读审计补真数据逐节改	super-copy/references/03-长文博客与审校库.md	套件合并	合并	—	无脚本
+blog-schema	super-copy	super-copy	SKILL.md	JSON-LD结构化实体校验	super-copy/references/03-长文博客与审校库.md	套件合并	合并	—	无脚本
+blog-strategy	super-hooks	super-hooks	SKILL.md	支柱簇架构+AI引用面+选题评分目标	super-hooks/references/02-选题开采与排期库.md	簇架构并入支柱节，博客定位部分参考	合并	—	无脚本
+blog-taxonomy	super-copy	super-copy	SKILL.md	标签分类审计干跑批准写CMS	super-copy/references/03-长文博客与审校库.md	套件合并，凭据只提名	合并	—	无脚本
+blog-translate	super-copy	super-copy	SKILL.md	博客翻译关键词本地化结构保	super-copy/references/03-长文博客与审校库.md	转创节合并	合并	—	无脚本
+bolan-skill	super-copy	super-copy	SKILL.md	拆书人格书群灵魂双环验证	super-copy/references/03-长文博客与审校库.md	—	参考	蒸馏登记，脚本未审	scripts/prepare_book.py | 依赖:python3/node(按扩展名),本地文件输入输出(据SKILL.md) | 输入输出:见SKILL.md用法段 | 未审不推荐运行
+brand-story-canvas	super-script	super-script	SKILL.md	品牌故事画布价值观事实冲突版本	super-script/references/02-分镜拍摄清单库.md	脚本前画布保留	合并	—	无脚本
+brand-style-guide	super-copy	super-copy	SKILL.md	品牌手册八节规则配例版本	无	—	淘汰	与品牌视觉重叠，声音节已由voice覆盖	无脚本
+bro	super-copy	super-copy	SKILL.md	通俗重述事实逐字保不加新信息	super-copy/references/02-文案结构与场景库.md	通俗化合并	合并	—	无脚本
+cangjie-skill	super-copy	super-copy	SKILL.md	RIA-TV拆书三重验证能力卡	super-copy/references/03-长文博客与审校库.md	—	参考	蒸馏登记，脚本未审	scripts/cangjie.py;scripts/validate_skill_pack.py | 依赖:python3/node(按扩展名),本地文件输入输出(据SKILL.md) | 输入输出:见SKILL.md用法段 | 未审不推荐运行
+case-study-writer	super-copy	super-copy	SKILL.md	案例12节无结果不写弱数字模式	super-copy/references/02-文案结构与场景库.md	场景模板保留	合并	—	无脚本
+cinematic-shot-direction	super-script	super-script	SKILL.md	镜头七任务景别信息论轴线覆盖	super-script/references/02-分镜拍摄清单库.md	导演判断最强版	合并	—	无脚本
+cn-content-matrix	super-copy	super-copy	SKILL.md	内容核心多平台原生差异化	super-copy/references/02-文案结构与场景库.md	一稿多发保留	合并	—	无脚本
+cn-video-shot-list	super-script	super-script	SKILL.md	逐句拆镜拍摄顺序补拍清单自查	super-script/references/02-分镜拍摄清单库.md	核心保留	融合	—	无脚本
+comment-section-ops	super-ugc	super-ugc	SKILL.md	评论五动作争议分级挖矿回流	super-ugc/references/03-评论承接与合规库.md	核心候选保留	融合	—	无脚本
+commercial-director-tones	super-copy	super-copy	SKILL.md	六档调性treatment提案包	super-script/03-短剧与生产管线库.md	跨入口并入脚本调性节	合并	—	无脚本
+commission-calculator	super-ugc	super-ugc	SKILL.md	海外联盟佣金收入预测	无	—	淘汰	不贴达人结算	无脚本
+commission-statement	super-ugc	super-ugc	SKILL.md	佣金对账单未归属码人工行保护	super-ugc/references/02-达人brief台账库.md	对账法保留，脚本未审	合并	—	scripts/commission_statement.py;scripts/fixtures/run_fixtures.sh | 依赖:python3/node(按扩展名),本地文件输入输出(据SKILL.md) | 输入输出:见SKILL.md用法段 | 未审不推荐运行
+content-pillars	super-hooks	super-hooks	SKILL.md	支柱3-5四测+一标志一转化上限	super-hooks/references/02-选题开采与排期库.md	支柱最强版保留	合并	—	无脚本
+content-probe-validation	super-hooks	super-hooks	SKILL.md	探针小样本单变量中位数判读胜率回写	super-hooks/references/03-钩子诊断与热点库.md	独有验证法保留	合并	—	无脚本
+content-recycling	super-hooks	super-hooks	SKILL.md	REUSE复用90-120天换钩子一次一变量	super-hooks/references/02-选题开采与排期库.md	并入复用位	合并	—	无脚本
+content-sharing-psychology	super-copy	super-copy	SKILL.md	STEPPS六格ELM路径面子检查	super-copy/references/02-文案结构与场景库.md	传播心理保留	合并	—	无脚本
+content-strategy	super-hooks	super-hooks	SKILL.md	可搜索/可分享配比+购买阶段关键词+簇	super-hooks/references/02-选题开采与排期库.md	与pillars合并保留配比	合并	—	无脚本
+contract-helper	super-ugc	super-ugc	SKILL.md	达人合同11节红旗对案哈希登记	super-ugc/references/02-达人brief台账库.md	合同节保留	合并	—	无脚本
+copy-editing	super-copy	super-copy	SKILL.md	编辑七遍扫专家面板	super-copy/references/02-文案结构与场景库.md	核心保留	融合	—	无脚本
+copy-that-sells	super-copy	super-copy	SKILL.md	八问简报意识层级CTA镜像测	super-copy/references/02-文案结构与场景库.md	转化骨架合并，脚本未审	合并	—	scripts/validate.py;tests/run-tests.py | 依赖:python3/node(按扩展名),本地文件输入输出(据SKILL.md) | 输入输出:见SKILL.md用法段 | 未审不推荐运行
+copywriting	super-copy	super-copy	SKILL.md	输入诊断具体三测主张可支撑	super-copy/references/02-文案结构与场景库.md	转化骨架最强版	合并	—	无脚本
+create-viral-content	super-hooks	super-hooks	SKILL.md	五钩子起草+五视角精修+平台规则先查	super-hooks/references/01-钩子公式库.md	生成纪律合并，海外平台数据不引用	合并	—	无脚本
+creative-direction	super-copy	super-copy	SKILL.md	四轴审美简报语气哲学关系感官	super-copy/references/03-长文博客与审校库.md	—	参考	视觉域登记	无脚本
+creative-divergence-genealogy	super-hooks	super-hooks	SKILL.md	命题四格+分化六操作+谱系登记	super-hooks/references/02-选题开采与排期库.md	独有发散法保留	合并	—	无脚本
+creator-brief	super-ugc	super-ugc	SKILL.md	一页brief单一信息决定权划分	super-ugc/references/02-达人brief台账库.md	与ugc-brief合并	合并	—	无脚本
+creator-procurement-ledger	super-ugc	super-ugc	SKILL.md	功能四层报价倒推保本单四本账	super-ugc/references/02-达人brief台账库.md	核心候选保留	融合	—	无脚本
+de-ai-copy-gate	super-copy	super-copy	SKILL.md	材料结构语言三关五场景事实锁	super-copy/references/01-去AI味规则库.md	核心总闸	融合	—	无脚本
+de-ai-linter-zh	super-copy	super-copy	SKILL.md	扫味0-100分行号P0-P2复跑	super-copy/references/01-去AI味规则库.md	核心保留，脚本未审	融合	—	bin/de_ai_linter.py | 依赖:python3/node(按扩展名),本地文件输入输出(据SKILL.md) | 输入输出:见SKILL.md用法段 | 未审不推荐运行
+demo-clip-storyboard	super-script	super-script	SKILL.md	20秒演示片镜长屏字CTA参数	super-script/references/02-分镜拍摄清单库.md	特殊场景保留	合并	—	无脚本
+deslop-cn	super-copy	super-copy	SKILL.md	两遍诊断改写五门等长漂移	super-copy/references/01-去AI味规则库.md	总闸合并	合并	—	无脚本
+digital-human-koubo-director	super-script	super-script	SKILL.md	数字人选型试念披露验收五步	super-script/references/01-脚本结构库.md	核心候选保留	融合	—	无脚本
+douyin-script-writer	super-script	super-script	SKILL.md	抖音钩子备选完播结构千川变体	super-script/references/01-脚本结构库.md	核心保留	融合	—	无脚本
+drama-commerce	super-script	super-script	SKILL.md	短剧带货剧情壳卖点核植入位	super-script/references/01-脚本结构库.md	骨架表保留，校验脚本未审	合并	—	scripts/validate.py | 依赖:python3/node(按扩展名),本地文件输入输出(据SKILL.md) | 输入输出:见SKILL.md用法段 | 未审不推荐运行
+dramake-storyboard	super-script	super-script	SKILL.md	双时间尺度块空间拓扑覆盖试镜	super-script/references/02-分镜拍摄清单库.md	预演节保留，脚本未审	合并	—	scripts/validate_plan.py | 依赖:python3/node(按扩展名),本地文件输入输出(据SKILL.md) | 输入输出:见SKILL.md用法段 | 未审不推荐运行
+dumbify	super-copy	super-copy	SKILL.md	降负荷一句一意13岁读出声测	super-copy/references/02-文案结构与场景库.md	通俗化最强版	合并	—	无脚本
+ecommerce-visual-copywriting	super-copy	super-copy	SKILL.md	证据账本风格锁分镜五维80门	super-copy/references/02-文案结构与场景库.md	场景模板保留，脚本未审	合并	—	scripts/count-copy.py;scripts/scan-final-copy.py | 依赖:python3/node(按扩展名),本地文件输入输出(据SKILL.md) | 输入输出:见SKILL.md用法段 | 未审不推荐运行
+editorial-qa	super-copy	super-copy	SKILL.md	查问题QA声音漂移抽段	super-copy/references/03-长文博客与审校库.md	审校节保留	合并	—	无脚本
+editorial-workflow	super-copy	super-copy	SKILL.md	编辑状态派单交接日历	super-copy/references/03-长文博客与审校库.md	—	参考	流程登记	无脚本
+educational-content-and-how-to	super-hooks	super-hooks	SKILL.md	TEACH一题教透+准确出处+收藏系列化	super-hooks/references/02-选题开采与排期库.md	教学选题保留	合并	—	无脚本
+employee-generated-content	super-ugc	super-ugc	SKILL.md	员工内容自愿明示分层轻审	super-ugc/references/01-探店种草库.md	独有保留	合并	—	无脚本
+evidence-graded-bias-cards	super-copy	super-copy	SKILL.md	偏差强中弱伪四级餐厅卡	super-copy/references/02-文案结构与场景库.md	证据卡保留	合并	—	无脚本
+expert-skills	super-copy	super-copy	SKILL.md;references/expert-feynman/SKILL.md;references/expert-graham/SKILL.md;references/expert-kahneman/SKILL.md;references/expert-munger/SKILL.md;references/expert-naval/SKILL.md	五专家镜片RPD六步不扮演	super-copy/references/03-长文博客与审校库.md	—	参考	含5子SKILL登记	无脚本
+fact-check	super-copy	super-copy	SKILL.md	主张抽取反驳裁决日志	super-copy/references/03-长文博客与审校库.md	核查保留，脚本群未审	合并	—	scripts/check_quotes.py;scripts/extract_claims.py;scripts/mutate_quotes.py;scripts/score_log.py;tests/test_check_quotes.py;tests/test_extract_claims.py;tests/test_quote_nesting.py;tests/test_quote_redesign.py;tests/test_quote_scope.py;tests/test_score_log.py;tests/test_workflow_pins.py | 依赖:python3/node(按扩展名),本地文件输入输出(据SKILL.md) | 输入输出:见SKILL.md用法段 | 未审不推荐运行
+find-and-verify-affiliate-program	super-ugc	super-ugc	SKILL.md	海外联盟计划条款核验	无	—	淘汰	六店用不上	无脚本
+ghostwriter	super-copy	super-copy	SKILL.md	声音档案代写四模式diff学习	super-copy/references/02-文案结构与场景库.md	声音节合并，脚本未审	合并	—	scripts/discriminate.py | 依赖:python3/node(按扩展名),本地文件输入输出(据SKILL.md) | 输入输出:见SKILL.md用法段 | 未审不推荐运行
+gingiris-ugc-matrix	super-ugc	super-ugc	SKILL.md	UGC招募验收权利归因实验一变量	super-ugc/references/01-探店种草库.md	核心保留，推广链接剔除	融合	—	无脚本
+heya-title-style	super-hooks	super-hooks	SKILL.md	高密度情绪标题四步+三类词汇库	super-hooks/references/01-钩子公式库.md	慎用版登记，门店默认克制	合并	—	无脚本
+hook-battery	super-hooks	super-hooks	SKILL.md	10钩子5触发+具体性/机制量化闸	super-hooks/references/01-钩子公式库.md	淘汰候选但具体性闸并入生成纪律	合并	—	无脚本
+hook-opening	super-hooks	super-hooks	SKILL.md	静音1-2秒懂+大字3-5字2行安全区动效对位	super-hooks/references/01-钩子公式库.md	核心保留	融合	—	references/HookText.tsx;scripts/hook_check.py | 依赖:python3/node(按扩展名),本地文件输入输出(据SKILL.md) | 输入输出:见SKILL.md用法段 | 未审不推荐运行
+hook-rate-analyzer	super-hooks	super-hooks	SKILL.md	2秒率四档+交叉点击转化+疲劳识别	super-hooks/references/03-钩子诊断与热点库.md	核心保留	融合	—	无脚本
+hook-writer	super-hooks	super-hooks	SKILL.md	内容里找钩子多机制生成评分兑现闸	super-hooks/references/01-钩子公式库.md	核心最强版	融合	—	无脚本
+hotspot-genealogy	super-hooks	super-hooks	SKILL.md	热点四事分离+传播双线+对照组拆解	super-hooks/references/03-钩子诊断与热点库.md	并入热点判定	合并	—	无脚本
+human-writing	super-copy	super-copy	SKILL.md	活人感说话位置材料门三腔清	super-copy/references/01-去AI味规则库.md	核心保留，脚本未审	融合	—	scripts/check_prose.py | 依赖:python3/node(按扩展名),本地文件输入输出(据SKILL.md) | 输入输出:见SKILL.md用法段 | 未审不推荐运行
+humanizer	super-copy	super-copy	SKILL.md	英文AI模式族铺垫节奏拔高	super-copy/references/01-去AI味规则库.md	淘汰候选模式族已由中文版覆盖	合并	—	无脚本
+humanizer-zh	super-copy	super-copy	SKILL.md	保事实确定声音模式族编辑	super-copy/references/01-去AI味规则库.md	核心保留	融合	—	无脚本
+humanizer-zh-tw	super-copy	super-copy	SKILL.md	繁体49模式全形标点规范	super-copy/references/01-去AI味规则库.md	淘汰候选标点规范登记	合并	—	无脚本
+ig-hook-extractor	super-hooks	super-hooks	SKILL.md	十公式分类+空白模板+目标识别	super-hooks/references/01-钩子公式库.md	公式并入机制库	合并	—	无脚本
+ig-viral	super-hooks	super-hooks	SKILL.md	账号4直接4相邻2-4大号分层选样只读	super-hooks/references/03-钩子诊断与热点库.md	选样法保留，脚本未审	合并	—	swipe.py | 依赖:python3/node(按扩展名),本地文件输入输出(据SKILL.md) | 输入输出:见SKILL.md用法段 | 未审不推荐运行
+influencer-campaign-brief	super-ugc	super-ugc	SKILL.md	不可谈判vs偏好自由度明示	super-ugc/references/02-达人brief台账库.md	brief合并	合并	—	无脚本
+influencer-discovery	super-ugc	super-ugc	SKILL.md	达人发现池红旗筛证据档案	super-ugc/references/02-达人brief台账库.md	筛选合并，连接器脚本未审	合并	—	scripts/connectors/_http.py;scripts/connectors/_loader.py;scripts/connectors/robots.py;scripts/connectors/youtube.py | 依赖:python3/node(按扩展名);连接器类可能联网 | 输入输出:见SKILL.md用法段 | 未审不推荐运行
+influencer-discovery-brief	super-ugc	super-ugc	SKILL.md	加权准则淘汰筛六路来源	super-ugc/references/02-达人brief台账库.md	筛选合并	合并	—	无脚本
+influencer-marketing	super-ugc	super-ugc	SKILL.md	达人全程审查交易披露测量	super-ugc/references/02-达人brief台账库.md	总览合并去重	合并	—	无脚本
+influencer-measurement-framework	super-ugc	super-ugc	SKILL.md	KPI词典归因栈基线盲区明示	super-ugc/references/02-达人brief台账库.md	测量最强版	合并	—	无脚本
+influencer-negotiation-playbook	super-ugc	super-ugc	SKILL.md	逐项开局退路走人让步阶梯	super-ugc/references/02-达人brief台账库.md	谈判保留	合并	—	无脚本
+influencer-outreach	super-ugc	super-ugc	SKILL.md	首触角度先选跟进停损	super-ugc/references/02-达人brief台账库.md	与outreach-manager合并	合并	—	无脚本
+influencer-partnerships	super-ugc	super-ugc	SKILL.md	合作任务适配证据brief测量约	super-ugc/references/02-达人brief台账库.md	并入触达合同	合并	—	无脚本
+influencer-screener	super-ugc	super-ugc	SKILL.md	agency名单三层漏斗字段映射	super-ugc/references/02-达人brief台账库.md	筛选保留，不存token	合并	—	无脚本
+influencer-vetting-scorecard	super-ugc	super-ugc	SKILL.md	六维100分中位数假粉信号	super-ugc/references/02-达人brief台账库.md	尽调最强版	合并	—	无脚本
+inspiration-source-atlas	super-hooks	super-hooks	SKILL.md	灵感六源登记+未归类保留	super-hooks/references/02-选题开采与排期库.md	独有登记法保留	合并	—	无脚本
+kol-selection-cn	super-ugc	super-ugc	SKILL.md	国内平台选号报价组合复盘	super-ugc/references/02-达人brief台账库.md	本土筛选保留	合并	—	无脚本
+lieflat-less-ai-tone	super-copy	super-copy	SKILL.md	分级报告语义判读复测已否决永不改	super-copy/references/01-去AI味规则库.md	CC BY-NC登记恢复，脚本未审	合并	—	scripts/check-structure.py;scripts/check-translationese.py;scripts/compare-human-ai.py;scripts/detect.py;scripts/report.py | 依赖:python3/node(按扩展名),本地文件输入输出(据SKILL.md) | 输入输出:见SKILL.md用法段 | 未审不推荐运行
+listicle-and-roundup	super-copy	super-copy	SKILL.md	榜单RANKS数字承诺诚实组装	super-copy/references/02-文案结构与场景库.md	场景模板保留	合并	—	无脚本
+local-store-short-video	super-script	super-script	SKILL.md	一店一档三段分镜POI团购自查	super-script/references/01-脚本结构库.md	核心保留	融合	—	无脚本
+longform-escalation-cn	super-copy	super-copy	SKILL.md	升三番七成翻转末句断裂	super-copy/references/01-去AI味规则库.md	长文机制保留	合并	—	无脚本
+longform-script	super-script	super-script	SKILL.md	长口播一承诺晚兑现谷底防护	super-script/references/01-脚本结构库.md	骨架表保留	合并	—	无脚本
+mechanism-ideation	super-copy	super-copy	SKILL.md	机制角度新颖具体可信独占	super-copy/references/02-文案结构与场景库.md	转化骨架合并，不编机理	合并	—	无脚本
+meme-and-culture	super-hooks	super-hooks	SKILL.md	VIBES梗五门禁去logo测试	super-hooks/references/03-钩子诊断与热点库.md	并入热点安全	合并	—	无脚本
+nafis	super-copy	super-copy	SKILL.md	产品设计三镜片评审	无	—	参考	设计域误归登记	无脚本
+newsletter	super-copy	super-copy	SKILL.md	通讯系统模板一期一主题	super-copy/references/03-长文博客与审校库.md	通讯节合并	合并	—	无脚本
+newsletter-writer	super-copy	super-copy	SKILL.md	好奇缺口Shiny Dime展示过程	super-copy/references/03-长文博客与审校库.md	通讯节合并	合并	—	无脚本
+novel-outline	super-script	super-script	SKILL.md	小说大纲快版拍板分集校验门	super-script/references/03-短剧与生产管线库.md	改编管线保留，脚本未审	合并	—	scripts/novel-outline.mjs | 依赖:python3/node(按扩展名),本地文件输入输出(据SKILL.md) | 输入输出:见SKILL.md用法段 | 未审不推荐运行
+novel-storyboard	super-script	super-script	SKILL.md	逐集分段切镜校验门失败累积	super-script/references/03-短剧与生产管线库.md	改编管线保留，脚本未审	合并	—	scripts/novel-storyboard.mjs;scripts/selftest.mjs | 依赖:python3/node(按扩展名),本地文件输入输出(据SKILL.md) | 输入输出:见SKILL.md用法段 | 未审不推荐运行
+nz-business-english	super-copy	super-copy	SKILL.md	新西兰商务英语	无	—	淘汰	六店中文用不上	无脚本
+omniboard-food-content	super-ugc	super-ugc	SKILL.md	餐饮画布模板句空转	无	—	参考	与核心重叠本体薄仅登记	无脚本
+outreach-manager	super-ugc	super-ugc	SKILL.md	四触窗口管线谈判异议	super-ugc/references/02-达人brief台账库.md	核心候选，脚本未审	融合	—	scripts/profile-resolver.py;scripts/registry-events.py | 依赖:python3/node(按扩展名),本地文件输入输出(据SKILL.md) | 输入输出:见SKILL.md用法段 | 未审不推荐运行
+pb-hooks	super-hooks	super-hooks	SKILL.md	PocketBase服务端JS hooks与内容钩子无关	无	—	淘汰	名同实异，工程件误归	无脚本
+placement-measured-teardown	super-hooks	super-hooks	SKILL.md	版面位置量百分比+前3秒双判	super-hooks/references/03-钩子诊断与热点库.md	独有实测法保留	合并	—	无脚本
+plainvoice-zh	super-copy	super-copy	SKILL.md	保事实名数人话分轮改地区变体	super-copy/references/01-去AI味规则库.md	保真合并，脚本未审	合并	—	scripts/check.mjs | 依赖:python3/node(按扩展名),本地文件输入输出(据SKILL.md) | 输入输出:见SKILL.md用法段 | 未审不推荐运行
+posting-schedule	super-hooks	super-hooks	SKILL.md	发布时间无官方证据+自测中位数法	super-hooks/references/02-选题开采与排期库.md	纠偏保留	合并	—	无脚本
+press-release-writer	super-copy	super-copy	SKILL.md	倒金字塔导语五W删末段测	super-copy/references/02-文案结构与场景库.md	场景模板保留	合并	—	无脚本
+prism-m01-jm01-18-v1	super-script	super-script	SKILL.md	离线主创十项交接复核分离	super-script/references/03-短剧与生产管线库.md	—	参考	内部流登记，脚本未审	tests/test_m01_offline.py;tools/m01_offline.py;tools/render_color_test.py | 依赖:python3/node(按扩展名),本地文件输入输出(据SKILL.md) | 输入输出:见SKILL.md用法段 | 未审不推荐运行
+prism-m01-treatment-23	super-script	super-script	SKILL.md	创意确定补拍清单额度上限	super-script/references/03-短剧与生产管线库.md	—	参考	内部参考登记	无脚本
+prism-viral-01	super-hooks	super-hooks	SKILL.md	折光爆款流程占位正文薄无独有方法	无	—	参考	仅登记，方法已被核心覆盖	无脚本
+prism30-timing-reel	super-script	super-script	SKILL.md	动分镜计时片镜号双进度	super-script/references/02-分镜拍摄清单库.md	预演节保留，脚本未审	合并	—	make.py | 依赖:python3/node(按扩展名),本地文件输入输出(据SKILL.md) | 输入输出:见SKILL.md用法段 | 未审不推荐运行
+qianchuansucai-skill	super-script	super-script	SKILL.md	元麻烦三层卖点可视化十节点	super-script/references/01-脚本结构库.md	核心候选，强度收敛	融合	—	无脚本
+qiwei-private-domain-card	super-copy	super-copy	SKILL.md	企微来源码欢迎标签核销提醒	super-copy/references/02-文案结构与场景库.md	私域节保留	合并	—	无脚本
+qu-ai-wei	super-copy	super-copy	SKILL.md	仲裁顺序八模式族保分寸脱敏	super-copy/references/01-去AI味规则库.md	保真合并，测试脚本未审	合并	—	tests/blind-review/prepare.py;tests/check-runs.sh;tests/check-triggers.sh;tests/prepare-zhuque.py;tests/skill_checks/__init__.py;tests/skill_checks/cases.py;tests/skill_checks/common.py;tests/skill_checks/manifests.py;tests/skill_checks/output.py;tests/skill_checks/package.py;tests/skill_checks/regression.py;tests/skill_checks/review.py;tests/test_eval_tools.py;tests/test_package_checks.py;tests/validate.sh | 依赖:python3/node(按扩展名),本地文件输入输出(据SKILL.md) | 输入输出:见SKILL.md用法段 | 未审不推荐运行
+report-generator	super-ugc	super-ugc	SKILL.md	结案报告分受众Unknown标注	super-ugc/references/02-达人brief台账库.md	结案保留	合并	—	无脚本
+restaurant-menu-copywriting	super-copy	super-copy	SKILL.md	菜单事实表菜名三段过敏核实	super-copy/references/02-文案结构与场景库.md	门店模板保留	合并	—	无脚本
+rmbc-context	super-copy	super-copy	SKILL.md	RMBC研究机制简报文案四阶段	super-copy/references/02-文案结构与场景库.md	骨架背景合并	合并	—	无脚本
+script-blind-review-cn	super-script	super-script	SKILL.md	盲审四闸复述措辞一转教训晋升	super-script/references/01-脚本结构库.md	核心保留	融合	—	无脚本
+self-media-trend-radar	super-hooks	super-hooks	SKILL.md	趋势雷达数据源优先级+只读拆结构转选题	super-hooks/references/03-钩子诊断与热点库.md	核心保留	融合	—	无脚本
+sepia	super-copy	super-copy	SKILL.md	删胜于加校准白名单护引文	super-copy/references/01-去AI味规则库.md	模式族合并	合并	—	无脚本
+short-drama-0xsline	super-hooks	super-hooks	SKILL.md	短剧题材配置命令流属脚本域	super-script/03-短剧与生产管线库.md	跨入口并入脚本短剧节	合并	—	无脚本
+short-drama-director	super-script	super-script	SKILL.md	源节拍账本先戏后拍导演包	super-script/references/02-分镜拍摄清单库.md	短剧分镜合并，脚本未审	合并	—	scripts/director-kit.mjs | 依赖:python3/node(按扩展名),本地文件输入输出(据SKILL.md) | 输入输出:见SKILL.md用法段 | 未审不推荐运行
+short-drama-production	super-script	super-script	SKILL.md	生产状态源审批样片先行A/B一变量	super-script/references/03-短剧与生产管线库.md	—	参考	管线登记，脚本群未审不运行	scripts/compshare-h3.py;scripts/doctor.mjs;scripts/fish-voice.mjs;scripts/h3-official.mjs;scripts/offline-demo.mjs;scripts/post-kit.mjs;scripts/production-kit.mjs;scripts/storyboard-view.mjs | 依赖:python3/node(按扩展名),本地文件输入输出(据SKILL.md) | 输入输出:见SKILL.md用法段 | 未审不推荐运行
+short-drama-storyboard	super-script	super-script	SKILL.md	轻量正式双模式首尾帧连戏锁	super-script/references/02-分镜拍摄清单库.md	短剧分镜最强版	合并	—	无脚本
+short-drama-write	super-script	super-script	SKILL.md	单集看点停点对抗场筹码逻辑	super-script/references/03-短剧与生产管线库.md	短剧写作保留，脚本未审	合并	—	scripts/duration_estimate.py | 依赖:python3/node(按扩展名),本地文件输入输出(据SKILL.md) | 输入输出:见SKILL.md用法段 | 未审不推荐运行
+short-form-video-script	super-script	super-script	SKILL.md	WATCH五步结果先行冷读测试	super-script/references/01-脚本结构库.md	淘汰候选但WATCH并入骨架表	合并	—	无脚本
+short-video-script-director	super-script	super-script	SKILL.md	四幕4.6字秒倒装钩量化验收	super-script/references/01-脚本结构库.md	核心保留	融合	—	无脚本
+short-video-scripter	super-script	super-script	SKILL.md	留存四闸节拍表静音安全区	super-script/references/01-脚本结构库.md	骨架表保留，连接器脚本未审	合并	—	scripts/connectors/_http.py;scripts/connectors/_loader.py;scripts/connectors/robots.py;scripts/connectors/youtube.py | 依赖:python3/node(按扩展名);连接器类可能联网 | 输入输出:见SKILL.md用法段 | 未审不推荐运行
+shuorenhua	super-copy	super-copy	SKILL.md	说人话七原则误报防线场景策略	super-copy/references/01-去AI味规则库.md	模式族合并	合并	—	无脚本
+social-calendar-builder	super-hooks	super-hooks	SKILL.md	日历支柱配比队列深度热点空位	super-hooks/references/02-选题开采与排期库.md	与batch-plan去重合并	合并	—	无脚本
+social-creative-builder	super-copy	super-copy	SKILL.md	一想法多平台原生包变体冻结	super-copy/references/02-文案结构与场景库.md	一稿多发合并，连接器脚本未审	合并	—	scripts/connectors/_http.py;scripts/connectors/_loader.py;scripts/connectors/bluesky.py;scripts/connectors/robots.py;scripts/connectors/tavily.py | 依赖:python3/node(按扩展名);连接器类可能联网 | 输入输出:见SKILL.md用法段 | 未审不推荐运行
+social-video-hooks	super-hooks	super-hooks	SKILL.md	五钩子型+节拍表静音只听双验	super-hooks/references/01-钩子公式库.md	淘汰候选但双验法并入	合并	—	无脚本
+sound-less-like-ai	super-copy	super-copy	SKILL.md	点名痕迹先删后加真实节奏	super-copy/references/01-去AI味规则库.md	淘汰候选与中文组重叠	合并	—	无脚本
+stall-light	super-script	super-script	SKILL.md	摊店光影一镜一用途实拍对照	super-script/references/02-分镜拍摄清单库.md	特殊场景保留	合并	—	无脚本
+store-blog-ideas	super-copy	super-copy	SKILL.md	店铺博客选题搜索词标题	super-copy/references/03-长文博客与审校库.md	—	参考	电商博客登记	无脚本
+storyboard-animatic	super-script	super-script	SKILL.md	animatic静帧配音先审节奏样片先行	super-script/references/02-分镜拍摄清单库.md	预演节保留	合并	—	无脚本
+storyboard-artist	super-script	super-script	SKILL.md	180轴先定面板密度覆盖决策	super-script/references/02-分镜拍摄清单库.md	淘汰候选但轴线法登记合并	合并	—	无脚本
+storyboard-previsualization	super-script	super-script	SKILL.md	连续性圣经保真度分级参考包	super-script/references/02-分镜拍摄清单库.md	核心保留	融合	—	无脚本
+studio-script	super-script	super-script	SKILL.md	三钩评分屏字不复述中段再钩	super-script/references/01-脚本结构库.md	并入骨架纪律	合并	—	无脚本
+suipai-shooting	super-ugc	super-ugc	SKILL.md	随拍等时机脚稳定器现场光	super-ugc/references/01-探店种草库.md	核心保留	融合	—	无脚本
+telex-cues	super-script	super-script	SKILL.md	提词器cue格式保原文	super-script/references/02-分镜拍摄清单库.md	特殊场景保留	合并	—	无脚本
+titles-and-thumbnails	super-hooks	super-hooks	SKILL.md	标题封面配对互遮测试+六标题公式	super-hooks/references/01-钩子公式库.md	核心保留	融合	—	无脚本
+topic-insight-mining	super-hooks	super-hooks	SKILL.md	四路开采+五源词库+库存证据等级	super-hooks/references/02-选题开采与排期库.md	核心保留	融合	—	无脚本
+transcreation	super-copy	super-copy	SKILL.md	转创习语语域术语渠道合规	super-copy/references/03-长文博客与审校库.md	转创保留	合并	—	无脚本
+trend-jacking	super-hooks	super-hooks	SKILL.md	热点FIT/SAFETY/TIMING三门禁	super-hooks/references/03-钩子诊断与热点库.md	热点判定最强版	合并	—	无脚本
+trend-spotter	super-hooks	super-hooks	SKILL.md	趋势证据评分go/caution/skip	super-hooks/references/03-钩子诊断与热点库.md	评分并入三门禁，连接器脚本未审	合并	—	scripts/connectors/_http.py;scripts/connectors/_loader.py;scripts/connectors/pageviews.py;scripts/connectors/robots.py;scripts/connectors/tavily.py | 依赖:python3/node(按扩展名);连接器类可能联网 | 输入输出:见SKILL.md用法段 | 未审不推荐运行
+ugc-creator-brief	super-ugc	super-ugc	SKILL.md	可拍brief六件钩子写原话	super-ugc/references/02-达人brief台账库.md	核心保留	融合	—	无脚本
+ugc-repurposer	super-ugc	super-ugc	SKILL.md	素材审计多渠道复用权利追踪	super-ugc/references/01-探店种草库.md	复用节保留	合并	—	无脚本
+ugc-scriptwriter	super-ugc	super-ugc	SKILL.md	模块化钩主体CTA因果链	super-ugc/references/01-探店种草库.md	模块化保留，抓取面不用	合并	—	无脚本
+ugc-seeding-video	super-ugc	super-ugc	SKILL.md	种草SOP六条事实先行	super-ugc/references/01-探店种草库.md	核心保留	融合	—	无脚本
+ugc-strategy	super-ugc	super-ugc	SKILL.md	UGC全案类型权利日历	super-ugc/references/01-探店种草库.md	淘汰候选只留权利日历概念	合并	—	无脚本
+ugc-teardown	super-ugc	super-ugc	SKILL.md	拆解卡逐秒节拍声画一起	super-ugc/references/01-探店种草库.md	核心保留	融合	—	无脚本
+ugc-video-method	super-ugc	super-ugc	SKILL.md	真人感七步定妆母图防漂移	super-ugc/references/01-探店种草库.md	拟真节保留，MIT登记	合并	—	无脚本
+uk-business-english	super-copy	super-copy	SKILL.md	英式商务英语	无	—	淘汰	六店中文用不上	无脚本
+unboxing-copywriter	super-script	super-script	SKILL.md	痛点反转六段参数三级换算三件套	super-script/references/01-脚本结构库.md	骨架表保留	合并	—	无脚本
+us-business-english	super-copy	super-copy	SKILL.md	美式商务英语	无	—	淘汰	六店中文用不上	无脚本
+video-scriptwriter	super-script	super-script	SKILL.md	对话找故事朗读转写证据非权威	super-script/references/01-脚本结构库.md	核心保留，测长脚本未审	融合	—	scripts/measure.py | 依赖:python3/node(按扩展名),本地文件输入输出(据SKILL.md) | 输入输出:见SKILL.md用法段 | 未审不推荐运行
+video-storyboard	super-script	super-script	SKILL.md	拆镜探针分段格号字幕定位	super-script/references/02-分镜拍摄清单库.md	本地等价路线保留	合并	—	无脚本
+viral-hooks-formulas	super-hooks	super-hooks	SKILL.md	100公式10触发三条分工填槽	super-hooks/references/01-钩子公式库.md	淘汰候选但分工法并入	合并	—	无脚本
+viral-reverse-engineering	super-hooks	super-hooks	SKILL.md	逆向承重驱动反事实可复制性	super-hooks/references/03-钩子诊断与热点库.md	拆解最强版	合并	—	无脚本
+voice-builder	super-copy	super-copy	SKILL.md	声音六层样本证据验证测	super-copy/references/02-文案结构与场景库.md	声音档案最强版	合并	—	无脚本
+write-my-script	super-script	super-script	SKILL.md	店主口述大纲先行批准写takes	super-script/references/01-脚本结构库.md	对话打磨合并	合并	—	无脚本
+writing-beats	super-copy	super-copy	SKILL.md	节拍组装术语先落地	super-copy/references/03-长文博客与审校库.md	—	参考	过程法登记	无脚本
+writing-for-agents	super-copy	super-copy	SKILL.md	agent文档指针负荷完成标准	super-copy/references/03-长文博客与审校库.md	—	参考	过程法登记	无脚本
+writing-fragments	super-copy	super-copy	SKILL.md	碎片开采先囤原料	super-copy/references/03-长文博客与审校库.md	—	参考	过程法登记	无脚本
+writing-plans	super-copy	super-copy	SKILL.md	实施计划任务粒度自审	无	—	参考	工程计划误归登记	无脚本
+writing-shape	super-copy	super-copy	SKILL.md	逐段成形格式论证	super-copy/references/03-长文博客与审校库.md	—	参考	过程法登记	无脚本
+writing-skills	super-copy	super-copy	SKILL.md	技能写作对照测试5样本	super-copy/references/03-长文博客与审校库.md	—	参考	过程法登记，脚本未审	render-graphs.js | 依赖:python3/node(按扩展名),本地文件输入输出(据SKILL.md) | 输入输出:见SKILL.md用法段 | 未审不推荐运行
+writing-style-and-tone	super-copy	super-copy	SKILL.md	STYLE五步语气时刻表	super-copy/references/02-文案结构与场景库.md	声音节合并	合并	—	无脚本
+yt-hook-scripter	super-hooks	super-hooks	SKILL.md	重述抬升/冷开场预告/提问契约/循环钩	super-hooks/references/01-钩子公式库.md	长短视频开场并入机制库	合并	—	无脚本
+zh-humanizer-literary	super-copy	super-copy	SKILL.md	内容债语言债文采增强	super-copy/references/01-去AI味规则库.md	淘汰候选绑定个人风格，只留债分法	合并	—	无脚本
